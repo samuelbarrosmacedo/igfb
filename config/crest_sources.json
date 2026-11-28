@@ -10,9 +10,9 @@
     },
     {
       "club_id": "santos",
-      "file": "Santos_logo.svg",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Santos_logo.svg",
-      "license": "PD-textlogo — classificação Wikimedia Commons",
+      "file": "Santos_Futebol_Clube_logo_(with_two_stars_and_a_golden_crown).svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_two_stars_and_a_golden_crown).svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
       "attribution": "Santos Futebol Clube; Wikimedia Commons"
     },
     {
@@ -28,6 +28,69 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Cruzeiro_Esporte_Clube_(logo).svg",
       "license": "PD-textlogo — classificação Wikimedia Commons",
       "attribution": "Cruzeiro Esporte Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "gremio",
+      "file": "Gremio_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gremio_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Grêmio Foot-Ball Porto Alegrense; Wikimedia Commons"
+    },
+    {
+      "club_id": "fluminense",
+      "file": "Fluminense_Football_Club.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fluminense_Football_Club.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Fluminense Football Club; Wikimedia Commons"
+    },
+    {
+      "club_id": "sao_paulo",
+      "file": "São_Paulo_Futebol_Clube_logo_(2022).svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "São Paulo Futebol Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "internacional",
+      "file": "Escudo_do_Sport_Club_Internacional.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Escudo_do_Sport_Club_Internacional.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Sport Club Internacional; Wikimedia Commons"
+    },
+    {
+      "club_id": "guarani",
+      "file": "Guarani_FC_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guarani_FC_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Guarani Futebol Clube (Campinas); Wikimedia Commons"
+    },
+    {
+      "club_id": "coritiba",
+      "file": "Coritiba_Foot_Ball_Club_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coritiba_Foot_Ball_Club_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Coritiba Foot Ball Club; Wikimedia Commons"
+    },
+    {
+      "club_id": "bahia",
+      "file": "Esporte_Clube_Bahia_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Esporte Clube Bahia; Wikimedia Commons"
+    },
+    {
+      "club_id": "athletico_pr",
+      "file": "Athletico_Paranaense_(Logo_2019).svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Athletico_Paranaense_(Logo_2019).svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Club Athletico Paranaense; Wikimedia Commons"
+    },
+    {
+      "club_id": "madureira",
+      "file": "Madureira_EC_(RJ).svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Madureira_EC_(RJ).svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Madureira Esporte Clube; Wikimedia Commons"
     }
   ]
 }
