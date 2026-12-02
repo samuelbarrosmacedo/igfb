@@ -26,6 +26,8 @@ O IGFB estuda a trajetória dos clubes brasileiros a partir de **conquistas, cam
 
 **[ROADMAP E METAS](ROADMAP.md)** — prioridades, critérios de aceite e indicadores separados por dimensão.
 
+**[REFERÊNCIAS DE PRODUTO, DESIGN E ANÁLISE](docs/REFERENCIAS_PRODUTO_DESIGN_ANALISE.md)** — catálogo de inspirações visuais, plataformas de futebol, visualizações e storytelling, com limites de uso.
+
 ## Como usar o IGFB
 
 O IGFB é um **site de pesquisa e análise do futebol brasileiro**, disponível em [samuelbarrosmacedo.github.io/igfb](https://samuelbarrosmacedo.github.io/igfb/). Basta abrir o endereço no navegador. Não é necessário baixar um HTML, instalar um aplicativo, criar conta ou executar código.
