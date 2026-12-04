@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-11-24 (segunda ampliação de pistas históricas). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-04 (reconciliação do roadmap com a CI e o deploy efetivamente verificados). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -9,9 +9,12 @@ Atualizado em 2026-11-24 (segunda ampliação de pistas históricas). Fonte de v
 | Recorte brasileiro Série A | 55 temporadas | 1971–2025, inclusive |
 | Temporadas com pistas cadastradas | 55/55 = **100%** | Anos distintos em `config/historical_source_leads.json`; não comprova resultados |
 | Temporadas sem pistas | **0** | 55 menos 55 |
-| Registros de fontes institucionais cadastrados | **26** | Registros de `sources` no arquivo de pistas |
-| Afirmações candidatas | **58** | Soma de `claim_years`; não são registros aprovados |
+| Registros de fontes institucionais cadastrados | **28** | Registros de `sources` no arquivo de pistas |
+| Afirmações candidatas | **65** | Soma de `claim_years`; não são registros aprovados |
 | Resultados homologados | **0** | Sem evidências aprovadas |
+| Evidências originais arquivadas e verificadas | **0** | Inventário e logs da CI 47272774097 |
+| Escudos presentes no build publicado | **12/18** | 10 importações bem-sucedidas + 2 locais; inspeção visual individual pendente |
+| Clubes com fonte de escudo cadastrada | **15/18** | 13 fontes configuradas + 2 escudos locais; não equivale a publicação |
 | Estimativa histórica de conclusão | **38% (não auditada)** | Valor legado, **não utilizar como progresso real** |
 | Progresso global auditado | **indisponível** | Não há denominador nem pesos aprovados para todos os pilares |
 
@@ -23,18 +26,18 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 
 | ID | Prioridade | Meta / critério de aceite | Situação |
 |---|---|---|---|
-| M01 | P0 | Recorte 1971–2025 e exclusões expressas no calendário e nas regras | Implementado; validação CI pendente |
-| M02 | P0 | Auditoria distingue cobertura medida, progresso legado e homologação | Implementado; validação CI pendente |
-| M03 | P0 | Exportação JSON conservadora com manifesto SHA-256 e fila de pesquisa | Implementado; validação CI pendente |
-| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Pendente** |
+| M01 | P0 | Recorte 1971–2025 e exclusões expressas no calendário e nas regras | **Concluído — CI 47272774097** |
+| M02 | P0 | Auditoria distingue cobertura medida, progresso legado e homologação | **Concluído — CI 47272774097** |
+| M03 | P0 | Exportação JSON conservadora com manifesto SHA-256 e fila de pesquisa | **Concluído — CI 47272774097** |
+| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 163 Python, 21 Vitest, 16 Playwright** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **55/55 com pistas; localização completa, revisão documental pendente** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | Validador implementado; **0 arquivos reais arquivados** |
 | M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **0 homologados** |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Pendente** |
-| M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Pendente** |
-| M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Pendente** |
+| M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
+| M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
 
-**Contagem de metas integralmente concluídas e validadas: 0/10.** Isso não significa que o trabalho executado seja zero: três metas estão implementadas, mas dependem de confirmação da CI. O percentual `0/10` é apenas um controle de aceite estrito e **não** é o percentual global do IGFB.
+**Contagem de metas integralmente concluídas e validadas: 6/10 (M01–M04, M09–M10).** Controle de aceite das dez metas existentes, não percentual global de conclusão. M05–M08 permanecem abertas. A validação da interface inclui acessibilidade automatizada; não implica auditoria universal de acessibilidade ou inspeção visual de todos os escudos.
 
 ## Entrega incremental recente
 
@@ -97,11 +100,15 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 
 ## Próxima fila de execução
 
-1. **P0 — Confirmar CI:** executar `python -m unittest discover -s tests -v`, `python -m igfb_agent.public_export --output /tmp/igfb-public-data` e `verify_public_data`; corrigir qualquer falha antes de declarar verde.
-2. **P0 — Pesquisa histórica:** usar `python -m igfb_agent.research_report --output /tmp/igfb-research-plan.md` para priorizar as fontes cadastradas para conferência e arquivamento. Adicionar somente fontes efetivamente identificadas; nunca inventar URLs ou campeões.
-3. **P0 — Arquivamento:** guardar bytes da evidência, SHA-256, data, URL e vínculo com a edição, antes de homologar.
-4. **P1 — Experiência pública:** iniciar frontend de pesquisa/metodologia com indicação explícita de ranking indisponível.
-5. **P1 — Metodologia:** definir denominadores, pesos e critérios de aceite do progresso global, sem misturar métricas incomparáveis.
+Ordem finita até o aceite do projeto; as metas M01–M04 e M09–M10 não devem ser reabertas sem regressão concreta.
+
+1. **P0 — M05/M06, recuperação e arquivo documental:** recuperar documentos originais de fontes identificadas e registrar bytes, SHA-256, origem, data e edição no inventário. Verificar licença/condições de arquivamento antes de redistribuir. Aceite: cobertura documental recuperável das 55 temporadas, com revisão de conteúdo; distinguir arquivo de simples hash do texto extraído. O inventário atual está vazio.
+2. **P0 — M07, revisão esportiva:** confrontar candidatos e evidências verificadas; registrar decisões por edição, revisar divergências e preservar a distinção de 1987 entre reconhecimento oficial e convenção IGFB. Aceite: 55 edições revisadas, sem duplicidades, com registros rastreáveis e aprovação explícita antes da homologação.
+3. **P1 — M08, pesos e ranking:** calibrar os pesos exclusivamente sobre dados homologados, executar análise de sensibilidade, verificar invariantes e obter aprovação da metodologia final antes de liberar ranking real. Aceite: modelo reproduzível e relatório de sensibilidade.
+4. **Pendência de apresentação já existente — escudos:** concluir os seis escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
+5. **Encerramento:** repetir a suíte e a conferência de publicação após alterações relevantes; revisar M01–M10 e registrar a decisão de encerramento. Não adicionar novos critérios, referências ou funcionalidades fora do escopo aprovado para prolongar a entrega.
+
+As referências de produto aprovadas estão em [catálogo](docs/REFERENCIAS_PRODUTO_DESIGN_ANALISE.md). São insumos para melhorias pontuais de UX, não uma nova frente obrigatória de implementação e não autorizam mudanças em dados ou metodologia. Novas referências exigem aprovação do proprietário.
 
 ## Regras permanentes de continuidade
 
@@ -202,3 +209,14 @@ Workflow 45873497907 confirmou rejeição de Santos_logo.svg (Unsafe SVG); motiv
 - Validação estrutural pré-commit: 13 fontes de importação, 2 escudos locais, 15 IDs distintos de clubes existentes no catálogo de 18. Procedência cadastrada: 6/18 → 15/18; escudos publicados comprovados permanecem 5/18 até o novo CI. Não afirmar que os novos arquivos foram baixados ou validados antes do build.
 - Restam fontes adequadas de Corinthians, Vasco e Sport; não usar bandeiras, uniformes, escudos de homônimos ou arquivos com licença inadequada. Próximo aceite: conferir logs do novo build, escudos efetivamente importados, snapshot publicado e inspeção visual individual; depois resolver os três restantes. Manter fallback quando necessário.
 - Histórico: 55/55 temporadas com pistas, 65/65 relações fonte/ano/clube estruturalmente conferidas conforme checkpoint anterior, 0/55 homologações e zero originais arquivados confirmados nos logs de auditoria da execução acima. Progresso global não auditado. Após concluir escudos, retomar evidências primárias e homologação; não alterar regras de 1971 nem gerar ranking prematuro.
+
+
+### 04/12/2026 — reconciliação de aceite e diagnóstico da publicação
+
+- Execução [47272774097](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47272774097), commit `5ff42e644bafff85202d5524760703da0ab23dee`: jobs validate-build e deploy bem-sucedidos. Logs conferidos: 163 Python, 21 Vitest, 16 Playwright, 10 datasets válidos e 10 datasets efetivamente publicados com verificação de integridade. Testes de recorte, auditoria, integridade, bloqueio de ranking e acessibilidade desktop/mobile confirmados. Metas validadas registradas no painel: 0/10 (estado desatualizado) → 6/10 (reconciliação, não seis novas implementações).
+- Inventário relido: zero evidências arquivadas. Logs: 65 candidatos, 55 temporadas com pistas, 24 páginas marcadas como conferidas, 28 fontes sem bytes arquivados, zero resultados aprovados. Nenhuma homologação nesta etapa.
+- Escudos: 10 importações confirmadas (Palmeiras, Santos, Atlético-MG, Cruzeiro, Grêmio, São Paulo, Internacional, Bahia, Athletico-PR, Madureira), somadas a Flamengo e Botafogo locais: 12/18 presentes no build publicado, antes 5/18 no checkpoint de 28/11. Inspeção visual individual não realizada nesta etapa.
+- Bloqueios exatos: Fluminense (`Unexpected SVG DTD`), Guarani e Coritiba (`SVG ativo ou com referência externa`); Corinthians, Vasco e Sport sem fonte cadastrada. Pesquisa no Commons localizou variantes raster de Fluminense e Guarani com classificação PD-textlogo, mas o importador vigente aceita somente SVG; não cadastradas. Corinthians SVG recortado está sob pedido de remoção por copyright, Vasco SVG identificado é bandeira, e `Logo Sport.svg` refere-se a jornal espanhol: descartados. Preservar a proteção do importador e não contar candidatos como escudos publicados.
+- Catálogo de referências: 16 entradas aprovadas na última seleção, incluindo Brasileirão em Dados e DataFut como entradas distintas; nenhuma referência nova incorporada nesta execução.
+- Diagnóstico do coletor existente: `igfb_agent/__main__.py` registra SHA-256 de texto extraído, mas não guarda os bytes originais nem alimenta o inventário. Portanto, executar a coleta experimental não resolve M06 por si só. Próxima ação prioritária: fluxo de recuperação documental controlado com validação real do inventário, respeitando direitos de uso; não homologar automaticamente.
+- Nenhum código ou dataset esportivo alterado neste checkpoint; não é necessário declarar novos testes executados. A evidência de CI acima pertence ao commit anterior e foi efetivamente consultada.
