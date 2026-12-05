@@ -44,3 +44,11 @@ A edição de 1977 conserva `Operário FC; Campo Grande-MT; MT; Operário/CG` (t
 O [acervo do São Paulo FC](https://www.saopaulofc.net/campeao-brasileiro-de-1977/)
 identifica o adversário da semifinal dessa edição como Operário de Campo Grande; os jogos ocorreram em fevereiro e março de 1978, sem alterar o ano da competição.
 A [Fundesporte](https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2) identifica o Operário Futebol Clube de Campo Grande e a [Assembleia Legislativa](https://al.ms.gov.br/Paginas/1/historia) registra a instalação de Mato Grosso do Sul em 1º de janeiro de 1979. O rótulo retrospectivo de UF não reescreve a fonte. Esta proposta não se estende à edição de 1978 nem aos homônimos de Várzea Grande ou Ponta Grossa.
+
+### Joinville e os dois clubes Comercial em 1978
+
+[O Estado, 19/06/1978, p. impressa 14](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1978/EST197819089.pdf#page=12)
+registra Joinville 2 x 2 Bahia, Comercial (MT) 2 x 1 Rio Branco e Botafogo (SP) 1 x 0 Comercial (SP).
+O [clube catarinense](https://jec.com.br/o-clube/), a [SETESC/MS](https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/)
+e a [FPF](https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1) atestam as respectivas entidades.
+A UF histórica de Campo Grande permanece MT. Nenhuma proposta funde clubes, altera a divisão ou homologa resultados.
