@@ -58,6 +58,11 @@ PROPOSED_IDENTITY_SOURCES = {
     "cbf-ponte-preta-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/sub-17/ponte-preta-completa-125-anos",
     "atletico-go-identidade": "https://www.atleticogoianiense.com.br/o-clube/historia.html",
     "cbf-chapecoense-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/chapecoense-celebra-52-anos-de-historia",
+    "cbf-avai-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-b/avai-celebra-seu-102-aniversario",
+    "cbf-parana-identidade": "https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/parana-clube-celebra-35-anos-de-historia",
+    "cbf-criciuma-identidade": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/20019",
+    "cbf-nautico-identidade": "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7",
+    "cbf-cuiaba-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/cuiaba-comemora-23-anos-de-historia",
 }
 
 
@@ -73,6 +78,11 @@ PROPOSED_CATALOG_CLUBS = (
     _proposed_club("ponte_preta", "Ponte Preta", "Associação Atlética Ponte Preta", "SP", "Campinas", "cbf-ponte-preta-identidade"),
     _proposed_club("atletico_go", "Atlético Goianiense", "Atlético Clube Goianiense", "GO", "Goiânia", "atletico-go-identidade"),
     _proposed_club("chapecoense", "Chapecoense", None, "SC", "Chapecó", "cbf-chapecoense-identidade"),
+    _proposed_club("avai", "Avaí", "Avaí Futebol Clube", "SC", "Florianópolis", "cbf-avai-identidade"),
+    _proposed_club("parana", "Paraná", "Paraná Clube", "PR", "Curitiba", "cbf-parana-identidade"),
+    _proposed_club("criciuma", "Criciúma", None, "SC", None, "cbf-criciuma-identidade"),
+    _proposed_club("nautico", "Náutico", "Clube Náutico Capibaribe", "PE", "Recife", "cbf-nautico-identidade"),
+    _proposed_club("cuiaba", "Cuiabá", "Cuiabá Esporte Clube", "MT", "Cuiabá", "cbf-cuiaba-identidade"),
 )
 PROPOSED_ALIASES = {
     "goias": ("Goiás",),
@@ -80,6 +90,11 @@ PROPOSED_ALIASES = {
     "ponte_preta": ("Ponte Preta", "Ponte Preta/SP"),
     "atletico_go": ("Atlético-GO", "Atlético/GO"),
     "chapecoense": ("Chapecoense", "Chapecoense/SC"),
+    "avai": ("Avaí", "Avaí/SC"),
+    "parana": ("Paraná", "Paraná/PR"),
+    "criciuma": ("Criciúma",),
+    "nautico": ("Náutico",),
+    "cuiaba": ("Cuiabá",),
 }
 
 
