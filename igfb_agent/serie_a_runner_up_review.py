@@ -98,7 +98,7 @@ def compare_candidates(root=ROOT):
                 r["evidence_id"] != f'rsssf-a-{r["year"]}'):
             raise ValueError("Clube, evidência ou estado fora da fila")
     # A revisão de tabelas verifica o inventário e todos os SHA-256 do acervo.
-    tables = build_review(root)["tables"]
+    tables = build_review(root, include_cbf=False)["tables"]
     checked = {t["year"]: (_club_id(t["rows"][1]["source_club"]), "complete_table") for t in tables}
     with ZipFile(root / ARCHIVE) as archive:
         for year, (club, pattern) in ANCHORS.items():
