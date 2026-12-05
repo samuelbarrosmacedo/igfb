@@ -7,8 +7,9 @@ from urllib.parse import urlparse
 from .candidates import ROOT
 
 COMPETITION = "copa_do_brasil"
-YEARS = (1989, *range(2016, 2026))
+YEARS = (1989, *range(2011, 2026))
 PATH = ROOT / "config/copa_do_brasil_final_candidates.json"
+VASCO_2011_AWAY_GOALS = "https://vasco.com.br/futebol/eder-luis-relembra-titulo-da-copa-do-brasil-e-gol-marcante-na-final-o-mais-importante-da-minha-vida/"
 
 
 def _score_pair(value):
@@ -24,6 +25,20 @@ def _is_cbf_url(value):
     url = urlparse(value)
     return (url.scheme == "https" and url.netloc == "www.cbf.com.br"
             and url.path.startswith("/futebol-brasileiro/") and not url.fragment)
+
+
+def _validate_away_goals(year, legs, aggregate, penalties, rule):
+    if (year != 2011 or penalties is not None or aggregate[0] != aggregate[1]
+            or not isinstance(rule, dict) or rule.get("source_url") != VASCO_2011_AWAY_GOALS):
+        raise ValueError("Gols fora exigem o caso documentado de 2011, empate e ausência de pênaltis")
+    home_order, goals = rule.get("home_order"), rule.get("away_goals")
+    if (home_order not in (["champion", "runner_up"], ["runner_up", "champion"])
+            or not _score_pair(goals)):
+        raise ValueError("Mandos ou placares de gols fora inválidos")
+    # Nas duas pernas o par é sempre orientado campeão × vice.
+    expected = [legs[home_order.index("runner_up")][0], legs[home_order.index("champion")][1]]
+    if goals != expected or goals[0] <= goals[1]:
+        raise ValueError("Os gols fora recalculados não demonstram o vencedor")
 
 
 def build_review(path=PATH, *, root=ROOT):
@@ -63,7 +78,9 @@ def build_review(path=PATH, *, root=ROOT):
             raise ValueError("São necessários placares de ida e volta")
         if not _score_pair(aggregate) or aggregate != [sum(leg[i] for leg in legs) for i in range(2)]:
             raise ValueError("Agregado deve somar os placares sem pênaltis")
-        if penalties is None:
+        if "away_goals_tiebreak" in final:
+            _validate_away_goals(year, legs, aggregate, penalties, final["away_goals_tiebreak"])
+        elif penalties is None:
             if aggregate[0] <= aggregate[1]:
                 raise ValueError("Agregado não demonstra o vencedor")
         elif not _score_pair(penalties) or aggregate[0] != aggregate[1] or penalties[0] <= penalties[1]:

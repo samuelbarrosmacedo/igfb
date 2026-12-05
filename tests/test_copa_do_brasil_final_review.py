@@ -3,20 +3,27 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from igfb_agent.copa_do_brasil_final_review import PATH, build_review
+from igfb_agent.copa_do_brasil_final_review import PATH, VASCO_2011_AWAY_GOALS, _validate_away_goals, build_review
+from igfb_agent.public_export import build_public_data
 
 
 class CopaDoBrasilFinalReviewTests(unittest.TestCase):
-    def test_eleven_editions_twenty_two_candidates_no_approval(self):
+    def test_sixteen_editions_thirty_two_candidates_no_approval(self):
         report = build_review()
-        self.assertEqual(len(report["editions"]), 11)
-        self.assertEqual(len(report["candidates"]), 22)
-        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 22)
+        self.assertEqual(len(report["editions"]), 16)
+        self.assertEqual(len(report["candidates"]), 32)
+        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 32)
         self.assertTrue(all(c["source_page_checked"] and not c["source_archived"] and not c["approved"]
                             for c in report["candidates"]))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
         finals = {r["year"]: r["final"] for r in report["editions"]}
+        self.assertEqual(finals[2011], {
+            "legs": [[1, 0], [2, 3]], "aggregate": [3, 3], "penalties": None,
+            "away_goals_tiebreak": {"home_order": ["champion", "runner_up"],
+                                   "away_goals": [2, 0], "source_url": VASCO_2011_AWAY_GOALS},
+        })
+        self.assertEqual(finals[2015], {"legs": [[0, 1], [2, 1]], "aggregate": [2, 2], "penalties": [4, 3]})
         self.assertEqual(finals[2016]["aggregate"], [4, 2])
         self.assertEqual(finals[2017], {"legs": [[1, 1], [0, 0]], "aggregate": [1, 1], "penalties": [5, 3]})
         self.assertEqual(finals[2018]["aggregate"], [3, 1])
@@ -24,6 +31,29 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
         self.assertEqual(finals[2020], {"legs": [[1, 0], [2, 0]], "aggregate": [3, 0], "penalties": None})
         self.assertEqual(finals[2022], {"legs": [[0, 0], [1, 1]], "aggregate": [1, 1], "penalties": [6, 5]})
         self.assertEqual(finals[2025], {"legs": [[0, 0], [2, 1]], "aggregate": [2, 1], "penalties": None})
+
+    def test_away_goals_guard_does_not_accept_penalties_or_unproven_mandates(self):
+        rule = {"home_order": ["champion", "runner_up"], "away_goals": [2, 0],
+                "source_url": VASCO_2011_AWAY_GOALS}
+        legs, aggregate = [[1, 0], [2, 3]], [3, 3]
+        _validate_away_goals(2011, legs, aggregate, None, rule)
+        for year, penalties, altered in (
+                (2011, [5, 3], rule),
+                (2015, None, rule),
+                (2011, None, {**rule, "home_order": ["runner_up", "champion"]}),
+                (2011, None, {**rule, "away_goals": [3, 0]}),
+                (2011, None, {**rule, "source_url": "https://example.com/regra"}),
+        ):
+            with self.subTest(year=year, penalties=penalties, altered=altered), self.assertRaises(ValueError):
+                _validate_away_goals(year, legs, aggregate, penalties, altered)
+
+    def test_copa_candidates_do_not_change_public_export(self):
+        public = build_public_data()
+        self.assertEqual(public["manifest.json"]["approved_results"], 54)
+        self.assertEqual(public["ranking.json"]["ranking"], [])
+        self.assertIs(public["ranking.json"]["publication_authorized"], False)
+        self.assertFalse(any(row["id"].startswith("copa_do_brasil:")
+                             for row in public["observatory.json"]["editions"]))
 
     def test_invalid_candidate_evidence_and_aggregate_are_rejected(self):
         def include_penalties(rows):
