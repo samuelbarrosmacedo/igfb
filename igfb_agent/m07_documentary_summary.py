@@ -8,6 +8,7 @@ from .copa_do_brasil_historical_final_review import build_review as copa_histori
 from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .serie_a_descent_pilot import build_descent_pilot
+from .serie_a_historical_identity_2001_2002 import build_review as overlay_01
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
 from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
 from .serie_a_historical_identity_1979_1986 import build_review as overlay_79
@@ -135,7 +136,7 @@ def build_summary():
         + [review_97_98(y) for y in (1997, 1998)]
         + [_report("serie_a_participation_1999")]
         + [review_01_02(y) for y in (2001, 2002)],
-        [overlay_71(), overlay_75(), overlay_77(), overlay_79(), overlay_88(), overlay_91(), overlay_97()],
+        [overlay_71(), overlay_75(), overlay_77(), overlay_79(), overlay_88(), overlay_91(), overlay_97(), overlay_01()],
     )
     context = _report("serie_a_participation_1987_context")
     _candidate_only(context)

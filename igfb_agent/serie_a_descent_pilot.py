@@ -123,16 +123,18 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
     2003: (None, "https://www.netvasco.com.br/futebol/brasileiro2003/regulamento.html"),
     2004: (None, "https://coxanautas.com.br/noticia/brasileirao/regulamento-do-brasileirao-20043/"),
     2005: (None, "https://www.netvasco.com.br/futebol/brasileiro2005/regulamento.html"),
     2006: (None, "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html"),
     2007: (None, "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
-    2008: (None, "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html"),
-    2009: (None, ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
-                  "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html")),
+}
+_REC_EARLY_SECONDARY = {
+    2008: "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html",
+    2009: ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
+           "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html"),
 }
 _REGULATIONS = {
     2003: (None, None),
@@ -140,8 +142,8 @@ _REGULATIONS = {
     2005: (None, None),
     2006: (None, None),
     2007: (None, None),
-    2008: (None, None),
-    2009: (None, None),
+    2008: ("https://web.archive.org/web/20090206000607id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2008.pdf#page=5", None),
+    2009: ("https://web.archive.org/web/20090611172121id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2009.pdf#page=5", None),
     2010: ("https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5", None),
     2011: ("https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5", None),
     2012: ("https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5", None),
@@ -343,7 +345,8 @@ def reconcile(tables, identities):
                 "primary_text_verified": year not in _UNVERIFIED_RULES,
                 "article_number_in_secondary_transcription": {2003: 15, 2004: 18, 2005: 14, 2006: 14, 2008: 14}.get(year),
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
-                "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
+                "secondary_rule_transcription_url": _REC_EARLY_SECONDARY.get(
+                    year, _UNVERIFIED_RULES.get(year, (None, None))[1]),
             },
             "cbf_direct_descent_report_url": {2015: CBF_2015_EXPLICIT, 2025: CBF_2025_EXPLICIT}.get(year),
             "administrative_sanctions_review": (

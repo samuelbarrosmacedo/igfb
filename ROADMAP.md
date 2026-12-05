@@ -15,10 +15,10 @@ Atualizado em 2026-12-05 (recontagem documental reproduzível do M07). Fonte de 
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
 | Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
-| Participações históricas candidatas | **1097** | 1971–1986, 1988–1999 e 2001–2002; 574 IDs existentes, 161 propostas, 362 sem proposta. 1987 e 2000 em contextos separados |
+| Participações históricas candidatas | **1097** | 1971–1986, 1988–1999 e 2001–2002; 574 IDs existentes, 174 propostas, 349 sem proposta. 1987 e 2000 em contextos separados |
 | Copa João Havelange 2000, em separado | **25 clubes e 300 jogos no Azul** | Oitavas: 16 clubes, 12 do Azul, três do Amarelo e um do Verde/Branco; 29 clubes distintos nos dois recortes. [Evidências](docs/evidence/PILOTO_COPA_JOAO_HAVELANGE_2000.md). Fora do agregado ordinário |
 | Finais de copas documentadas | **92** | 37 da Copa do Brasil (31 com IDs de catálogo e seis finais com uma identidade proposta) e 55 da Libertadores (1971–2025); nenhuma homologação |
-| Transições documentadas para a Série B | **90** | 2003–2025; 64 com regulamento primário confirmado, 26 em aberto nesse eixo |
+| Transições documentadas para a Série B | **90** | 2003–2025; 72 com regulamento primário confirmado, 18 em aberto nesse eixo (2003–2007) |
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
 | Escudos presentes no build auditado nessa edição | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
