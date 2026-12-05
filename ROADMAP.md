@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-05 (classificações de 2003–2025 e fila de vices corrigida). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-05 (consolidação do M07). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -15,9 +15,11 @@ Atualizado em 2026-12-05 (classificações de 2003–2025 e fila de vices corrig
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
 | Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
+| Participações históricas candidatas | **358** | 1971–1978; 161 IDs existentes, 60 propostas, 137 sem proposta |
+| Transições documentadas para a Série B | **90** | 2003–2025; 56 com regulamento primário confirmado, 34 em aberto nesse eixo |
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
-| Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
+| Escudos presentes no build auditado nessa edição | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
 | Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
 | Estimativa histórica de conclusão | **38% (não auditada)** | Valor legado, **não utilizar como progresso real** |
 | Progresso global auditado | **indisponível** | Não há denominador nem pesos aprovados para todos os pilares |
@@ -36,7 +38,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python, 21 Vitest, 18 Playwright na main anterior; 175 Python no PR #3 independente** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**. Pesquisa: 54 vices conferidos, 23 tabelas modernas e 470 vínculos candidatos, 40 descensos, 46 participações de 1971–1972 e 11 finais da Copa do Brasil documentados. Os demais indicadores e 1987 seguem sem homologação. |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**. Pesquisa: 54 vices conferidos, 23 tabelas modernas com 470 vínculos candidatos, 90 transições à Série B, 358 participações de 1971–1978, 16 finais da Copa do Brasil e dez da Libertadores. Os lotes de pesquisa e a edição de 1987 seguem sem homologação. |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
@@ -113,7 +115,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 Ordem finita até o aceite do projeto; as metas M01–M04 e M09–M10 não devem ser reabertas sem regressão concreta.
 
 1. **Concluído — M06:** 55 originais recuperáveis no [acervo RSSSF](docs/evidence/RSSSF_ATRIBUICAO.md), com autoria, SHA-256 e validade conferida no inventário. Não equivale a homologação.
-2. **P0 — M07, revisão esportiva:** (a) ampliar o cruzamento de descensos para as edições ainda não cobertas antes de 2016, preservando a visão de campo, a classificação oficial e a evidência da sanção em trilhas distintas; (b) completar o recorte moderno e resolver 1971–2002 por formato de edição, sem equiparar automaticamente módulos ou divisões; (c) avançar nas demais competições da matriz, começando pelo lote candidato da Copa do Brasil (campeão e vice) e pelas fontes faltantes de semifinais; (d) submeter lotes verificáveis a aceite explícito. Preservar os 54 campeões aceitos. Para 1987, Flamengo é convenção do IGFB, Sport é o campeão oficialmente reconhecido e não há pontuação enquanto a edição está em revisão. Aceite: resultados exigidos pela matriz com identidade e evidência por edição, divergências resolvidas ou delimitadas, nenhuma duplicidade e aprovação explícita.
+2. **P0 — M07, revisão esportiva:** (a) resolver as lacunas de regulamento em nove temporadas modernas, preservando a situação em campo, a classificação oficial e a evidência de sanção em trilhas distintas; (b) documentar 1979–2002 por formato e resolver as identidades em aberto de 1975–1978, sem equiparar módulos ou divisões; (c) completar os lotes de finais já iniciados e as fontes faltantes de semifinais previstas na matriz; (d) submeter lotes verificáveis a aceite explícito. Preservar os 54 campeões aceitos. Para 1987, Flamengo é convenção do IGFB, Sport é o campeão oficialmente reconhecido e não há pontuação enquanto a edição está em revisão. Aceite: resultados exigidos pela matriz com identidade e evidência por edição, divergências resolvidas ou delimitadas, nenhuma duplicidade e aprovação explícita.
 3. **P1 — M08, pesos e ranking:** calibrar os pesos exclusivamente sobre dados homologados, executar análise de sensibilidade, verificar invariantes e obter aprovação da metodologia final antes de liberar ranking real. Aceite: modelo reproduzível e relatório de sensibilidade.
 4. **Pendência de apresentação já existente — escudos:** concluir os dez escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
 5. **Encerramento:** repetir a suíte e a conferência de publicação após alterações relevantes; revisar M01–M10 e registrar a decisão de encerramento. Não adicionar novos critérios, referências ou funcionalidades fora do escopo aprovado para prolongar a entrega.
@@ -263,3 +265,12 @@ Workflow 45873497907 confirmou rejeição de Santos_logo.svg (Unsafe SVG); motiv
 - [Copa do Brasil](docs/evidence/FILA_FINAIS_COPA_DO_BRASIL.md): 11 finais e 22 alegações candidatas. Não inclui semifinais ou originais CBF arquivados.
 - [Edições de 1971 e 1972](docs/evidence/PILOTO_PARTICIPACOES_SERIE_A_1971_1972.md): 46 participações candidatas por roster e jogos do mesmo acervo; 34 vínculos e 12 identidades ainda sem ID. A comparação não homologa participações nem resolveu os demais formatos.
 - [Apresentação de 1987](config/project_rules.json) alinhada ao [registro do aceite](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md), sem mudar resultados, critérios, pontos ou o bloqueio do ranking. M07 e M08 permanecem abertas; **8/10 metas** de aceite, não percentual da pesquisa.
+
+
+### 05/12/2026 — consolidação após os lotes de 1975–1978
+
+- **Homologação:** [54 campeões incontroversos](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) são os únicos resultados aceitos. Os 54 vices conferidos seguem no [lote candidato](docs/evidence/FILA_VICES_SERIE_A.md). A edição de 1987 e o ranking geral seguem fora da homologação.
+- **Transições entre divisões:** 90 presenças na Série B após a participação na Série A, verificadas para 2003–2025. Em 86 casos há fonte institucional de presença e em quatro a fonte é imprensa. Confirmar o regulamento é uma verificação diferente: 56 casos já têm texto primário conferido; faltam 34 de nove edições (2003–2009, 2013 e 2014). A presença não prova sozinha a causa da transição. Ver [2003–2005](docs/evidence/PILOTO_DESCENSO_2003_2005.md) e o [dossiê administrativo de 2013](docs/evidence/REVISAO_ADMINISTRATIVA_SERIE_A_2013.md).
+- **Participações antigas:** de 1971 a 1978, 358 ocorrências candidatas em oito edições; 161 com ID já existente, 60 com proposta de vínculo e 137 ainda sem proposta. Os arquivos-base preservam seus campos nulos. Ver [1971–1974](docs/evidence/TERCEIRA_FILA_IDENTIDADES_SERIE_A_1971_1974.md), [1975–1976](docs/evidence/VINCULOS_HISTORICOS_1975_1976.md) e [1977–1978](docs/evidence/PILOTO_PARTICIPACOES_SERIE_A_1977_1978.md).
+- **Copas:** [Copa do Brasil](config/copa_do_brasil_final_candidates.json) tem 16 finais e 32 alegações candidatas; a Libertadores tem dez finais documentadas ([2016–2020](config/libertadores_2016_2020_final_candidates.json) e [2021–2025](config/libertadores_final_candidates.json)) e 13 alegações brasileiras. Clubes estrangeiros aparecem apenas como contexto, inclusive nas duas finais sem brasileiros. Estes lotes não cobrem semifinais.
+- **Validação:** 8/10 metas originais concluídas e validadas. M07 e M08 continuam abertas; não há autorização para liberar ranking ou recalibrar pesos com registros candidatos.
