@@ -33,7 +33,7 @@ _B_PRESENCE = {
         "atletico_mg": "https://atletico.com.br/seja-bem-vindo-professor-levir/",
         "paysandu": CBF + "noticias/campeonato-brasileiro/serie-b/"
                           "paysandu-vence-o-re-pa-pela-serie-b-do-brasileirao-com-gol-de-heroi-improvavel",
-        "brasiliense": "https://ge.globo.com/ESP/Futebol/TabelaJogos/0,,EEJ0-1532-2006,00.html",
+        "brasiliense": "https://docs.trt10.jus.br/docs/pub/pub000000763.pdf#page=47",
     },
     2006: {
         "ponte_preta": CBF + "jogos/campeonato-brasileiro/serie-b/2007/gremio-barueri-futebol-ltda-x-ponte-preta/764169",
@@ -122,7 +122,8 @@ _SPORT_2018_REPORT = (
 
 _REGULATION_ARTICLES = {2003: 15, 2004: 18, 2005: 14, 2006: 14, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
-    2007: (None, "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
+    2007: ("http://www2.cbf.com.br/regulamento/regulamento_sa2007.pdf",
+           "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
 }
 _REC_EARLY_SECONDARY = {
     2003: "https://www.netvasco.com.br/futebol/brasileiro2003/regulamento.html",
@@ -133,6 +134,11 @@ _REC_EARLY_SECONDARY = {
     2009: ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
            "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html"),
 }
+_REC_B_2008 = (
+    "https://web.archive.org/web/20090306071633id_/"
+    "http://www.cbf.com.br:80/regulamento/regulamento_sb2008.pdf"
+)
+_REC_B_2008_DESCENT_ENTRIES = {"america_rn": 1, "corinthians": 2, "juventude": 2, "parana": 2}
 _REGULATIONS = {
     2003: ("https://web.archive.org/web/20060512162114id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2003.pdf#page=4", None),
     2004: ("https://web.archive.org/web/20060512162040id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2004.pdf#page=5", None),
@@ -169,7 +175,7 @@ _EARLY_PRESENCE_KINDS = {
     (2004, "criciuma"): "cbf_match_record_facsimile", (2004, "vitoria"): "cbf_match_record_facsimile",
     (2004, "gremio"): "club_primary", (2004, "guarani"): "club_primary",
     (2005, "coritiba"): "club_primary", (2005, "atletico_mg"): "club_primary",
-    (2005, "paysandu"): "cbf_institutional_retrospective", (2005, "brasiliense"): "contemporary_secondary",
+    (2005, "paysandu"): "cbf_institutional_retrospective", (2005, "brasiliense"): "stjd_published_match_record",
 }
 _OBSERVATIONS = {
     2003: (
@@ -322,6 +328,8 @@ def reconcile(tables, identities):
                 ),
                 "approved": False,
             })
+        if year == 2007 and {r["club_id_candidate"] for r in rows} != _REC_B_2008_DESCENT_ENTRIES.keys():
+            raise ValueError("O REC da Série B de 2008 não corrobora os mesmos clubes do arquivo de 2007")
         editions.append({
             "year": year,
             "candidate_archive_evidence_id": evidence_id if source_kind == "archived_rsssf" else None,
@@ -340,6 +348,13 @@ def reconcile(tables, identities):
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
                 "secondary_rule_transcription_url": _REC_EARLY_SECONDARY.get(
                     year, _UNVERIFIED_RULES.get(year, (None, None))[1]),
+                "next_tier_primary_corroboration": {
+                    "year": 2008, "competition": "serie_b",
+                    "document_url": _REC_B_2008 + "#page=1",
+                    "entry_criterion": {"article": 2, "clause": "b", "page": 1, "bottom_clubs": 4},
+                    "named_entries_article": 3, "named_entries_by_page": dict(_REC_B_2008_DESCENT_ENTRIES),
+                    "not_the_original_serie_a_regulation": True,
+                } if year == 2007 else None,
             },
             "cbf_direct_descent_report_url": {2015: CBF_2015_EXPLICIT, 2025: CBF_2025_EXPLICIT}.get(year),
             "administrative_sanctions_review": (

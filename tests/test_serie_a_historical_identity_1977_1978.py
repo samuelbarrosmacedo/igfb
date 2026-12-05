@@ -10,16 +10,22 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 9, 84))
-        self.assertEqual(p["proposed_by_year"], {1977: 4, 1978: 5})
-        expected = {"abc_rn", "sergipe", "america_mg", "remo"}
-        for year, ids in [(1977, expected), (1978, expected | {"nautico"})]:
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 26, 67))
+        self.assertEqual(p["proposed_by_year"], {1977: 12, 1978: 14})
+        expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
+                    "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
+        for year, ids in [(1977, expected), (1978, expected | {"nautico", "figueirense"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
                                 and r["roster_listed"] is True for r in rows))
             self.assertTrue(all(len(h["archived_sha256"]) == 64 and h["identity_evidence_url"].startswith("https://")
                                 for r in rows for h in r["identity_precedents"]))
+        rows = {(r["year"], r["match_name"]): r for r in p["rows"]}
+        self.assertEqual(rows[1977, "América-RJ"]["club_id_candidate"], "america_gb")
+        self.assertTrue(rows[1977, "América-RJ"]["identity_anchor_url"].startswith("https://"))
+        self.assertIsNone(rows[1978, "Botafogo-PB"]["club_id_candidate"])
+        self.assertIsNone(rows[1978, "América-SP"]["club_id_candidate"])
         missing = [r for r in p["rows"] if not r["roster_listed"]]
         self.assertEqual({r["match_name"] for r in missing}, {"Santa Cruz", "Sport"})
         self.assertTrue(all(r["source_name"] is None and r["club_id_candidate"] is None for r in missing))

@@ -159,6 +159,15 @@ def build_summary():
     _rows_candidate_only(rows)
     verified = transitions["candidates_with_verified_primary_rule_text"]
     unverified = transitions["candidates_with_unverified_primary_rule_text"]
+    primary_presence = transitions["candidates_with_primary_serie_b_presence"]
+    secondary_only_presence = transitions["candidates_with_secondary_only_serie_b_presence"]
+    corroborated_next_tier_only = sum(
+        len(e["rows"]) for e in transitions["editions"]
+        if e["regulation"]["next_tier_primary_corroboration"] is not None
+        and not e["regulation"]["primary_text_verified"]
+    )
+    if len(rows) != primary_presence + secondary_only_presence:
+        raise ValueError("As presenças e suas fontes de confirmação não reconciliam")
     if len(rows) != verified + unverified:
         raise ValueError("As presenças e a cobertura de regulamento não reconciliam")
     public = build_public_data(generated_at="2026-12-05T00:00:00Z")
@@ -177,6 +186,9 @@ def build_summary():
         "serie_a_runners_up_reviewed": vices["confirmed_for_review"],
         "transitions": {"observed": len(rows), "primary_rule_verified": verified,
                         "primary_rule_unverified": unverified,
+                        "primary_next_tier_presence": primary_presence,
+                        "rule_corroborated_only_by_next_tier_regulation": corroborated_next_tier_only,
+                        "secondary_only_next_tier_presence": secondary_only_presence,
                         "rule_years_pending": [e["year"] for e in transitions["editions"]
                                                if not e["regulation"]["primary_text_verified"]]},
         "copa_do_brasil": summarize_copa(copa_review(), copa_historical_review()),

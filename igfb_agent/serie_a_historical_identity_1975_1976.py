@@ -3,7 +3,50 @@ from collections import Counter, defaultdict
 import json
 
 from .serie_a_historical_identity_completion import build_review as prior_review
+from .serie_a_historical_identity_extension import IDENTITY_SOURCES as EARLY_SOURCES
 from .serie_a_participation_1975_1976 import ROOT, build_review as participation_review
+
+
+# A expansão exige chave completa e atestação institucional. Não há aliases
+# por similaridade; grafias alternativas são literais de cada roster.
+ANCHOR_URLS = {
+    "america_gb": EARLY_SOURCES["america_gb"],
+    "america_rn": "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao",
+    "paysandu": "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4",
+    "csa": "https://www.futeboldealagoas.net/novo/clube/csa",
+    "goias": "https://antigo.goiasec.com.br/acervo/goias-completa-mil-jogos-na-serie-a-do-campeonato-brasileiro/",
+    "figueirense": "https://figueirense.com.br/wp-content/uploads/2025/07/GUIA-DO-JOGO-FFC-x-ANA.pdf#page=3",
+    "ponte_preta": "https://pontepreta.com.br/nossa-historia/",
+    "botafogo_sp": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia",
+    "desportiva_es": EARLY_SOURCES["desportiva_es"],
+}
+ANCHORS = {
+    ("América FC", "Rio de Janeiro-RJ", "RJ", "América-RJ"): "america_gb",
+    ("América", "Rio de Janeiro-RJ", "RJ", "América-RJ"): "america_gb",
+    ("América FC", "Natal-RN", "RN", "América-RN"): "america_rn",
+    ("Paysandu SC", "Belém-PA", "PA", "Paysandu"): "paysandu",
+    ("Centro Sportivo Alagoano - CSA", "Maceió-AL", "AL", "CSA"): "csa",
+    ("Goiás EC", "Goiânia-GO", "GO", "Goiás"): "goias",
+    ("Figueirense FC", "Florianópolis-SC", "SC", "Figueirense"): "figueirense",
+    ("AA Ponte Preta", "Campinas-SP", "SP", "Ponte Preta"): "ponte_preta",
+    ("Botafogo FC", "Ribeirão Preto-SP", "SP", "Botafogo-SP"): "botafogo_sp",
+    ("A Desportiva FVRD", "Cariacica-ES", "ES", "Desportiva"): "desportiva_es",
+    ("A Desportiva Ferroviária", "Cariacica-ES", "ES", "Desportiva"): "desportiva_es",
+    ("Associação Desportiva FVRD", "Cariacica-ES", "ES", "Desportiva"): "desportiva_es",
+}
+
+
+def apply_institutional_anchor(row, coordinate):
+    candidate = ANCHORS.get(coordinate)
+    if not candidate:
+        return False
+    if row["club_id_candidate"] not in (None, candidate):
+        raise ValueError("Precedente e âncora institucional conflitantes")
+    if row["club_id_candidate"] is not None:
+        return False
+    row.update(club_id_candidate=candidate, identity_method="exact_roster_place_uf_and_institutional_anchor",
+               identity_anchor_url=ANCHOR_URLS[candidate])
+    return True
 
 
 def _coordinates(row, label):
@@ -27,7 +70,7 @@ def _overlay(previous, report):
                 raise ValueError("Participação não candidata")
             row = {**original, **{k: edition[k] for k in
                                  ("year", "edition_id", "evidence_id", "source_url", "archived_sha256")},
-                   "club_id_candidate": None, "identity_method": None, "identity_precedents": []}
+                   "club_id_candidate": None, "identity_method": None, "identity_precedents": [], "identity_anchor_url": None}
             label = row["game_label"]
             if row["club_id"] is None and label == row["source_table_name"]:
                 hits = references.get(_coordinates(row, label), [])
@@ -43,11 +86,13 @@ def _overlay(previous, report):
                     if any(not h["identity_evidence_url"] for h in row["identity_precedents"]):
                         raise ValueError("Precedente sem fonte de identidade")
                     counts[row["year"]] += 1
+                if apply_institutional_anchor(row, _coordinates(row, label)):
+                    counts[row["year"]] += 1
             rows.append(row)
     canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
     if (len(rows) != 96 or sum(row["club_id"] is not None for row in rows) != 42
-            or counts != {1975: 5, 1976: 5} or canonical & {r["club_id_candidate"] for r in proposals}
+            or counts != {1975: 12, 1976: 14} or canonical & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
     return {"schema_version": 1, "scope": "historical_identity_overlay_1975_1976",

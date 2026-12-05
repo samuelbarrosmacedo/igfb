@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 import json
 
 from .serie_a_historical_identity_completion import build_review as prior_review
+from .serie_a_historical_identity_1975_1976 import apply_institutional_anchor
 from .serie_a_participation_1977_1978 import ROOT, build_review as participation_review
 
 KEYS = ("source_name", "source_location", "source_uf")
@@ -31,7 +32,7 @@ def apply_overlay(prior, current):
             if raw["approved"] is not False:
                 raise ValueError("A participação deve continuar candidata")
             row = {**raw, **{k: edition[k] for k in PROVENANCE}, "club_id_candidate": None,
-                   "identity_method": None, "identity_precedents": []}
+                   "identity_method": None, "identity_precedents": [], "identity_anchor_url": None}
             label = row["match_name"]
             if row["club_id"] is None and row["roster_listed"] is True and label == row["source_table_name"]:
                 hits = refs.get(_coordinates(row, label), [])
@@ -48,10 +49,12 @@ def apply_overlay(prior, current):
                            for h in row["identity_precedents"]):
                         raise ValueError("Precedente sem URL de identidade")
                     counts[row["year"]] += 1
+                if apply_institutional_anchor(row, _coordinates(row, label)):
+                    counts[row["year"]] += 1
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 4, 1978: 5}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 12, 1978: 14}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
