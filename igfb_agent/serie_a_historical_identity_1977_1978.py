@@ -51,10 +51,20 @@ def apply_overlay(prior, current):
                     counts[row["year"]] += 1
                 if apply_institutional_anchor(row, _coordinates(row, label)):
                     counts[row["year"]] += 1
+            # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
+            # Fixe ambos, bem como o grupo, para não aproximar homônimos.
+            if (row["year"], *_coordinates(row, label), row["source_table_name"],
+                    row["source_group"], row["roster_listed"], row["club_id"]) == (
+                    1977, "Operário FC", "Campo Grande-MT", "MT", "Operário",
+                    "Operário/CG", "A", True, None):
+                row.update(club_id_candidate="operario_campo_grande",
+                           identity_method="exact_roster_place_uf_and_institutional_anchor",
+                           identity_anchor_url="https://www.saopaulofc.net/campeao-brasileiro-de-1977/")
+                counts[1977] += 1
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 16, 1978: 25}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 17, 1978: 25}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")

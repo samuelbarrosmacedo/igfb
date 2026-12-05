@@ -10,11 +10,11 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 41, 52))
-        self.assertEqual(p["proposed_by_year"], {1977: 16, 1978: 25})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 42, 51))
+        self.assertEqual(p["proposed_by_year"], {1977: 17, 1978: 25})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
-        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco"}),
+        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
@@ -57,3 +57,12 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
         self.assertEqual(public["manifest.json"]["approved_results"], 54)
         self.assertEqual(public["ranking.json"]["ranking"], [])
         self.assertIs(public["ranking.json"]["publication_authorized"], False)
+
+
+class OperarioCampoGrandeTest(unittest.TestCase):
+    def test_historical_jurisdiction_and_edition_stay_literal(self):
+        rows = [r for r in build_review()["rows"] if r["source_name"] == "Operário FC"]
+        self.assertEqual([(r["year"], r["source_location"], r["source_uf"], r["source_table_name"],
+                           r["club_id_candidate"], r["approved"]) for r in rows],
+                         [(1977, "Campo Grande-MT", "MT", "Operário/CG", "operario_campo_grande", False),
+                          (1978, "Campo Grande-MT", "MT", "Operário/CG-MT", None, False)])

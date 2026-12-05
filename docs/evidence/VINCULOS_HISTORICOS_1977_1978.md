@@ -32,8 +32,15 @@ homologar a classificação por divisão ou alterar o ranking.
 Os Américas ficam distintos; o dossiê `america_gb` não altera a UF RJ
 na fonte. Desportiva só é ligada nas linhas com Cariacica explícito.
 Santa Cruz e Sport de Recife em 1978 ainda não recebem proposta, pois
-não há linha no roster. Nenhuma inferência para Operário, América-SP
+não há linha no roster. Nenhuma inferência para o Operário de 1978, América-SP
 ou Botafogo-PB. Nenhuma alteração nos arquivos-base, propostas
 promovidas, publicação, pontuação ou mudança de ranking.
 
 Execute `python -m igfb_agent.serie_a_historical_identity_1977_1978`.
+
+### Operário de Campo Grande: proposta restrita a 1977
+
+A edição de 1977 conserva `Operário FC; Campo Grande-MT; MT; Operário/CG` (tabela), rótulo de jogo `Operário` e grupo A.
+O [acervo do São Paulo FC](https://www.saopaulofc.net/campeao-brasileiro-de-1977/)
+identifica o adversário da semifinal dessa edição como Operário de Campo Grande; os jogos ocorreram em fevereiro e março de 1978, sem alterar o ano da competição.
+A [Fundesporte](https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2) identifica o Operário Futebol Clube de Campo Grande e a [Assembleia Legislativa](https://al.ms.gov.br/Paginas/1/historia) registra a instalação de Mato Grosso do Sul em 1º de janeiro de 1979. O rótulo retrospectivo de UF não reescreve a fonte. Esta proposta não se estende à edição de 1978 nem aos homônimos de Várzea Grande ou Ponta Grossa.
