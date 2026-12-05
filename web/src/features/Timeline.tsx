@@ -24,7 +24,7 @@ export function Timeline({ data }: { data: PublicData }) {
   const selected =
     editions.find((e) => e.id === params.get("edicao")) ||
     editions.find((e) => e.year === Number(params.get("ano"))) ||
-    editions.at(-1);
+    editions[0];
   const decades = Array.from(
     new Set(editions.map((e) => Math.floor(e.year / 10) * 10)),
   ).sort();
@@ -48,8 +48,7 @@ export function Timeline({ data }: { data: PublicData }) {
     <>
       <PageHeading
         eyebrow="ALMANAQUE IGFB"
-        title="O tempo também joga."
-        description="Calendários e fontes do catálogo. Uma edição sem dados é uma lacuna da pesquisa, não da história."
+        title="Linha do tempo"
       />
       <div className="toolbar timeline-toolbar">
         <Select
@@ -128,8 +127,17 @@ export function Timeline({ data }: { data: PublicData }) {
                 )?.name
               }
             </h2>
-            <code>{selected.id}</code>
             <AcceptedChampion data={data} editionId={selected.id} />
+            {data["observatory.json"].records
+              .filter((r) => r.edition_id === selected.id &&
+                selected.year > data.manifest.scope.last_year && r.kind === "standing" &&
+                r.status === "official_final" && (r.position === 1 || r.position === 2))
+              .map((r) => (
+                <p key={r.id}>
+                  <strong>{r.label}:</strong>{" "}
+                  {data["clubs.json"].clubs.find((club) => club.id === r.club_ids[0])?.name}
+                </p>
+              ))}
             {data["observatory.json"].records
               .filter((record) => record.edition_id === selected.id && record.kind === "result")
               .map((record) => (
@@ -149,7 +157,7 @@ export function Timeline({ data }: { data: PublicData }) {
               className="text-link"
               to={`/competicoes/${competition}/edicoes/${encodeURIComponent(selected.id)}`}
             >
-              Abrir edição e registros
+              Ver resultados da edição
             </Link>
             {competition === "brasileirao" && selected.year === 1987 && (
               <div className="convention">

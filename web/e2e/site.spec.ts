@@ -29,12 +29,12 @@ test("home, rotas, integridade visual e acessibilidade", async ({ page }) => {
     await expect(menu).toHaveCount(0);
   }
   for (const [route, heading] of [
-    ["/temporada", `O futebol em ${exportedSeason}.`],
+    ["/temporada", `Temporada ${exportedSeason}`],
     ["/competicoes", "Cada disputa tem seu lugar."],
     ["/ranking", "A posição vem depois da prova."],
     ["/clubes", "Cada camisa, uma história."],
     ["/comparador", "Compare o que sabemos."],
-    ["/linha-do-tempo", "O tempo também joga."],
+    ["/linha-do-tempo", "Linha do tempo"],
     ["/pesquisa", "Transparência em campo."],
     ["/metodologia", "O método precisa jogar aberto."],
     ["/laboratorio", "Mude o peso. Questione o resultado."],
@@ -145,4 +145,25 @@ test("aceite histórico limitado não desbloqueia ranking", async ({ page }) => 
   await page.goto("./#/ranking");
   await expect(page.getByText("Publicação bloqueada")).toBeVisible();
   await expect(page.locator(".gate-stat strong")).toHaveText("54");
+});
+
+test("Brasileirão 2026 aparece para consulta e fica fora do ranking", async ({ page }) => {
+  await page.goto("./");
+  await page.getByRole("link", { name: "Temporada 2026", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Temporada 2026");
+  await expect(page.getByText("Consulta · fora do ranking")).toBeVisible();
+  await page.getByRole("link", { name: /Campeonato Brasileiro/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2026");
+  const table = page.getByRole("table");
+  await expect(table.getByRole("row").filter({ hasText: /Flamengo.*82 pontos/ })).toBeVisible();
+  await expect(table.getByRole("row").filter({ hasText: /Palmeiras.*75 pontos/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Campeão homologado no IGFB" })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Classificação completa na CBF" })).toBeVisible();
+  const titleRow = table.getByRole("row").filter({ hasText: /Flamengo.*82 pontos/ });
+  await expect(titleRow.getByText(/Primeiros quatro colocados conforme a CBF/)).not.toBeVisible();
+  await titleRow.getByText("Fontes e revisão", { exact: true }).click();
+  await expect(titleRow.getByText(/Primeiros quatro colocados conforme a CBF/)).toBeVisible();
+  await page.goto("./#/linha-do-tempo");
+  await expect(page.getByRole("button", { name: /2026/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByText("Campeão:", { exact: true })).toBeVisible();
 });
