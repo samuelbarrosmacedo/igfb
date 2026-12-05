@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 from .candidates import ROOT
 
 COMPETITION = "copa_do_brasil"
-YEARS = (1989, 2021, 2022, 2023, 2024, 2025)
+YEARS = (1989, *range(2016, 2026))
 PATH = ROOT / "config/copa_do_brasil_final_candidates.json"
 
 
@@ -15,6 +15,15 @@ def _score_pair(value):
     return isinstance(value, list) and len(value) == 2 and all(
         type(score) is int and score >= 0 for score in value
     )
+
+
+
+def _is_cbf_url(value):
+    if not isinstance(value, str):
+        return False
+    url = urlparse(value)
+    return (url.scheme == "https" and url.netloc == "www.cbf.com.br"
+            and url.path.startswith("/futebol-brasileiro/") and not url.fragment)
 
 
 def build_review(path=PATH, *, root=ROOT):
@@ -35,9 +44,10 @@ def build_review(path=PATH, *, root=ROOT):
         evidence_id = evidence["evidence_id"]
         if edition_id != f"{COMPETITION}:{year}" or evidence_id != f"cbf-copa-do-brasil-final-{year}":
             raise ValueError("Fonte e edição divergentes")
-        url = urlparse(evidence["url"])
-        if (evidence["publisher"] != "CBF" or url.scheme != "https" or url.netloc != "www.cbf.com.br"
-                or not url.path.startswith("/futebol-brasileiro/") or url.fragment
+        links = evidence.get("supporting_urls", [])
+        if (evidence["publisher"] != "CBF" or not _is_cbf_url(evidence["url"])
+                or not isinstance(links, list) or not all(_is_cbf_url(url) for url in links)
+                or len(set(links)) != len(links) or evidence["url"] in links
                 or evidence["source_archived"] is not False
                 or {"sha", "sha256", "archive_member", "file"} & evidence.keys()):
             raise ValueError("Referência CBF de página conferida, sem arquivo ou SHA, obrigatória")
