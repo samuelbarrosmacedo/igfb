@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2020 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2018 a 2025; sem integrar resultado público."""
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
 
@@ -15,7 +15,22 @@ CBF_2025_EXPLICIT = (
     "ceara-fortaleza-juventude-e-sport-como-estao-na-serie-b-os-quatro-times-que-cairam-da-serie-a-em-2025"
 )
 
+_B_2019_GAMES = {
+    "sport": CBF + "times/campeonato-brasileiro/serie-b/2019/20010/21853?tab=historico-de-partidas",
+    "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+    "vitoria": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+    "parana": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-parana/812825",
+}
+_CBF_2018_A = {"america_mg": (17, 40), "sport": (18, 39), "vitoria": (19, 37), "parana": (20, 23)}
+_SPORT_2018_REPORT = (
+    "https://jc.uol.com.br/canal/esportes/sport/noticia/2019/04/24/"
+    "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
+)
+
 _REGULATIONS = {
+    2018: ("https://www.srgoool.com.br/downloads.php?id_anexo=1282",
+           TABLE_A.format(2018) + "?documento=Regulamento"),
+    2019: (REGULATIONS_MIRROR.format(2019, 7), TABLE_A.format(2019) + "?documento=Regulamento"),
     2020: (REGULATIONS_MIRROR.format(2020, 7), TABLE_A.format(2020) + "?documento=Regulamento"),
     2021: ("https://www.gremiopedia.com/images/e/e0/"
            "Regulamento_do_Campeonato_Brasileiro_de_Futebol_de_2021.pdf#page=6",
@@ -28,6 +43,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2018: (
+        ("sport", 17, 42, None), ("america_mg", 18, 40, None),
+        ("vitoria", 19, 37, None), ("parana", 20, 23, None),
+    ),
+    2019: (
+        ("cruzeiro", 17, 36, 11), ("csa", 18, 32, 5),
+        ("chapecoense", 19, 32, 1), ("avai", 20, 20, 9),
+    ),
     2020: (
         ("vasco", 17, 41, 10), ("goias", 18, 37, 2),
         ("coritiba", 19, 31, 3), ("botafogo", 20, 27, 1),
@@ -61,7 +84,7 @@ def reconcile(tables, identities):
     for year, expected in _OBSERVATIONS.items():
         selected = [t for t in tables if t["year"] == year]
         source_kind, evidence_id = (
-            ("cbf_normalized_final_table", "cbf-a-final-2021") if year == 2021
+            ("cbf_normalized_final_table", f"cbf-a-final-{year}") if year in (2019, 2021)
             else ("archived_rsssf", f"rsssf-a-{year}")
         )
         if (len(selected) != 1 or selected[0].get("approved") is not False
@@ -80,11 +103,15 @@ def reconcile(tables, identities):
                     or matches[0]["source_club"] != source[0]["source_club"]
                     or matches[0]["club_id_candidate"] != club):
                 raise ValueError(f"Divergência documental em {year}, posição {position}")
+            cbf_position, cbf_points = _CBF_2018_A[club] if year == 2018 else (position, points)
             rows.append({
                 "club_id_candidate": club,
                 "serie_a_position": position,
                 "serie_a_points": points,
+                "serie_a_cbf_observed_position": cbf_position,
+                "serie_a_cbf_observed_points": cbf_points,
                 "next_serie_b_observed_position": b_position,
+                "next_serie_b_participation_evidence_url": _B_2019_GAMES[club] if year == 2018 else None,
                 "status": "documentary_candidate",
                 "approved": False,
             })
@@ -95,14 +122,25 @@ def reconcile(tables, identities):
             "candidate_source_evidence_id": evidence_id,
             "serie_a_cbf_table_url": TABLE_A.format(year),
             "next_serie_b_year": year + 1,
-            "next_serie_b_cbf_table_url": TABLE_B.format(year + 1) + ("/2009" if year == 2025 else ""),
+            "next_serie_b_cbf_table_url": (None if year == 2018 else
+                                          TABLE_B.format(year + 1) + ("/2009" if year == 2025 else "")),
             "regulation": {
-                "article": 8,
+                "article": 7 if year == 2018 else 8,
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
             },
             "cbf_direct_descent_report_url": CBF_2025_EXPLICIT if year == 2025 else None,
-            "administrative_sanctions_review": "out_of_scope_not_determined",
+            "administrative_sanctions_review": (
+                "reported_commission_decision_final_outcome_unverified" if year == 2018
+                else "out_of_scope_not_determined"
+            ),
+            "reported_administrative_observation": ({
+                "club_id_candidate": "sport",
+                "commission_decision_date_reported": "2019-04-24",
+                "points_change_reported": -3,
+                "secondary_report_url": _SPORT_2018_REPORT,
+                "descent_causality_established": False,
+            } if year == 2018 else None),
             "rows": rows,
         })
     return {"schema_version": 1, "editions": editions, "approved_results": 0,
