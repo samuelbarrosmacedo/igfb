@@ -41,12 +41,46 @@ CBF_2019 = "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileir
 CBF_2021 = "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-a/competicoes-campeonato-brasileiro-serie-a-jogos/2021-42-1-380"
 EDITION_ALIASES = {
     ("cbf_normalized_final_table", 2019, 13, "Atlético"): ("atletico_mg", None, CBF_2019),
-    ("cbf_normalized_final_table", 2021, 9, "Atlético"): (None, "Atlético Goianiense (GO)", CBF_2021),
+    ("cbf_normalized_final_table", 2021, 9, "Atlético"): ("atletico_go", "Atlético Goianiense (GO)", CBF_2021),
     ("cbf_normalized_final_table", 2021, 8, "America"): (None, "América Futebol Clube (MG)", CBF_2021),
 }
 NON_GLOBAL_NAMES = frozenset({
     "Atlético", "America", "América", "Barueri", "Grêmio Prudente",
 })
+
+
+
+# Reutiliza a forma do catálogo, mas vive exclusivamente no relatório candidato.
+# Não importa esta camada em observatory.py, public_export.py ou decisões.
+PROPOSED_IDENTITY_SOURCES = {
+    "cbf-goias-go-identidade": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2026/20028",
+    "figueirense-identidade-2004": "https://figueirense.com.br/dorival-junior-do-figueirense-a-selecao/",
+    "cbf-ponte-preta-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/sub-17/ponte-preta-completa-125-anos",
+    "atletico-go-identidade": "https://www.atleticogoianiense.com.br/o-clube/historia.html",
+    "cbf-chapecoense-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/chapecoense-celebra-52-anos-de-historia",
+}
+
+
+def _proposed_club(club_id, name, official_name, state, city, source_id):
+    return {"id": club_id, "name": name, "official_name": official_name,
+            "abbreviation": None, "state": state, "city": city, "colors": [], "crest": None,
+            "identity_source_ids": [source_id]}
+
+
+PROPOSED_CATALOG_CLUBS = (
+    _proposed_club("goias", "Goiás", None, "GO", None, "cbf-goias-go-identidade"),
+    _proposed_club("figueirense", "Figueirense", None, "SC", None, "figueirense-identidade-2004"),
+    _proposed_club("ponte_preta", "Ponte Preta", "Associação Atlética Ponte Preta", "SP", "Campinas", "cbf-ponte-preta-identidade"),
+    _proposed_club("atletico_go", "Atlético Goianiense", "Atlético Clube Goianiense", "GO", "Goiânia", "atletico-go-identidade"),
+    _proposed_club("chapecoense", "Chapecoense", None, "SC", "Chapecó", "cbf-chapecoense-identidade"),
+)
+PROPOSED_ALIASES = {
+    "goias": ("Goiás",),
+    "figueirense": ("Figueirense",),
+    "ponte_preta": ("Ponte Preta", "Ponte Preta/SP"),
+    "atletico_go": ("Atlético-GO", "Atlético/GO"),
+    "chapecoense": ("Chapecoense", "Chapecoense/SC"),
+}
 
 
 def _alias_index(club_ids, groups):
@@ -64,6 +98,16 @@ def _alias_index(club_ids, groups):
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
     index = _alias_index(club_ids, CATALOG_ALIASES)
+    proposals = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
+    proposal_ids = set(proposals)
+    if len(proposals) != len(PROPOSED_CATALOG_CLUBS) or proposal_ids & club_ids or set(PROPOSED_ALIASES) != proposal_ids:
+        raise ValueError("IDs propostos repetidos, desconhecidos ou já no catálogo")
+    if any(c["crest"] is not None or not c["identity_source_ids"]
+           or not set(c["identity_source_ids"]) <= set(PROPOSED_IDENTITY_SOURCES) for c in proposals.values()):
+        raise ValueError("Proposta sem fonte de identidade ou com escudo indevido")
+    proposal_index = _alias_index(proposal_ids, PROPOSED_ALIASES)
+    if set(index) & set(proposal_index):
+        raise ValueError("Alias de proposta coincide com catálogo existente")
     rows, seen_edition_aliases, seen_years = [], set(), set()
     for table in tables:
         year = table["year"]
@@ -84,13 +128,17 @@ def resolve_rows(tables, club_ids):
             if edition_match:
                 club_id, known_name, evidence_url = edition_match
                 seen_edition_aliases.add(key)
-                state = "catalog_candidate" if club_id else "known_identity_missing_from_catalog"
+                state = ("catalog_candidate" if club_id in club_ids else "proposed_identity_candidate"
+                         if club_id in proposal_ids else "known_identity_missing_from_catalog")
             else:
-                club_id = index.get(name)
-                state = ("catalog_candidate" if club_id else "needs_identity_evidence"
+                club_id = index.get(name) or proposal_index.get(name)
+                state = ("catalog_candidate" if club_id in club_ids else "proposed_identity_candidate"
+                         if club_id in proposal_ids else "needs_identity_evidence"
                          if name in NON_GLOBAL_NAMES else "no_catalog_alias")
+                if club_id in proposal_ids:
+                    evidence_url = PROPOSED_IDENTITY_SOURCES[proposals[club_id]["identity_source_ids"][0]]
             if club_id:
-                if club_id not in club_ids or club_id in ids_in_edition:
+                if club_id not in club_ids | proposal_ids or club_id in ids_in_edition:
                     raise ValueError(f"ID inválido ou duplicado em {year}: {club_id}")
                 ids_in_edition.add(club_id)
             rows.append({
@@ -118,7 +166,10 @@ def build_identity_review(root=ROOT):
         "schema_version": 1, "scope": standings["scope"],
         "rows": rows, "total_rows": len(rows),
         "status_counts": dict(Counter(r["status"] for r in rows)),
-        "distinct_catalog_candidates": len({r["club_id_candidate"] for r in rows if r["club_id_candidate"]}),
+        "distinct_catalog_candidates": len({r["club_id_candidate"] for r in rows if r["status"] == "catalog_candidate"}),
+        "proposed_catalog_clubs": PROPOSED_CATALOG_CLUBS,
+        "proposed_identity_sources": PROPOSED_IDENTITY_SOURCES,
+        "mapped_candidates": sum(r["club_id_candidate"] is not None for r in rows),
         "approved_results": 0, "ranking_authorized": False,
     }
 
