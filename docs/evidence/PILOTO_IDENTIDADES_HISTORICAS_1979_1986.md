@@ -1,6 +1,6 @@
 # Propostas de identidade nas edições de 1979 a 1986
 
-O overlay reúne **90 vínculos candidatos de 24 identidades**, não participações novas.
+O overlay reúne **92 vínculos candidatos de 26 identidades**, não participações novas.
 Após a ampliação de 44 a 80 vínculos, sete vínculos de 1979 e três ocorrências da Anapolina foram adicionados. Preserva 144 IDs
 canônicos e mantém 172 ocorrências sem proposta, num total de 403. Cada
 vínculo exige edição, hash do original, nome literal, rótulo documental,
@@ -59,5 +59,16 @@ deste lote, as coordenadas exatas são `AA Anapolina; Anápolis-GO; GO; Anapolin
 (1979) e `Associação Atlética ANAPOLINA; cidade Anápolis; GO; Anapolina`
 (1982 e 1984). A proposta não homologa a divisão, não reclassifica a Taça de Prata
 nem atribui os registros ao Anápolis FC. Nenhum dado publicado muda.
+
+### Campo Grande: Operário e Comercial em 1979
+
+[O Estado, caderno esportivo da Copa Brasil de 1979](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919566A.pdf#page=7)
+separa Operário de Campo Grande e Comercial-MS no Grupo J. O quadro de grupos do mesmo periódico
+[distingue Operário MTS, de Várzea Grande e do Paraná](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919502.pdf#page=8).
+[Fundesporte](https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2)
+e [SETESC](https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/)
+atestam as entidades. O literal arquivado `EC Comerical` é preservado e só recebe proposta com
+`Campo Grande-MS; MS; Comercial-MS`. Operário exige `Operário FC; Campo Grande-MS; MS; Operário-MS`.
+Não há vínculo com Comercial de Ribeirão Preto, Operário de Ponta Grossa ou Operário de Várzea Grande.
 
 Verificação: `python -m igfb_agent.serie_a_historical_identity_1979_1986`.
