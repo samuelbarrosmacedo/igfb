@@ -7,11 +7,16 @@ from urllib.parse import urlparse
 from .candidates import ROOT
 
 COMPETITION = "copa_do_brasil"
-YEARS = (1989, 1993, 1996, 2000, 2001, 2003, 2006, 2008, 2009, 2010, *range(2011, 2026))
+YEARS = (1989, *range(1992, 2002), 2003, 2006, *range(2008, 2026))
 PATH = ROOT / "config/copa_do_brasil_final_candidates.json"
 VASCO_2011_AWAY_GOALS = "https://vasco.com.br/futebol/eder-luis-relembra-titulo-da-copa-do-brasil-e-gol-marcante-na-final-o-mais-importante-da-minha-vida/"
 SPORT_2008_AWAY_GOALS = "https://sportrecife.com.br/futebol/62209/"
+INTER_1992_AWAY_GOALS = "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/internacional-o-campeao-da-copa-do-brasil-1992"
+GREMIO_1997_AWAY_GOALS = "https://gremio.net/noticias/detalhes/24092/gremio-e-tetracampeao-da-copa-do-brasil-com-vitoria-historica-sobre-o-corinthians-em-pleno-morumbi"
+JUVENTUDE_1999_SCORES = "https://www.juventude.com.br/blog/juventude-celebra-21-anos-da-conquista-da-copa-do-brasil"
 AWAY_GOAL_CASES = {
+    1992: (INTER_1992_AWAY_GOALS, ("runner_up", "champion")),
+    1997: (GREMIO_1997_AWAY_GOALS, ("champion", "runner_up")),
     2008: (SPORT_2008_AWAY_GOALS, ("runner_up", "champion")),
     2011: (VASCO_2011_AWAY_GOALS, ("champion", "runner_up")),
 }
@@ -71,6 +76,9 @@ def build_review(path=PATH, *, root=ROOT):
                 or evidence["source_archived"] is not False
                 or {"sha", "sha256", "archive_member", "file"} & evidence.keys()):
             raise ValueError("Referência CBF de página conferida, sem arquivo ou SHA, obrigatória")
+        if (year == 1999 and evidence.get("club_scores_url") != JUVENTUDE_1999_SCORES
+                or year != 1999 and "club_scores_url" in evidence):
+            raise ValueError("A fonte oficial de placares de 1999 é obrigatória apenas naquela edição")
         date.fromisoformat(evidence["checked_on"])
         claims = row["claims"]
         if [claim["outcome_claim"] for claim in claims] != ["champion", "runner_up"]:

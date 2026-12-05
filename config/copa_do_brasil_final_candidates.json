@@ -48,6 +48,61 @@
       ]
     },
     {
+      "year": 1992,
+      "edition_id": "copa_do_brasil:1992",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1992",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/internacional-o-campeao-da-copa-do-brasil-1992",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          2,
+          2
+        ],
+        "penalties": null,
+        "away_goals_tiebreak": {
+          "home_order": [
+            "runner_up",
+            "champion"
+          ],
+          "away_goals": [
+            1,
+            0
+          ],
+          "source_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/internacional-o-campeao-da-copa-do-brasil-1992"
+        }
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "internacional",
+          "evidence_id": "cbf-copa-do-brasil-final-1992",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "fluminense",
+          "evidence_id": "cbf-copa-do-brasil-final-1992",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
       "year": 1993,
       "edition_id": "copa_do_brasil:1993",
       "evidence": {
@@ -95,6 +150,94 @@
       ]
     },
     {
+      "year": 1994,
+      "edition_id": "copa_do_brasil:1994",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1994",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-1994",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          1,
+          0
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-1994",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "ceara",
+          "evidence_id": "cbf-copa-do-brasil-final-1994",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "edition_id": "copa_do_brasil:1995",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1995",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-de-1995",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-1995",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-1995",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
       "year": 1996,
       "edition_id": "copa_do_brasil:1996",
       "evidence": {
@@ -136,6 +279,150 @@
           "outcome_claim": "runner_up",
           "club_id": "palmeiras",
           "evidence_id": "cbf-copa-do-brasil-final-1996",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "edition_id": "copa_do_brasil:1997",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1997",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-de-1997",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "aggregate": [
+          2,
+          2
+        ],
+        "penalties": null,
+        "away_goals_tiebreak": {
+          "home_order": [
+            "champion",
+            "runner_up"
+          ],
+          "away_goals": [
+            2,
+            0
+          ],
+          "source_url": "https://gremio.net/noticias/detalhes/24092/gremio-e-tetracampeao-da-copa-do-brasil-com-vitoria-historica-sobre-o-corinthians-em-pleno-morumbi"
+        }
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-1997",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-1997",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "edition_id": "copa_do_brasil:1998",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1998",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-de-1998",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "palmeiras",
+          "evidence_id": "cbf-copa-do-brasil-final-1998",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-1998",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "edition_id": "copa_do_brasil:1999",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1999",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-iguala-flamengo-como-o-clube-com-mais-finais-de-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "club_scores_url": "https://www.juventude.com.br/blog/juventude-celebra-21-anos-da-conquista-da-copa-do-brasil"
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "juventude",
+          "evidence_id": "cbf-copa-do-brasil-final-1999",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "botafogo",
+          "evidence_id": "cbf-copa-do-brasil-final-1999",
           "status": "candidate_requires_review",
           "approved": false
         }

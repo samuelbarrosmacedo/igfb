@@ -8,12 +8,14 @@ from .public_export import build_public_data
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
 from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
+from .serie_a_historical_identity_1988_1990 import build_review as overlay_88
 from .serie_a_historical_identity_completion import build_review as overlay_71
 from .serie_a_identity_review import build_identity_review
+from .serie_a_participation_1991_1992 import build_review as review_91_92
 from .serie_a_runner_up_review import compare_candidates
 
 # Adicione aqui somente pilotos já integrados e com contrato verificado.
-HISTORICAL_THROUGH = 1990
+SINGLE_FILE_HISTORICAL_THROUGH = 1990
 SEPARATE_CONTEXT_YEARS = (1987,)
 CUP_RANGES = ((1981, 1990), (1991, 1995), (1996, 2000), (2001, 2005), (2006, 2010), (2011, 2015), (2016, 2020))
 
@@ -98,9 +100,10 @@ def summarize_finals(reports, competition):
 def build_summary():
     history = summarize_history(
         [_report(f"serie_a_participation_{a}_{a + 1}") for a in (1971, 1973, 1975, 1977)]
-        + [_report(f"serie_a_participation_{y}") for y in range(1979, HISTORICAL_THROUGH + 1)
-           if y not in SEPARATE_CONTEXT_YEARS],
-        [overlay_71(), overlay_75(), overlay_77()],
+        + [_report(f"serie_a_participation_{y}") for y in range(1979, SINGLE_FILE_HISTORICAL_THROUGH + 1)
+           if y not in SEPARATE_CONTEXT_YEARS]
+        + [review_91_92(y) for y in (1991, 1992)],
+        [overlay_71(), overlay_75(), overlay_77(), overlay_88()],
     )
     context = _report("serie_a_participation_1987_context")
     _candidate_only(context)

@@ -4,22 +4,34 @@ import tempfile
 import unittest
 
 from igfb_agent.copa_do_brasil_final_review import (
-    PATH, SPORT_2008_AWAY_GOALS, VASCO_2011_AWAY_GOALS, _validate_away_goals, build_review,
+    GREMIO_1997_AWAY_GOALS, INTER_1992_AWAY_GOALS, JUVENTUDE_1999_SCORES, PATH,
+    SPORT_2008_AWAY_GOALS, VASCO_2011_AWAY_GOALS, _validate_away_goals, build_review,
 )
 from igfb_agent.public_export import build_public_data
 
 
 class CopaDoBrasilFinalReviewTests(unittest.TestCase):
-    def test_twenty_five_editions_fifty_candidates_no_approval(self):
+    def test_thirty_one_editions_sixty_two_candidates_no_approval(self):
         report = build_review()
-        self.assertEqual(len(report["editions"]), 25)
-        self.assertEqual(len(report["candidates"]), 50)
-        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 50)
+        self.assertEqual(len(report["editions"]), 31)
+        self.assertEqual(len(report["candidates"]), 62)
+        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 62)
         self.assertTrue(all(c["source_page_checked"] and not c["source_archived"] and not c["approved"]
                             for c in report["candidates"]))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
         finals = {r["year"]: r["final"] for r in report["editions"]}
+        self.assertEqual(finals[1992]["away_goals_tiebreak"], {
+            "home_order": ["runner_up", "champion"], "away_goals": [1, 0],
+            "source_url": INTER_1992_AWAY_GOALS,
+        })
+        self.assertEqual(finals[1997]["away_goals_tiebreak"], {
+            "home_order": ["champion", "runner_up"], "away_goals": [2, 0],
+            "source_url": GREMIO_1997_AWAY_GOALS,
+        })
+        self.assertEqual(finals[1999], {"legs": [[2, 1], [0, 0]], "aggregate": [2, 1], "penalties": None})
+        self.assertEqual(next(r for r in report["editions"] if r["year"] == 1999)["evidence"]["club_scores_url"],
+                         JUVENTUDE_1999_SCORES)
         self.assertEqual(finals[2001], {"legs": [[2, 2], [3, 1]], "aggregate": [5, 3], "penalties": None})
         self.assertEqual(finals[2008], {
             "legs": [[1, 3], [2, 0]], "aggregate": [3, 3], "penalties": None,
@@ -77,6 +89,9 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
             final["legs"][1][0] += 1
             final["aggregate"][0] += 1
 
+        def drop_official_score_source(rows):
+            del next(r for r in rows if r["year"] == 1999)["evidence"]["club_scores_url"]
+
         def fake_archive_hash(rows):
             rows[0]["evidence"]["sha256"] = "a" * 64
 
@@ -95,7 +110,7 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
             ]
 
         for change in (inject_non_cbf_support, include_penalties, fake_2008_aggregate_winner,
-                       fake_archive_hash, unauthorized_approval,
+                       drop_official_score_source, fake_archive_hash, unauthorized_approval,
                        wrong_edition_evidence, duplicate_club):
             with self.subTest(change=change.__name__), tempfile.TemporaryDirectory() as folder:
                 payload = json.loads(PATH.read_text())
