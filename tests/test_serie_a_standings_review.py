@@ -41,7 +41,8 @@ class SerieAStandingsReviewTests(unittest.TestCase):
         tables = {t["year"]: t for t in report["tables"]}
         self.assertEqual(set(tables) | {g["year"] for g in report["gaps"]},
                          set(range(2003, 2026)))
-        self.assertGreaterEqual(len(tables), 18)
+        print("SERIE_A_REVIEW", {k: v for k, v in report.items() if k != "tables"}, flush=True)
+        self.assertGreaterEqual(len(tables), 18, f"Edições rejeitadas: {report['gaps']}")
         self.assertEqual(len(tables[2003]["rows"]), 24)
         self.assertEqual(len(tables[2005]["rows"]), 22)
         self.assertEqual(tables[2007]["rows"][-1]["played"], 38)
@@ -50,7 +51,6 @@ class SerieAStandingsReviewTests(unittest.TestCase):
         self.assertEqual(report["approved_results"], 0)
         self.assertFalse(report["ranking_authorized"])
         self.assertTrue(all(not t["approved"] for t in tables.values()))
-        print("SERIE_A_REVIEW", {k: v for k, v in report.items() if k != "tables"})
 
 
 if __name__ == "__main__":
