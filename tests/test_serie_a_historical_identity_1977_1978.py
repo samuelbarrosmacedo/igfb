@@ -10,11 +10,11 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 48, 45))
-        self.assertEqual(p["proposed_by_year"], {1977: 17, 1978: 31})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 50, 43))
+        self.assertEqual(p["proposed_by_year"], {1977: 19, 1978: 31})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
-        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande"}),
+        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande", "volta_redonda", "crb"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
@@ -88,5 +88,8 @@ class GrupoRegional1978Test(unittest.TestCase):
         for label, cid in (("CRB", "crb"), ("Volta Redonda", "volta_redonda"), ("Confiança", "confianca")):
             self.assertEqual(rows[1978, label]["club_id_candidate"], cid)
             self.assertIs(rows[1978, label]["approved"], False)
-            self.assertIsNone(rows[1977, label]["club_id_candidate"])
+        for label, place, cid in (("CRB", "Maceió-AL", "crb"), ("Volta Redonda", "RJ", "volta_redonda")):
+            row = rows[1977, label]
+            self.assertEqual((row["source_location"], row["club_id_candidate"], row["approved"]), (place, cid, False))
+        self.assertIsNone(rows[1977, "Confiança"]["club_id_candidate"])
         self.assertIsNone(rows[1978, "Itabuna"]["club_id_candidate"])

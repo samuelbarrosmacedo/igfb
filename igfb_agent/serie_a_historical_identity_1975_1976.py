@@ -44,6 +44,10 @@ _BANGU = "https://siurblab.rio.rj.gov.br/armazenzinho/pages/reguaTempo/"
 # A ocorrência vem do roster. A URL sustenta a identidade, não substitui o roster
 # nem determina a divisão. Um PR literal não é reescrito como Londrina-PR.
 _YEAR_ANCHORS = {
+    **{(y, "Volta Redonda FC", "RJ", "RJ", "Volta Redonda"): (
+        "volta_redonda", "https://voltaco.com.br/clube/nossa-historia") for y in (1976, 1977)},
+    (1977, "Clube de Regatas Brasil - CRB", "Maceió-AL", "AL", "CRB"): (
+        "crb", "https://www.saopaulofc.net/campeao-brasileiro-de-1977/"),
     (1978, "Clube de Regatas Brasil - CRB", "Maceió-AL", "AL", "CRB"): (
         "crb", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao"),
     (1978, "Volta Redonda FC", "Volta Redonda-RJ", "RJ", "Volta Redonda"): (
@@ -142,7 +146,7 @@ def _overlay(previous, report):
     canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
     if (len(rows) != 96 or sum(row["club_id"] is not None for row in rows) != 42
-            or counts != {1975: 12, 1976: 18} or canonical & {r["club_id_candidate"] for r in proposals}
+            or counts != {1975: 12, 1976: 19} or canonical & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
     return {"schema_version": 1, "scope": "historical_identity_overlay_1975_1976",

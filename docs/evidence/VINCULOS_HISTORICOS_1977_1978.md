@@ -63,3 +63,10 @@ e a [Federação Sergipana para o Confiança](https://fsf-se.com.br/times/confia
 O literal Itabuna AC não recebe nova proposta por esse testemunho sozinho: ele não resolve a forma nominal
 em face do [homônimo fundado em 1996](https://www.fbf.org.br/noticias/detalhe/10464). Não infere continuidade
 para SAF, outras edições ou aprovação esportiva.
+
+### Volta Redonda e CRB em 1977
+
+O [acervo do Volta Redonda](https://voltaco.com.br/clube/nossa-historia) inclui 1977 no intervalo inicial
+de temporadas nacionais. O [acervo do São Paulo](https://www.saopaulofc.net/campeao-brasileiro-de-1977/)
+registra seu jogo contra o Clube de Regatas Brasil em 26/11/1977 na primeira fase. As duas coordenadas
+continuam candidatas. Para o Volta Redonda, não se completa a cidade que não consta no literal `RJ`.
