@@ -1,0 +1,49 @@
+from copy import deepcopy
+import unittest
+
+from igfb_agent.m07_documentary_summary import build_summary, summarize_finals, summarize_history
+from igfb_agent.public_export import build_public_data
+from igfb_agent.serie_a_historical_identity_1977_1978 import build_review as overlay_77
+from igfb_agent.serie_a_participation_1977_1978 import build_review as history_77
+from igfb_agent.libertadores_final_review import build_review as lib_review
+
+
+class M07DocumentarySummaryTest(unittest.TestCase):
+    def test_counts_are_reconciled_without_publication(self):
+        options = {"generated_at": "2026-12-05T00:00:00Z"}
+        before = build_public_data(**options)
+        summary = build_summary()
+        h = summary["historical_participations"]
+        self.assertEqual(h["years"], list(range(1971, 1987)) + [1988, 1989])
+        self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
+                         (807, 344, 69, 394))
+        self.assertEqual(h["candidates"], h["canonical_links"] + h["identity_proposals"] + h["unresolved"])
+        self.assertEqual(summary["separate_1987_module_context"], {
+            "verde": {"played_clubs": 16, "first_stage_matches": 64},
+            "amarelo": {"played_clubs": 15, "first_stage_matches": 56},
+        })
+        self.assertEqual(summary["modern_participation_links"], 470)
+        self.assertEqual(summary["serie_a_runners_up_reviewed"], 54)
+        self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 64,
+                         "primary_rule_unverified": 26, "rule_years_pending": list(range(2003, 2010))})
+        self.assertEqual((summary["copa_do_brasil"]["finals_documented"],
+                          summary["copa_do_brasil"]["candidate_claims"]), (16, 32))
+        self.assertEqual((summary["libertadores"]["finals_documented"],
+                          summary["libertadores"]["candidate_claims"]), (35, 34))
+        self.assertEqual(summary["public_baseline"], {"approved_results": 54, "datasets": 10,
+                         "ranking_authorized": False, "ranked_entries": 0})
+        self.assertEqual(build_public_data(**options), before)
+
+    def test_rejects_duplicate_editions_or_overlay_and_promoted_candidates(self):
+        base, overlay = history_77(), overlay_77()
+        with self.assertRaisesRegex(ValueError, "duplicada"):
+            summarize_history([base, base], [overlay])
+        with self.assertRaisesRegex(ValueError, "sobrepostas"):
+            summarize_history([base], [overlay, overlay])
+        tampered = deepcopy(overlay)
+        next(r for r in tampered["rows"] if r["club_id_candidate"] is not None)["approved"] = True
+        with self.assertRaisesRegex(ValueError, "não homologação"):
+            summarize_history([base], [tampered])
+        lib = lib_review()
+        with self.assertRaisesRegex(ValueError, "duplicada"):
+            summarize_finals([lib, lib], "libertadores")
