@@ -1,12 +1,13 @@
-"""Piloto documental de descenso em duas edições; sem integrar resultado público."""
+"""Piloto documental de descenso de 2022 a 2025; sem integrar resultado público."""
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
 
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 TABLE_A = CBF + "tabelas/campeonato-brasileiro/serie-a/{}"
 TABLE_B = CBF + "tabelas/campeonato-brasileiro/serie-b/{}"
+REGULATIONS_MIRROR = "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-{}.pdf#page={}"
 REC_2024_LANDING = CBF + "noticias/serie-a/a/campeonato-brasileiro-serie-a-2024-rec-1"
-REC_2024 = "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2024.pdf#page=7"
+REC_2024 = REGULATIONS_MIRROR.format(2024, 7)
 REC_2025 = ("https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grsa9ybqykir/b/portalcbf/o/"
             "REC%20-%20Brasileiro%20S%C3%A9rie%20A%202025.pdf#page=7")
 CBF_2025_EXPLICIT = (
@@ -14,8 +15,23 @@ CBF_2025_EXPLICIT = (
     "ceara-fortaleza-juventude-e-sport-como-estao-na-serie-b-os-quatro-times-que-cairam-da-serie-a-em-2025"
 )
 
+_REGULATIONS = {
+    2022: (REGULATIONS_MIRROR.format(2022, 6), TABLE_A.format(2022) + "?documento=Regulamento"),
+    2023: (REGULATIONS_MIRROR.format(2023, 6), TABLE_A.format(2023) + "?doc=Regulamento"),
+    2024: (REC_2024, REC_2024_LANDING),
+    2025: (REC_2025, TABLE_A.format(2025) + "?doc=Regulamento"),
+}
+
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2022: (
+        ("ceara", 17, 37, 11), ("atletico_go", 18, 36, 4),
+        ("avai", 19, 35, 13), ("juventude", 20, 22, 2),
+    ),
+    2023: (
+        ("santos", 17, 43, 1), ("goias", 18, 38, 6),
+        ("coritiba", 19, 30, 12), ("america_mg", 20, 24, 8),
+    ),
     2024: (
         ("athletico_pr", 17, 42, 2), ("criciuma", 18, 38, 5),
         ("atletico_go", 19, 30, 11), ("cuiaba", 20, 30, 10),
@@ -63,8 +79,8 @@ def reconcile(tables, identities):
             "next_serie_b_cbf_table_url": TABLE_B.format(year + 1) + ("/2009" if year == 2025 else ""),
             "regulation": {
                 "article": 8,
-                "document_url": REC_2024 if year == 2024 else REC_2025,
-                "cbf_listing_url": REC_2024_LANDING if year == 2024 else TABLE_A.format(year) + "?doc=Regulamento",
+                "document_url": _REGULATIONS[year][0],
+                "cbf_listing_url": _REGULATIONS[year][1],
             },
             "cbf_direct_descent_report_url": CBF_2025_EXPLICIT if year == 2025 else None,
             "administrative_sanctions_review": "out_of_scope_not_determined",

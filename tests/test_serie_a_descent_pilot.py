@@ -13,7 +13,7 @@ class DescentPilotTest(unittest.TestCase):
         cls.tables = build_review()["tables"]
         cls.identities = build_identity_review()["rows"]
 
-    def test_corroborates_two_editions_without_approval(self):
+    def test_corroborates_four_editions_without_approval(self):
         result = build_descent_pilot()
         self.assertEqual(result, reconcile(self.tables, self.identities))
         self.assertEqual(result["approved_results"], 0)
@@ -24,6 +24,10 @@ class DescentPilotTest(unittest.TestCase):
             for e in result["editions"]
         }
         self.assertEqual(summaries, {
+            2022: [("ceara", 17, 37, 11), ("atletico_go", 18, 36, 4),
+                   ("avai", 19, 35, 13), ("juventude", 20, 22, 2)],
+            2023: [("santos", 17, 43, 1), ("goias", 18, 38, 6),
+                   ("coritiba", 19, 30, 12), ("america_mg", 20, 24, 8)],
             2024: [("athletico_pr", 17, 42, 2), ("criciuma", 18, 38, 5),
                    ("atletico_go", 19, 30, 11), ("cuiaba", 20, 30, 10)],
             2025: [("ceara", 17, 43, 16), ("fortaleza", 18, 43, 4),
@@ -35,8 +39,12 @@ class DescentPilotTest(unittest.TestCase):
             self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
             self.assertEqual(e["administrative_sanctions_review"], "out_of_scope_not_determined")
             self.assertTrue(all(r["approved"] is False for r in e["rows"]))
-        self.assertIsNone(result["editions"][0]["cbf_direct_descent_report_url"])
-        self.assertIsNotNone(result["editions"][1]["cbf_direct_descent_report_url"])
+        self.assertEqual(
+            [e["year"] for e in result["editions"] if e["cbf_direct_descent_report_url"]], [2025]
+        )
+        for e in result["editions"][:2]:
+            self.assertIn(f"regulamento-campeonato-brasileiro-{e['year']}.pdf#page=6",
+                          e["regulation"]["document_url"])
 
     def test_large_table_position_alone_is_not_enough(self):
         tables = deepcopy(self.tables)
