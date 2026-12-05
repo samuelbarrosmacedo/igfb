@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-05 (fila de revisão das classificações de 2003–2025, PR #5). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-05 (classificações de 2003–2025 e fila de vices corrigida). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -15,6 +15,7 @@ Atualizado em 2026-12-05 (fila de revisão das classificações de 2003–2025, 
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão (PR #5) | **19/23** | 2003–2025; relatório gerado em CI; não homologado |
 | Linhas candidatas de participação (PR #5) | **386/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
+| Vices confrontados para revisão | **25/54** | 19 tabelas completas e seis originais com confirmação complementar; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
 | Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
 | Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
