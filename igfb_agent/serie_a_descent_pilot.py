@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2018 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2016 a 2025; sem integrar resultado público."""
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
 
@@ -15,11 +15,25 @@ CBF_2025_EXPLICIT = (
     "ceara-fortaleza-juventude-e-sport-como-estao-na-serie-b-os-quatro-times-que-cairam-da-serie-a-em-2025"
 )
 
-_B_2019_GAMES = {
-    "sport": CBF + "times/campeonato-brasileiro/serie-b/2019/20010/21853?tab=historico-de-partidas",
-    "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
-    "vitoria": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
-    "parana": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-parana/812825",
+_B_PRESENCE = {
+    2016: {
+        "internacional": CBF + "jogos/campeonato-brasileiro/serie-b/2017/internacional-x-brasil/809600?view=escalacao",
+        "figueirense": CBF + "jogos/campeonato-brasileiro/serie-b/2017/goias-x-figueirense/808627?view=alteracoes",
+        "santa_cruz": CBF + "jogos/campeonato-brasileiro/serie-b/2017/america-x-santa-cruz/808711",
+        "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2017/america-x-santa-cruz/808711",
+    },
+    2017: {
+        "coritiba": CBF + "jogos/campeonato-brasileiro/serie-b/2018/539022/coritiba-x-avai/811679",
+        "avai": CBF + "jogos/campeonato-brasileiro/serie-b/2018/539022/coritiba-x-avai/811679",
+        "ponte_preta": CBF + "jogos/campeonato-brasileiro/serie-b/2018/ponte-preta-x-avai/810742",
+        "atletico_go": CBF + "jogos/campeonato-brasileiro/serie-b/2018/337840/atletico-x-coritiba/811598",
+    },
+    2018: {
+        "sport": CBF + "times/campeonato-brasileiro/serie-b/2019/20010/21853?tab=historico-de-partidas",
+        "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+        "vitoria": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+        "parana": CBF + "jogos/campeonato-brasileiro/serie-b/2019/america-x-parana/812825",
+    },
 }
 _CBF_2018_A = {"america_mg": (17, 40), "sport": (18, 39), "vitoria": (19, 37), "parana": (20, 23)}
 _SPORT_2018_REPORT = (
@@ -27,7 +41,10 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
+_REGULATION_ARTICLES = {2016: 12, 2017: 13, 2018: 7}
 _REGULATIONS = {
+    2016: ("https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=11", None),
+    2017: ("https://pt.slideshare.net/slideshow/o-regulamento-da-srie-a-de-2017/73112281", None),
     2018: ("https://www.srgoool.com.br/downloads.php?id_anexo=1282",
            TABLE_A.format(2018) + "?documento=Regulamento"),
     2019: (REGULATIONS_MIRROR.format(2019, 7), TABLE_A.format(2019) + "?documento=Regulamento"),
@@ -43,6 +60,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2016: (
+        ("internacional", 17, 43, None), ("figueirense", 18, 37, None),
+        ("santa_cruz", 19, 31, None), ("america_mg", 20, 28, None),
+    ),
+    2017: (
+        ("coritiba", 17, 43, None), ("avai", 18, 43, None),
+        ("ponte_preta", 19, 39, None), ("atletico_go", 20, 36, None),
+    ),
     2018: (
         ("sport", 17, 42, None), ("america_mg", 18, 40, None),
         ("vitoria", 19, 37, None), ("parana", 20, 23, None),
@@ -103,7 +128,10 @@ def reconcile(tables, identities):
                     or matches[0]["source_club"] != source[0]["source_club"]
                     or matches[0]["club_id_candidate"] != club):
                 raise ValueError(f"Divergência documental em {year}, posição {position}")
-            cbf_position, cbf_points = _CBF_2018_A[club] if year == 2018 else (position, points)
+            cbf_position, cbf_points = (
+                (None, None) if year in (2016, 2017)
+                else _CBF_2018_A[club] if year == 2018 else (position, points)
+            )
             rows.append({
                 "club_id_candidate": club,
                 "serie_a_position": position,
@@ -111,7 +139,7 @@ def reconcile(tables, identities):
                 "serie_a_cbf_observed_position": cbf_position,
                 "serie_a_cbf_observed_points": cbf_points,
                 "next_serie_b_observed_position": b_position,
-                "next_serie_b_participation_evidence_url": _B_2019_GAMES[club] if year == 2018 else None,
+                "next_serie_b_participation_evidence_url": _B_PRESENCE.get(year, {}).get(club),
                 "status": "documentary_candidate",
                 "approved": False,
             })
@@ -120,18 +148,19 @@ def reconcile(tables, identities):
             "candidate_archive_evidence_id": evidence_id if source_kind == "archived_rsssf" else None,
             "candidate_source_kind": source_kind,
             "candidate_source_evidence_id": evidence_id,
-            "serie_a_cbf_table_url": TABLE_A.format(year),
+            "serie_a_cbf_table_url": TABLE_A.format(year) if year >= 2018 else None,
             "next_serie_b_year": year + 1,
-            "next_serie_b_cbf_table_url": (None if year == 2018 else
+            "next_serie_b_cbf_table_url": (None if year in _B_PRESENCE else
                                           TABLE_B.format(year + 1) + ("/2009" if year == 2025 else "")),
             "regulation": {
-                "article": 7 if year == 2018 else 8,
+                "article": _REGULATION_ARTICLES.get(year, 8),
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
             },
             "cbf_direct_descent_report_url": CBF_2025_EXPLICIT if year == 2025 else None,
             "administrative_sanctions_review": (
-                "reported_commission_decision_final_outcome_unverified" if year == 2018
+                "reported_plenary_decision_primary_record_unverified" if year == 2016
+                else "reported_commission_decision_final_outcome_unverified" if year == 2018
                 else "out_of_scope_not_determined"
             ),
             "reported_administrative_observation": ({
@@ -140,7 +169,15 @@ def reconcile(tables, identities):
                 "points_change_reported": -3,
                 "secondary_report_url": _SPORT_2018_REPORT,
                 "descent_causality_established": False,
-            } if year == 2018 else None),
+            } if year == 2018 else {
+                "club_id_candidate": "santa_cruz",
+                "plenary_decision_date_reported": "2017-06-01",
+                "points_change_reported": -3,
+                "points_after_deduction_reported": 28,
+                "secondary_report_url": ("https://gauchazh.clicrbs.com.br/esportes/noticia/2017/06/"
+                                         "santa-cruz-perde-pontos-no-brasileirao-2016-por-atraso-salarial-9805836.html"),
+                "descent_causality_established": False,
+            } if year == 2016 else None),
             "rows": rows,
         })
     return {"schema_version": 1, "editions": editions, "approved_results": 0,
