@@ -131,7 +131,9 @@ test("Brasileirão 2025: mostra classificação documentada sem ligar ao ranking
   await expect(table.getByRole("row").filter({ hasText: "Rebaixamento esportivo" })).toHaveCount(4);
   await expect(page.getByText("Nenhum destes registros alimenta", { exact: false })).toBeVisible();
   await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1987");
-  await expect(page.getByText("A RDP 06/2011 revoga", { exact: false }).first()).toBeVisible();
+  const disputed = page.getByRole("row").filter({ hasText: "Contestado" });
+  await disputed.getByText("Fontes e revisão", { exact: true }).click();
+  await expect(disputed.getByText("A RDP 06/2011 revoga", { exact: false })).toBeVisible();
 });
 
 test("aceite histórico limitado não desbloqueia ranking", async ({ page }) => {
