@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "scope_note": "Cinco finais documentadas, quatro alegações brasileiras. Placares na ordem campeão/vice. Pênaltis não integram os placares de campo.",
+  "editions": [
+    {
+      "year": 2001,
+      "edition_id": "libertadores:2001",
+      "evidence": {
+        "evidence_id": "libertadores-final-2001",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/848/posts/bocafinal",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Cruz Azul",
+            "url": "https://cfcruzazul.com/historia/2425-2/",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "secondary_corroboration",
+          "url": "https://www.infobae.com/2012/07/04/657212-un-cambio-en-el-reglamento-al-que-boca-no-esta-acostumbrado/?outputType=amp-type"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "MX",
+          "name": "Cruz Azul"
+        },
+        "matches": [
+          {
+            "played_on": "2001-06-20",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2001-06-28",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": [
+              3,
+              1
+            ]
+          }
+        ],
+        "aggregate": [
+          1,
+          1
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 2002,
+      "edition_id": "libertadores:2002",
+      "evidence": {
+        "evidence_id": "libertadores-final-2002",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Olimpia",
+            "url": "https://www.clubolimpia.com.py/historia",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/pt-br/video/sao-caetano-2-1-x-2-4-olimpia-final-libertadores-2002-0",
+            "legs": [
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "secondary_corroboration",
+          "url": "https://www1.folha.uol.com.br/folha/especial/2002/libertadores/regulamento.shtml"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "PY",
+          "name": "Olimpia"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "sao_caetano"
+        },
+        "matches": [
+          {
+            "played_on": "2002-07-24",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2002-07-31",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": [
+              4,
+              2
+            ]
+          }
+        ],
+        "aggregate": [
+          2,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sao_caetano",
+          "evidence_id": "libertadores-final-2002",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "edition_id": "libertadores:2003",
+      "evidence": {
+        "evidence_id": "libertadores-final-2003",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Santos",
+            "url": "https://www.santosfc.com.br/renato-e-os-299-jogos-com-a-camisa-do-santos-fc/",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "santos"
+        },
+        "matches": [
+          {
+            "played_on": "2003-06-25",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2003-07-02",
+            "score_90": [
+              3,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              1
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "santos",
+          "evidence_id": "libertadores-final-2003",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "edition_id": "libertadores:2004",
+      "evidence": {
+        "evidence_id": "libertadores-final-2004",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/848/posts/bocafinal",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Once Caldas",
+            "url": "https://www.oncecaldas.com.co/nuestro-club",
+            "legs": [
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "secondary_corroboration",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas/2004/07/01/ult59u85392.jhtm"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "CO",
+          "name": "Once Caldas"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "matches": [
+          {
+            "played_on": "2004-06-23",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2004-07-01",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": [
+              2,
+              0
+            ]
+          }
+        ],
+        "aggregate": [
+          1,
+          1
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 2005,
+      "edition_id": "libertadores:2005",
+      "evidence": {
+        "evidence_id": "libertadores-final-2005",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "São Paulo",
+            "url": "https://www.saopaulofc.net/o-tricampeonato-da-copa-libertadores/",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "athletico_pr"
+        },
+        "matches": [
+          {
+            "played_on": "2005-07-06",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2005-07-14",
+            "score_90": [
+              4,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              4,
+              0
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-2005",
+          "approved": false,
+          "status": "candidate_requires_review"
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "athletico_pr",
+          "evidence_id": "libertadores-final-2005",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    }
+  ]
+}
