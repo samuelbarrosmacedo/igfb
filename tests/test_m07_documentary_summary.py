@@ -1,11 +1,13 @@
 from copy import deepcopy
 import unittest
 
-from igfb_agent.m07_documentary_summary import build_summary, summarize_finals, summarize_history
+from igfb_agent.m07_documentary_summary import build_summary, summarize_copa, summarize_finals, summarize_history
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_1977_1978 import build_review as overlay_77
 from igfb_agent.serie_a_participation_1977_1978 import build_review as history_77
 from igfb_agent.libertadores_final_review import build_review as lib_review
+from igfb_agent.copa_do_brasil_final_review import build_review as copa_catalog
+from igfb_agent.copa_do_brasil_historical_final_review import build_review as copa_historical
 
 
 class M07DocumentarySummaryTest(unittest.TestCase):
@@ -14,12 +16,13 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         before = build_public_data(**options)
         summary = build_summary()
         h = summary["historical_participations"]
-        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1993)))
+        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1995)))
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (867, 395, 80, 392))
+                         (923, 435, 80, 408))
         self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
         self.assertEqual(h["by_year"][1991]["canonical_links"], 18)
         self.assertEqual(h["by_year"][1992]["unresolved"], 3)
+        self.assertEqual([h["by_year"][y]["candidates"] for y in (1993, 1994)], [32, 24])
         self.assertEqual(h["candidates"], h["canonical_links"] + h["identity_proposals"] + h["unresolved"])
         self.assertEqual(summary["separate_1987_module_context"], {
             "verde": {"played_clubs": 16, "first_stage_matches": 64},
@@ -30,7 +33,10 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 64,
                          "primary_rule_unverified": 26, "rule_years_pending": list(range(2003, 2010))})
         self.assertEqual((summary["copa_do_brasil"]["finals_documented"],
-                          summary["copa_do_brasil"]["candidate_claims"]), (31, 62))
+                          summary["copa_do_brasil"]["candidate_claims"]), (37, 62))
+        self.assertEqual(summary["copa_do_brasil"]["years"], list(range(1989, 2026)))
+        self.assertEqual(summary["copa_do_brasil"]["finals_with_catalog_ids"], 31)
+        self.assertEqual(summary["copa_do_brasil"]["isolated_identity_result_proposals"], 6)
         self.assertEqual((summary["libertadores"]["finals_documented"],
                           summary["libertadores"]["candidate_claims"]), (45, 37))
         self.assertEqual(summary["libertadores"]["years"], list(range(1981, 2026)))
@@ -51,3 +57,14 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         lib = lib_review()
         with self.assertRaisesRegex(ValueError, "duplicada"):
             summarize_finals([lib, lib], "libertadores")
+
+    def test_copa_historical_proposals_cannot_reuse_an_edition_or_be_promoted(self):
+        catalog, historical = copa_catalog(), copa_historical()
+        duplicate = deepcopy(historical)
+        duplicate["editions"][0]["year"] = catalog["editions"][0]["year"]
+        with self.assertRaisesRegex(ValueError, "duplicada"):
+            summarize_copa(catalog, duplicate)
+        promoted = deepcopy(historical)
+        promoted["proposals"][0]["club_id"] = "goias"
+        with self.assertRaisesRegex(ValueError, "vínculo de produção"):
+            summarize_copa(catalog, promoted)
