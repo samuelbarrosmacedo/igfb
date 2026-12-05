@@ -1,6 +1,7 @@
 """Inventário verificável de evidências arquivadas, sem homologação automática."""
 import hashlib
 import json
+from zipfile import ZipFile, BadZipFile
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
@@ -53,7 +54,27 @@ def validate_evidence_inventory(payload, root):
             raise ValueError("Data de coleta precisa de fuso horário")
         if entry.get("approved") is not False:
             raise ValueError("Arquivamento não é homologação")
-        actual = hashlib.sha256(target.read_bytes()).hexdigest()
+        member = entry.get("archive_member")
+        if member is not None:
+            if target.suffix != ".zip" or member != f"br{year}.bin":
+                raise ValueError("Membro do arquivo deve corresponder à edição")
+            if not all(isinstance(entry.get(k), str) and entry[k].strip()
+                       for k in ("attribution", "license")):
+                raise ValueError("Documento compactado exige atribuição e condições de cópia")
+            try:
+                with ZipFile(target) as bundle:
+                    infos = [info for info in bundle.infolist() if info.filename == member]
+                    if len(infos) != 1 or infos[0].is_dir() or not 0 < infos[0].file_size <= 1024 * 1024:
+                        raise ValueError("Membro ausente, ambíguo ou acima do limite")
+                    with bundle.open(infos[0]) as stream:
+                        raw = stream.read(1024 * 1024 + 1)
+                    if len(raw) != infos[0].file_size:
+                        raise ValueError("Tamanho de membro divergente")
+            except (BadZipFile, RuntimeError, OSError) as exc:
+                raise ValueError("Arquivo compactado inválido") from exc
+        else:
+            raw = target.read_bytes()
+        actual = hashlib.sha256(raw).hexdigest()
         if actual != digest:
             raise ValueError("SHA-256 divergente: " + eid)
         seen.add(eid)

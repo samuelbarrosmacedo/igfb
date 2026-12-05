@@ -10,6 +10,10 @@
         {
           "club": "atletico_mg",
           "source": "cbf-atletico-2021"
+        },
+        {
+          "club": "atletico_mg",
+          "source": "rsssf-a-1971"
         }
       ],
       "match": true,
@@ -22,6 +26,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-1972"
         }
       ],
       "match": true,
@@ -34,6 +42,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-1973"
         }
       ],
       "match": true,
@@ -50,6 +62,10 @@
         {
           "club": "vasco",
           "source": "cbf-vasco-127"
+        },
+        {
+          "club": "vasco",
+          "source": "rsssf-a-1974"
         }
       ],
       "match": true,
@@ -66,6 +82,10 @@
         {
           "club": "internacional",
           "source": "cbf-batista-inter"
+        },
+        {
+          "club": "internacional",
+          "source": "rsssf-a-1975"
         }
       ],
       "match": true,
@@ -82,6 +102,10 @@
         {
           "club": "internacional",
           "source": "cbf-batista-inter"
+        },
+        {
+          "club": "internacional",
+          "source": "rsssf-a-1976"
         }
       ],
       "match": true,
@@ -94,6 +118,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-retrospecto-1977"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-1977"
         }
       ],
       "match": true,
@@ -106,6 +134,10 @@
         {
           "club": "guarani",
           "source": "cbf-conselho-guarani"
+        },
+        {
+          "club": "guarani",
+          "source": "rsssf-a-1978"
         }
       ],
       "match": true,
@@ -118,6 +150,10 @@
         {
           "club": "internacional",
           "source": "cbf-batista-inter"
+        },
+        {
+          "club": "internacional",
+          "source": "rsssf-a-1979"
         }
       ],
       "match": true,
@@ -130,6 +166,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-1980"
         }
       ],
       "match": true,
@@ -142,6 +182,10 @@
         {
           "club": "gremio",
           "source": "cbf-gremio-121"
+        },
+        {
+          "club": "gremio",
+          "source": "rsssf-a-1981"
         }
       ],
       "match": true,
@@ -154,6 +198,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-1982"
         }
       ],
       "match": true,
@@ -166,6 +214,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-1983"
         }
       ],
       "match": true,
@@ -178,6 +230,10 @@
         {
           "club": "fluminense",
           "source": "cbf-fluminense-123"
+        },
+        {
+          "club": "fluminense",
+          "source": "rsssf-a-1984"
         }
       ],
       "match": true,
@@ -190,6 +246,10 @@
         {
           "club": "coritiba",
           "source": "cbf-coritiba-1985"
+        },
+        {
+          "club": "coritiba",
+          "source": "rsssf-a-1985"
         }
       ],
       "match": true,
@@ -206,6 +266,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-careca-1986"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-1986"
         }
       ],
       "match": true,
@@ -222,6 +286,10 @@
         {
           "club": "sport",
           "source": "cbf-rdp-06-2011"
+        },
+        {
+          "club": "sport",
+          "source": "rsssf-a-1987"
         }
       ],
       "match": false,
@@ -234,6 +302,10 @@
         {
           "club": "bahia",
           "source": "cbf-bahia-94"
+        },
+        {
+          "club": "bahia",
+          "source": "rsssf-a-1988"
         }
       ],
       "match": true,
@@ -250,6 +322,10 @@
         {
           "club": "vasco",
           "source": "cbf-vasco-127"
+        },
+        {
+          "club": "vasco",
+          "source": "rsssf-a-1989"
         }
       ],
       "match": true,
@@ -262,6 +338,10 @@
         {
           "club": "corinthians",
           "source": "cbf-corinthians-1990"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-1990"
         }
       ],
       "match": true,
@@ -274,6 +354,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-saopaulo-1991"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-1991"
         }
       ],
       "match": true,
@@ -286,6 +370,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-1992"
         }
       ],
       "match": true,
@@ -298,6 +386,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-1993"
         }
       ],
       "match": true,
@@ -310,6 +402,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-1994"
         }
       ],
       "match": true,
@@ -322,6 +418,10 @@
         {
           "club": "botafogo",
           "source": "cbf-botafogo-2024"
+        },
+        {
+          "club": "botafogo",
+          "source": "rsssf-a-1995"
         }
       ],
       "match": true,
@@ -334,6 +434,10 @@
         {
           "club": "gremio",
           "source": "cbf-gremio-121"
+        },
+        {
+          "club": "gremio",
+          "source": "rsssf-a-1996"
         }
       ],
       "match": true,
@@ -346,6 +450,10 @@
         {
           "club": "vasco",
           "source": "cbf-vasco-127"
+        },
+        {
+          "club": "vasco",
+          "source": "rsssf-a-1997"
         }
       ],
       "match": true,
@@ -358,6 +466,10 @@
         {
           "club": "corinthians",
           "source": "cbf-edilson-53"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-1998"
         }
       ],
       "match": true,
@@ -370,6 +482,10 @@
         {
           "club": "corinthians",
           "source": "cbf-edilson-53"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-1999"
         }
       ],
       "match": true,
@@ -382,6 +498,10 @@
         {
           "club": "vasco",
           "source": "cbf-vasco-127"
+        },
+        {
+          "club": "vasco",
+          "source": "rsssf-a-2000"
         }
       ],
       "match": true,
@@ -394,6 +514,10 @@
         {
           "club": "athletico_pr",
           "source": "cbf-kleberson-46"
+        },
+        {
+          "club": "athletico_pr",
+          "source": "rsssf-a-2001"
         }
       ],
       "match": true,
@@ -406,6 +530,10 @@
         {
           "club": "santos",
           "source": "cbf-santos-112"
+        },
+        {
+          "club": "santos",
+          "source": "rsssf-a-2002"
         }
       ],
       "match": true,
@@ -422,6 +550,10 @@
         {
           "club": "cruzeiro",
           "source": "cbf-cruzeiro-104"
+        },
+        {
+          "club": "cruzeiro",
+          "source": "rsssf-a-2003"
         }
       ],
       "match": true,
@@ -438,6 +570,10 @@
         {
           "club": "santos",
           "source": "cbf-santos-112"
+        },
+        {
+          "club": "santos",
+          "source": "rsssf-a-2004"
         }
       ],
       "match": true,
@@ -450,6 +586,10 @@
         {
           "club": "corinthians",
           "source": "cbf-corinthians-2017"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-2005"
         }
       ],
       "match": true,
@@ -466,6 +606,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-saopaulo-pontos-2017"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-2006"
         }
       ],
       "match": true,
@@ -482,6 +626,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-saopaulo-pontos-2017"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-2007"
         }
       ],
       "match": true,
@@ -498,6 +646,10 @@
         {
           "club": "sao_paulo",
           "source": "cbf-saopaulo-pontos-2017"
+        },
+        {
+          "club": "sao_paulo",
+          "source": "rsssf-a-2008"
         }
       ],
       "match": true,
@@ -510,6 +662,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-2009"
         }
       ],
       "match": true,
@@ -522,6 +678,10 @@
         {
           "club": "fluminense",
           "source": "cbf-fluminense-123"
+        },
+        {
+          "club": "fluminense",
+          "source": "rsssf-a-2010"
         }
       ],
       "match": true,
@@ -534,6 +694,10 @@
         {
           "club": "corinthians",
           "source": "cbf-corinthians-2017"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-2011"
         }
       ],
       "match": true,
@@ -546,6 +710,10 @@
         {
           "club": "fluminense",
           "source": "cbf-fluminense-123"
+        },
+        {
+          "club": "fluminense",
+          "source": "rsssf-a-2012"
         }
       ],
       "match": true,
@@ -558,6 +726,10 @@
         {
           "club": "cruzeiro",
           "source": "cbf-cruzeiro-104"
+        },
+        {
+          "club": "cruzeiro",
+          "source": "rsssf-a-2013"
         }
       ],
       "match": true,
@@ -570,6 +742,10 @@
         {
           "club": "cruzeiro",
           "source": "cbf-cruzeiro-104"
+        },
+        {
+          "club": "cruzeiro",
+          "source": "rsssf-a-2014"
         }
       ],
       "match": true,
@@ -582,6 +758,10 @@
         {
           "club": "corinthians",
           "source": "cbf-corinthians-2017"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-2015"
         }
       ],
       "match": true,
@@ -594,6 +774,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-2016"
         }
       ],
       "match": true,
@@ -606,6 +790,10 @@
         {
           "club": "corinthians",
           "source": "cbf-corinthians-2017"
+        },
+        {
+          "club": "corinthians",
+          "source": "rsssf-a-2017"
         }
       ],
       "match": true,
@@ -618,6 +806,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-2018"
         }
       ],
       "match": true,
@@ -630,6 +822,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-2019"
         }
       ],
       "match": true,
@@ -642,6 +838,10 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2020"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-2020"
         }
       ],
       "match": true,
@@ -654,6 +854,10 @@
         {
           "club": "atletico_mg",
           "source": "cbf-atletico-2021"
+        },
+        {
+          "club": "atletico_mg",
+          "source": "rsssf-a-2021"
         }
       ],
       "match": true,
@@ -666,6 +870,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-2022"
         }
       ],
       "match": true,
@@ -678,6 +886,10 @@
         {
           "club": "palmeiras",
           "source": "cbf-palmeiras-110"
+        },
+        {
+          "club": "palmeiras",
+          "source": "rsssf-a-2023"
         }
       ],
       "match": true,
@@ -690,6 +902,10 @@
         {
           "club": "botafogo",
           "source": "cbf-botafogo-2024"
+        },
+        {
+          "club": "botafogo",
+          "source": "rsssf-a-2024"
         }
       ],
       "match": true,
@@ -702,11 +918,15 @@
         {
           "club": "flamengo",
           "source": "cbf-flamengo-2025"
+        },
+        {
+          "club": "flamengo",
+          "source": "rsssf-a-2025"
         }
       ],
       "match": true,
       "conflict": false
     }
   ],
-  "candidates_followup_blob": "74408a32177d804f1955b4413e1092b71ccecef8"
+  "candidates_followup_blob": "8ca455275fc9be5131d731dfa1c8d333a885b4db"
 }

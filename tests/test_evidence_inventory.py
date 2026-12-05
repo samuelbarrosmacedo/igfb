@@ -1,6 +1,7 @@
 import hashlib
 import tempfile
 import unittest
+from zipfile import ZipFile
 from pathlib import Path
 from igfb_agent.evidence_inventory import validate_evidence_inventory
 
@@ -27,6 +28,22 @@ class EvidenceInventoryTests(unittest.TestCase):
         result = self.verify()
         self.assertEqual(result["verified_archives"], 1)
         self.assertEqual(result["approved_results"], 0)
+
+    def test_archive_member_preserves_bytes_and_requires_attribution(self):
+        bundle = self.root / "bundle.zip"
+        with ZipFile(bundle, "w") as archive:
+            archive.writestr("br1971.bin", b"synthetic test evidence")
+        item = {**self.item, "file": "bundle.zip", "archive_member": "br1971.bin",
+                "attribution": "Fixture", "license": "Fixture licence"}
+        self.assertEqual(self.verify(item)["verified_archives"], 1)
+        for updates in ({"archive_member": "../br1971.bin"},
+                        {"archive_member": "br1972.bin"}, {"attribution": ""}):
+            with self.subTest(updates=updates), self.assertRaises(ValueError):
+                self.verify({**item, **updates})
+        with ZipFile(bundle, "w") as archive:
+            archive.writestr("br1971.bin", b"modified")
+        with self.assertRaises(ValueError):
+            self.verify(item)
 
     def test_changed_bytes_rejected(self):
         (self.root / "evidence.txt").write_bytes(b"tampered")

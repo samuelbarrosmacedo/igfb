@@ -86,6 +86,17 @@ class PublicExportTests(unittest.TestCase):
         for filename in exported:
             self.assertEqual(json.loads((folder / filename).read_text(encoding="utf-8"))["schema_version"], 3)
 
+    def test_complete_edition_archive_never_approves_a_result(self):
+        data = build_public_data()
+        cover = data["coverage.json"]
+        self.assertEqual(cover["verified_archives"], 55)
+        self.assertEqual(cover["archived_candidate_count"], 55)
+        self.assertEqual({e["year"] for e in data["editions.json"]["editions"]
+                          if e["evidence_state"] == "archived_pending_review"}, set(range(1971,2026)))
+        self.assertTrue(all(t["stage"] == "manual_historical_review"
+                            for t in data["research-backlog.json"]["tasks"]))
+        self.assertEqual(data["ranking.json"]["ranking"], [])
+
     def test_real_leads_remain_unapproved(self):
         files = build_public_data(status_path=self.status)
         self.assertGreater(files["coverage.json"]["source_leads"], 0)
@@ -139,7 +150,8 @@ class PublicExportTests(unittest.TestCase):
 
     def test_tampered_snapshot_is_rejected(self):
         folder = self.root / "data"
-        export_public_data(folder, candidates=[], status_path=self.status)
+        export_public_data(folder, candidates=[], status_path=self.status,
+                           inventory_path=self.inventory, evidence_root=self.root)
         manifest = json.loads((folder / "manifest.json").read_text())
         snapshot = folder / manifest["datasets"]["coverage.json"]["path"]
         snapshot.write_bytes(snapshot.read_bytes() + b" ")

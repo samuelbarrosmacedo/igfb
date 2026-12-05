@@ -28,8 +28,8 @@ class ResearchReportTests(unittest.TestCase):
     def test_real_sources_do_not_imply_approval(self):
         report = render_markdown()
         self.assertIn("Não é conclusão global", report)
-        self.assertIn("archive_and_verify_source", report)
         current = research_backlog()
+        self.assertIn(current["tasks"][0]["stage"], report)
         self.assertIn("{}/{} ({:.2f}%)".format(
             current["seasons_with_leads"], current["total_seasons"],
             current["lead_coverage_percent"]), report)

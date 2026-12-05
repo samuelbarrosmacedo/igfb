@@ -28,7 +28,7 @@ def research_backlog(candidates=None):
         archived = sorted({row["source_id"] for row in items if row.get("source_archived") is True})
         if not items:
             stage, priority = "discover_official_source", 1
-        elif len(archived) < len(sources):
+        elif not archived:
             stage, priority = "archive_and_verify_source", 2
         else:
             stage, priority = "manual_historical_review", 3

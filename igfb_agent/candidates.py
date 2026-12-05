@@ -1,5 +1,6 @@
 """Converte pistas documentais em candidatos NÃO homologados, sem inferir fatos novos."""
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -25,9 +26,16 @@ def validate_leads(payload):
             raise ValueError("URL inválida") from exc
         if not isinstance(sid, str) or not sid.strip() or sid in seen:
             raise ValueError("Identificador de fonte inválido ou duplicado")
-        if parsed.scheme != "https" or parsed.hostname not in {"cbf.com.br", "www.cbf.com.br"} or parsed.username or parsed.password or port not in (None, 443) or parsed.fragment:
+        if parsed.scheme != "https" or parsed.username or parsed.password or port not in (None, 443) or parsed.fragment:
             raise ValueError("Fonte deve usar HTTPS")
-        if source.get("publisher") != "CBF" or source.get("source_type") != "official":
+        identity = (source.get("publisher"), source.get("source_type"))
+        rsssf = identity == ("RSSSF Brasil", "historical_archive")
+        if rsssf:
+            if parsed.hostname != "www.rsssfbrasil.com" or parsed.query or not re.fullmatch(r"/tablesae/br[0-9]{4}\.htm", parsed.path):
+                raise ValueError("Página de edição RSSSF inválida")
+            if source.get("claim_years") != [int(parsed.path[-8:-4])] or sid != f"rsssf-a-{parsed.path[-8:-4]}":
+                raise ValueError("Edição e ID da fonte RSSSF divergentes")
+        elif identity != ("CBF", "official") or parsed.hostname not in {"cbf.com.br", "www.cbf.com.br"}:
             raise ValueError("Tipo de fonte inesperado")
         club = source.get("claim_club")
         if not isinstance(club, str) or not club.strip():
