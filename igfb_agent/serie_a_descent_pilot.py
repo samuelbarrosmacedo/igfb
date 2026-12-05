@@ -1,4 +1,5 @@
-"""Piloto documental de descenso de 2014 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2012 a 2025; sem integrar resultado público."""
+from .serie_a_admin_2013 import CBF_2014, STJ_RETROSPECTIVE, STJ_THEME
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
 
@@ -17,6 +18,18 @@ CBF_2025_EXPLICIT = (
 
 CBF_2015_EXPLICIT = CBF + "noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015"
 _B_PRESENCE = {
+    2012: {
+        "sport": CBF + "jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
+        "palmeiras": CBF + "jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
+        "atletico_go": CBF + "jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-atletico/800914",
+        "figueirense": CBF + "jogos/campeonato-brasileiro/serie-a/2013/figueirense-x-atletico/801019?view=escalacao",
+    },
+    2013: {
+        "portuguesa": CBF_2014["Portuguesa"][1],
+        "vasco": CBF + "jogos/undefined/vasco-da-gama-x-nautico/802768?view=escalacao",
+        "ponte_preta": CBF + "jogos/campeonato-brasileiro/serie-b/2014/ponte-preta-x-boa/802613?view=escalacao",
+        "nautico": CBF + "jogos/undefined/vasco-da-gama-x-nautico/802768?view=escalacao",
+    },
     2014: {
         "vitoria": CBF + "jogos/campeonato-brasileiro/serie-b/2015/esporte-clube-bahia-x-vitoria/805308",
         "bahia": CBF + "jogos/campeonato-brasileiro/serie-b/2015/esporte-clube-bahia-x-vitoria/805308",
@@ -54,8 +67,16 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_UNVERIFIED_RULES = {
+    2013: ("https://imagens.cbf.com.br/201308/1939216081.pdf",
+           "https://www.bolanaarea.com/brasileirao_2013.htm"),
+    2014: ("https://conteudo.cbf.com.br/cdn/201403/48489904.pdf",
+           "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
+}
 _REGULATIONS = {
+    2012: ("https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5", None),
+    2013: (None, None),
     2014: (None, None),
     2015: ("https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=11", None),
     2016: ("https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=11", None),
@@ -75,6 +96,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2012: (
+        ("sport", 17, 41, None), ("palmeiras", 18, 34, None),
+        ("atletico_go", 19, 30, None), ("figueirense", 20, 30, None),
+    ),
+    2013: (
+        ("portuguesa", 17, 44, None), ("vasco", 18, 44, None),
+        ("ponte_preta", 19, 37, None), ("nautico", 20, 20, None),
+    ),
     2014: (
         ("vitoria", 17, 38, None), ("bahia", 18, 37, None),
         ("botafogo", 19, 34, None), ("criciuma", 20, 32, None),
@@ -163,8 +192,11 @@ def reconcile(tables, identities):
                 "serie_a_cbf_observed_points": cbf_points,
                 "next_serie_b_observed_position": b_position,
                 "next_serie_b_participation_evidence_url": _B_PRESENCE.get(year, {}).get(club),
-                "status": "documentary_candidate_rule_primary_text_unverified" if year == 2014
-                          else "documentary_candidate",
+                "status": (
+                    "observed_serie_b_administrative_review" if year == 2013 and club == "portuguesa"
+                    else "documentary_candidate_rule_primary_text_unverified" if year in _UNVERIFIED_RULES
+                    else "documentary_candidate"
+                ),
                 "approved": False,
             })
         editions.append({
@@ -180,15 +212,14 @@ def reconcile(tables, identities):
                 "article": _REGULATION_ARTICLES.get(year, 8),
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
-                "primary_text_verified": year != 2014,
-                "unverified_cited_cbf_document_url": ("https://conteudo.cbf.com.br/cdn/201403/48489904.pdf"
-                                                       if year == 2014 else None),
-                "secondary_rule_transcription_url": ("https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"
-                                                     if year == 2014 else None),
+                "primary_text_verified": year not in _UNVERIFIED_RULES,
+                "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
+                "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
             },
             "cbf_direct_descent_report_url": {2015: CBF_2015_EXPLICIT, 2025: CBF_2025_EXPLICIT}.get(year),
             "administrative_sanctions_review": (
-                "reported_reversal_primary_record_unverified" if year == 2014
+                "see_separate_2013_dossier_no_sporting_classification" if year == 2013
+                else "reported_reversal_primary_record_unverified" if year == 2014
                 else "reported_plenary_decision_primary_record_unverified" if year == 2016
                 else "reported_commission_decision_final_outcome_unverified" if year == 2018
                 else "out_of_scope_not_determined"
@@ -219,6 +250,14 @@ def reconcile(tables, identities):
                                          "criciuma-convence-stjd-e-recupera-pontos-no-brasileiro"),
                 "descent_causality_established": False,
             } if year == 2014 else None),
+            "separate_administrative_review": ({
+                "dossier_module": "serie_a_admin_2013",
+                "stj_theme_url": STJ_THEME,
+                "stj_retrospective_url": STJ_RETROSPECTIVE,
+                "observed_2014_divisions": {club: {"division": division, "url": url}
+                                            for club, (division, url) in CBF_2014.items()},
+                "sporting_classification_authorized": False,
+            } if year == 2013 else None),
             "rows": rows,
         })
     return {"schema_version": 1, "editions": editions, "approved_results": 0,
@@ -227,6 +266,9 @@ def reconcile(tables, identities):
             ),
             "candidates_with_unverified_primary_rule_text": sum(
                 len(e["rows"]) for e in editions if not e["regulation"]["primary_text_verified"]
+            ),
+            "observed_serie_b_cases_with_separate_administrative_review": sum(
+                r["status"] == "observed_serie_b_administrative_review" for e in editions for r in e["rows"]
             ),
             "ranking_authorized": False}
 
