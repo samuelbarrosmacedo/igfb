@@ -13,7 +13,7 @@ class DescentPilotTest(unittest.TestCase):
         cls.tables = build_review()["tables"]
         cls.identities = build_identity_review()["rows"]
 
-    def test_corroborates_four_editions_without_approval(self):
+    def test_corroborates_six_editions_without_approval(self):
         result = build_descent_pilot()
         self.assertEqual(result, reconcile(self.tables, self.identities))
         self.assertEqual(result["approved_results"], 0)
@@ -24,6 +24,10 @@ class DescentPilotTest(unittest.TestCase):
             for e in result["editions"]
         }
         self.assertEqual(summaries, {
+            2020: [("vasco", 17, 41, 10), ("goias", 18, 37, 2),
+                   ("coritiba", 19, 31, 3), ("botafogo", 20, 27, 1)],
+            2021: [("gremio", 17, 43, 2), ("bahia", 18, 43, 3),
+                   ("sport", 19, 38, 7), ("chapecoense", 20, 15, 14)],
             2022: [("ceara", 17, 37, 11), ("atletico_go", 18, 36, 4),
                    ("avai", 19, 35, 13), ("juventude", 20, 22, 2)],
             2023: [("santos", 17, 43, 1), ("goias", 18, 38, 6),
@@ -42,9 +46,22 @@ class DescentPilotTest(unittest.TestCase):
         self.assertEqual(
             [e["year"] for e in result["editions"] if e["cbf_direct_descent_report_url"]], [2025]
         )
-        for e in result["editions"][:2]:
+        for e in result["editions"][2:4]:
             self.assertIn(f"regulamento-campeonato-brasileiro-{e['year']}.pdf#page=6",
                           e["regulation"]["document_url"])
+
+    def test_2021_requires_normalized_cbf_source(self):
+        result = reconcile(self.tables, self.identities)
+        edition = next(e for e in result["editions"] if e["year"] == 2021)
+        self.assertEqual(edition["candidate_source_evidence_id"], "cbf-a-final-2021")
+        self.assertEqual(edition["candidate_source_kind"], "cbf_normalized_final_table")
+        self.assertIsNone(edition["candidate_archive_evidence_id"])
+        tables = deepcopy(self.tables)
+        next(t for t in tables if t["year"] == 2021).update(
+            source_kind="archived_rsssf", evidence_id="rsssf-a-2021"
+        )
+        with self.assertRaisesRegex(ValueError, "Fonte candidata inesperada em 2021"):
+            reconcile(tables, self.identities)
 
     def test_large_table_position_alone_is_not_enough(self):
         tables = deepcopy(self.tables)
