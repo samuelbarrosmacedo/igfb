@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2006 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2003 a 2025; sem integrar resultado público."""
 from .serie_a_admin_2013 import CBF_2014, STJ_RETROSPECTIVE, STJ_THEME
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
@@ -18,6 +18,23 @@ CBF_2025_EXPLICIT = (
 
 CBF_2015_EXPLICIT = CBF + "noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015"
 _B_PRESENCE = {
+    2003: {
+        "fortaleza": "https://fortaleza1918.com.br/historia/",
+        "bahia": "https://fortaleza1918.com.br/historia/",
+    },
+    2004: {
+        "criciuma": "https://www.gremiopedia.com/images/0/01/Crici%C3%BAma_0_x_2_Gr%C3%AAmio_-_15.05.2005.pdf",
+        "guarani": "https://guaranifc.com.br/futebol-profissional/gremio-x-guarani-dados-e-informacoes-do-confronto/",
+        "vitoria": "https://www.gremiopedia.com/images/2/2e/12_grvi100705s.tif",
+        "gremio": "https://guaranifc.com.br/futebol-profissional/gremio-x-guarani-dados-e-informacoes-do-confronto/",
+    },
+    2005: {
+        "coritiba": "https://midia.cearasc.com/noticia/contra-o-coritiba-e-dentro-de-casa-ceara-mantem-se",
+        "atletico_mg": "https://atletico.com.br/seja-bem-vindo-professor-levir/",
+        "paysandu": CBF + "noticias/campeonato-brasileiro/serie-b/"
+                          "paysandu-vence-o-re-pa-pela-serie-b-do-brasileirao-com-gol-de-heroi-improvavel",
+        "brasiliense": "https://ge.globo.com/ESP/Futebol/TabelaJogos/0,,EEJ0-1532-2006,00.html",
+    },
     2006: {
         "ponte_preta": CBF + "jogos/campeonato-brasileiro/serie-b/2007/gremio-barueri-futebol-ltda-x-ponte-preta/764169",
         "fortaleza": CBF + "jogos/campeonato-brasileiro/serie-b/2007/vitoria-x-fortaleza/764046?view=escalacao",
@@ -106,8 +123,11 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
+    2003: (None, "https://feeds.folha.uol.com.br/folha/especial/2003/campeonatobrasileiro/regulamento.shtml"),
+    2004: (None, "https://coxanautas.com.br/noticia/brasileirao/regulamento-do-brasileirao-20043/"),
+    2005: (None, "https://www.netvasco.com.br/futebol/brasileiro2005/regulamento.html"),
     2006: (None, "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html"),
     2007: (None, "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
     2008: (None, "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html"),
@@ -119,6 +139,9 @@ _UNVERIFIED_RULES = {
            "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
 }
 _REGULATIONS = {
+    2003: (None, None),
+    2004: (None, None),
+    2005: (None, None),
     2006: (None, None),
     2007: (None, None),
     2008: (None, None),
@@ -145,7 +168,26 @@ _REGULATIONS = {
 }
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
+_EARLY_FORMAT = {2003: (24, 46), 2004: (24, 46), 2005: (22, 42)}
+_EARLY_PRESENCE_KINDS = {
+    (2003, "fortaleza"): "club_primary", (2003, "bahia"): "club_primary",
+    (2004, "criciuma"): "cbf_match_record_facsimile", (2004, "vitoria"): "cbf_match_record_facsimile",
+    (2004, "gremio"): "club_primary", (2004, "guarani"): "club_primary",
+    (2005, "coritiba"): "club_primary", (2005, "atletico_mg"): "club_primary",
+    (2005, "paysandu"): "cbf_institutional_retrospective", (2005, "brasiliense"): "contemporary_secondary",
+}
 _OBSERVATIONS = {
+    2003: (
+        ("fortaleza", 23, 49, None), ("bahia", 24, 46, None),
+    ),
+    2004: (
+        ("criciuma", 21, 50, None), ("guarani", 22, 49, None),
+        ("vitoria", 23, 48, None), ("gremio", 24, 39, None),
+    ),
+    2005: (
+        ("coritiba", 19, 49, None), ("atletico_mg", 20, 47, None),
+        ("paysandu", 21, 41, None), ("brasiliense", 22, 41, None),
+    ),
     2006: (
         ("ponte_preta", 17, 39, None), ("fortaleza", 18, 38, None),
         ("sao_caetano", 19, 36, None), ("santa_cruz", 20, 28, None),
@@ -243,11 +285,18 @@ def reconcile(tables, identities):
                 or selected[0].get("source_kind") != source_kind):
             raise ValueError(f"Fonte candidata inesperada em {year}")
         table = selected[0]
+        expected_club_count, expected_games = _EARLY_FORMAT.get(year, (20, 38))
+        if year in _EARLY_FORMAT:
+            marked = {r["position"] for r in table["rows"] if r.get("relegation_label") is True}
+            if (len(table["rows"]) != expected_club_count
+                    or marked != {position for _, position, _, _ in expected}
+                    or (year == 2004 and table.get("normalization") != "archived_fixture_recount_for_single_field")):
+                raise ValueError(f"Formato, marcas ou normalização inesperados em {year}")
         rows = []
         for club, position, points, b_position in expected:
             source = [r for r in table["rows"] if r["position"] == position]
             matches = [r for r in identities if r["year"] == year and r["position"] == position]
-            if (len(source) != 1 or source[0]["points"] != points or source[0]["played"] != 38
+            if (len(source) != 1 or source[0]["points"] != points or source[0]["played"] != expected_games
                     or len(matches) != 1 or matches[0].get("approved") is not False
                     or matches[0].get("source_evidence_id") != evidence_id
                     or matches[0].get("source_kind") != source_kind
@@ -267,7 +316,8 @@ def reconcile(tables, identities):
                 "next_serie_b_observed_position": b_position,
                 "next_serie_b_participation_evidence_url": _B_PRESENCE.get(year, {}).get(club),
                 "next_serie_b_participation_source_kind": (
-                    ("club_primary" if club == "vasco" else "contemporary_secondary") if year == 2008
+                    _EARLY_PRESENCE_KINDS[(year, club)] if year in _EARLY_FORMAT
+                    else ("club_primary" if club == "vasco" else "contemporary_secondary") if year == 2008
                     else "cbf_match_or_club_record" if year in _B_PRESENCE else "cbf_standings"
                 ),
                 "next_serie_b_cbf_entry_indexed_unverified_url": (
@@ -295,7 +345,7 @@ def reconcile(tables, identities):
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
                 "primary_text_verified": year not in _UNVERIFIED_RULES,
-                "article_number_in_secondary_transcription": 14 if year in (2006, 2008) else None,
+                "article_number_in_secondary_transcription": {2004: 18, 2005: 14, 2006: 14, 2008: 14}.get(year),
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
                 "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
             },
@@ -351,6 +401,15 @@ def reconcile(tables, identities):
                                             for club, (division, url) in CBF_2014.items()},
                 "sporting_classification_authorized": False,
             } if year == 2013 else None),
+            "reported_competition_level_observation": ({
+                "scope": "annulled_and_replayed_fixtures",
+                "annulled_fixtures": 11,
+                "primary_judicial_summary_url": ("https://static.trf2.jus.br/nas-internet/documento/consultas/"
+                                                 "jurisprudencia/infojur/informativo_194.pdf#page=9"),
+                "contemporary_report_url": "https://ge.globo.com/ESP/Noticia/Arquivo/0,,AA1045950-4276,00.html",
+                "uses_archived_final_table_only": True,
+                "descent_causality_established": False,
+            } if year == 2005 else None),
             "rows": rows,
         })
     return {"schema_version": 1, "editions": editions, "approved_results": 0,
