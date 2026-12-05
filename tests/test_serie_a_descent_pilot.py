@@ -71,7 +71,7 @@ class DescentPilotTest(unittest.TestCase):
                    ("juventude", 19, 35, 2), ("sport", 20, 17, 9)],
         })
         for e in result["editions"]:
-            self.assertEqual(e["regulation"]["article"], {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
+            self.assertEqual(e["regulation"]["article"], {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
             self.assertEqual(e["next_serie_b_year"], e["year"] + 1)
             if e["year"] >= 2018:
                 self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
@@ -131,11 +131,15 @@ class DescentPilotTest(unittest.TestCase):
         e2008, e2009 = [e for e in result["editions"] if e["year"] in (2008, 2009)]
         self.assertEqual(result["candidates_with_primary_serie_b_presence"], 86)
         self.assertEqual(result["candidates_with_secondary_only_serie_b_presence"], 4)
-        for e in (e2008, e2009):
-            self.assertIs(e["regulation"]["primary_text_verified"], False)
-            self.assertIsNone(e["regulation"]["article"])
-            self.assertIsNone(e["regulation"]["document_url"])
-            self.assertIsNone(e["next_serie_b_cbf_table_url"])
+        self.assertIs(e2008["regulation"]["primary_text_verified"], True)
+        self.assertEqual(e2008["regulation"]["article"], 14)
+        self.assertIn("20090206000607id_", e2008["regulation"]["document_url"])
+        self.assertTrue(e2008["regulation"]["document_url"].endswith("#page=5"))
+        self.assertIs(e2009["regulation"]["primary_text_verified"], True)
+        self.assertEqual(e2009["regulation"]["article"], 14)
+        self.assertIn("20090611172121id_", e2009["regulation"]["document_url"])
+        self.assertTrue(e2009["regulation"]["document_url"].endswith("#page=5"))
+        self.assertTrue(all(e["next_serie_b_cbf_table_url"] is None for e in (e2008, e2009)))
         self.assertEqual(e2008["regulation"]["article_number_in_secondary_transcription"], 14)
         self.assertIsNone(e2009["regulation"]["article_number_in_secondary_transcription"])
         r = next(r for r in e2008["rows"] if r["club_id_candidate"] == "vasco")
@@ -183,8 +187,8 @@ class DescentPilotTest(unittest.TestCase):
     def test_2014_primary_rule_is_verified_but_administrative_case_stays_separate(self):
         result = reconcile(self.tables, self.identities)
         e2014, e2015 = [e for e in result["editions"] if e["year"] in (2014, 2015)]
-        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 64)
-        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 26)
+        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 72)
+        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 18)
         self.assertEqual(e2014["regulation"]["article"], 12)
         self.assertTrue(e2014["regulation"]["document_url"].endswith("48489904.pdf#page=6"))
         self.assertIs(e2014["regulation"]["primary_text_verified"], True)
