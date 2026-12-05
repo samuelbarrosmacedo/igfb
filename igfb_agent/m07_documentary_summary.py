@@ -4,6 +4,7 @@ from importlib import import_module
 import json
 
 from .copa_do_brasil_final_review import build_review as copa_review
+from .copa_do_brasil_historical_final_review import build_review as copa_historical_review
 from .public_export import build_public_data
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
@@ -97,12 +98,32 @@ def summarize_finals(reports, competition):
     return {"finals_documented": len(years), "candidate_claims": len(claims), "years": sorted(years)}
 
 
+def summarize_copa(catalog, historical):
+    regular = summarize_finals([catalog], "copa_do_brasil")
+    _candidate_only(historical)
+    if historical["competition"] != "copa_do_brasil":
+        raise ValueError("Competição divergente nas finais históricas")
+    editions = {e["year"] for e in historical["editions"]}
+    if len(editions) != len(historical["editions"]) or editions & set(regular["years"]):
+        raise ValueError("Final em edição duplicada")
+    proposals = historical["proposals"]
+    _rows_candidate_only(proposals)
+    if (len(proposals) != len(editions) or {p["year"] for p in proposals} != editions
+            or any(p["club_id"] is not None for p in proposals)):
+        raise ValueError("Proposta histórica duplicada, sem edição ou com vínculo de produção")
+    years = sorted(set(regular["years"]) | editions)
+    return {**regular, "finals_with_catalog_ids": regular["finals_documented"],
+            "isolated_identity_result_proposals": len(proposals),
+            "finals_documented": len(years), "years": years}
+
+
 def build_summary():
     history = summarize_history(
         [_report(f"serie_a_participation_{a}_{a + 1}") for a in (1971, 1973, 1975, 1977)]
         + [_report(f"serie_a_participation_{y}") for y in range(1979, SINGLE_FILE_HISTORICAL_THROUGH + 1)
            if y not in SEPARATE_CONTEXT_YEARS]
-        + [review_91_92(y) for y in (1991, 1992)],
+        + [review_91_92(y) for y in (1991, 1992)]
+        + [_report(f"serie_a_participation_{y}") for y in (1993, 1994)],
         [overlay_71(), overlay_75(), overlay_77(), overlay_88()],
     )
     context = _report("serie_a_participation_1987_context")
@@ -131,7 +152,7 @@ def build_summary():
                         "primary_rule_unverified": unverified,
                         "rule_years_pending": [e["year"] for e in transitions["editions"]
                                                if not e["regulation"]["primary_text_verified"]]},
-        "copa_do_brasil": summarize_finals([copa_review()], "copa_do_brasil"),
+        "copa_do_brasil": summarize_copa(copa_review(), copa_historical_review()),
         "libertadores": summarize_finals(
             [_report(f"libertadores_{a}_{b}_final_review") for a, b in CUP_RANGES]
             + [_report("libertadores_final_review")], "libertadores"),
