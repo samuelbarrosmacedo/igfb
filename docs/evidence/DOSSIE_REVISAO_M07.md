@@ -1,0 +1,45 @@
+# IGFB | Dossiê de revisão M07
+
+Roteiro documental. Sua geração não homologa dados, não atribui notas e não libera o ranking.
+Para reproduzir: `python -m igfb_agent.m07_review_packet`.
+
+## Ponto de partida
+
+A base publicada tem 10 conjuntos de dados e 54
+resultados homologados, correspondentes ao lote de campeões sem controvérsia, excluída a edição de 1987.
+O ranking permanece desautorizado e vazio. A cobertura de pesquisa abaixo não é cobertura de
+dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora do cálculo.
+
+| Dimensão | Evidência disponível para revisão | O que exige decisão ou evidência |
+| --- | --- | --- |
+| Campeões da Série A | [Lote homologado](REVISAO_CAMPEOES_SERIE_A.md), sem estender a aprovação ao restante. | 1987 é tratado à parte: convenção metodológica Flamengo não equivale à atribuição oficial/legal a Sport. |
+| Vices da Série A | 54 [resultados conferidos para revisão](FILA_VICES_SERIE_A.md). | Aceite explícito do lote de vices antes de qualquer uso. |
+| Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 574 vínculos existentes, 243 propostas, 280 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
+| [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | 90/90 presenças seguintes com fonte primária; 86 casos com regulamento original da A, 4 corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: 2007. Decidir os casos administrativos e a regra da penalidade separadamente. |
+| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais; 62 alegações com ID de catálogo em 31 finais. | Separar 6 [propostas de identidade](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md) e homologar resultados por lote. |
+| [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais documentadas e 41 alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
+
+## Contextos que ficam fora da participação ordinária
+
+- [1987](PILOTO_CONTEXTO_MODULOS_1987.md): Verde, 16 clubes e 64 jogos na fase inicial; Amarelo, 15 e 56. Não equiparar presença modular a participação ordinária.
+- [2000](PILOTO_COPA_JOAO_HAVELANGE_2000.md): Azul, 25 clubes e 300 jogos; 16 nas oitavas gerais, 29 distintos nos dois recortes. Não somar membros e classificados como se fossem a mesma lista.
+
+## Fila de identidade histórica
+
+Cinco temporadas com mais ocorrências não resolvidas. A prioridade abaixo é documental e não
+tem efeito sobre pontuação. Vincular só com prova de identidade da época; manter o resto em aberto.
+
+| Temporada | Ocorrências | Vínculos | Propostas | Em aberto |
+| --- | ---: | ---: | ---: | ---: |
+| 1979 | 94 | 18 | 15 | 61 |
+| 1978 | 74 | 21 | 14 | 39 |
+| 1977 | 62 | 22 | 12 | 28 |
+| 1976 | 54 | 21 | 14 | 19 |
+| 1983 | 44 | 17 | 9 | 18 |
+
+## Regra de aceite
+
+Registrar dimensão, versão do lote, linhas incluídas, exclusões e quem aprovou. Aceites parciais
+não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
+A análise de sensibilidade real de M08 deve usar somente dados homologados; a publicação do
+ranking definitivo depende de aceite explícito adicional. Este relatório não é uma aprovação.
