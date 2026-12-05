@@ -14,9 +14,12 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         before = build_public_data(**options)
         summary = build_summary()
         h = summary["historical_participations"]
-        self.assertEqual(h["years"], list(range(1971, 1987)) + [1988, 1989, 1990])
+        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1993)))
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (827, 360, 69, 398))
+                         (867, 395, 80, 392))
+        self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
+        self.assertEqual(h["by_year"][1991]["canonical_links"], 18)
+        self.assertEqual(h["by_year"][1992]["unresolved"], 3)
         self.assertEqual(h["candidates"], h["canonical_links"] + h["identity_proposals"] + h["unresolved"])
         self.assertEqual(summary["separate_1987_module_context"], {
             "verde": {"played_clubs": 16, "first_stage_matches": 64},
@@ -27,7 +30,7 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 64,
                          "primary_rule_unverified": 26, "rule_years_pending": list(range(2003, 2010))})
         self.assertEqual((summary["copa_do_brasil"]["finals_documented"],
-                          summary["copa_do_brasil"]["candidate_claims"]), (25, 50))
+                          summary["copa_do_brasil"]["candidate_claims"]), (31, 62))
         self.assertEqual((summary["libertadores"]["finals_documented"],
                           summary["libertadores"]["candidate_claims"]), (45, 37))
         self.assertEqual(summary["libertadores"]["years"], list(range(1981, 2026)))

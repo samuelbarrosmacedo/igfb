@@ -15,8 +15,8 @@ Atualizado em 2026-12-05 (recontagem documental reproduzível do M07). Fonte de 
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
 | Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
-| Participações históricas candidatas | **827** | 1971–1986 e 1988–1990; 360 IDs existentes, 69 propostas, 398 sem proposta. Módulos de 1987 em contexto separado |
-| Finais de copas documentadas | **70** | 25 da Copa do Brasil e 45 da Libertadores; nenhuma homologação |
+| Participações históricas candidatas | **867** | 1971–1986 e 1988–1992; 395 IDs existentes, 80 propostas, 392 sem proposta. Módulos de 1987 em contexto separado |
+| Finais de copas documentadas | **76** | 31 da Copa do Brasil e 45 da Libertadores; nenhuma homologação |
 | Transições documentadas para a Série B | **90** | 2003–2025; 64 com regulamento primário confirmado, 26 em aberto nesse eixo |
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
@@ -39,7 +39,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python, 21 Vitest, 18 Playwright na main anterior; 175 Python no PR #3 independente** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**. Pesquisa: 54 vices conferidos, 23 tabelas modernas com 470 vínculos candidatos, 90 transições à Série B, 827 participações de 1971–1986 e 1988–1990, 25 finais da Copa do Brasil e 45 da Libertadores. Os lotes de pesquisa e a edição de 1987 seguem sem homologação. |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**. Pesquisa: 54 vices conferidos, 23 tabelas modernas com 470 vínculos candidatos, 90 transições à Série B, 867 participações de 1971–1986 e 1988–1992, 31 finais da Copa do Brasil e 45 da Libertadores. Os lotes de pesquisa e a edição de 1987 seguem sem homologação. |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
