@@ -218,6 +218,10 @@
         {
           "club": "flamengo",
           "source": "cbf-1987-resolution-2011"
+        },
+        {
+          "club": "sport",
+          "source": "cbf-rdp-06-2011"
         }
       ],
       "match": false,
@@ -703,5 +707,6 @@
       "match": true,
       "conflict": false
     }
-  ]
+  ],
+  "candidates_followup_blob": "74408a32177d804f1955b4413e1092b71ccecef8"
 }

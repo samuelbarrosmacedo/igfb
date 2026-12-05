@@ -214,6 +214,58 @@
       "colors": [],
       "crest": null,
       "identity_source_ids": []
+    },
+    {
+      "id": "mirassol",
+      "name": "Mirassol",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ]
+    },
+    {
+      "id": "ceara",
+      "name": "Ceará",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "CE",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ]
+    },
+    {
+      "id": "fortaleza",
+      "name": "Fortaleza",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "CE",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ]
+    },
+    {
+      "id": "juventude",
+      "name": "Juventude",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "RS",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ]
     }
   ],
   "competitions": [
@@ -458,6 +510,20 @@
         "ferj-carioca-2026-formato"
       ],
       "updated_at": "2026-11-25T18:00:00Z"
+    },
+    {
+      "id": "brasileirao:2025",
+      "competition_id": "brasileirao",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "league",
+      "participant_ids": [],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela",
+        "cbf-brasileirao-2025-encerramento"
+      ],
+      "updated_at": "2026-12-04T23:59:00Z"
     }
   ],
   "sources": [
@@ -481,7 +547,217 @@
       "publisher": "Clube de Regatas do Flamengo",
       "note": "Fonte institucional para a reivindicação da Copa União de 1987; não altera a atribuição oficial do campeonato brasileiro ao Sport.",
       "checked_on": "2026-11-25"
+    },
+    {
+      "id": "cbf-brasileirao-2025-tabela",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025",
+      "publisher": "CBF",
+      "note": "Classificação final oficial após 38 rodadas; observações factuais selecionadas, não pontuação IGFB. Consulte a fonte para a tabela integral.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "cbf-brasileirao-2025-encerramento",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/fim-do-brasileirao-ultima-rodada-tem-maior-media-de-gols-reviravoltas-e-muito-drama",
+      "publisher": "CBF",
+      "note": "Notícia de encerramento confirma os quatro descensos esportivos à Série B de 2026.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "cbf-rdp-06-2011",
+      "url": "https://www.cbf.com.br/a-cbf/por-dentro-da-cbf/juridico/a/resolucao-da-presidencia-062011",
+      "publisher": "CBF",
+      "note": "A RDP 06/2011 revoga a RDP 02/2011 e registra o Sport como único campeão oficial. A convenção provisória do IGFB é distinta e não pontua.",
+      "checked_on": "2026-12-04"
     }
   ],
-  "records": []
+  "records": [
+    {
+      "id": "brasileirao:2025:standing:flamengo",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "flamengo"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 1,
+      "value": 79,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:palmeiras",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "palmeiras"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 2,
+      "value": 76,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:cruzeiro",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "cruzeiro"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 3,
+      "value": 70,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:mirassol",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "mirassol"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 4,
+      "value": 67,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:ceara",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "ceara"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela",
+        "cbf-brasileirao-2025-encerramento"
+      ],
+      "label": "Rebaixamento esportivo à Série B",
+      "phase": "Após a 38ª rodada",
+      "position": 17,
+      "value": 43,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:fortaleza",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fortaleza"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela",
+        "cbf-brasileirao-2025-encerramento"
+      ],
+      "label": "Rebaixamento esportivo à Série B",
+      "phase": "Após a 38ª rodada",
+      "position": 18,
+      "value": 43,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:juventude",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "juventude"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela",
+        "cbf-brasileirao-2025-encerramento"
+      ],
+      "label": "Rebaixamento esportivo à Série B",
+      "phase": "Após a 38ª rodada",
+      "position": 19,
+      "value": 35,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2025:standing:sport",
+      "edition_id": "brasileirao:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "sport"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2025-tabela",
+        "cbf-brasileirao-2025-encerramento"
+      ],
+      "label": "Rebaixamento esportivo à Série B",
+      "phase": "Após a 38ª rodada",
+      "position": 20,
+      "value": 17,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-04T23:59:00Z",
+      "revision": 1,
+      "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    }
+  ]
 }

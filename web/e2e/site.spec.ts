@@ -122,3 +122,14 @@ test("erros de rede são visíveis e não fabricam dados", async ({ page }) => {
     page.getByRole("button", { name: "Tentar novamente" }),
   ).toBeVisible();
 });
+
+test("Brasileirão 2025: mostra classificação documentada sem ligar ao ranking", async ({ page }) => {
+  await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:2025");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2025");
+  const table = page.getByRole("table", { name: "Registros esportivos e sua procedência — separados da pontuação IGFB" });
+  await expect(table.getByRole("row").filter({ hasText: /Mirassol.*67 pontos/ })).toBeVisible();
+  await expect(table.getByRole("row").filter({ hasText: "Rebaixamento esportivo" })).toHaveCount(4);
+  await expect(page.getByText("Nenhum destes registros alimenta", { exact: false })).toBeVisible();
+  await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1987");
+  await expect(page.getByText("A RDP 06/2011 revoga", { exact: false }).first()).toBeVisible();
+});

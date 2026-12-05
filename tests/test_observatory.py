@@ -45,13 +45,40 @@ class ObservatoryTests(unittest.TestCase):
             record=by_edition[f'brasileirao:{row["year"]}']
             for claim in row["claims"]:
                 self.assertIn(claim["source"],record["source_ids"])
-                self.assertIsNone(sources[claim["source"]]["checked_on"])
+                if claim["source"] == "cbf-rdp-06-2011":
+                    self.assertEqual(sources[claim["source"]]["checked_on"], "2026-12-04")
+                else:
+                    self.assertIsNone(sources[claim["source"]]["checked_on"])
             self.assertIn("espn-brasileirao-lista-2025",record["source_ids"])
 
         documents=build_public_data(current_year=2026)
         self.assertEqual(documents["ranking.json"]["ranking"],[])
         self.assertEqual(documents["ranking.json"]["approved_results"],0)
-        self.assertEqual(len(documents["observatory.json"]["records"]),55)
+        self.assertEqual(len([r for r in documents["observatory.json"]["records"]
+                              if r["id"].endswith(":champion-crosscheck")]),55)
+        self.assertIn("cbf-rdp-06-2011",disputed["source_ids"])
+
+    def test_all_years_have_checked_lead_and_1987_remains_contested(self):
+        from igfb_agent.candidates import build_candidates
+        from igfb_agent.review_queue import review_queue
+        candidates=build_candidates()
+        self.assertEqual({r["year"] for r in candidates if r["source_page_checked"]},
+                         set(range(1971,2026)))
+        disputed=[r["year"] for r in review_queue(candidates) if r["has_competing_claims"]]
+        self.assertEqual(disputed,[1987])
+
+    def test_documented_2025_top_four_and_relegations_do_not_score(self):
+        docs=build_public_data(current_year=2026)
+        o=docs["observatory.json"]
+        e=next(x for x in o["editions"] if x["id"]=="brasileirao:2025")
+        self.assertEqual((e["status"],e["format"]),("finished","league"))
+        rows=[r for r in o["records"] if r["edition_id"]==e["id"] and r["kind"]=="standing"]
+        self.assertEqual([r["position"] for r in rows],[1,2,3,4,17,18,19,20])
+        self.assertEqual([r["value"] for r in rows],[79,76,70,67,43,43,35,17])
+        self.assertTrue(all(r["status"]=="official_final" for r in rows))
+        self.assertTrue(all("cbf-brasileirao-2025-encerramento" in r["source_ids"] for r in rows[-4:]))
+        self.assertEqual(docs["ranking.json"]["approved_results"],0)
+        self.assertEqual(docs["ranking.json"]["ranking"],[])
 
     def test_new_season_and_rollover_do_not_change_historical_scope(self):
         before=self.build(2026);after=self.build(2027)
@@ -71,7 +98,7 @@ class ObservatoryTests(unittest.TestCase):
 
     def test_closed_edition_does_not_homologate_results(self):
         self.edition['status']='finished';self.record['status']='official_final'
-        self.assertEqual(self.build()['records'][0]['status'],'official_final')
+        self.assertEqual(next(r for r in self.build()['records'] if r['id']=='fixture-match')['status'],'official_final')
         self.record['status']='homologated'
         with self.assertRaises(ValueError):self.build()
 
@@ -106,7 +133,7 @@ class ObservatoryTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.build()
 
     def test_incomplete_records_do_not_become_zero(self):
-        self.assertIsNone(self.build()['records'][0]['away_score'])
+        self.assertIsNone(next(r for r in self.build()['records'] if r['id']=='fixture-match')['away_score'])
 
     def test_ineligible_results_cannot_enter_historical_scoring(self):
         for competition,year in [('brasileirao',1970),('brasileirao',2026),('taca_brasil',1971),('robertao',1971),('1937',1937)]:

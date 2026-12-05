@@ -351,7 +351,9 @@
       "claim_years": [
         1977
       ],
-      "note": "Retrospectiva de 04/09/2026 identifica vitória do São Paulo na final de 1977. Estatísticas agregadas pré-1971 não utilizadas."
+      "note": "Notícia institucional de 04/09/2026 consultada: relembra a final de 1977 e indica vitória do São Paulo diante do Atlético-MG. Não foi arquivada nem homologada.",
+      "source_checked_on": "2026-12-04",
+      "source_check_status": "page_content_checked_not_archived"
     },
     {
       "source_id": "cbf-batista-inter",
@@ -395,6 +397,19 @@
       "note": "Perfil de Careca CBF 09/04/2019 confirma São Paulo 1986. Texto indexado consultado; original não arquivado.",
       "source_check_status": "page_content_checked_not_archived",
       "source_checked_on": "2026-11-24"
+    },
+    {
+      "source_id": "cbf-rdp-06-2011",
+      "url": "https://www.cbf.com.br/a-cbf/por-dentro-da-cbf/juridico/a/resolucao-da-presidencia-062011",
+      "publisher": "CBF",
+      "source_type": "official",
+      "claim_years": [
+        1987
+      ],
+      "claim_club": "sport",
+      "note": "Ato de 15/06/2011: revoga a RDP 02/2011 e reconhece Sport como único campeão oficial. Convenção IGFB mantida separadamente, sem homologação.",
+      "source_check_status": "page_content_checked_not_archived",
+      "source_checked_on": "2026-12-04"
     }
   ]
 }
