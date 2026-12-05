@@ -23,12 +23,12 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
     def test_continuity_is_exact_and_candidate_only(self):
         report = build_review()
         self.assertEqual((report["canonical_count"], report["base_null_count"],
-                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 30, 24))
-        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 18})
+                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 31, 23))
+        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 19})
         anchors = {"america_gb", "america_rn", "paysandu", "goias", "csa", "desportiva_es", "figueirense"}
         existing = {"america_mg", "nacional_am", "nautico", "santa_cruz"}
         expected = {1975: existing | anchors | {"remo"},
-                    1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta", "avai", "caxias", "londrina", "mixto"}}
+                    1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta", "avai", "caxias", "londrina", "mixto", "volta_redonda"}}
         for year, ids in expected.items():
             candidates = [r for r in report["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in candidates}, ids)
@@ -37,6 +37,9 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
                                 for r in candidates for h in r["identity_precedents"]))
         rows = {(r["year"], r["game_label"]): r for r in report["rows"]}
         self.assertIsNone(rows[1976, "Remo"]["club_id_candidate"])
+        volta = rows[1976, "Volta Redonda"]
+        self.assertEqual((volta["source_location"], volta["club_id_candidate"]), ("RJ", "volta_redonda"))
+        self.assertIs(volta["approved"], False)
         self.assertEqual(rows[1975, "América-RJ"]["club_id_candidate"], "america_gb")
         self.assertEqual(rows[1975, "América-RJ"]["source_uf"], "RJ")
         self.assertEqual(rows[1975, "Desportiva"]["source_location"], "Cariacica-ES")

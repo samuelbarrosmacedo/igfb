@@ -31,3 +31,9 @@ inferência para Operário ou outro homônimo. Os arquivos-base continuam
 intactos, sem homologação, pontuação, mudança de catálogo ou ranking.
 
 Execute `python -m igfb_agent.serie_a_historical_identity_1975_1976`.
+
+### Volta Redonda em 1976
+
+A [história publicada pelo clube](https://voltaco.com.br/clube/nossa-historia) situa sua fundação em 1976 e
+as participações de 1976 a 1978. A ocorrência de 1976 conserva o local literal `RJ` e o rótulo `Volta Redonda`;
+a identidade é candidata, sem preenchimento de cidade ausente nem homologação esportiva.
