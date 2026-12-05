@@ -13,7 +13,7 @@ class DescentPilotTest(unittest.TestCase):
         cls.tables = build_review()["tables"]
         cls.identities = build_identity_review()["rows"]
 
-    def test_corroborates_six_editions_without_approval(self):
+    def test_corroborates_eight_editions_without_approval(self):
         result = build_descent_pilot()
         self.assertEqual(result, reconcile(self.tables, self.identities))
         self.assertEqual(result["approved_results"], 0)
@@ -24,6 +24,10 @@ class DescentPilotTest(unittest.TestCase):
             for e in result["editions"]
         }
         self.assertEqual(summaries, {
+            2018: [("sport", 17, 42, None), ("america_mg", 18, 40, None),
+                   ("vitoria", 19, 37, None), ("parana", 20, 23, None)],
+            2019: [("cruzeiro", 17, 36, 11), ("csa", 18, 32, 5),
+                   ("chapecoense", 19, 32, 1), ("avai", 20, 20, 9)],
             2020: [("vasco", 17, 41, 10), ("goias", 18, 37, 2),
                    ("coritiba", 19, 31, 3), ("botafogo", 20, 27, 1)],
             2021: [("gremio", 17, 43, 2), ("bahia", 18, 43, 3),
@@ -38,17 +42,33 @@ class DescentPilotTest(unittest.TestCase):
                    ("juventude", 19, 35, 2), ("sport", 20, 17, 9)],
         })
         for e in result["editions"]:
-            self.assertEqual(e["regulation"]["article"], 8)
+            self.assertEqual(e["regulation"]["article"], 7 if e["year"] == 2018 else 8)
             self.assertEqual(e["next_serie_b_year"], e["year"] + 1)
             self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
-            self.assertEqual(e["administrative_sanctions_review"], "out_of_scope_not_determined")
+            if e["year"] != 2018:
+                self.assertEqual(e["administrative_sanctions_review"], "out_of_scope_not_determined")
             self.assertTrue(all(r["approved"] is False for r in e["rows"]))
         self.assertEqual(
             [e["year"] for e in result["editions"] if e["cbf_direct_descent_report_url"]], [2025]
         )
-        for e in result["editions"][2:4]:
+        for e in result["editions"][4:6]:
             self.assertIn(f"regulamento-campeonato-brasileiro-{e['year']}.pdf#page=6",
                           e["regulation"]["document_url"])
+
+    def test_2018_retains_both_classifications_and_nominal_b_evidence(self):
+        edition = reconcile(self.tables, self.identities)["editions"][0]
+        self.assertIsNone(edition["next_serie_b_cbf_table_url"])
+        self.assertEqual(edition["administrative_sanctions_review"],
+                         "reported_commission_decision_final_outcome_unverified")
+        self.assertIs(edition["reported_administrative_observation"]["descent_causality_established"], False)
+        self.assertEqual(
+            {r["club_id_candidate"]: (r["serie_a_cbf_observed_position"], r["serie_a_cbf_observed_points"])
+             for r in edition["rows"]},
+            {"sport": (18, 39), "america_mg": (17, 40), "vitoria": (19, 37), "parana": (20, 23)},
+        )
+        for row in edition["rows"]:
+            self.assertIsNone(row["next_serie_b_observed_position"])
+            self.assertIn("/serie-b/2019/", row["next_serie_b_participation_evidence_url"])
 
     def test_2021_requires_normalized_cbf_source(self):
         result = reconcile(self.tables, self.identities)
