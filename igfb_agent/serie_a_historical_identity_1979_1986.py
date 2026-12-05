@@ -22,6 +22,14 @@ SOURCES = {
     "america_mg": "https://www.americafc.com.br/o-clube",
     "gama": "https://ffdf.com.br/pt/clubes/view.php?q=324",
     "criciuma": LATE_SOURCES["criciuma"],
+    "londrina": "https://www.londrinaesporteclube.com.br/clube/nossa-historia",
+    "avai": "https://avai.com.br/clube/historia/",
+    "chapecoense": "https://chapecoense.com/nossa-historia/",
+    "atletico_go": "https://www.atleticogoianiense.com.br/o-clube/historia.html",
+    **dict.fromkeys(
+        ("mixto", "dom_bosco", "operario_varzea_grande"),
+        "https://www.apmt.mt.gov.br/en/w/onde-a-arena-vai-mal-mais-um-time-no-nacional-onde-vai-bem-um-time-tamb%C3%A9m",
+    ),
 }
 
 # Nome literal + cidade ou localidade impressa + UF + rótulo indexado.
@@ -66,10 +74,23 @@ LITERALS = {
     ("SANTA CRUZ Futebol Clube", None, "Recife", "PE", "Santa Cruz"): "santa_cruz",
 }
 
+# As sete coordenadas abaixo foram conferidas somente na edição de 1979.
+LITERALS_1979 = {
+    ("Londrina EC", "Londrina-PR", None, "PR", "Londrina"): "londrina",
+    ("Avaí FC", "Florianópolis-SC", None, "SC", "Avaí"): "avai",
+    ("A Chapecoense de Futebol", "Chapecó-SC", None, "SC", "Chapecoense"): "chapecoense",
+    ("Atlético C Goianiense", "Goiânia-GO", None, "GO", "Atlético-GO"): "atletico_go",
+    ("Mixto EC", "Cuiabá-MT", None, "MT", "Mixto"): "mixto",
+    ("CE Dom Bosco", "Cuiabá-MT", None, "MT", "Dom Bosco"): "dom_bosco",
+    ("EC Operário Varz.", "Várzea Grande-MT", None, "MT", "Operário-MT"): "operario_varzea_grande",
+}
+
+
 # Fixar ocorrência e coordenada documental, inclusive 1981 e 1986 com rotas distintas.
 KEY_YEARS = {
     1979: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"}
-    | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"},
+    | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"}
+    | set(LITERALS_1979.values()),
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta"},
@@ -100,7 +121,8 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             label = row.get("source_table_name") or row.get("match_name") or row.get("group_match_label")
             coord = (raw.get("source_name"), raw.get("source_location"), raw.get("source_city"),
                      raw.get("source_uf"), label)
-            cid, slot = row["club_id"], LITERALS.get(coord)
+            slot = LITERALS.get(coord) or (LITERALS_1979.get(coord) if year == 1979 else None)
+            cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
                 or row.get("source_parallel_group") != "H" or row.get("source_main_group") != "L"
