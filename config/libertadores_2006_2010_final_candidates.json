@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "scope_note": "Cinco finais documentadas; seis alegações brasileiras. Placares na ordem campeão/vice, não mandante/visitante. Em 2008 a prorrogação sem gols e os pênaltis ficam separados do agregado.",
+  "editions": [
+    {
+      "year": 2006,
+      "edition_id": "libertadores:2006",
+      "evidence": {
+        "evidence_id": "libertadores-final-2006",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "São Paulo",
+            "url": "https://www.saopaulofc.net/sao-paulo-luta-muito-mas-perde-no-morumbi/",
+            "legs": [
+              1
+            ]
+          },
+          {
+            "publisher": "Internacional",
+            "url": "https://tour.internacional.com.br/clube/titulos/campeao-da-libertadores-da-america",
+            "legs": [
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "internacional"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "matches": [
+          {
+            "played_on": "2006-08-09",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2006-08-16",
+            "score_90": [
+              2,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              2
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          4,
+          3
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "internacional",
+          "evidence_id": "libertadores-final-2006",
+          "approved": false,
+          "status": "candidate_requires_review"
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-2006",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "edition_id": "libertadores:2007",
+      "evidence": {
+        "evidence_id": "libertadores-final-2007",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Boca Juniors",
+            "url": "https://www.bocajuniors.com.ar/copas/copa-libertadores",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "gremio"
+        },
+        "matches": [
+          {
+            "played_on": "2007-06-13",
+            "score_90": [
+              3,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2007-06-20",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          0
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "gremio",
+          "evidence_id": "libertadores-final-2007",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "edition_id": "libertadores:2008",
+      "evidence": {
+        "evidence_id": "libertadores-final-2008",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "FERJ",
+            "url": "https://fferj.com.br/noticias/ldu-surpreende-o-fluminense--4-a-2",
+            "legs": [
+              1
+            ]
+          },
+          {
+            "publisher": "FERJ",
+            "url": "https://fferj.com.br/noticias/nos-penaltis--flu-perde-a-libertadores",
+            "legs": [
+              2
+            ]
+          },
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/pt-br/video/fluminense-1-3-x-1-3-ldu-final-libertadores-2008",
+            "legs": [
+              2
+            ]
+          },
+          {
+            "publisher": "Fluminense",
+            "url": "https://fluminense.com.br/noticia/vitoria-sobre-o-cuiaba-reafirma-forca-da-torcida-do-fluminense-no-maracana",
+            "legs": [
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "EC",
+          "name": "LDU Quito"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "fluminense"
+        },
+        "matches": [
+          {
+            "played_on": "2008-06-25",
+            "score_90": [
+              4,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              4,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2008-07-02",
+            "score_90": [
+              1,
+              3
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              0,
+              0
+            ],
+            "score_final": [
+              1,
+              3
+            ],
+            "penalties": [
+              3,
+              1
+            ]
+          }
+        ],
+        "aggregate": [
+          5,
+          5
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "fluminense",
+          "evidence_id": "libertadores-final-2008",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "edition_id": "libertadores:2009",
+      "evidence": {
+        "evidence_id": "libertadores-final-2009",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Estudiantes",
+            "url": "https://estudiantesdelaplata.com/historia/",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Estudiantes de La Plata"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "cruzeiro"
+        },
+        "matches": [
+          {
+            "played_on": "2009-07-08",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2009-07-15",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          2,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "cruzeiro",
+          "evidence_id": "libertadores-final-2009",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "edition_id": "libertadores:2010",
+      "evidence": {
+        "evidence_id": "libertadores-final-2010",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Chivas",
+            "url": "https://www.chivasdecorazon.com.mx/es/noticias/22617/Celebra-el-Estadio-Omnilife-su-cuarto-aniversario",
+            "legs": [
+              1
+            ]
+          },
+          {
+            "publisher": "Internacional",
+            "url": "https://internacional.com.br/clube/titulos/bicampeao-da-libertadores-da-america",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "internacional"
+        },
+        "runner_up": {
+          "country": "MX",
+          "name": "Chivas Guadalajara"
+        },
+        "matches": [
+          {
+            "played_on": "2010-08-11",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2010-08-18",
+            "score_90": [
+              3,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              2
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          3
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "internacional",
+          "evidence_id": "libertadores-final-2010",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    }
+  ]
+}
