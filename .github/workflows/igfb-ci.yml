@@ -30,6 +30,8 @@ jobs:
           python -m igfb_agent.research_backlog
           python -m igfb_agent.research_report --output /tmp/igfb-research-plan.md
           python -m igfb_agent.research_report --format csv --output /tmp/igfb-research-plan.csv
+      - name: Gerar fila de revisão de classificações
+        run: python -m igfb_agent.serie_a_standings_review --output /tmp/igfb-serie-a-review.json
       - name: Validar exportação pública do frontend
         run: |
           python -m igfb_agent.public_export --output /tmp/igfb-public-data
@@ -43,5 +45,6 @@ jobs:
           path: |
             /tmp/igfb-research-plan.md
             /tmp/igfb-research-plan.csv
+            /tmp/igfb-serie-a-review.json
             /tmp/igfb-public-data/
           if-no-files-found: error
