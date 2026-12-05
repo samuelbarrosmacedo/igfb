@@ -48,6 +48,240 @@
       ]
     },
     {
+      "year": 2011,
+      "edition_id": "copa_do_brasil:2011",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2011",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/vasco-campeao-da-copa-do-brasil-2011",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "aggregate": [
+          3,
+          3
+        ],
+        "penalties": null,
+        "away_goals_tiebreak": {
+          "home_order": [
+            "champion",
+            "runner_up"
+          ],
+          "away_goals": [
+            2,
+            0
+          ],
+          "source_url": "https://vasco.com.br/futebol/eder-luis-relembra-titulo-da-copa-do-brasil-e-gol-marcante-na-final-o-mais-importante-da-minha-vida/"
+        }
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "vasco",
+          "evidence_id": "cbf-copa-do-brasil-final-2011",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "coritiba",
+          "evidence_id": "cbf-copa-do-brasil-final-2011",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "edition_id": "copa_do_brasil:2012",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2012",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-2012",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "aggregate": [
+          3,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "palmeiras",
+          "evidence_id": "cbf-copa-do-brasil-final-2012",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "coritiba",
+          "evidence_id": "cbf-copa-do-brasil-final-2012",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "edition_id": "copa_do_brasil:2013",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2013",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-campeao-da-copa-do-brasil-2013",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2013",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "athletico_pr",
+          "evidence_id": "cbf-copa-do-brasil-final-2013",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "edition_id": "copa_do_brasil:2014",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2014",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/a/copa-brasil-masculino/atletico-mineiro-volta-a-derrotar-o-cruzeiro-e-conquista-a-copa-do-brasil-de-2014",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          0
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "atletico_mg",
+          "evidence_id": "cbf-copa-do-brasil-final-2014",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-2014",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "edition_id": "copa_do_brasil:2015",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2015",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/nos-penaltis-palmeiras-e-campeao-diante-do-santos",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          2
+        ],
+        "penalties": [
+          4,
+          3
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "palmeiras",
+          "evidence_id": "cbf-copa-do-brasil-final-2015",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "santos",
+          "evidence_id": "cbf-copa-do-brasil-final-2015",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
       "year": 2016,
       "edition_id": "copa_do_brasil:2016",
       "evidence": {
