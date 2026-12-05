@@ -48,6 +48,238 @@
       ]
     },
     {
+      "year": 2016,
+      "edition_id": "copa_do_brasil:2016",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2016",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/e-penta-gremio-conquista-a-copa-do-brasil-2016",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "aggregate": [
+          4,
+          2
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-2016",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "atletico_mg",
+          "evidence_id": "cbf-copa-do-brasil-final-2016",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "edition_id": "copa_do_brasil:2017",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2017",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2017/cruzeiro-esporte-clube-x-flamengo/809760",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2017/flamengo-x-cruzeiro-esporte-clube/809759?view=escalacao"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "aggregate": [
+          1,
+          1
+        ],
+        "penalties": [
+          5,
+          3
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-2017",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2017",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "edition_id": "copa_do_brasil:2018",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2018",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/corinthians-x-cruzeiro-esporte-clube/811991",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2018/cruzeiro-esporte-clube-x-corinthians/811990"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          3,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-2018",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2018",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "edition_id": "copa_do_brasil:2019",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2019",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2019/internacional-x-athletico-paranaense/814468",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2019/athletico-paranaense-x-internacional/814467?view=escalacao"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          3,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "athletico_pr",
+          "evidence_id": "cbf-copa-do-brasil-final-2019",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "internacional",
+          "evidence_id": "cbf-copa-do-brasil-final-2019",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "edition_id": "copa_do_brasil:2020",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2020",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa/a/do-tetra-a-supercopa-kia-2021-como-o-palmeiras-garantiu-sua-vaga",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          0
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "palmeiras",
+          "evidence_id": "cbf-copa-do-brasil-final-2020",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-2020",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
       "year": 2021,
       "edition_id": "copa_do_brasil:2021",
       "evidence": {
