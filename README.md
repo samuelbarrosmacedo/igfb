@@ -86,7 +86,7 @@ O índice combina desempenho esportivo e continuidade histórica. Cada registro 
 
 **Recorte principal:** temporadas encerradas até **2025**. O Campeonato Brasileiro Série A é considerado **a partir de 1971**. Taça Brasil, Robertão e a competição de 1937 **não pontuam** neste modelo.
 
-**1987:** consulte a convenção provisória vigente em [project_rules.json](config/project_rules.json), apresentada integralmente no site. A configuração registra Flamengo* e Sport* como vencedores provisórios para fins do IGFB, pendentes de revisão, distinguindo o reconhecimento oficial de Sport e a Copa União vencida pelo Flamengo. Isso não autoriza pontuação nem altera o reconhecimento oficial. Os protocolos históricos anteriores ainda precisam de revisão metodológica explícita; esta evolução não concede homologação.
+**1987:** Flamengo venceu a Copa União (Módulo Verde) e é a convenção interna do IGFB para a edição; Sport é o campeão brasileiro oficialmente reconhecido. A edição permanece em revisão separada, fora do lote de 54 campeões homologados e sem pontuação. Consulte a [convenção exibida no site](config/project_rules.json) e o [registro do aceite histórico](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md).
 
 **Rebaixamentos:** só são contabilizadas quedas esportivas comprovadas. Mudanças administrativas, formatos excepcionais e resultados revertidos exigem análise documental antes de qualquer penalidade.
 

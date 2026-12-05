@@ -153,7 +153,7 @@ export function Timeline({ data }: { data: PublicData }) {
             </Link>
             {competition === "brasileirao" && selected.year === 1987 && (
               <div className="convention">
-                <h3>Vencedores provisórios · aguardando revisão</h3>
+                <h3>1987: convenção interna e reconhecimento oficial</h3>
                 <p>{data["methodology.json"].flamengo_1987}</p>
               </div>
             )}

@@ -63,8 +63,10 @@ class PublicExportTests(unittest.TestCase):
         self.assertIsNone(edition["champion"])
         self.assertEqual(edition["approved_results"], 0)
         note = files["methodology.json"]["flamengo_1987"]
-        self.assertIn("Flamengo* e Sport*", note)
-        self.assertIn("aguardando revisão", note)
+        self.assertIn("Flamengo venceu a Copa União (Módulo Verde)", note)
+        self.assertIn("convenção interna do IGFB", note)
+        self.assertIn("Sport é o campeão brasileiro oficialmente reconhecido", note)
+        self.assertIn("fora do lote de 54 campeões homologados e sem pontuação", note)
         self.assertEqual(files["ranking.json"]["ranking"], [])
 
     def test_legacy_percentage_is_not_audited(self):

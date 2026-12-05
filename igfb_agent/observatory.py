@@ -159,7 +159,7 @@ def include_historical_results(catalog, *, root=ROOT):
                 "id": record_id, "edition_id": edition_id, "kind": "result",
                 "status": "disputed" if disputed else "provisional",
                 "club_ids": clubs, "source_ids": sources,
-                "label": ("Flamengo* e Sport* — aguardando revisão" if disputed
+                "label": ("Flamengo (convenção interna do IGFB); Sport (campeão oficialmente reconhecido)" if disputed
                           else "Campeão indicado no cruzamento histórico"),
                 "phase": "Copa União (Módulo Verde) / atribuição oficial ao Sport" if disputed else None,
                 "position": 1 if not disputed else None,
