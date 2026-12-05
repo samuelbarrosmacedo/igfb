@@ -3,9 +3,9 @@
 | Edição | ID já existente | Propostas | Ainda sem proposta |
 | --- | ---: | ---: | ---: |
 | 1977 | 22 | 16 | 24 |
-| 1978 | 21 | 19 | 34 |
+| 1978 | 21 | 25 | 28 |
 
-Em 136 participações, o overlay passou de 9 para 35 propostas, mantendo
+Em 136 participações, o overlay passou de 9 para 41 propostas, mantendo
 43 canônicas. Preservamos as anteriores por continuidade com 1971–1974
 e suas referências. Acrescentamos em ambas as edições América-RJ,
 América-RN, Paysandu, CSA, Goiás, Ponte Preta, Botafogo-SP e Desportiva;
@@ -18,8 +18,16 @@ no overlay; a [história municipal do Rio de Janeiro](https://siurblab.rio.rj.go
 identifica o Bangu Atlético Clube sem substituir o registro de participação.
 O roster do Londrina em 1977 conserva PR, e a partida consta da
 [memória do clube](https://www.londrinaesporteclube.com.br/noticia/2021/11/27/flashback-alviceleste--londrina-x-vasco-da-gama).
-Não há proposta para Chapecoense em 1978 neste lote: a [memória do clube](https://chapecoense.com/2025/09/09/nota-de-pesar-09-de-setembro-de-2025/)
-nomeia Taça de Prata, o que pede investigação separada do contexto competitivo.
+Uma segunda revisão de 1978 usa a página impressa 14 de [O Estado de 19/06/1978](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1978/EST197819089.pdf#page=12).
+Os resultados contemporâneos corroboram o roster para Goytacaz (G),
+Chapecoense (K), Uberaba e Uberlândia (L), Anapolina (M) e Noroeste (O).
+As páginas institucionais de cada clube no overlay estabelecem a identidade.
+A [nota retrospectiva da Chapecoense](https://chapecoense.com/2025/09/09/nota-de-pesar-09-de-setembro-de-2025/)
+chama a primeira competição nacional de Taça de Prata. Para a ocorrência de 1978,
+combinamos roster e cobertura contemporânea: o empate contra o Atlético-PR em
+18/06 está no Grupo K da mesma edição em que o jornal registra os grupos G–J.
+Isso sustenta a ocorrência candidata, sem tratar a nota como regulamento e sem
+homologar a classificação por divisão ou alterar o ranking.
 
 Os Américas ficam distintos; o dossiê `america_gb` não altera a UF RJ
 na fonte. Desportiva só é ligada nas linhas com Cariacica explícito.
