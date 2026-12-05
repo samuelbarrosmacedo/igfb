@@ -105,7 +105,11 @@ class DescentPilotTest(unittest.TestCase):
         self.assertEqual(e2003["regulation"]["article_number_in_secondary_transcription"], 15)
         self.assertIn("netvasco", e2003["regulation"]["secondary_rule_transcription_url"])
         bras = next(r for r in e2005["rows"] if r["club_id_candidate"] == "brasiliense")
-        self.assertEqual(bras["next_serie_b_participation_source_kind"], "contemporary_secondary")
+        self.assertEqual(bras["next_serie_b_participation_source_kind"], "stjd_published_match_record")
+        self.assertEqual(bras["next_serie_b_participation_evidence_url"],
+                         "https://docs.trt10.jus.br/docs/pub/pub000000763.pdf#page=47")
+        self.assertIsNone(bras["next_serie_b_observed_position"])
+        self.assertIs(bras["approved"], False)
         self.assertEqual(e2005["reported_competition_level_observation"]["annulled_fixtures"], 11)
         self.assertIs(e2005["reported_competition_level_observation"]["descent_causality_established"], False)
         self.assertIsNone(e2005["reported_administrative_observation"])
@@ -139,11 +143,27 @@ class DescentPilotTest(unittest.TestCase):
         self.assertEqual(e2006["regulation"]["article_number_in_secondary_transcription"], 14)
         self.assertIsNone(e2007["regulation"]["article_number_in_secondary_transcription"])
 
+    def test_serie_b_2008_rule_and_names_do_not_promote_missing_serie_a_document(self):
+        result = reconcile(self.tables, self.identities)
+        e = next(x for x in result["editions"] if x["year"] == 2007)
+        reg = e["regulation"]
+        self.assertIs(reg["primary_text_verified"], False)
+        self.assertIsNone(reg["document_url"])
+        self.assertIn("www2.cbf.com.br", reg["unverified_cited_cbf_document_url"])
+        cor = reg["next_tier_primary_corroboration"]
+        self.assertIs(cor["not_the_original_serie_a_regulation"], True)
+        self.assertIn("20090306071633id_", cor["document_url"])
+        self.assertEqual(cor["entry_criterion"], {"article": 2, "clause": "b", "page": 1, "bottom_clubs": 4})
+        self.assertEqual(cor["named_entries_article"], 3)
+        self.assertEqual(cor["named_entries_by_page"], {"america_rn": 1, "corinthians": 2, "juventude": 2, "parana": 2})
+        self.assertEqual(cor["named_entries_by_page"].keys(), {r["club_id_candidate"] for r in e["rows"]})
+        self.assertTrue(all(r["approved"] is False for r in e["rows"]))
+
     def test_2008_and_2009_distinguish_presence_from_regulation_evidence(self):
         result = reconcile(self.tables, self.identities)
         e2008, e2009 = [e for e in result["editions"] if e["year"] in (2008, 2009)]
-        self.assertEqual(result["candidates_with_primary_serie_b_presence"], 89)
-        self.assertEqual(result["candidates_with_secondary_only_serie_b_presence"], 1)
+        self.assertEqual(result["candidates_with_primary_serie_b_presence"], 90)
+        self.assertEqual(result["candidates_with_secondary_only_serie_b_presence"], 0)
         self.assertIs(e2008["regulation"]["primary_text_verified"], True)
         self.assertEqual(e2008["regulation"]["article"], 14)
         self.assertIn("20090206000607id_", e2008["regulation"]["document_url"])

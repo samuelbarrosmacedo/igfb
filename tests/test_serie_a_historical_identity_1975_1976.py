@@ -10,10 +10,12 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
     def test_continuity_is_exact_and_candidate_only(self):
         report = build_review()
         self.assertEqual((report["canonical_count"], report["base_null_count"],
-                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 10, 44))
-        self.assertEqual(report["proposed_by_year"], {1975: 5, 1976: 5})
-        expected = {1975: {"america_mg", "nacional_am", "remo", "nautico", "santa_cruz"},
-                    1976: {"america_mg", "nacional_am", "abc_rn", "nautico", "santa_cruz"}}
+                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 26, 28))
+        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 14})
+        anchors = {"america_gb", "america_rn", "paysandu", "goias", "csa", "desportiva_es", "figueirense"}
+        existing = {"america_mg", "nacional_am", "nautico", "santa_cruz"}
+        expected = {1975: existing | anchors | {"remo"},
+                    1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta"}}
         for year, ids in expected.items():
             candidates = [r for r in report["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in candidates}, ids)
@@ -22,8 +24,19 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
                                 for r in candidates for h in r["identity_precedents"]))
         rows = {(r["year"], r["game_label"]): r for r in report["rows"]}
         self.assertIsNone(rows[1976, "Remo"]["club_id_candidate"])
-        self.assertIsNone(rows[1975, "América-RJ"]["club_id_candidate"])
+        self.assertEqual(rows[1975, "América-RJ"]["club_id_candidate"], "america_gb")
+        self.assertEqual(rows[1975, "América-RJ"]["source_uf"], "RJ")
+        self.assertEqual(rows[1975, "Desportiva"]["source_location"], "Cariacica-ES")
+        self.assertTrue(rows[1975, "Desportiva"]["identity_anchor_url"].startswith("https://"))
+        self.assertIsNone(rows[1976, "Botafogo-PB"]["club_id_candidate"])
         self.assertIsNone(rows[1976, "Flamengo-PI"]["club_id_candidate"])
+
+    def test_does_not_project_cariacica_onto_other_literals(self):
+        report = participation_review()
+        row = next(r for r in report["editions"][0]["participants"] if r["game_label"] == "Desportiva")
+        row["source_location"] = "Vitória-ES"
+        with self.assertRaisesRegex(ValueError, "Cobertura"):
+            _overlay(prior_review(), report)
 
     def test_refuses_ambiguity_and_does_not_change_exports(self):
         prior = prior_review()

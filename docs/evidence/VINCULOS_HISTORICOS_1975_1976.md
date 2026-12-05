@@ -1,23 +1,27 @@
 # Continuidade de identidade em 1975 e 1976
 
-Este lote acrescenta dez propostas a 96 participações candidatas já documentadas.
-Reaproveita a referência institucional de 1971–1974 apenas se grafia de roster,
-localidade literal, UF e rótulo de jogo coincidirem exatamente, o rótulo de
-1975/76 também estiver na tabela, e todos os precedentes indicarem a mesma
-identidade. Os precedentes preservam edição, evidência, SHA-256 e URL de identidade.
-Trata-se de continuidade documental, não de uma nova fonte independente.
-
-| Edição | No catálogo | Novas propostas | Ainda sem proposta |
+| Edição | No catálogo | Propostas | Ainda sem proposta |
 | --- | ---: | ---: | ---: |
-| 1975 | 21 | 5 | 16 |
-| 1976 | 21 | 5 | 28 |
+| 1975 | 21 | 12 | 9 |
+| 1976 | 21 | 14 | 19 |
 
-1975: América-MG, Nacional-AM, Remo-PA, Náutico-PE e Santa Cruz-PE.
-1976: América-MG, Nacional-AM, ABC-RN, Náutico-PE e Santa Cruz-PE.
-O Remo de 1976 fica em aberto por causa do literal Belém-SP; América-RJ
-fica em aberto neste lote porque o precedente tem outra sigla de UF.
-Nomes homônimos, mudanças históricas de jurisdição e grafias diferentes
-ficam para validação específica. Os arquivos-base e seus campos nulos continuam intactos.
+O overlay de 96 participações passou de 10 para 26 propostas, sem alterar
+as 42 canônicas. Os 10 vínculos de continuidade com 1971–1974 preservam
+edição, evidência, SHA-256 e URL do precedente. A ampliação adiciona sete
+vínculos em 1975 e nove em 1976; exige nome, localidade e UF exatamente
+como impressos, mais correspondência entre o jogo e a tabela.
+
+Nas duas edições foram acrescentados América-RJ, América-RN, Paysandu,
+CSA, Goiás, Figueirense e Desportiva. Em 1976 também Ponte Preta e
+Botafogo-SP. As URLs institucionais constam de `identity_anchor_url` nas
+novas linhas. O América carioca reutiliza o dossiê de identidade
+`america_gb` mas preserva RJ como UF do arquivo. Botafogo-SP não é o
+Botafogo-PB. A [Federação de Futebol do ES](https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/)
+corrobora a identidade de Desportiva nas linhas com Cariacica explícito;
+não reescrevemos Vitória nem inferimos município.
+
+O Remo de 1976 fica em aberto por causa do literal Belém-SP. Nenhuma
+inferência para Operário ou outro homônimo. Os arquivos-base continuam
+intactos, sem homologação, pontuação, mudança de catálogo ou ranking.
 
 Execute `python -m igfb_agent.serie_a_historical_identity_1975_1976`.
-Nenhuma homologação, pontuação, alteração de catálogo ou publicação de ranking.
