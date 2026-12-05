@@ -52,3 +52,14 @@ registra Joinville 2 x 2 Bahia, Comercial (MT) 2 x 1 Rio Branco e Botafogo (SP) 
 O [clube catarinense](https://jec.com.br/o-clube/), a [SETESC/MS](https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/)
 e a [FPF](https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1) atestam as respectivas entidades.
 A UF histórica de Campo Grande permanece MT. Nenhuma proposta funde clubes, altera a divisão ou homologa resultados.
+
+### Mais três identidades em 1978
+
+[O Estado, 19/06/1978, p. impressa 14](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1978/EST197819089.pdf#page=12)
+registra Volta Redonda 2 x 1 CRB e Itabuna 3 x 0 Confiança. O
+[acervo do Volta Redonda](https://voltaco.com.br/clube/nossa-historia), a
+[CBF para o CRB](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao)
+e a [Federação Sergipana para o Confiança](https://fsf-se.com.br/times/confianca/) sustentam as três atribuições.
+O literal Itabuna AC não recebe nova proposta por esse testemunho sozinho: ele não resolve a forma nominal
+em face do [homônimo fundado em 1996](https://www.fbf.org.br/noticias/detalhe/10464). Não infere continuidade
+para SAF, outras edições ou aprovação esportiva.
