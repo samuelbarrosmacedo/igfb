@@ -18,7 +18,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 90)
+        self.assertEqual(r["proposed_count"], 92)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
@@ -27,7 +27,8 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2, "historical:anapolina": 3,
             **dict.fromkeys(("historical:londrina", "historical:avai", "historical:chapecoense",
                              "historical:atletico_go", "historical:mixto", "historical:dom_bosco",
-                             "historical:operario_varzea_grande"), 1),
+                             "historical:operario_varzea_grande", "historical:operario_campo_grande",
+                             "historical:comercial_campo_grande"), 1),
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -76,8 +77,19 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         reports = deepcopy(self.reports)
         impostor = next(p for p in reports[0]["participants"] if p.get("source_table_name") == "Operário-MS")
         impostor["source_location"], impostor["source_uf"] = "Várzea Grande-MT", "MT"
-        result = build_overlay(reports, self.archives, self.catalog)
-        self.assertEqual(result, review)
+        with self.assertRaisesRegex(ValueError, "coordenada"):
+            build_overlay(reports, self.archives, self.catalog)
+        candidates = {p["source_name"]: p for p in review["proposals"] if p["year"] == 1979}
+        for literal, suffix, label in (
+            ("EC Comerical", "comercial_campo_grande", "Comercial-MS"),
+            ("Operário FC", "operario_campo_grande", "Operário-MS"),
+        ):
+            p = candidates[literal]
+            self.assertEqual((p["club_id_candidate"], p["source_location"], p["source_uf"], p["source_label"],
+                              p["approved"], p["club_id"]),
+                             (f"historical:{suffix}", "Campo Grande-MS", "MS", label, False, None))
+        self.assertNotIn("Comercial FC", candidates)
+        self.assertNotIn("Operário FEC", candidates)
 
     def test_anapolina_matches_three_exact_coordinates(self):
         r = build_review()

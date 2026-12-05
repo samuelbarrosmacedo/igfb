@@ -22,6 +22,8 @@ SOURCES = {
     "america_mg": "https://www.americafc.com.br/o-clube",
     "gama": "https://ffdf.com.br/pt/clubes/view.php?q=324",
     "criciuma": LATE_SOURCES["criciuma"],
+    "operario_campo_grande": "https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2",
+    "comercial_campo_grande": "https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/",
     "anapolina": "https://www.fgf.esp.br/pt/clubes/view.php?q=323",
     "londrina": "https://www.londrinaesporteclube.com.br/clube/nossa-historia",
     "avai": "https://avai.com.br/clube/historia/",
@@ -75,8 +77,10 @@ LITERALS = {
     ("SANTA CRUZ Futebol Clube", None, "Recife", "PE", "Santa Cruz"): "santa_cruz",
 }
 
-# As sete coordenadas abaixo foram conferidas somente na edição de 1979.
+# As coordenadas abaixo foram conferidas somente na edição de 1979.
 LITERALS_1979 = {
+    ("Operário FC", "Campo Grande-MS", None, "MS", "Operário-MS"): "operario_campo_grande",
+    ("EC Comerical", "Campo Grande-MS", None, "MS", "Comercial-MS"): "comercial_campo_grande",
     ("Londrina EC", "Londrina-PR", None, "PR", "Londrina"): "londrina",
     ("Avaí FC", "Florianópolis-SC", None, "SC", "Avaí"): "avai",
     ("A Chapecoense de Futebol", "Chapecó-SC", None, "SC", "Chapecoense"): "chapecoense",
