@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "competition": "copa_do_brasil",
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1989,
+      "edition_id": "copa_do_brasil:1989",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1989",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-primeiro-campeao-da-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-1989",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sport",
+          "evidence_id": "cbf-copa-do-brasil-final-1989",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "edition_id": "copa_do_brasil:2021",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2021",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/a/copa-brasil-masculino/campeao-da-copa-intelbras-do-brasil-atletico-mg-completa-ano-magico",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          6,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "atletico_mg",
+          "evidence_id": "cbf-copa-do-brasil-final-2021",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "athletico_pr",
+          "evidence_id": "cbf-copa-do-brasil-final-2021",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "edition_id": "copa_do_brasil:2022",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2022",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/masculino/2022/1582?documento=Tabela+Detalhada",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "aggregate": [
+          1,
+          1
+        ],
+        "penalties": [
+          6,
+          5
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2022",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2022",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "edition_id": "copa_do_brasil:2023",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2023",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sao-paulo-conquista-copa-betano-do-brasil-2023",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "sao_paulo",
+          "evidence_id": "cbf-copa-do-brasil-final-2023",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2023",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "edition_id": "copa_do_brasil:2024",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2024",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/flamengo-e-campeao-da-copa-betano-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          4,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2024",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "atletico_mg",
+          "evidence_id": "cbf-copa-do-brasil-final-2024",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "edition_id": "copa_do_brasil:2025",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2025",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/profissional/2025/1875?documento=Tabela+Detalhada",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2025",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "vasco",
+          "evidence_id": "cbf-copa-do-brasil-final-2025",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    }
+  ]
+}
