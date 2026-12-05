@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "scope_note": "Cinco edições com quatro alegações exclusivamente brasileiras; 2016 e 2018 são cobertura contextual. Datas são de jogos realizados. A final de janeiro de 2021 pertence à edição 2020; acréscimos fazem parte do tempo normal.",
+  "editions": [
+    {
+      "year": 2016,
+      "edition_id": "libertadores:2016",
+      "evidence": {
+        "evidence_id": "libertadores-final-2016",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Atlético Nacional",
+            "url": "https://atlnacional.com.co/ultima-vez-contra-ecuatorianos/"
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "CO",
+          "name": "Atlético Nacional"
+        },
+        "runner_up": {
+          "country": "EC",
+          "name": "Independiente del Valle"
+        },
+        "matches": [
+          {
+            "played_on": "2016-07-20",
+            "score_90": [
+              1,
+              1
+            ],
+            "score_final": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "penalties": null
+          },
+          {
+            "played_on": "2016-07-27",
+            "score_90": [
+              1,
+              0
+            ],
+            "score_final": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          2,
+          1
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 2017,
+      "edition_id": "libertadores:2017",
+      "evidence": {
+        "evidence_id": "libertadores-final-2017",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Grêmio",
+            "url": "https://gremio.net/noticias/detalhes/20991/faltam-90-minutos-para-o-tri-da-america"
+          },
+          {
+            "publisher": "Grêmio",
+            "url": "https://gremio.net/noticias/detalhes/21017/somos-tricampeoesda-america"
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "gremio"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Lanús"
+        },
+        "matches": [
+          {
+            "played_on": "2017-11-22",
+            "score_90": [
+              1,
+              0
+            ],
+            "score_final": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "penalties": null
+          },
+          {
+            "played_on": "2017-11-29",
+            "score_90": [
+              2,
+              1
+            ],
+            "score_final": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          3,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "club_id": "gremio",
+          "outcome_claim": "champion",
+          "evidence_id": "libertadores-final-2017",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "edition_id": "libertadores:2018",
+      "evidence": {
+        "evidence_id": "libertadores-final-2018",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "FIFA",
+            "url": "https://inside.fifa.com/tournaments/mens/clubworldcup/uae2018/news/libertadores-final-delicately-poised-after-superclasico-thriller"
+          },
+          {
+            "publisher": "FIFA",
+            "url": "https://inside.fifa.com/tournaments/mens/clubworldcup/uae2018/news/river-plate-triumph-in-superclasico-libertadores-final"
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "River Plate"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "matches": [
+          {
+            "played_on": "2018-11-11",
+            "score_90": [
+              2,
+              2
+            ],
+            "score_final": [
+              2,
+              2
+            ],
+            "extra_time": false,
+            "penalties": null
+          },
+          {
+            "played_on": "2018-12-09",
+            "score_90": [
+              1,
+              1
+            ],
+            "score_final": [
+              3,
+              1
+            ],
+            "extra_time": true,
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          3
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 2019,
+      "edition_id": "libertadores:2019",
+      "evidence": {
+        "evidence_id": "libertadores-final-2019",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/pt-br/news/flamengo-quer-prolongar-sua-era-de-ouro-na-conmebol-libertadores"
+          },
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://cdn.conmebol.com/wp-content/uploads/2020/04/72Congreso-Memoria-2019-pt.pdf#page=18"
+          }
+        ]
+      },
+      "final": {
+        "format": "single_match",
+        "champion": {
+          "country": "BR",
+          "club_id": "flamengo"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "River Plate"
+        },
+        "matches": [
+          {
+            "played_on": "2019-11-23",
+            "score_90": [
+              2,
+              1
+            ],
+            "score_final": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "penalties": null
+          }
+        ],
+        "aggregate": null
+      },
+      "claims": [
+        {
+          "club_id": "flamengo",
+          "outcome_claim": "champion",
+          "evidence_id": "libertadores-final-2019",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "edition_id": "libertadores:2020",
+      "evidence": {
+        "evidence_id": "libertadores-final-2020",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Palmeiras",
+            "url": "https://www.palmeiras.com.br/libertadores-2020/"
+          }
+        ]
+      },
+      "final": {
+        "format": "single_match",
+        "champion": {
+          "country": "BR",
+          "club_id": "palmeiras"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "santos"
+        },
+        "matches": [
+          {
+            "played_on": "2021-01-30",
+            "score_90": [
+              1,
+              0
+            ],
+            "score_final": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "penalties": null
+          }
+        ],
+        "aggregate": null
+      },
+      "claims": [
+        {
+          "club_id": "palmeiras",
+          "outcome_claim": "champion",
+          "evidence_id": "libertadores-final-2020",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "club_id": "santos",
+          "outcome_claim": "runner_up",
+          "evidence_id": "libertadores-final-2020",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    }
+  ]
+}
