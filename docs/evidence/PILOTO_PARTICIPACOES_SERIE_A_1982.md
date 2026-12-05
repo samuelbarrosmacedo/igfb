@@ -1,0 +1,10 @@
+# Participações candidatas no Brasileiro de 1982: Taça de Ouro
+
+`python -m igfb_agent.serie_a_participation_1982` valida `br1982.bin` pelo SHA-256 do inventário, e cruza nomes literais do roster, jogos com placar e tabela da fase de entrada. A revisão não muda o recorte do Brasileiro a partir de 1971.
+
+- **Primeira fase:** 40 participantes em A–H (oito grupos de cinco), comprovados por 160 confrontos. O número inicial é corroborado pelo [guia original da Placar](https://placar.com.br/revista/edicao-608/). O roster separa 38 via estaduais, **Grêmio** via campeão defensor, e **Guarani** via Taça de Prata de 1981. Mantemos essas três rotas.
+- **Repescagem:** quatro confrontos de clubes que já haviam jogado. Paysandu, Náutico, Cruzeiro e Londrina avançam. Londrina–Goiás terminou 0–0, e a nota do arquivo diz que Londrina avançou pela campanha anterior. Não incluímos estes quatro participantes novamente, nem inferimos descenso.
+- **Segunda fase:** 24 classificados diretos e quatro oriundos da repescagem, mais **quatro entradas efetivas** da Prata de 1982: América-RJ (I), Corinthians (K), São Paulo-RS (M) e Atlético-PR (O). Os grupos e as entradas são provados pelos 96 jogos e tabelas da Ouro. A [Placar 609](https://placar.com.br/revista/edicao-609/pagina/52/) corrobora quatro vagas; a [Placar 614](https://placar.com.br/revista/edicao-614/) registra 32 clubes na fase; a [Placar 616](https://placar.com.br/revista/edicao-616/) distingue São Paulo-RS de São Paulo-SP e confirma o primeiro na Ouro diante do Santos. Não usamos grades prévias para atribuir letras.
+- Internacional de Limeira, de Santa Maria e de Porto Alegre não são unidos. São Paulo-RS não recebe o ID de São Paulo-SP; XV de Novembro é o de **Jaú**, conforme roster/tabela, não Piracicaba. A nota de gols em duas linhas no grupo M não é uma partida adicional.
+
+São 44 ocorrências candidatas, 17 com ID canônico já existente e 27 sem ID. Não foram incluídos por hipótese outros clubes da Prata. Nenhum dado original, homologação, catálogo, ranking, exportação ou pontuação é alterado.
