@@ -39,10 +39,17 @@ CATALOG_ALIASES = {
 # nunca vira um clube novo só por aparecer em uma classificação.
 CBF_2019 = "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2019/20003/20006/20001/20058?tab=estatisticas"
 CBF_2021 = "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-a/competicoes-campeonato-brasileiro-serie-a-jogos/2021-42-1-380"
+CBF_AMERICA_2011 = "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2011/america-x-coritiba/756838"
+CBF_AMERICA_2016 = "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2016/america-x-flamengo/808019?view=escalacao"
+FPF_BARUERI = "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175"
 EDITION_ALIASES = {
     ("cbf_normalized_final_table", 2019, 13, "Atlético"): ("atletico_mg", None, CBF_2019),
     ("cbf_normalized_final_table", 2021, 9, "Atlético"): ("atletico_go", "Atlético Goianiense (GO)", CBF_2021),
-    ("cbf_normalized_final_table", 2021, 8, "America"): (None, "América Futebol Clube (MG)", CBF_2021),
+    ("cbf_normalized_final_table", 2021, 8, "America"): ("america_mg", "América Futebol Clube (MG)", CBF_2021),
+    ("archived_rsssf", 2011, 19, "América"): ("america_mg", "América Futebol Clube (MG)", CBF_AMERICA_2011),
+    ("archived_rsssf", 2016, 20, "América"): ("america_mg", "América Futebol Clube (MG)", CBF_AMERICA_2016),
+    ("archived_rsssf", 2009, 11, "Barueri"): ("gremio_barueri", "Grêmio Barueri (SP)", FPF_BARUERI),
+    ("archived_rsssf", 2010, 20, "Grêmio Prudente"): ("gremio_barueri", "Grêmio Barueri (SP)", FPF_BARUERI),
 }
 NON_GLOBAL_NAMES = frozenset({
     "Atlético", "America", "América", "Barueri", "Grêmio Prudente",
@@ -63,6 +70,16 @@ PROPOSED_IDENTITY_SOURCES = {
     "cbf-criciuma-identidade": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/20019",
     "cbf-nautico-identidade": "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7",
     "cbf-cuiaba-identidade": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/cuiaba-comemora-23-anos-de-historia",
+    "america-mg-oficial": "https://americafc.com.br/o-clube",
+    "paysandu-oficial": "https://www.paysandu.com.br/clube/historia",
+    "santa-cruz-oficial": "https://www.santacruzpe.com.br/o-santa/historia",
+    "fpf-barueri-prudente": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175",
+    "cbf-america-rn": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2007/america-x-fluminense/755261?view=escalacao",
+    "cbf-brasiliense": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/62652",
+    "cbf-csa-2019": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2019/20045",
+    "cbf-ipatinga-2008": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2008/ipatinga-x-fluminense/755763",
+    "cbf-joinville-2015": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2015/joinville-x-corinthians/804064?view=escalacao",
+    "fpf-santo-andre": "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15250",
 }
 
 
@@ -83,6 +100,16 @@ PROPOSED_CATALOG_CLUBS = (
     _proposed_club("criciuma", "Criciúma", None, "SC", None, "cbf-criciuma-identidade"),
     _proposed_club("nautico", "Náutico", "Clube Náutico Capibaribe", "PE", "Recife", "cbf-nautico-identidade"),
     _proposed_club("cuiaba", "Cuiabá", "Cuiabá Esporte Clube", "MT", "Cuiabá", "cbf-cuiaba-identidade"),
+    _proposed_club("america_mg", "América-MG", "América Futebol Clube", "MG", "Belo Horizonte", "america-mg-oficial"),
+    _proposed_club("paysandu", "Paysandu", "Paysandu Sport Club", "PA", "Belém", "paysandu-oficial"),
+    _proposed_club("santa_cruz", "Santa Cruz", "Santa Cruz Futebol Clube", "PE", "Recife", "santa-cruz-oficial"),
+    _proposed_club("gremio_barueri", "Grêmio Barueri", None, "SP", "Barueri", "fpf-barueri-prudente"),
+    _proposed_club("america_rn", "América-RN", None, "RN", "Natal", "cbf-america-rn"),
+    _proposed_club("brasiliense", "Brasiliense", None, "DF", None, "cbf-brasiliense"),
+    _proposed_club("csa", "CSA", None, "AL", "Maceió", "cbf-csa-2019"),
+    _proposed_club("ipatinga", "Ipatinga", None, "MG", "Ipatinga", "cbf-ipatinga-2008"),
+    _proposed_club("joinville", "Joinville", None, "SC", "Joinville", "cbf-joinville-2015"),
+    _proposed_club("santo_andre", "Santo André", "Esporte Clube Santo André", "SP", "Santo André", "fpf-santo-andre"),
 )
 PROPOSED_ALIASES = {
     "goias": ("Goiás",),
@@ -95,6 +122,16 @@ PROPOSED_ALIASES = {
     "criciuma": ("Criciúma",),
     "nautico": ("Náutico",),
     "cuiaba": ("Cuiabá",),
+    "america_mg": ("América/MG",),
+    "paysandu": ("Paysandu",),
+    "santa_cruz": ("Santa Cruz",),
+    "gremio_barueri": (),
+    "america_rn": ("América-RN",),
+    "brasiliense": ("Brasiliense",),
+    "csa": ("Csa",),
+    "ipatinga": ("Ipatinga",),
+    "joinville": ("Joinville",),
+    "santo_andre": ("Santo André",),
 }
 
 
@@ -120,6 +157,9 @@ def resolve_rows(tables, club_ids):
     if any(c["crest"] is not None or not c["identity_source_ids"]
            or not set(c["identity_source_ids"]) <= set(PROPOSED_IDENTITY_SOURCES) for c in proposals.values()):
         raise ValueError("Proposta sem fonte de identidade ou com escudo indevido")
+    scoped_ids = {v[0] for v in EDITION_ALIASES.values()}
+    if any(not names and cid not in scoped_ids for cid, names in PROPOSED_ALIASES.items()):
+        raise ValueError("Proposta sem alias global nem ocorrência de edição documentada")
     proposal_index = _alias_index(proposal_ids, PROPOSED_ALIASES)
     if set(index) & set(proposal_index):
         raise ValueError("Alias de proposta coincide com catálogo existente")
