@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-04 (edição 2025, reconciliação primária de 1987 e fechamento da localização documental). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-04 (recuperação documental local, PR #3; validação Python observada). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -13,8 +13,8 @@ Atualizado em 2026-12-04 (edição 2025, reconciliação primária de 1987 e fec
 | Registros de fontes institucionais cadastrados | **29** | Registros de `sources` no arquivo de pistas |
 | Afirmações candidatas | **66** | Soma de `claim_years`; não são registros aprovados |
 | Resultados homologados | **0** | Sem evidências aprovadas |
-| Evidências originais arquivadas e verificadas | **0** | Inventário e logs da CI 47272774097 |
-| Escudos presentes no último build de referência | **12/18** | CI 47272774097, antes de ampliar a 22 identidades; não mede o novo snapshot |
+| Evidências originais arquivadas e verificadas | **0** | Inventário público e logs da CI do PR #3; fixtures não contam |
+| Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
 | Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
 | Estimativa histórica de conclusão | **38% (não auditada)** | Valor legado, **não utilizar como progresso real** |
 | Progresso global auditado | **indisponível** | Não há denominador nem pesos aprovados para todos os pilares |
@@ -30,9 +30,9 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M01 | P0 | Recorte 1971–2025 e exclusões expressas no calendário e nas regras | **Concluído — CI 47272774097** |
 | M02 | P0 | Auditoria distingue cobertura medida, progresso legado e homologação | **Concluído — CI 47272774097** |
 | M03 | P0 | Exportação JSON conservadora com manifesto SHA-256 e fila de pesquisa | **Concluído — CI 47272774097** |
-| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 163 Python, 21 Vitest, 16 Playwright** |
+| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python na main; 175 Python no PR #3; frontend e E2E anteriores validados** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
-| M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | Validador implementado; **0 arquivos reais arquivados** |
+| M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | Validador existente; aquisição local implementada no PR #3 e testada com fixtures; **0 arquivos históricos reais arquivados** |
 | M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **0 homologados** |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Pendente** |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
@@ -227,3 +227,12 @@ Workflow 45873497907 confirmou rejeição de Santos_logo.svg (Unsafe SVG); motiv
 - Catálogo de referências: 16 entradas aprovadas na última seleção, incluindo Brasileirão em Dados e DataFut como entradas distintas; nenhuma referência nova incorporada nesta execução.
 - Diagnóstico do coletor existente: `igfb_agent/__main__.py` registra SHA-256 de texto extraído, mas não guarda os bytes originais nem alimenta o inventário. Portanto, executar a coleta experimental não resolve M06 por si só. Próxima ação prioritária: fluxo de recuperação documental controlado com validação real do inventário, respeitando direitos de uso; não homologar automaticamente.
 - Nenhum código ou dataset esportivo alterado neste checkpoint; não é necessário declarar novos testes executados. A evidência de CI acima pertence ao commit anterior e foi efetivamente consultada.
+
+
+### 04/12/2026 — aquisição documental local (PR #3)
+
+- Base recuperada: main `9f6701df`, com M05 registrada como concluída, 29 fontes oficiais, 66 afirmações candidatas e 55 temporadas com pistas. CI e publicação [47451156793](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47451156793) concluídas; logs confirmam 165 testes Python, 21 frontend, 10 datasets válidos e dez importações de escudos. Dois escudos locais permanecem; 12/22 identidades no build publicado. Fluminense, Guarani e Coritiba ainda rejeitados pelas verificações de segurança.
+- Implementação `fd9ad4623fa903391b63e07628666196bb5e8559` em [PR #3](https://github.com/samuelbarrosmacedo/igfb/pull/3): comando `igfb_agent.acquire_evidence`, dez testes sintéticos e [instruções](docs/LOCAL_EVIDENCE_ARCHIVE.md) (arquivo disponível na branch do PR até integração). Recupera bytes HTTP de fonte CBF cadastrada, exige confirmação das condições de cópia local, mantém armazenamento fora do checkout, deduplica por hash, registra URL inicial/final, tipo, data e edições, valida inventário e preserva estado não homologado.
+- CI do PR [47470691287](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47470691287): logs conferidos, 175 testes Python aprovados, incluindo os dez novos; validação do calendário, inventário e exportação pública passou. Workflow web [47470691289](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47470691289) ainda em execução no momento deste registro. PR aberto, integração e publicação da alteração não confirmadas.
+- Limites: teste de aquisição usa bytes sintéticos, não acesso HTTP real à CBF. Clone local bloqueado por DNS; não há armazenamento privado persistente autorizado nesta execução. Nenhuma notícia copiada para repositório público. M06 continua aberta: 0/55 temporadas com originais arquivados, 0 homologações; progresso de aceite permanece 7/10.
+- Próximo passo finito: confirmar a CI restante e integrar o PR; recuperar um documento real em arquivo privado após conferir permissão de cópia e disponibilidade da fonte; verificar conteúdo, procedência, hash e reconciliação; depois processar as fontes restantes sem redistribuição não autorizada. A decisão sobre armazenamento privado recuperável e acesso para revisão deve preceder a contabilização de evidências reais.
