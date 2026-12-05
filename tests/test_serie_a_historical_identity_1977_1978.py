@@ -1,0 +1,39 @@
+import unittest
+
+from igfb_agent.public_export import build_public_data
+from igfb_agent.serie_a_historical_identity_1977_1978 import apply_overlay, build_review
+from igfb_agent.serie_a_historical_identity_completion import build_review as prior_review
+from igfb_agent.serie_a_participation_1977_1978 import build_review as participation_review
+
+
+class HistoricalIdentity1977And1978Test(unittest.TestCase):
+    def test_only_literals_with_a_roster_and_traceable_precedent(self):
+        p = build_review()
+        self.assertEqual((p["canonical_count"], p["base_null_count"],
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 9, 84))
+        self.assertEqual(p["proposed_by_year"], {1977: 4, 1978: 5})
+        expected = {"abc_rn", "sergipe", "america_mg", "remo"}
+        for year, ids in [(1977, expected), (1978, expected | {"nautico"})]:
+            rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
+            self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
+            self.assertTrue(all(r["club_id"] is None and r["approved"] is False
+                                and r["roster_listed"] is True for r in rows))
+            self.assertTrue(all(len(h["archived_sha256"]) == 64 and h["identity_evidence_url"].startswith("https://")
+                                for r in rows for h in r["identity_precedents"]))
+        missing = [r for r in p["rows"] if not r["roster_listed"]]
+        self.assertEqual({r["match_name"] for r in missing}, {"Santa Cruz", "Sport"})
+        self.assertTrue(all(r["source_name"] is None and r["club_id_candidate"] is None for r in missing))
+
+    def test_conflicting_precedent_rejected_and_public_data_unchanged(self):
+        p = prior_review()
+        a = next(r for r in p["rows"] if r["club_id_candidate"] == "america_mg")
+        p["rows"].append({**a, "club_id_candidate": "unrelated"})
+        with self.assertRaisesRegex(ValueError, "conflitantes"):
+            apply_overlay(p, participation_review())
+        opts = {"generated_at": "2026-12-05T00:00:00Z"}
+        public = build_public_data(**opts)
+        build_review()
+        self.assertEqual(build_public_data(**opts), public)
+        self.assertEqual(public["manifest.json"]["approved_results"], 54)
+        self.assertEqual(public["ranking.json"]["ranking"], [])
+        self.assertIs(public["ranking.json"]["publication_authorized"], False)
