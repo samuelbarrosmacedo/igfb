@@ -56,6 +56,18 @@ _YEAR_ANCHORS = {
     (1978, "Londrina EC", "Londrina-PR", "PR", "Londrina"): (
         "londrina", "https://www.londrinaesporteclube.com.br/noticia/2022/2/8/memoria-alviceleste--londrina-x-coritiba"),
     (1978, "Bangu AC", "Rio de Janeiro-RJ", "RJ", "Bangu"): ("bangu", _BANGU),
+    (1978, "A Chapecoense de Futebol", "Chapecó-SC", "SC", "Chapecoense"): (
+        "chapecoense", "https://chapecoense.com/nossa-historia/"),
+    (1978, "Uberaba SC", "Uberaba-MG", "MG", "Uberaba"): (
+        "uberaba", "https://esumula.fmf.com.br/Estadios/Foto_Laudo_56.pdf#page=2"),
+    (1978, "Uberlândia EC", "Uberlândia-MG", "MG", "Uberlândia"): (
+        "uberlandia", "https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/"),
+    (1978, "AA Anapolina", "Anápolis-GO", "GO", "Anapolina"): (
+        "anapolina", "https://www.fgf.esp.br/pt/clubes/view.php?q=323"),
+    (1978, "EC Noroeste", "Bauru-SP", "SP", "Noroeste"): (
+        "noroeste_bauru", "https://www2.bauru.sp.gov.br/arquivos/sist_diariooficial/2018/05/do_20180524_2975.pdf#page=3"),
+    (1978, "Goytacaz FC", "Campos-RJ", "RJ", "Goytacaz"): (
+        "goytacaz", "https://campos.rj.gov.br/app/assets/diario-oficial/link/6488#page=2"),
 }
 
 
