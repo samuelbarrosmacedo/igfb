@@ -16,13 +16,14 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         before = build_public_data(**options)
         summary = build_summary()
         h = summary["historical_participations"]
-        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1997)))
+        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 2000)))
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (971, 475, 124, 372))
+                         (1043, 533, 147, 363))
         self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
         self.assertEqual(h["by_year"][1991]["canonical_links"], 18)
-        self.assertEqual(h["by_year"][1992]["unresolved"], 3)
+        self.assertEqual(h["by_year"][1992]["unresolved"], 0)
         self.assertEqual([h["by_year"][y]["candidates"] for y in (1993, 1994, 1995, 1996)], [32, 24, 24, 24])
+        self.assertEqual([h["by_year"][y]["candidates"] for y in (1997, 1998, 1999)], [26, 24, 22])
         self.assertEqual(h["candidates"], h["canonical_links"] + h["identity_proposals"] + h["unresolved"])
         self.assertEqual(summary["separate_1987_module_context"], {
             "verde": {"played_clubs": 16, "first_stage_matches": 64},
