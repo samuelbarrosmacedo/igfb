@@ -41,9 +41,12 @@ describe("Extensibilidade do catálogo sem componentes específicos", () => {
   it("preserva a convenção vigente de 1987 apenas no Brasileirão", () => {
     const d = fixture();
     mount(<Timeline data={d} />, "/linha-do-tempo?competicao=brasileirao&ano=1987");
-    expect(screen.getByRole("heading", { name: "Vencedores provisórios · aguardando revisão" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "1987: convenção interna e reconhecimento oficial" })).toBeTruthy();
     expect(screen.getAllByText(d["methodology.json"].flamengo_1987).length).toBeGreaterThan(0);
-    expect(d["methodology.json"].flamengo_1987).toContain("Flamengo* e Sport*");
+    expect(d["methodology.json"].flamengo_1987).toContain("Flamengo venceu a Copa União (Módulo Verde)");
+    expect(d["methodology.json"].flamengo_1987).toContain("convenção interna do IGFB");
+    expect(d["methodology.json"].flamengo_1987).toContain("Sport é o campeão brasileiro oficialmente reconhecido");
+    expect(d["methodology.json"].flamengo_1987).toContain("fora do lote de 54 campeões homologados e sem pontuação");
     d["observatory.json"].editions.push({ ...d["observatory.json"].editions[0], id: "carioca:1987", competition_id: "carioca", year: 1987, label: "1987" });
     mount(<Timeline data={d} />, "/linha-do-tempo?competicao=carioca&ano=1987");
     expect(screen.queryByText(d["methodology.json"].flamengo_1987)).toBeNull();
