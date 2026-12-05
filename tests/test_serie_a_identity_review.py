@@ -16,8 +16,7 @@ class SerieAIdentityReviewTests(unittest.TestCase):
     def test_real_coverage_never_homologates(self):
         self.assertEqual(self.report["total_rows"], 470)
         self.assertEqual(self.report["status_counts"], {
-            "catalog_candidate": 374, "known_identity_missing_from_catalog": 1,
-            "needs_identity_evidence": 4, "no_catalog_alias": 14, "proposed_identity_candidate": 77,
+            "catalog_candidate": 374, "proposed_identity_candidate": 96,
         })
         self.assertTrue(all(r["approved"] is False for r in self.report["rows"]))
         self.assertEqual(self.report["approved_results"], 0)
@@ -32,8 +31,38 @@ class SerieAIdentityReviewTests(unittest.TestCase):
                          "Atlético Goianiense (GO)")
         self.assertEqual(candidates[2021, "America"]["documented_name_without_catalog"],
                          "América Futebol Clube (MG)")
-        self.assertIsNone(candidates[2010, "Grêmio Prudente"]["club_id_candidate"])
         self.assertEqual(candidates[2010, "Grêmio"]["club_id_candidate"], "gremio")
+
+    def test_america_and_barueri_are_scoped_not_global(self):
+        expected = {
+            (2011, 19, "América"): "america_mg",
+            (2016, 20, "América"): "america_mg",
+            (2021, 8, "America"): "america_mg",
+            (2009, 11, "Barueri"): "gremio_barueri",
+            (2010, 20, "Grêmio Prudente"): "gremio_barueri",
+        }
+        candidates = {(r["year"], r["position"], r["source_club"]): r for r in self.report["rows"]}
+        self.assertEqual({key: candidates[key]["club_id_candidate"] for key in expected}, expected)
+        self.assertTrue(all(candidates[key]["identity_evidence_url"] for key in expected))
+        ids = {r["club_id_candidate"] for r in self.report["rows"] if r["status"] == "catalog_candidate"}
+        for key in expected:
+            year, position, name = key
+            source = candidates[key]["source_kind"]
+            table = {"year": year, "approved": False, "source_kind": source,
+                     "source_url": "https://example.test", "evidence_id": "fixture",
+                     "rows": [{"source_club": name, "position": position + 1}]}
+            with self.assertRaisesRegex(ValueError, "posição"):
+                resolve_rows([table], ids)
+            table["rows"][0]["position"] = position
+            table["source_kind"] = "outra_fonte"
+            with self.assertRaisesRegex(ValueError, "origem"):
+                resolve_rows([table], ids)
+        # Uma grafia ambígua fora das ocorrências registradas não ganha ID.
+        table = {"year": 2012, "approved": False, "source_kind": "archived_rsssf",
+                 "source_url": "https://example.test", "evidence_id": "fixture",
+                 "rows": [{"source_club": name, "position": i} for i, name in
+                          enumerate(("América", "Barueri", "Grêmio Prudente"), 1)]}
+        self.assertTrue(all(r["club_id_candidate"] is None for r in resolve_rows([table], ids)))
 
     def test_no_global_alias_for_homonyms_or_missing_catalog_id(self):
         with self.assertRaises(ValueError):
@@ -64,12 +93,15 @@ class SerieAIdentityReviewTests(unittest.TestCase):
         self.assertEqual(after["manifest.json"]["approved_results"], 54)
         self.assertIs(after["ranking.json"]["publication_authorized"], False)
         self.assertEqual(after["ranking.json"]["ranking"], [])
-        self.assertEqual(report["mapped_candidates"], 451)
+        self.assertEqual(report["mapped_candidates"], 470)
         self.assertEqual(Counter(r["club_id_candidate"] for r in report["rows"]
                                  if r["status"] == "proposed_identity_candidate"),
                          {"goias": 15, "figueirense": 11, "ponte_preta": 9,
                           "atletico_go": 8, "chapecoense": 7, "avai": 7,
-                          "parana": 6, "criciuma": 5, "nautico": 5, "cuiaba": 4})
+                          "parana": 6, "criciuma": 5, "nautico": 5, "cuiaba": 4,
+                          "america_mg": 6, "paysandu": 3, "santa_cruz": 2, "gremio_barueri": 2,
+                          "america_rn": 1, "brasiliense": 1, "csa": 1, "ipatinga": 1,
+                          "joinville": 1, "santo_andre": 1})
         self.assertTrue(all(c["crest"] is None for c in report["proposed_catalog_clubs"]))
         public_ids = {c["id"] for c in after["observatory.json"]["clubs"]}
         self.assertFalse(public_ids & {c["id"] for c in report["proposed_catalog_clubs"]})
