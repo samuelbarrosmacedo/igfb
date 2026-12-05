@@ -145,4 +145,3 @@ def build_review(*, root=ROOT):
 
 if __name__ == "__main__":
     print(json.dumps(build_review(), ensure_ascii=False, indent=2))
-
