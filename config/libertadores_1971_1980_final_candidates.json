@@ -1,0 +1,896 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1971,
+      "edition_id": "libertadores:1971",
+      "evidence": {
+        "evidence_id": "libertadores-final-1971",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/nacional-campe-oacute-n-libertadores-1971/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "RSSSF",
+            "url": "https://www.rsssf.org/sacups/copa71.html",
+            "kind": "supplementary_date",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "UY",
+          "name": "Nacional"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Estudiantes de La Plata"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1971-05-26",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1971-06-02",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1971-06-09",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1972,
+      "edition_id": "libertadores:1972",
+      "evidence": {
+        "evidence_id": "libertadores-final-1972",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Independiente"
+        },
+        "runner_up": {
+          "country": "PE",
+          "name": "Universitario"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1972-05-17",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1972-05-24",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1973,
+      "edition_id": "libertadores:1973",
+      "evidence": {
+        "evidence_id": "libertadores-final-1973",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "Independiente",
+            "url": "https://clubaindependiente.com.ar/futbol/noticias/1686060404_a-50-anos-de-ser-el-mas-grande-del-continente",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "AR",
+          "name": "Independiente"
+        },
+        "runner_up": {
+          "country": "CL",
+          "name": "Colo-Colo"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1973-05-22",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1973-05-29",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1973-06-06",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              1,
+              0
+            ],
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1974,
+      "edition_id": "libertadores:1974",
+      "evidence": {
+        "evidence_id": "libertadores-final-1974",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "São Paulo FC",
+            "url": "https://www.saopaulofc.net/almanaque-relacao-de-jogos-do-masculino/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "AR",
+          "name": "Independiente"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1974-10-12",
+            "score_90": [
+              1,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1974-10-16",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1974-10-19",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-1974",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "edition_id": "libertadores:1975",
+      "evidence": {
+        "evidence_id": "libertadores-final-1975",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "AR",
+          "name": "Independiente"
+        },
+        "runner_up": {
+          "country": "CL",
+          "name": "Unión Española"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1975-06-18",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1975-06-25",
+            "score_90": [
+              3,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1975-06-29",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1976,
+      "edition_id": "libertadores:1976",
+      "evidence": {
+        "evidence_id": "libertadores-final-1976",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/es/news/cruzeiro-en-la-conmebol-libertadores-2026-resultados-plantel-y-calendario",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "RSSSF",
+            "url": "https://www.rsssf.org/sacups/copa76.html",
+            "kind": "supplementary_date",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "BR",
+          "club_id": "cruzeiro"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "River Plate"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1976-07-21",
+            "score_90": [
+              4,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              4,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1976-07-28",
+            "score_90": [
+              1,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1976-07-30",
+            "score_90": [
+              3,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              2
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "libertadores-final-1976",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "edition_id": "libertadores:1977",
+      "evidence": {
+        "evidence_id": "libertadores-final-1977",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/Sitio/posts/la-primera-copa-libertadores-de-boca",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "cruzeiro"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1977-09-06",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1977-09-11",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1977-09-14",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              0,
+              0
+            ],
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": [
+              5,
+              4
+            ]
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "cruzeiro",
+          "evidence_id": "libertadores-final-1977",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1978,
+      "edition_id": "libertadores:1978",
+      "evidence": {
+        "evidence_id": "libertadores-final-1978",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Boca Juniors",
+            "url": "https://www.bocajuniors.com.ar/copas/copa-libertadores",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "Deportivo Cali"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1978-11-23",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1978-11-28",
+            "score_90": [
+              4,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              4,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1979,
+      "edition_id": "libertadores:1979",
+      "evidence": {
+        "evidence_id": "libertadores-final-1979",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Olimpia",
+            "url": "https://www.clubolimpia.com.py/historia",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "RSSSF",
+            "url": "https://www.rsssf.org/sacups/copa79.html",
+            "kind": "supplementary_date",
+            "matches": [
+              1
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "PY",
+          "name": "Olimpia"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1979-07-22",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1979-07-27",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1980,
+      "edition_id": "libertadores:1980",
+      "evidence": {
+        "evidence_id": "libertadores-final-1980",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/copa-libertadores-1980/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Nacional",
+            "url": "https://nacional.uy/noticias/la-demostracion-mas-grande-de-una-hinchada",
+            "kind": "institutional",
+            "matches": [
+              1
+            ]
+          },
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/nacional-campeon-de-la-copa-libertadores-1980/",
+            "kind": "institutional",
+            "matches": [
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "UY",
+          "name": "Nacional"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "internacional"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1980-07-30",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1980-08-06",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "internacional",
+          "evidence_id": "libertadores-final-1980",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    }
+  ]
+}
