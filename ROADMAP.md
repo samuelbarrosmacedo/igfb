@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-05 (aceite parcial dos campeões de 1971–2025). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-05 (fila de revisão das classificações de 2003–2025, PR #5). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -13,6 +13,8 @@ Atualizado em 2026-12-05 (aceite parcial dos campeões de 1971–2025). Fonte de
 | Registros de fontes institucionais e históricas cadastrados | **84** | Registros de `sources` no arquivo de pistas |
 | Afirmações candidatas | **121** | Soma de `claim_years`; não são registros aprovados |
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
+| Tabelas de pontos corridos extraídas para revisão (PR #5) | **19/23** | 2003–2025; relatório gerado em CI; não homologado |
+| Linhas candidatas de participação (PR #5) | **386/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
 | Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
 | Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
@@ -33,7 +35,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python, 21 Vitest, 18 Playwright na main anterior; 175 Python no PR #3 independente** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**; 1987 e outros resultados pendentes |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**; PR #5 extraiu 19/23 tabelas de pontos corridos para revisão; 1987, demais resultados e competições pendentes |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
@@ -110,9 +112,9 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 Ordem finita até o aceite do projeto; as metas M01–M04 e M09–M10 não devem ser reabertas sem regressão concreta.
 
 1. **Concluído — M06:** 55 originais recuperáveis no [acervo RSSSF](docs/evidence/RSSSF_ATRIBUICAO.md), com autoria, SHA-256 e validade conferida no inventário. Não equivale a homologação.
-2. **P0 — M07, revisão esportiva:** começar pela [fila de aceite dos 55 campeões](docs/evidence/REVISAO_CAMPEOES_SERIE_A.md). confrontar candidatos e evidências verificadas; registrar decisões por edição, revisar divergências e preservar a distinção de 1987 entre reconhecimento oficial e convenção IGFB. Aceite: 55 edições revisadas, sem duplicidades, com registros rastreáveis e aprovação explícita antes da homologação.
+2. **P0 — M07, revisão esportiva:** concluir o [PR #5](https://github.com/samuelbarrosmacedo/igfb/pull/5) após CI completa; resolver as quatro lacunas de pontos corridos (2004, 2010, 2019, 2021), sem corrigir silenciosamente a fonte; identificar clubes e aliases com jurisdição e documentação; reconciliar posições, participações e descensos, incluindo sanções administrativas; submeter o lote verificável a aceite explícito. Em seguida, tratar 1971–2002 conforme os formatos de cada edição e completar as outras categorias já existentes na matriz. Preservar 54 campeões aceitos e tratar 1987 separadamente, distinguindo convenção IGFB e reconhecimento oficial. Aceite: registros exigidos pela matriz com rastreabilidade, identidade, ausência de duplicidades, revisão de divergências e aprovação explícita.
 3. **P1 — M08, pesos e ranking:** calibrar os pesos exclusivamente sobre dados homologados, executar análise de sensibilidade, verificar invariantes e obter aprovação da metodologia final antes de liberar ranking real. Aceite: modelo reproduzível e relatório de sensibilidade.
-4. **Pendência de apresentação já existente — escudos:** concluir os seis escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
+4. **Pendência de apresentação já existente — escudos:** concluir os dez escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
 5. **Encerramento:** repetir a suíte e a conferência de publicação após alterações relevantes; revisar M01–M10 e registrar a decisão de encerramento. Não adicionar novos critérios, referências ou funcionalidades fora do escopo aprovado para prolongar a entrega.
 
 As referências de produto aprovadas estão em [catálogo](docs/REFERENCIAS_PRODUTO_DESIGN_ANALISE.md). São insumos para melhorias pontuais de UX, não uma nova frente obrigatória de implementação e não autorizam mudanças em dados ou metodologia. Novas referências exigem aprovação do proprietário.
@@ -239,3 +241,14 @@ Workflow 45873497907 confirmou rejeição de Santos_logo.svg (Unsafe SVG); motiv
 
 
 **Atualização posterior:** o acervo RSSSF desta entrega encerra M06 na main sem necessidade de arquivar os documentos da CBF. O PR #3 permanece como fluxo alternativo para casos que exijam guarda privada; o estado histórico relatado acima não descreve o inventário atual.
+
+
+### 05/12/2026 — classificações da Série A de pontos corridos (PR #5)
+
+- Base `6d681f5c42e41f47b710365fda417e4ef88fa1c5`; 54 campeões aceitos, 55 documentos arquivados e 8/10 metas concluídas, sem alteração metodológica.
+- [PR #5](https://github.com/samuelbarrosmacedo/igfb/pull/5), commit validado `b19c8e54248a77482e199c97968f36101bb5c13b`: módulo `igfb_agent.serie_a_standings_review`, oito testes, documentação e geração automática do relatório de revisão JSON nos artefatos do CI.
+- A primeira execução rejeitou seis edições (17/23); a segunda reconheceu a exceção documentada de 2016 (18/23); a terceira corrigiu o leitor HTML de 2018 para tags de célula/linha com fechamento implícito, confirmando 19/23. Nenhuma inconsistência foi corrigida com valores inventados.
+- [CI 47479914450](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47479914450): **179 testes Python aprovados**, inclusive os oito novos; exportação e artefato de revisão gerados. Saída dos originais RSSSF com hashes validados: 19 tabelas, 386 linhas de participação, 76 posições de top quatro (incluem campeões já aceitos), 62 indicações textuais de descenso, zero novos resultados homologados. As quatro lacunas são 2004, 2010, 2019 e 2021. O relatório é de candidatos, não uma classificação histórica homologada nem fonte de pontuação.
+- O workflow web [47479914539](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47479914539) ainda executava os testes de interface no momento do checkpoint; PR aberto, não integrado. Não contabilizar os dados como publicação de produção.
+- Limites: nomes da fonte ainda precisam de resolução de identidade; marcas de descenso não esgotam as quedas reais; ausência de marca não implica permanência. 2004 apresenta divergência de jogos na fonte, 2010 exige investigação da extração, 2019/2021 têm tabelas parciais detectadas; preservar essas lacunas até obter evidência suficiente. 2013 requer revisão administrativa. A seleção de resultados segue o processo de aceite existente.
+- Próxima entrega: fechar lacunas das quatro edições e revisar identidades e critérios de descenso antes de propor novo lote de homologação. M07 e M08 continuam abertas; 8/10 não é percentual global do IGFB.
