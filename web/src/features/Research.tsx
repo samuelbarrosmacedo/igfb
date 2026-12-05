@@ -36,7 +36,7 @@ export function Research({ data }: { data: PublicData }) {
           {
             value: coverage.approved_results,
             label: "resultados homologados",
-            note: "Disponíveis para cálculo histórico",
+            note: "Somente campeões da Série A. Não equivale a um ranking.",
           },
         ].map((item) => (
           <div key={item.label}>
@@ -119,8 +119,8 @@ export function Research({ data }: { data: PublicData }) {
           </p>
           <hr />
           <p>
-            Auditoria de estado: contagens e invariantes conferidos. Resultados
-            históricos ainda não homologados.
+            Auditoria de estado: contagens e invariantes conferidos. A aprovação dos
+            campeões não cobre os demais critérios históricos.
           </p>
           <small>
             Dados gerados em {dateLabel(data.manifest.generated_at)} (Brasília).{" "}

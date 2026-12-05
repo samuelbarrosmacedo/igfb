@@ -20,6 +20,7 @@ from .candidates import build_candidates, LEADS
 from .calendar import brasileirao_editions
 from .scoring import WEIGHTS, BASELINE_YEAR, THROUGH_YEAR
 from .observatory import build_observatory
+from .serie_a_acceptance import load_accepted_champions
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_VERSION = 3
@@ -36,6 +37,10 @@ def source_commit():
 
 
 def build_public_data(*, candidates=None, status_path=None, commit_sha=None, generated_at=None, inventory_path=None, evidence_root=None, catalog_path=None, current_year=None):
+    reviews = load_accepted_champions() if all(x is None for x in (candidates, status_path, inventory_path, evidence_root)) else ()
+    champions = {r.year: r for r in reviews}
+    approved = len(champions)
+    audit_status = "scoped_serie_a_champions_homologated" if approved else "research_state_checked_results_not_homologated"
     records = tuple(build_candidates() if candidates is None else candidates)
     evidence = reconcile_evidence(candidates=records, inventory_path=inventory_path, root=evidence_root)
     records = tuple(evidence["candidates"])
@@ -74,13 +79,15 @@ def build_public_data(*, candidates=None, status_path=None, commit_sha=None, gen
     documents = {}
     def add(name, **payload):
         documents[name + ".json"] = {"schema_version": SCHEMA_VERSION, **payload}
+    if any(r.club not in identities or r.evidence_id not in source_ids for r in reviews):
+        raise ValueError("Clube ou fonte homologada ausente do catálogo público")
     add("project-status", stage="research_in_progress", progress=audit["legacy_progress"],
-        measured_progress=audit["measured_progress"], approved_results=0, scope=audit["scope"], audit_status="research_state_checked_results_not_homologated",
+        measured_progress=audit["measured_progress"], approved_results=approved, scope=audit["scope"], audit_status=audit_status,
         last_collection_at=json.loads((Path(status_path) if status_path else ROOT / "state/status.json").read_text()).get("last_run_utc"),
-        ranking_publication="blocked", publication_reason="Sem decisões homologadas e sem autorização expressa de publicação.")
+        ranking_publication="blocked", publication_reason="A homologação parcial não cobre todos os critérios e não autoriza publicar o ranking.")
     add("coverage", source_leads=readiness["total_candidates"], seasons_with_leads=readiness["distinct_years_with_leads"],
         seasons_without_leads=readiness["years_without_leads"], checked_source_pages=len({known_sources[sid]["url"] for sid in checked}),
-        source_ids_without_archived_bytes=readiness["source_ids_without_archived_bytes"], approved_results=0,
+        source_ids_without_archived_bytes=readiness["source_ids_without_archived_bytes"], approved_results=approved,
         catalogued_sources=len(source_ids), distinct_source_urls=len({known_sources[sid]["url"] for sid in source_ids}),
         archived_evidence_documents=evidence["verified_archives"], verified_archives=evidence["verified_archives"],
         archived_candidate_count=evidence["archived_candidate_count"],
@@ -95,7 +102,8 @@ def build_public_data(*, candidates=None, status_path=None, commit_sha=None, gen
         documents=[{"path": p, "url": f"{REPO}/blob/{commit}/{p}",
                     "sha256": sha256((ROOT / p).read_bytes()).hexdigest(),
                     "markdown": (ROOT / p).read_text(encoding="utf-8")} for p in
-                   ["docs/PROTOCOLO_AUDITORIA.md", "docs/DECISOES_HOMOLOGACAO.md"]])
+                   ["docs/PROTOCOLO_AUDITORIA.md", "docs/DECISOES_HOMOLOGACAO.md"] +
+                   (["docs/evidence/ACEITE_CAMPEOES_SERIE_A.md"] if approved else [])])
     add("review-queue", status="manual_review_required", items=list(queue))
     backlog = research_backlog(records)
     backlog["schema_version"] = SCHEMA_VERSION
@@ -115,7 +123,9 @@ def build_public_data(*, candidates=None, status_path=None, commit_sha=None, gen
                    "evidence_state": ("archived_pending_review" if e.year in by_year and any(r["source_archived"] for r in records if r["year"] == e.year) else "lead_found" if e.year in by_year else "no_lead"),
                    "source_ids": sorted({r["source_id"] for r in records if r["year"] == e.year}),
                    "has_competing_claims": e.year == 1987 or by_year.get(e.year, {}).get("has_competing_claims", False),
-                   "approved_results": 0, "champion": None} for e in brasileirao_editions()])
+                   "approved_results": int(e.year in champions),
+                   "champion": ({"club_id": champions[e.year].club, "evidence_id": champions[e.year].evidence_id}
+                                if e.year in champions else None)} for e in brasileirao_editions()])
     add("sources", status="source_leads_not_homologated",
         sources=[{"id": sid, "url": known_sources[sid]["url"], "publisher": known_sources[sid]["publisher"],
                   "note": known_sources[sid]["note"], "checked_on": known_sources[sid].get("source_checked_on"),
@@ -128,10 +138,10 @@ def build_public_data(*, candidates=None, status_path=None, commit_sha=None, gen
     documents["observatory.json"] = observatory
     digest = sha256(encode(documents)).hexdigest()
     hashes = {filename: sha256(encode(doc)).hexdigest() for filename, doc in documents.items()}
-    manifest = {"schema_version": SCHEMA_VERSION, "dataset_status": "research_in_progress", "approved_results": 0,
+    manifest = {"schema_version": SCHEMA_VERSION, "dataset_status": "research_in_progress", "approved_results": approved,
                 "source_commit": commit, "generated_at": generated, "data_published_at": None,
                 "dataset_id": digest, "scope": audit["scope"],
-                "audit_status": "research_state_checked_results_not_homologated",
+                "audit_status": audit_status,
                 "files": list(documents), "sha256": hashes,
                 "datasets": {filename: {"path": f"snapshots/{digest}/{filename}", "sha256": hashes[filename],
                              "availability": "withheld" if filename == "ranking.json" else "available"} for filename in documents}}
@@ -183,6 +193,15 @@ def verify_public_data(directory):
     ranking = json.loads((folder / "ranking.json").read_text(encoding="utf-8"))
     if ranking.get("ranking") != [] or ranking.get("approved_results") != 0:
         raise ValueError("Ranking não homologado não pode ser publicado")
+    counts = [manifest.get("approved_results")]
+    for filename in ("project-status.json", "coverage.json"):
+        counts.append(json.loads((folder / filename).read_text(encoding="utf-8")).get("approved_results"))
+    editions = json.loads((folder / "editions.json").read_text(encoding="utf-8"))["editions"]
+    if any(row["approved_results"] != int(row["champion"] is not None)
+           or (row["year"] == 1987 and row["champion"] is not None) for row in editions):
+        raise ValueError("Campeões e homologações por edição divergem")
+    if any(type(n) is not int or n != sum(row["approved_results"] for row in editions) for n in counts):
+        raise ValueError("Contagens de homologação divergem")
     datasets = manifest.get("datasets", {})
     digest = manifest.get("dataset_id", "")
     if not isinstance(digest, str) or not re.fullmatch(r"[a-f0-9]{64}", digest) or set(datasets) != set(PUBLIC_FILES):
@@ -204,7 +223,8 @@ def main(argv=None):
     parser.add_argument("--commit-sha")
     args = parser.parse_args(argv)
     files = export_public_data(args.output, commit_sha=args.commit_sha)
-    print(json.dumps({"exported": list(files), "approved_results": 0}, ensure_ascii=False))
+    manifest = json.loads((Path(args.output) / "manifest.json").read_text(encoding="utf-8"))
+    print(json.dumps({"exported": list(files), "approved_results": manifest["approved_results"]}, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()

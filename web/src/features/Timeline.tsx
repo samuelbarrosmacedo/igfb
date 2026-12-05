@@ -3,6 +3,7 @@ import { useSearchParams, Link } from "react-router-dom";
 import { PageHeading, StatusBadge, SourcesList } from "../components/Shared";
 import { Select } from "../components/ui/Select";
 import {
+  AcceptedChampion,
   allEditions,
   CandidateClaims,
   CatalogSources,
@@ -128,6 +129,7 @@ export function Timeline({ data }: { data: PublicData }) {
               }
             </h2>
             <code>{selected.id}</code>
+            <AcceptedChampion data={data} editionId={selected.id} />
             {data["observatory.json"].records
               .filter((record) => record.edition_id === selected.id && record.kind === "result")
               .map((record) => (

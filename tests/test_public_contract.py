@@ -21,7 +21,7 @@ class ContractTests(unittest.TestCase):
         for club in data['clubs.json']['clubs']:
             for metric in ('titles','score','participations','relegations'):
                 self.assertIsNone(club[metric])
-        for edition in data['editions.json']['editions']:
+        for edition in (e for e in data['editions.json']['editions'] if not e['approved_results']):
             self.assertIsNone(edition['champion'])
         self.assertFalse(data['ranking.json']['publication_authorized'])
 

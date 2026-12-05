@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-05 (acervo documental original completo de 1971–2025). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-05 (aceite parcial dos campeões de 1971–2025). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -12,7 +12,7 @@ Atualizado em 2026-12-05 (acervo documental original completo de 1971–2025). F
 | Temporadas com pelo menos uma fonte institucional com conferência registrada | **55/55** | Conferência por edição; 1987 considera a resolução vigente para a atribuição oficial, sem alterar a convenção IGFB |
 | Registros de fontes institucionais e históricas cadastrados | **84** | Registros de `sources` no arquivo de pistas |
 | Afirmações candidatas | **121** | Soma de `claim_years`; não são registros aprovados |
-| Resultados homologados | **0** | Sem evidências aprovadas |
+| Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
 | Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
 | Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
@@ -33,8 +33,8 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python, 21 Vitest, 18 Playwright na main anterior; 175 Python no PR #3 independente** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **0 homologados** |
-| M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Pendente** |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**; 1987 e outros resultados pendentes |
+| M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
 

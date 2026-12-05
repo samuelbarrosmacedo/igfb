@@ -179,6 +179,19 @@ export function RecordList({
     </>
   );
 }
+export function AcceptedChampion({ data, editionId }: { data: PublicData; editionId: string }) {
+  const champion = data["editions.json"].editions.find((e) => e.id === editionId)?.champion;
+  if (!champion) return null;
+  const club = data["clubs.json"].clubs.find((c) => c.id === champion.club_id)!;
+  return (
+    <section className="convention">
+      <h3>Campeão homologado no IGFB</h3>
+      <p><Link to={`/clubes/${club.id}`}>{club.name}</Link></p>
+      <p>A aprovação cobre o título desta edição. Não atribui pontos nem autoriza o ranking.</p>
+      <SourcesList data={data} ids={[champion.evidence_id]} />
+    </section>
+  );
+}
 export function CandidateClaims({
   data,
   editionId,
@@ -384,6 +397,7 @@ export function CompetitionProfile({ data }: { data: PublicData }) {
           description={c.eligibility_note}
         />
       </div>
+      {e && <AcceptedChampion data={data} editionId={e.id} />}
       <div className="profile-meta">
         <code>{e?.id ?? c.id}</code>
         {c.organizer && <span>{c.organizer}</span>}

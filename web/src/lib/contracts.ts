@@ -33,13 +33,13 @@ const fileNames = [
 export const manifestSchema = z.object({
   schema_version: version,
   dataset_status: z.literal("research_in_progress"),
-  approved_results: z.literal(0),
+  approved_results: nonnegative.max(54),
   source_commit: z.string().regex(/^[a-f0-9]{40}$/),
   generated_at: z.iso.datetime({ offset: true }),
   data_published_at: z.null(),
   dataset_id: hash,
   scope: scopeSchema,
-  audit_status: z.literal("research_state_checked_results_not_homologated"),
+  audit_status: z.enum(["research_state_checked_results_not_homologated", "scoped_serie_a_champions_homologated"]),
   files: z.array(z.enum(fileNames)).length(fileNames.length),
   sha256: z.record(z.enum(fileNames), hash),
   datasets: z.record(
@@ -67,7 +67,7 @@ const statusSchema = z.object({
     audited_completion: z.literal(false),
     warning: z.string(),
   }),
-  approved_results: z.literal(0),
+  approved_results: nonnegative.max(54),
   scope: scopeSchema,
   audit_status: z.string(),
   last_collection_at: z.string().nullable(),
@@ -81,7 +81,7 @@ const coverageSchema = z.object({
   seasons_without_leads: z.array(year),
   checked_source_pages: nonnegative,
   source_ids_without_archived_bytes: nonnegative,
-  approved_results: z.literal(0),
+  approved_results: nonnegative.max(54),
   catalogued_sources: nonnegative,
   archived_evidence_documents: nonnegative,
   verified_archives: nonnegative,
@@ -162,8 +162,8 @@ export const editionSchema = z.object({
   evidence_state: z.enum(["lead_found", "no_lead", "archived_pending_review"]),
   source_ids: z.array(z.string()),
   has_competing_claims: z.boolean(),
-  approved_results: z.literal(0),
-  champion: z.null(),
+  approved_results: z.union([z.literal(0), z.literal(1)]),
+  champion: z.object({ club_id: z.string(), evidence_id: z.string() }).nullable(),
 });
 const editionsSchema = z.object({
   schema_version: version,
@@ -287,6 +287,21 @@ export function validateRelations(data: PublicData) {
     if (source.club_ids.some((id) => !clubIds.has(id)))
       throw new Error("Clube não cadastrado");
   const coverage = data["coverage.json"];
+  const approved = editions.reduce((n, e) => n + e.approved_results, 0);
+  if (
+    approved !== manifest.approved_results ||
+    approved !== coverage.approved_results ||
+    approved !== data["project-status.json"].approved_results ||
+    editions.some((e) =>
+      Number(e.champion !== null) !== e.approved_results ||
+      (e.champion !== null &&
+        (e.year === 1987 || !clubIds.has(e.champion.club_id) ||
+          e.champion.evidence_id !== `rsssf-a-${e.year}` ||
+          !e.source_ids.includes(e.champion.evidence_id) ||
+          !data["sources.json"].sources.find((s) => s.id === e.champion?.evidence_id)
+            ?.archives.some((archive) => archive.year === e.year && archive.evidence_id === e.champion?.evidence_id)))
+    )
+  ) throw new Error("Homologação histórica inconsistente");
   const withLeads = editions.filter((e) => e.evidence_state !== "no_lead");
   if (
     withLeads.length !== coverage.seasons_with_leads ||
