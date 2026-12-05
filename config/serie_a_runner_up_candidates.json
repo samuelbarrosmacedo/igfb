@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "ranking_authorized": false,
+  "rows": [
+    {
+      "year": 1971,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-1971",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1972,
+      "club_id": "botafogo",
+      "evidence_id": "rsssf-a-1972",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1973,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-1973",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1974,
+      "club_id": "cruzeiro",
+      "evidence_id": "rsssf-a-1974",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1975,
+      "club_id": "cruzeiro",
+      "evidence_id": "rsssf-a-1975",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1976,
+      "club_id": "corinthians",
+      "evidence_id": "rsssf-a-1976",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1977,
+      "club_id": "atletico_mg",
+      "evidence_id": "rsssf-a-1977",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1978,
+      "club_id": "palmeiras",
+      "evidence_id": "rsssf-a-1978",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1979,
+      "club_id": "vasco",
+      "evidence_id": "rsssf-a-1979",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1980,
+      "club_id": "atletico_mg",
+      "evidence_id": "rsssf-a-1980",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1981,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-1981",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1982,
+      "club_id": "gremio",
+      "evidence_id": "rsssf-a-1982",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1983,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-1983",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1984,
+      "club_id": "vasco",
+      "evidence_id": "rsssf-a-1984",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1985,
+      "club_id": "bangu",
+      "evidence_id": "rsssf-a-1985",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1986,
+      "club_id": "guarani",
+      "evidence_id": "rsssf-a-1986",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1987,
+      "club_id": null,
+      "evidence_id": "rsssf-a-1987",
+      "status": "disputed"
+    },
+    {
+      "year": 1988,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-1988",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1989,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-1989",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1990,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-1990",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1991,
+      "club_id": "bragantino",
+      "evidence_id": "rsssf-a-1991",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1992,
+      "club_id": "botafogo",
+      "evidence_id": "rsssf-a-1992",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1993,
+      "club_id": "vitoria",
+      "evidence_id": "rsssf-a-1993",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1994,
+      "club_id": "corinthians",
+      "evidence_id": "rsssf-a-1994",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1995,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-1995",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1996,
+      "club_id": "portuguesa",
+      "evidence_id": "rsssf-a-1996",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1997,
+      "club_id": "palmeiras",
+      "evidence_id": "rsssf-a-1997",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1998,
+      "club_id": "cruzeiro",
+      "evidence_id": "rsssf-a-1998",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 1999,
+      "club_id": "atletico_mg",
+      "evidence_id": "rsssf-a-1999",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2000,
+      "club_id": "sao_caetano",
+      "evidence_id": "rsssf-a-2000",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2001,
+      "club_id": "sao_caetano",
+      "evidence_id": "rsssf-a-2001",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2002,
+      "club_id": "corinthians",
+      "evidence_id": "rsssf-a-2002",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2003,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-2003",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2004,
+      "club_id": "athletico_pr",
+      "evidence_id": "rsssf-a-2004",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2005,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-2005",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2006,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-2006",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2007,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-2007",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2008,
+      "club_id": "gremio",
+      "evidence_id": "rsssf-a-2008",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2009,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-2009",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2010,
+      "club_id": "cruzeiro",
+      "evidence_id": "rsssf-a-2010",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2011,
+      "club_id": "vasco",
+      "evidence_id": "rsssf-a-2011",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2012,
+      "club_id": "atletico_mg",
+      "evidence_id": "rsssf-a-2012",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2013,
+      "club_id": "gremio",
+      "evidence_id": "rsssf-a-2013",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2014,
+      "club_id": "sao_paulo",
+      "evidence_id": "rsssf-a-2014",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2015,
+      "club_id": "atletico_mg",
+      "evidence_id": "rsssf-a-2015",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2016,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-2016",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2017,
+      "club_id": "palmeiras",
+      "evidence_id": "rsssf-a-2017",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2018,
+      "club_id": "flamengo",
+      "evidence_id": "rsssf-a-2018",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2019,
+      "club_id": "santos",
+      "evidence_id": "rsssf-a-2019",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2020,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-2020",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2021,
+      "club_id": "flamengo",
+      "evidence_id": "rsssf-a-2021",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2022,
+      "club_id": "internacional",
+      "evidence_id": "rsssf-a-2022",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2023,
+      "club_id": "gremio",
+      "evidence_id": "rsssf-a-2023",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2024,
+      "club_id": "palmeiras",
+      "evidence_id": "rsssf-a-2024",
+      "status": "candidate_requires_review"
+    },
+    {
+      "year": 2025,
+      "club_id": "palmeiras",
+      "evidence_id": "rsssf-a-2025",
+      "status": "candidate_requires_review"
+    }
+  ]
+}

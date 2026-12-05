@@ -266,6 +266,71 @@
       "identity_source_ids": [
         "cbf-brasileirao-2025-tabela"
       ]
+    },
+    {
+      "id": "bangu",
+      "name": "Bangu",
+      "official_name": "Bangu Atlético Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferj-bangu-historia"
+      ]
+    },
+    {
+      "id": "bragantino",
+      "name": "Red Bull Bragantino",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Bragança Paulista",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-bragantino-historia"
+      ]
+    },
+    {
+      "id": "vitoria",
+      "name": "Vitória",
+      "official_name": "Esporte Clube Vitória",
+      "abbreviation": null,
+      "state": "BA",
+      "city": "Salvador",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-vitoria-identidade"
+      ]
+    },
+    {
+      "id": "portuguesa",
+      "name": "Portuguesa",
+      "official_name": "Associação Portuguesa de Desportos",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "São Paulo",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-portuguesa-historia"
+      ]
+    },
+    {
+      "id": "sao_caetano",
+      "name": "São Caetano",
+      "official_name": "Associação Desportiva São Caetano",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "São Caetano do Sul",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-sao-caetano-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -568,6 +633,41 @@
       "publisher": "CBF",
       "note": "A RDP 06/2011 revoga a RDP 02/2011 e registra o Sport como único campeão oficial. A convenção provisória do IGFB é distinta e não pontua.",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "ferj-bangu-historia",
+      "url": "https://www.fferj.com.br/Noticias/View/21454",
+      "publisher": "FERJ",
+      "note": "Identifica Bangu Atlético Clube e registra o vice brasileiro em 1985.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cbf-bragantino-historia",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia",
+      "publisher": "CBF",
+      "note": "A CBF trata Red Bull Bragantino e o antigo Clube Atlético Bragantino como a mesma história esportiva e registra o vice de 1991; não equipara a entidade ao Red Bull Brasil.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cbf-vitoria-identidade",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/vitoria-e-campeao-do-brasileirao-serie-b-betano-de-2023",
+      "publisher": "CBF",
+      "note": "Identifica a entidade como Esporte Clube Vitória, da Bahia; não confunde com Vitória-ES.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cbf-portuguesa-historia",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-feminino-a2/a/portuguesa-sp-comemora-105-anos-de-historia",
+      "publisher": "CBF",
+      "note": "Identifica a Associação Portuguesa de Desportos e registra seu vice masculino de 1996; não confundir com Portuguesa-RJ ou Santista.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fpf-sao-caetano-identidade",
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/22914/5983_1.pdf#page=16",
+      "publisher": "FPF",
+      "note": "Guia oficial identifica Associação Desportiva São Caetano, sem confundir com outras associações locais.",
+      "checked_on": "2026-12-05"
     }
   ],
   "records": [
