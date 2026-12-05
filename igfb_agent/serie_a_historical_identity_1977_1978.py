@@ -1,0 +1,69 @@
+"""Propostas de identidade para 1977–1978 sem edição da fonte ou do catálogo."""
+from collections import Counter, defaultdict
+import json
+
+from .serie_a_historical_identity_completion import build_review as prior_review
+from .serie_a_participation_1977_1978 import ROOT, build_review as participation_review
+
+KEYS = ("source_name", "source_location", "source_uf")
+PROVENANCE = ("year", "edition_id", "evidence_id", "source_url", "archived_sha256")
+
+
+def _coordinates(row, match_label):
+    return tuple(row.get(key) for key in KEYS) + (match_label,)
+
+
+def apply_overlay(prior, current):
+    if (prior["proposed_count"], prior["approved_results"], prior["ranking_authorized"],
+            current["participation_candidates"], current["approved_results"], current["ranking_authorized"]
+            ) != (50, 0, False, 136, 0, False):
+        raise ValueError("Bases documentais divergentes")
+    refs = defaultdict(list)
+    for row in prior["rows"]:
+        label = row.get("match_name") or row.get("game_label")
+        key = _coordinates(row, label)
+        if (all(key) and row["club_id"] is None and row["club_id_candidate"]
+                and row["approved"] is False and row.get("roster_listed", True) is True):
+            refs[key].append(row)
+    counts, rows = Counter(), []
+    for edition in current["editions"]:
+        for raw in edition["participants"]:
+            if raw["approved"] is not False:
+                raise ValueError("A participação deve continuar candidata")
+            row = {**raw, **{k: edition[k] for k in PROVENANCE}, "club_id_candidate": None,
+                   "identity_method": None, "identity_precedents": []}
+            label = row["match_name"]
+            if row["club_id"] is None and row["roster_listed"] is True and label == row["source_table_name"]:
+                hits = refs.get(_coordinates(row, label), [])
+                ids = {h["club_id_candidate"] for h in hits}
+                if len(ids) > 1:
+                    raise ValueError("Identidades propostas conflitantes")
+                if hits:
+                    row["club_id_candidate"] = next(iter(ids))
+                    row["identity_method"] = "exact_roster_place_uf_and_match_label_continuity"
+                    row["identity_precedents"] = [
+                        {k: hit[k] for k in (*PROVENANCE, "identity_evidence_url")} for hit in hits
+                    ]
+                    if any(not (h["identity_evidence_url"] or "").startswith("https://")
+                           for h in row["identity_precedents"]):
+                        raise ValueError("Precedente sem URL de identidade")
+                    counts[row["year"]] += 1
+            rows.append(row)
+    canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
+    proposals = [r for r in rows if r["club_id_candidate"] is not None]
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 4, 1978: 5}
+            or set(canonical) & {r["club_id_candidate"] for r in proposals}
+            or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
+        raise ValueError("Cobertura ou segregação divergente")
+    return {"schema_version": 1, "scope": "historical_identity_overlay_1977_1978", "rows": rows,
+            "canonical_count": 43, "base_null_count": 93, "proposed_count": len(proposals),
+            "remaining_unproposed_count": 93 - len(proposals), "proposed_by_year": dict(counts),
+            "approved_results": 0, "ranking_authorized": False}
+
+
+def build_review(*, root=ROOT):
+    return apply_overlay(prior_review(root=root), participation_review(root=root))
+
+
+if __name__ == "__main__":
+    print(json.dumps(build_review(), ensure_ascii=False, indent=2))
