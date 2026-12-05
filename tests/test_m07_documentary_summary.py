@@ -16,13 +16,13 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         before = build_public_data(**options)
         summary = build_summary()
         h = summary["historical_participations"]
-        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1995)))
+        self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 1997)))
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (923, 435, 80, 408))
+                         (971, 475, 124, 372))
         self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
         self.assertEqual(h["by_year"][1991]["canonical_links"], 18)
         self.assertEqual(h["by_year"][1992]["unresolved"], 3)
-        self.assertEqual([h["by_year"][y]["candidates"] for y in (1993, 1994)], [32, 24])
+        self.assertEqual([h["by_year"][y]["candidates"] for y in (1993, 1994, 1995, 1996)], [32, 24, 24, 24])
         self.assertEqual(h["candidates"], h["canonical_links"] + h["identity_proposals"] + h["unresolved"])
         self.assertEqual(summary["separate_1987_module_context"], {
             "verde": {"played_clubs": 16, "first_stage_matches": 64},
@@ -38,8 +38,8 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         self.assertEqual(summary["copa_do_brasil"]["finals_with_catalog_ids"], 31)
         self.assertEqual(summary["copa_do_brasil"]["isolated_identity_result_proposals"], 6)
         self.assertEqual((summary["libertadores"]["finals_documented"],
-                          summary["libertadores"]["candidate_claims"]), (45, 37))
-        self.assertEqual(summary["libertadores"]["years"], list(range(1981, 2026)))
+                          summary["libertadores"]["candidate_claims"]), (55, 41))
+        self.assertEqual(summary["libertadores"]["years"], list(range(1971, 2026)))
         self.assertEqual(summary["public_baseline"], {"approved_results": 54, "datasets": 10,
                          "ranking_authorized": False, "ranked_entries": 0})
         self.assertEqual(build_public_data(**options), before)
