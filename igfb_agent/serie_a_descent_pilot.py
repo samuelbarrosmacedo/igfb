@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2012 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2010 a 2025; sem integrar resultado público."""
 from .serie_a_admin_2013 import CBF_2014, STJ_RETROSPECTIVE, STJ_THEME
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
@@ -18,6 +18,18 @@ CBF_2025_EXPLICIT = (
 
 CBF_2015_EXPLICIT = CBF + "noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015"
 _B_PRESENCE = {
+    2010: {
+        "vitoria": CBF + "jogos/campeonato-brasileiro/serie-a/2011/vila-nova-x-vitoria/765649?view=escalacao",
+        "guarani": CBF + "jogos/campeonato-brasileiro/serie-a/2011/guarani-x-portuguesa/765683?view=escalacao",
+        "goias": CBF + "jogos/campeonato-brasileiro/serie-b/2011/asa-x-goias/765670?view=documentos",
+        "gremio_barueri": CBF + "jogos/campeonato-brasileiro/serie-b/2011/gremio-barueri-x-abc-f-c/765806?view=escalacao",
+    },
+    2011: {
+        "athletico_pr": CBF + "jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
+        "ceara": CBF + "jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
+        "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
+        "avai": CBF + "jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
+    },
     2012: {
         "sport": CBF + "jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
         "palmeiras": CBF + "jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
@@ -67,7 +79,7 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
     2013: ("https://imagens.cbf.com.br/201308/1939216081.pdf",
            "https://www.bolanaarea.com/brasileirao_2013.htm"),
@@ -75,6 +87,8 @@ _UNVERIFIED_RULES = {
            "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
 }
 _REGULATIONS = {
+    2010: ("https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5", None),
+    2011: ("https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5", None),
     2012: ("https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5", None),
     2013: (None, None),
     2014: (None, None),
@@ -96,6 +110,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2010: (
+        ("vitoria", 17, 42, None), ("guarani", 18, 37, None),
+        ("goias", 19, 33, None), ("gremio_barueri", 20, 28, None),
+    ),
+    2011: (
+        ("athletico_pr", 17, 41, None), ("ceara", 18, 39, None),
+        ("america_mg", 19, 37, None), ("avai", 20, 31, None),
+    ),
     2012: (
         ("sport", 17, 41, None), ("palmeiras", 18, 34, None),
         ("atletico_go", 19, 30, None), ("figueirense", 20, 30, None),
@@ -220,7 +242,7 @@ def reconcile(tables, identities):
             "administrative_sanctions_review": (
                 "see_separate_2013_dossier_no_sporting_classification" if year == 2013
                 else "reported_reversal_primary_record_unverified" if year == 2014
-                else "reported_plenary_decision_primary_record_unverified" if year == 2016
+                else "reported_plenary_decision_primary_record_unverified" if year in (2010, 2016)
                 else "reported_commission_decision_final_outcome_unverified" if year == 2018
                 else "out_of_scope_not_determined"
             ),
@@ -249,7 +271,17 @@ def reconcile(tables, identities):
                 "secondary_report_url": ("https://www.dgabc.com.br/Noticia/784701/"
                                          "criciuma-convence-stjd-e-recupera-pontos-no-brasileiro"),
                 "descent_causality_established": False,
-            } if year == 2014 else None),
+            } if year == 2014 else {
+                "club_id_candidate": "gremio_barueri",
+                "plenary_decision_date_reported": "2010-08-19",
+                "points_before_deduction_computed_as_3w_plus_d": 31,
+                "points_change_reported": -3,
+                "points_after_deduction_in_archive": 28,
+                "deduction_already_reflected_in_archive": True,
+                "secondary_report_url": ("https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2010/08/"
+                                         "prudente-perde-tres-pontos-no-brasileiro-e-cai-para-penultimo-lugar.html"),
+                "descent_causality_established": False,
+            } if year == 2010 else None),
             "separate_administrative_review": ({
                 "dossier_module": "serie_a_admin_2013",
                 "stj_theme_url": STJ_THEME,
