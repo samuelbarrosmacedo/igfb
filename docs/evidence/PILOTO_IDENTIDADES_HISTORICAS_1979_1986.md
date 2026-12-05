@@ -1,7 +1,7 @@
 # Propostas de identidade nas edições de 1979 a 1986
 
-O overlay reúne **87 vínculos candidatos de 23 identidades**, não participações novas.
-Após a ampliação de 44 a 80 vínculos, a revisão de 1979 acrescentou sete. Preserva 144 IDs
+O overlay reúne **90 vínculos candidatos de 24 identidades**, não participações novas.
+Após a ampliação de 44 a 80 vínculos, sete vínculos de 1979 e três ocorrências da Anapolina foram adicionados. Preserva 144 IDs
 canônicos e mantém 172 ocorrências sem proposta, num total de 403. Cada
 vínculo exige edição, hash do original, nome literal, rótulo documental,
 cidade ou localidade impressa e UF. A participação positiva vem dos lotes
@@ -49,5 +49,15 @@ das propostas deste lote. Em 1986, quando existir uma referência literal
 de ingresso, ela prevalece sobre o nome já normalizado pelo relatório.
 Nomes parecidos, localidades e campeonatos distintos não são unidos.
 Não altera catálogo, aprovação, publicações ou ranking.
+
+### Anapolina: três coordenadas adicionais
+
+O [histórico publicado pela Federação Goiana de Futebol](https://www.fgf.esp.br/pt/clubes/view.php?q=323)
+identifica a Associação Atlética Anapolina de Anápolis e cita as edições nacionais de 1978,
+1979, 1982 e 1984. O vínculo para 1978 permanece no lote correspondente. Nos arquivos
+deste lote, as coordenadas exatas são `AA Anapolina; Anápolis-GO; GO; Anapolina`
+(1979) e `Associação Atlética ANAPOLINA; cidade Anápolis; GO; Anapolina`
+(1982 e 1984). A proposta não homologa a divisão, não reclassifica a Taça de Prata
+nem atribui os registros ao Anápolis FC. Nenhum dado publicado muda.
 
 Verificação: `python -m igfb_agent.serie_a_historical_identity_1979_1986`.

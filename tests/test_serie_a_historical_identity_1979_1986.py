@@ -18,13 +18,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 87)
+        self.assertEqual(r["proposed_count"], 90)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
             "historical:nacional_am": 7, "historical:ferroviario_ce": 6, "historical:figueirense": 1,
-            "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2,
+            "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2, "historical:anapolina": 3,
             **dict.fromkeys(("historical:londrina", "historical:avai", "historical:chapecoense",
                              "historical:atletico_go", "historical:mixto", "historical:dom_bosco",
                              "historical:operario_varzea_grande"), 1),
@@ -78,6 +78,21 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         impostor["source_location"], impostor["source_uf"] = "Várzea Grande-MT", "MT"
         result = build_overlay(reports, self.archives, self.catalog)
         self.assertEqual(result, review)
+
+    def test_anapolina_matches_three_exact_coordinates(self):
+        r = build_review()
+        matches = [p for p in r["proposals"] if p["club_id_candidate"] == "historical:anapolina"]
+        self.assertEqual([(p["year"], p["source_location"], p["source_city"], p["source_uf"])
+                          for p in matches], [(1979, "Anápolis-GO", None, "GO"),
+                                               (1982, None, "Anápolis", "GO"),
+                                               (1984, None, "Anápolis", "GO")])
+        self.assertTrue(all(p["approved"] is False and p["club_id"] is None for p in matches))
+        reports = deepcopy(self.reports)
+        report = next(r for r in reports if r["year"] == 1982)
+        row = next(p for p in report["participants"] if p.get("source_name") == "Associação Atlética ANAPOLINA")
+        row["source_city"] = "Goiânia"
+        with self.assertRaisesRegex(ValueError, "coordenada"):
+            build_overlay(reports, self.archives, self.catalog)
 
     def test_public_snapshot_unchanged(self):
         s = dict(commit_sha="a" * 40, generated_at="2026-12-05T12:00:00Z")
