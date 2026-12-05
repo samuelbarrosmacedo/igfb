@@ -1,0 +1,143 @@
+"""Resumo local de evidência para M07; não alimenta a publicação ou o ranking."""
+from collections import Counter
+from importlib import import_module
+import json
+
+from .copa_do_brasil_final_review import build_review as copa_review
+from .public_export import build_public_data
+from .serie_a_descent_pilot import build_descent_pilot
+from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
+from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
+from .serie_a_historical_identity_completion import build_review as overlay_71
+from .serie_a_identity_review import build_identity_review
+from .serie_a_runner_up_review import compare_candidates
+
+# Adicione aqui somente pilotos já integrados e com contrato verificado.
+HISTORICAL_THROUGH = 1989
+SEPARATE_CONTEXT_YEARS = (1987,)
+CUP_RANGES = ((1991, 1995), (1996, 2000), (2001, 2005), (2006, 2010), (2011, 2015), (2016, 2020))
+
+
+def _report(module_name):
+    return import_module(f".{module_name}", __package__).build_review()
+
+
+def _candidate_only(report):
+    if report["approved_results"] != 0 or report["ranking_authorized"] is not False:
+        raise ValueError("O resumo local não aceita homologação ou ranking em lotes candidatos")
+
+
+def _rows_candidate_only(rows):
+    if any(row.get("approved") is not False for row in rows):
+        raise ValueError("Linha de pesquisa sem sinalização explícita de não homologação")
+
+
+def summarize_history(participation_reports, overlay_reports):
+    by_year = {}
+    for report in participation_reports:
+        _candidate_only(report)
+        for edition in report.get("editions", [report]):
+            year, rows = edition["year"], edition["participants"]
+            if year in by_year or not rows:
+                raise ValueError("Edição histórica duplicada ou sem ocorrências")
+            _rows_candidate_only(rows)
+            mapped = sum(row["club_id"] is not None for row in rows)
+            if mapped != edition["mapped_count"] or len(rows) != edition.get("participant_count", len(rows)):
+                raise ValueError("Contagem histórica divergente")
+            by_year[year] = {"candidates": len(rows), "canonical_links": mapped,
+                             "identity_proposals": 0, "unresolved": len(rows) - mapped}
+    overlaid_years = set()
+    for report in overlay_reports:
+        _candidate_only(report)
+        _rows_candidate_only(report["rows"])
+        grouped, linked, hits = Counter(), Counter(), Counter()
+        for row in report["rows"]:
+            year = row["year"]
+            grouped[year] += 1
+            if row["club_id"] is not None:
+                linked[year] += 1
+            if row["club_id_candidate"] is not None:
+                if row["club_id"] is not None:
+                    raise ValueError("Proposta de identidade não pode substituir ID canônico")
+                hits[year] += 1
+        if sum(hits.values()) != report["proposed_count"] or overlaid_years & grouped.keys():
+            raise ValueError("Propostas históricas sobrepostas ou com total divergente")
+        for year, count in grouped.items():
+            if (year not in by_year or count != by_year[year]["candidates"]
+                    or linked[year] != by_year[year]["canonical_links"]
+                    or hits[year] > by_year[year]["unresolved"]):
+                raise ValueError("Propostas sem base histórica correspondente")
+            by_year[year]["identity_proposals"] = hits[year]
+            by_year[year]["unresolved"] -= hits[year]
+        overlaid_years.update(grouped)
+    keys = ("candidates", "canonical_links", "identity_proposals", "unresolved")
+    return {"years": sorted(by_year), "by_year": dict(sorted(by_year.items())),
+            **{key: sum(data[key] for data in by_year.values()) for key in keys}}
+
+
+def summarize_finals(reports, competition):
+    years = set()
+    claims = set()
+    for report in reports:
+        _candidate_only(report)
+        if report["competition"] != competition:
+            raise ValueError("Competição divergente no lote de finais")
+        local_years = {e["year"] for e in report["editions"]}
+        if len(local_years) != len(report["editions"]) or local_years & years:
+            raise ValueError("Final em edição duplicada")
+        years.update(local_years)
+        _rows_candidate_only(report["candidates"])
+        for row in report["candidates"]:
+            key = (row["year"], row["outcome_claim"])
+            if row["year"] not in local_years or key in claims:
+                raise ValueError("Alegação duplicada ou sem final no acervo")
+            claims.add(key)
+    return {"finals_documented": len(years), "candidate_claims": len(claims), "years": sorted(years)}
+
+
+def build_summary():
+    history = summarize_history(
+        [_report(f"serie_a_participation_{a}_{a + 1}") for a in (1971, 1973, 1975, 1977)]
+        + [_report(f"serie_a_participation_{y}") for y in range(1979, HISTORICAL_THROUGH + 1)
+           if y not in SEPARATE_CONTEXT_YEARS],
+        [overlay_71(), overlay_75(), overlay_77()],
+    )
+    context = _report("serie_a_participation_1987_context")
+    _candidate_only(context)
+    if context["included_in_standard_participation"] is not False or context["year"] in history["years"]:
+        raise ValueError("Os módulos de 1987 devem permanecer fora do agregado ordinário")
+    identities, vices, transitions = build_identity_review(), compare_candidates(), build_descent_pilot()
+    for lot in [identities, vices, transitions]:
+        _candidate_only(lot)
+    rows = [row for e in transitions["editions"] for row in e["rows"]]
+    _rows_candidate_only(rows)
+    verified = transitions["candidates_with_verified_primary_rule_text"]
+    unverified = transitions["candidates_with_unverified_primary_rule_text"]
+    if len(rows) != verified + unverified:
+        raise ValueError("As presenças e a cobertura de regulamento não reconciliam")
+    public = build_public_data(generated_at="2026-12-05T00:00:00Z")
+    manifest, ranking = public["manifest.json"], public["ranking.json"]
+    return {
+        "schema_version": 1, "scope": "m07_documentary_only",
+        "historical_participations": history, "modern_participation_links": identities["mapped_candidates"],
+        "separate_1987_module_context": {name: {"played_clubs": module["played_club_count"],
+                                                   "first_stage_matches": module["numeric_fixtures"]}
+                                         for name, module in context["modules"].items()},
+        "serie_a_runners_up_reviewed": vices["confirmed_for_review"],
+        "transitions": {"observed": len(rows), "primary_rule_verified": verified,
+                        "primary_rule_unverified": unverified,
+                        "rule_years_pending": [e["year"] for e in transitions["editions"]
+                                               if not e["regulation"]["primary_text_verified"]]},
+        "copa_do_brasil": summarize_finals([copa_review()], "copa_do_brasil"),
+        "libertadores": summarize_finals(
+            [_report(f"libertadores_{a}_{b}_final_review") for a, b in CUP_RANGES]
+            + [_report("libertadores_final_review")], "libertadores"),
+        "public_baseline": {"approved_results": manifest["approved_results"],
+                            "datasets": len(manifest["datasets"]),
+                            "ranking_authorized": ranking["publication_authorized"],
+                            "ranked_entries": len(ranking["ranking"])},
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(build_summary(), ensure_ascii=False, indent=2))
