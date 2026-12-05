@@ -71,7 +71,7 @@ class DescentPilotTest(unittest.TestCase):
                    ("juventude", 19, 35, 2), ("sport", 20, 17, 9)],
         })
         for e in result["editions"]:
-            self.assertEqual(e["regulation"]["article"], {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
+            self.assertEqual(e["regulation"]["article"], {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
             self.assertEqual(e["next_serie_b_year"], e["year"] + 1)
             if e["year"] >= 2018:
                 self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
@@ -92,6 +92,8 @@ class DescentPilotTest(unittest.TestCase):
             self.assertIs(e["regulation"]["primary_text_verified"], False)
             self.assertIsNone(e["regulation"]["article"])
             self.assertTrue(all(r["next_serie_b_observed_position"] is None for r in e["rows"]))
+        self.assertEqual(e2003["regulation"]["article_number_in_secondary_transcription"], 15)
+        self.assertIn("netvasco", e2003["regulation"]["secondary_rule_transcription_url"])
         bras = next(r for r in e2005["rows"] if r["club_id_candidate"] == "brasiliense")
         self.assertEqual(bras["next_serie_b_participation_source_kind"], "contemporary_secondary")
         self.assertEqual(e2005["reported_competition_level_observation"]["annulled_fixtures"], 11)
@@ -163,28 +165,30 @@ class DescentPilotTest(unittest.TestCase):
         result = reconcile(self.tables, self.identities)
         e2012, e2013 = [e for e in result["editions"] if e["year"] in (2012, 2013)]
         self.assertEqual(e2012["regulation"]["article"], 12)
-        self.assertIsNone(e2013["regulation"]["article"])
+        self.assertEqual(e2013["regulation"]["article"], 12)
+        self.assertIs(e2013["regulation"]["primary_text_verified"], True)
+        self.assertTrue(e2013["regulation"]["document_url"].endswith("1939216081.pdf#page=6"))
         self.assertEqual(result["observed_serie_b_cases_with_separate_administrative_review"], 1)
         self.assertNotIn("fluminense", {r["club_id_candidate"] for r in e2013["rows"]})
         portuguesa = next(r for r in e2013["rows"] if r["club_id_candidate"] == "portuguesa")
         self.assertEqual(portuguesa["status"], "observed_serie_b_administrative_review")
         self.assertEqual(portuguesa["serie_a_points"], 44)
         self.assertEqual(len([r for r in e2013["rows"] if r["status"] ==
-                              "documentary_candidate_rule_primary_text_unverified"]), 3)
+                              "documentary_candidate"]), 3)
         dossier = e2013["separate_administrative_review"]
         self.assertIs(dossier["sporting_classification_authorized"], False)
         self.assertEqual(dossier["observed_2014_divisions"]["Fluminense"]["division"], "Série A")
         self.assertEqual(dossier["observed_2014_divisions"]["Portuguesa"]["division"], "Série B")
 
-    def test_2014_primary_rule_remains_unverified_and_2015_is_corroborated(self):
+    def test_2014_primary_rule_is_verified_but_administrative_case_stays_separate(self):
         result = reconcile(self.tables, self.identities)
         e2014, e2015 = [e for e in result["editions"] if e["year"] in (2014, 2015)]
-        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 56)
-        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 34)
-        self.assertIsNone(e2014["regulation"]["article"])
-        self.assertIsNone(e2014["regulation"]["document_url"])
-        self.assertIs(e2014["regulation"]["primary_text_verified"], False)
-        self.assertTrue(all(r["status"] == "documentary_candidate_rule_primary_text_unverified"
+        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 64)
+        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 26)
+        self.assertEqual(e2014["regulation"]["article"], 12)
+        self.assertTrue(e2014["regulation"]["document_url"].endswith("48489904.pdf#page=6"))
+        self.assertIs(e2014["regulation"]["primary_text_verified"], True)
+        self.assertTrue(all(r["status"] == "documentary_candidate"
                             for r in e2014["rows"]))
         report = e2014["reported_administrative_observation"]
         self.assertIs(report["suspensive_effect_documented"], True)

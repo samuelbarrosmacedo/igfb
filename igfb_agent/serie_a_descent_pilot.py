@@ -123,9 +123,9 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
-    2003: (None, "https://feeds.folha.uol.com.br/folha/especial/2003/campeonatobrasileiro/regulamento.shtml"),
+    2003: (None, "https://www.netvasco.com.br/futebol/brasileiro2003/regulamento.html"),
     2004: (None, "https://coxanautas.com.br/noticia/brasileirao/regulamento-do-brasileirao-20043/"),
     2005: (None, "https://www.netvasco.com.br/futebol/brasileiro2005/regulamento.html"),
     2006: (None, "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html"),
@@ -133,10 +133,6 @@ _UNVERIFIED_RULES = {
     2008: (None, "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html"),
     2009: (None, ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
                   "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html")),
-    2013: ("https://imagens.cbf.com.br/201308/1939216081.pdf",
-           "https://www.bolanaarea.com/brasileirao_2013.htm"),
-    2014: ("https://conteudo.cbf.com.br/cdn/201403/48489904.pdf",
-           "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
 }
 _REGULATIONS = {
     2003: (None, None),
@@ -149,8 +145,8 @@ _REGULATIONS = {
     2010: ("https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5", None),
     2011: ("https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5", None),
     2012: ("https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5", None),
-    2013: (None, None),
-    2014: (None, None),
+    2013: ("https://conteudo.cbf.com.br/cdn/201308/1939216081.pdf#page=6", None),
+    2014: ("https://conteudo.cbf.com.br/cdn/201403/48489904.pdf#page=6", None),
     2015: ("https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=11", None),
     2016: ("https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=11", None),
     2017: ("https://pt.slideshare.net/slideshow/o-regulamento-da-srie-a-de-2017/73112281", None),
@@ -345,7 +341,7 @@ def reconcile(tables, identities):
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
                 "primary_text_verified": year not in _UNVERIFIED_RULES,
-                "article_number_in_secondary_transcription": {2004: 18, 2005: 14, 2006: 14, 2008: 14}.get(year),
+                "article_number_in_secondary_transcription": {2003: 15, 2004: 18, 2005: 14, 2006: 14, 2008: 14}.get(year),
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
                 "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
             },
