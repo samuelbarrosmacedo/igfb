@@ -1,6 +1,6 @@
 import json
 import unittest
-from igfb_agent.observatory import build_observatory
+from igfb_agent.observatory import ROOT, build_observatory
 from igfb_agent.serie_a_runner_up_review import _read_final_table, compare_candidates
 
 
