@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "scope_note": "Cinco finais documentadas, quatro alegações brasileiras. Placares na ordem campeão/vice. 1991 é contexto sem alegação; em 1992 e 1994 os pênaltis ocorreram após o tempo regulamentar e não integram o agregado.",
+  "editions": [
+    {
+      "year": 1991,
+      "edition_id": "libertadores:1991",
+      "evidence": {
+        "evidence_id": "libertadores-final-1991",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "La Época (fac-símile contemporâneo no acervo Colo-Colo)",
+            "url": "https://memoriacolocolina.cl/wp-content/uploads/2021/05/la-epoca-cc-campeon.pdf#page=9",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "TVN (registro contemporâneo)",
+            "url": "https://www.tvn.cl/entretencion/deculto/colo-colo-1991-campeon-copa-libertadores-de-america-2732438",
+            "legs": [
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "CL",
+          "name": "Colo-Colo"
+        },
+        "runner_up": {
+          "country": "PY",
+          "name": "Olimpia"
+        },
+        "matches": [
+          {
+            "played_on": "1991-05-29",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1991-06-05",
+            "score_90": [
+              3,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              0
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          3,
+          0
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1992,
+      "edition_id": "libertadores:1992",
+      "evidence": {
+        "evidence_id": "libertadores-final-1992",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "São Paulo",
+            "url": "https://www.saopaulofc.net/campeao-da-conmebol-libertadores-de-1992/",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "São Paulo",
+            "url": "https://www.saopaulofc.net/minuto-a-minuto-do-jogo-em-que-a-america-foi-conquistada/",
+            "legs": [
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "primary_club_chronology",
+          "url": "https://www.saopaulofc.net/minuto-a-minuto-do-jogo-em-que-a-america-foi-conquistada/"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Newell’s Old Boys"
+        },
+        "matches": [
+          {
+            "played_on": "1992-06-10",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1992-06-17",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": [
+              3,
+              2
+            ]
+          }
+        ],
+        "aggregate": [
+          1,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-1992",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "edition_id": "libertadores:1993",
+      "evidence": {
+        "evidence_id": "libertadores-final-1993",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "São Paulo",
+            "url": "https://www.saopaulofc.net/30-anos-do-bicampeonato-da-copa-libertadores/",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "runner_up": {
+          "country": "CL",
+          "name": "Universidad Católica"
+        },
+        "matches": [
+          {
+            "played_on": "1993-05-19",
+            "score_90": [
+              5,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              5,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1993-05-26",
+            "score_90": [
+              0,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              2
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          5,
+          3
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-1993",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "edition_id": "libertadores:1994",
+      "evidence": {
+        "evidence_id": "libertadores-final-1994",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Vélez",
+            "url": "https://velez.com.ar/homenajes/notas/2018/08/30/152407_velez-campeon-de-america-1994",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "primary_club_chronology",
+          "url": "https://velez.com.ar/homenajes/notas/2018/08/30/152407_velez-campeon-de-america-1994"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Vélez Sarsfield"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "sao_paulo"
+        },
+        "matches": [
+          {
+            "played_on": "1994-08-24",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1994-08-31",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": [
+              5,
+              3
+            ]
+          }
+        ],
+        "aggregate": [
+          1,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sao_paulo",
+          "evidence_id": "libertadores-final-1994",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "edition_id": "libertadores:1995",
+      "evidence": {
+        "evidence_id": "libertadores-final-1995",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Grêmio",
+            "url": "https://gremio.net/titulos/titulo/42",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "gremio"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "Atlético Nacional"
+        },
+        "matches": [
+          {
+            "played_on": "1995-08-23",
+            "score_90": [
+              3,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              3,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1995-08-30",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          4,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "libertadores-final-1995",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    }
+  ]
+}
