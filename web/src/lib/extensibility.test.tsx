@@ -106,10 +106,10 @@ describe("Extensibilidade do catálogo sem componentes específicos", () => {
     d["observatory.json"].seasons.push(2027);
     mount(<Season data={d} />);
     expect(
-      screen.getByRole("heading", { name: "O futebol em 2027." }),
+      screen.getByRole("heading", { name: "Temporada 2027" }),
     ).toBeTruthy();
     expect(
-      screen.getByText("Fora do recorte histórico de cálculo"),
+      screen.getByText("Consulta · fora do ranking"),
     ).toBeTruthy();
     expect(d["methodology.json"].scope.last_year).toBe(2025);
   });

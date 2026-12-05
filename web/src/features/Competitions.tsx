@@ -20,7 +20,7 @@ export const sportStates = {
   in_review: "Em revisão",
   disputed: "Contestado",
   provisional: "Provisório",
-  official_final: "Resultado oficial · não homologado IGFB",
+  official_final: "Oficial · sem pontos no IGFB",
 };
 export const editionStates = {
   research: "Em pesquisa",
@@ -96,8 +96,7 @@ export function RecordList({
   return (
     <>
       <p className="section-note">
-        Informações esportivas em pesquisa. Nenhum destes registros alimenta o
-        ranking homologado.
+        Nenhum destes registros alimenta o ranking IGFB.
       </p>
       <Select
         label="Tipo de informação"
@@ -166,11 +165,11 @@ export function RecordList({
             cell: ({ row: { original: r } }) => (
               <>
                 <StatusBadge kind="gold">{sportStates[r.status]}</StatusBadge>
-                <CatalogSources data={data} ids={r.source_ids} />
-                <small>
-                  Atualizado: {dateLabel(r.updated_at)} · revisão {r.revision}:{" "}
-                  {r.revision_note}
-                </small>
+                <details className="record-revision">
+                  <summary>Fontes e revisão</summary>
+                  <CatalogSources data={data} ids={r.source_ids} />
+                  <small>{dateLabel(r.updated_at)} · revisão {r.revision}: {r.revision_note}</small>
+                </details>
               </>
             ),
           },
@@ -394,41 +393,44 @@ export function CompetitionProfile({ data }: { data: PublicData }) {
               : "DOSSIÊ DA COMPETIÇÃO"
           }
           title={e ? `${c.name} · ${e.label}` : c.name}
-          description={c.eligibility_note}
+          description={e ? undefined : c.eligibility_note}
         />
       </div>
       {e && <AcceptedChampion data={data} editionId={e.id} />}
-      <div className="profile-meta">
-        <code>{e?.id ?? c.id}</code>
-        {c.organizer && <span>{c.organizer}</span>}
-        {c.state && <span>{c.state}</span>}
-        {e?.updated_at && <span>Atualização: {dateLabel(e.updated_at)}</span>}
-      </div>
-      <CatalogSources data={data} ids={c.identity_source_ids} />
+      <details className="method-document">
+        <summary>Sobre a competição</summary>
+        <div className="profile-meta">
+          <code>{e?.id ?? c.id}</code>
+          {c.organizer && <span>{c.organizer}</span>}
+          {c.state && <span>{c.state}</span>}
+          {e?.updated_at && <span>Atualização: {dateLabel(e.updated_at)}</span>}
+        </div>
+        {e && <p>{c.eligibility_note}</p>}
+        <CatalogSources data={data} ids={c.identity_source_ids} />
+      </details>
       {e ? (
         <>
-          <section className="section">
+          {e.participant_ids.length > 0 && <section className="section">
             <h2>Participantes cadastrados</h2>
-            {e.participant_ids.length ? (
-              <div className="year-tags">
+            <div className="year-tags">
                 {e.participant_ids.map((id) => (
                   <Link key={id} to={`/clubes/${id}`}>
                     {data["clubs.json"].clubs.find((c) => c.id === id)?.name}
                   </Link>
                 ))}
-              </div>
-            ) : (
-              <p className="empty-note">
-                Lista de participantes ainda não disponível.
-              </p>
-            )}
-          </section>
+            </div>
+          </section>}
           <section className="section">
-            <h2>O que está documentado</h2>
+            <h2>Registros da edição</h2>
             <RecordList
               data={data}
               records={catalog.records.filter((r) => r.edition_id === e.id)}
             />
+            {e.id === "brasileirao:2026" && (
+              <a className="text-link" href={catalog.sources.find((source) => source.id === "cbf-brasileirao-2026-tabela" && e.source_ids.includes(source.id))?.url}>
+                Classificação completa na CBF
+              </a>
+            )}
             <CatalogSources data={data} ids={e.source_ids} />
           </section>
           {historical && <CandidateClaims data={data} editionId={e.id} />}
@@ -454,8 +456,7 @@ export function Season({ data }: { data: PublicData }) {
     <>
       <PageHeading
         eyebrow="TEMPORADA ATUAL E ARQUIVO"
-        title={`O futebol em ${year}.`}
-        description="Acompanhe as edições e os registros disponíveis. Resultados esportivos e homologação IGFB são etapas distintas."
+        title={`Temporada ${year}`}
       />
       <div className="toolbar">
         <Select
@@ -466,27 +467,14 @@ export function Season({ data }: { data: PublicData }) {
         />
         <StatusBadge kind="gold">
           {year > catalog.historical_scope.last_year
-            ? "Fora do recorte histórico de cálculo"
-            : "Recorte histórico · homologação pendente"}
+            ? "Consulta · fora do ranking"
+            : "Arquivo histórico"}
         </StatusBadge>
       </div>
-      <p className="section-note">
-        Atualização por registros do repositório. Não há coleta automática de
-        placares em tempo real.
-      </p>
       <EditionLinks
         data={data}
         editions={editions.filter((e) => e.year === year)}
       />
-      <div className="section-banner">
-        <p>
-          A virada do calendário não homologa resultados nem encerra
-          competições. O estado de cada edição depende das fontes.
-        </p>
-        <Link to="/pesquisa" className="text-link">
-          Acompanhar a pesquisa
-        </Link>
-      </div>
     </>
   );
 }

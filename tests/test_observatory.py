@@ -31,7 +31,7 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual(len(history),55)
         self.assertEqual(len({r["edition_id"] for r in history}),55)
         self.assertEqual(collections.Counter(r["status"] for r in history),{"provisional":54,"disputed":1})
-        self.assertEqual(len([e for e in catalog["editions"] if e["competition_id"]=="brasileirao"]),55)
+        self.assertEqual(len([e for e in catalog["editions"] if e["competition_id"]=="brasileirao" and e["year"]<=2025]),55)
         self.assertTrue(any(c["id"]=="sport" for c in catalog["clubs"]))
         disputed=next(r for r in history if r["edition_id"]=="brasileirao:1987")
         self.assertEqual(disputed["club_ids"],["sport","flamengo"])
@@ -80,6 +80,21 @@ class ObservatoryTests(unittest.TestCase):
         self.assertTrue(all(r["status"]=="official_final" for r in rows))
         self.assertTrue(all("cbf-brasileirao-2025-encerramento" in r["source_ids"] for r in rows[-4:]))
         self.assertEqual(docs["ranking.json"]["approved_results"],0)
+        self.assertEqual(docs["ranking.json"]["ranking"],[])
+
+    def test_2026_is_consultation_only(self):
+        docs=build_public_data(current_year=2026)
+        o=docs["observatory.json"]
+        e=next(e for e in o["editions"] if e["id"]=="brasileirao:2026")
+        self.assertEqual(e["status"],"finished")
+        rows=[r for r in o["records"] if r["edition_id"]==e["id"]]
+        self.assertEqual([(r["club_ids"][0],r["position"],r["value"]) for r in rows],
+                         [("flamengo",1,82),("palmeiras",2,75),("cruzeiro",3,72),("fluminense",4,63)])
+        self.assertTrue(all(r["status"]=="official_final" and "cbf-brasileirao-2026-tabela" in r["source_ids"] for r in rows))
+        self.assertEqual(docs["manifest.json"]["scope"]["last_year"],2025)
+        self.assertEqual(docs["manifest.json"]["approved_results"],54)
+        self.assertNotIn(e["id"],{x["id"] for x in docs["editions.json"]["editions"]})
+        self.assertFalse(docs["ranking.json"]["publication_authorized"])
         self.assertEqual(docs["ranking.json"]["ranking"],[])
 
     def test_new_season_and_rollover_do_not_change_historical_scope(self):

@@ -111,7 +111,7 @@ test("novo clube, estadual, edição, 2027 e registros provisórios aparecem sem
   });
   await page.goto("./#/temporada");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "O futebol em 2027.",
+    "Temporada 2027",
   );
   await page.getByRole("link", { name: /Estadual Sintético/ }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
@@ -142,8 +142,9 @@ test("novo clube, estadual, edição, 2027 e registros provisórios aparecem sem
   pack = packageData(d);
   await page.reload();
   await expect(
-    page.getByText("Resultado oficial · não homologado IGFB", { exact: true }),
+    page.getByText("Oficial · sem pontos no IGFB", { exact: true }),
   ).toBeVisible();
+  await page.getByText("Fontes e revisão", { exact: true }).click();
   await expect(page.getByText(/revisão 2: Correção sintética/)).toBeVisible();
   await page.goto("./#/ranking");
   await expect(page.getByText("Publicação bloqueada")).toBeVisible();
@@ -162,7 +163,7 @@ test("falha de dataset não exibe snapshot parcial e recuperação funciona", as
   await page.unroute("**/data/snapshots/**/observatory.json");
   await page.getByRole("button", { name: "Tentar novamente" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "O futebol em",
+    "Temporada",
   );
 });
 test("escudos reais carregam e imagem indisponível mantém o nome", async ({

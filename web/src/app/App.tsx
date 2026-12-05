@@ -123,14 +123,6 @@ export default function App() {
       >
         Pular para o conteúdo
       </a>
-      <div className="topline">
-        <div className="container">
-          <span>HISTÓRIA. MÉTODO. FUTEBOL.</span>
-          <span className="topline-status">
-            <span /> PESQUISA EM ANDAMENTO
-          </span>
-        </div>
-      </div>
       <header className="site-header">
         <div className="container header-inner">
           <Link to="/" className="brand" aria-label="IGFB — início">

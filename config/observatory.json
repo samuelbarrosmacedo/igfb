@@ -589,6 +589,20 @@
         "cbf-brasileirao-2025-encerramento"
       ],
       "updated_at": "2026-12-04T23:59:00Z"
+    },
+    {
+      "id": "brasileirao:2026",
+      "competition_id": "brasileirao",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "league",
+      "participant_ids": [],
+      "source_ids": [
+        "cbf-brasileirao-2026-tabela",
+        "cbf-brasileirao-2026-encerramento"
+      ],
+      "updated_at": "2026-12-05T23:38:47Z"
     }
   ],
   "sources": [
@@ -667,6 +681,20 @@
       "url": "https://futebolpaulista.com.br/Repositorio/Noticia/22914/5983_1.pdf#page=16",
       "publisher": "FPF",
       "note": "Guia oficial identifica Associação Desportiva São Caetano, sem confundir com outras associações locais.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cbf-brasileirao-2026-tabela",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?doc=Tabela+Detalhada",
+      "publisher": "CBF",
+      "note": "Classificação final da Série A após 38 rodadas. A tabela completa está na CBF.",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cbf-brasileirao-2026-encerramento",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/brasileirao-2026-flamengo-termina-com-o-4-melhor-aproveitamento-de-um-campeao-nos-pontos-corridos",
+      "publisher": "CBF",
+      "note": "Confirma o título do Flamengo e os 82 pontos em 38 rodadas.",
       "checked_on": "2026-12-05"
     }
   ],
@@ -858,6 +886,99 @@
       "updated_at": "2026-12-04T23:59:00Z",
       "revision": 1,
       "revision_note": "Recorte documental: quatro primeiros e quatro rebaixados. O dado esportivo não homologa nem atribui pontos no IGFB."
+    },
+    {
+      "id": "brasileirao:2026:standing:flamengo",
+      "edition_id": "brasileirao:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "flamengo"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2026-tabela",
+        "cbf-brasileirao-2026-encerramento"
+      ],
+      "label": "Campeão",
+      "phase": "Após a 38ª rodada",
+      "position": 1,
+      "value": 82,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-05T23:38:47Z",
+      "revision": 1,
+      "revision_note": "Primeiros quatro colocados conforme a CBF; sem efeito na pontuação do IGFB."
+    },
+    {
+      "id": "brasileirao:2026:standing:palmeiras",
+      "edition_id": "brasileirao:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "palmeiras"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2026-tabela"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a 38ª rodada",
+      "position": 2,
+      "value": 75,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-05T23:38:47Z",
+      "revision": 1,
+      "revision_note": "Primeiros quatro colocados conforme a CBF; sem efeito na pontuação do IGFB."
+    },
+    {
+      "id": "brasileirao:2026:standing:cruzeiro",
+      "edition_id": "brasileirao:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "cruzeiro"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2026-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 3,
+      "value": 72,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-05T23:38:47Z",
+      "revision": 1,
+      "revision_note": "Primeiros quatro colocados conforme a CBF; sem efeito na pontuação do IGFB."
+    },
+    {
+      "id": "brasileirao:2026:standing:fluminense",
+      "edition_id": "brasileirao:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fluminense"
+      ],
+      "source_ids": [
+        "cbf-brasileirao-2026-tabela"
+      ],
+      "label": "Classificação final",
+      "phase": "Após a 38ª rodada",
+      "position": 4,
+      "value": 63,
+      "unit": "pontos na tabela da Série A",
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2026-12-05T23:38:47Z",
+      "revision": 1,
+      "revision_note": "Primeiros quatro colocados conforme a CBF; sem efeito na pontuação do IGFB."
     }
   ]
 }
