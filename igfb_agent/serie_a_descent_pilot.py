@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2008 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2006 a 2025; sem integrar resultado público."""
 from .serie_a_admin_2013 import CBF_2014, STJ_RETROSPECTIVE, STJ_THEME
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
@@ -18,6 +18,18 @@ CBF_2025_EXPLICIT = (
 
 CBF_2015_EXPLICIT = CBF + "noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015"
 _B_PRESENCE = {
+    2006: {
+        "ponte_preta": CBF + "jogos/campeonato-brasileiro/serie-b/2007/gremio-barueri-futebol-ltda-x-ponte-preta/764169",
+        "fortaleza": CBF + "jogos/campeonato-brasileiro/serie-b/2007/vitoria-x-fortaleza/764046?view=escalacao",
+        "sao_caetano": CBF + "jogos/campeonato-brasileiro/serie-b/2007/sao-caetano-x-crb/764270",
+        "santa_cruz": CBF + "jogos/campeonato-brasileiro/serie-b/2007/santa-cruz-x-coritiba/764307?view=escalacao",
+    },
+    2007: {
+        "corinthians": CBF + "jogos/campeonato-brasileiro/serie-b/2008/america-x-corinthians/764688",
+        "juventude": CBF + "jogos/campeonato-brasileiro/serie-a/2008/parana-x-juventude/764416?view=escalacao",
+        "parana": CBF + "jogos/campeonato-brasileiro/serie-a/2008/parana-x-juventude/764416?view=escalacao",
+        "america_rn": CBF + "jogos/campeonato-brasileiro/serie-b/2008/america-x-corinthians/764688",
+    },
     2008: {
         "figueirense": ("https://www.jb.com.br/capa/noticias/2009/08/25/amp/"
                         "figueirense-deixa-escapar-vitoria-de-virada-contra-o-ipatinga.html"),
@@ -94,8 +106,10 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2006: None, 2007: None, 2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
+    2006: (None, "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html"),
+    2007: (None, "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
     2008: (None, "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html"),
     2009: (None, ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
                   "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html")),
@@ -105,6 +119,8 @@ _UNVERIFIED_RULES = {
            "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
 }
 _REGULATIONS = {
+    2006: (None, None),
+    2007: (None, None),
     2008: (None, None),
     2009: (None, None),
     2010: ("https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5", None),
@@ -130,6 +146,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2006: (
+        ("ponte_preta", 17, 39, None), ("fortaleza", 18, 38, None),
+        ("sao_caetano", 19, 36, None), ("santa_cruz", 20, 28, None),
+    ),
+    2007: (
+        ("corinthians", 17, 44, None), ("juventude", 18, 41, None),
+        ("parana", 19, 41, None), ("america_rn", 20, 17, None),
+    ),
     2008: (
         ("figueirense", 17, 44, None), ("vasco", 18, 40, None),
         ("portuguesa", 19, 38, None), ("ipatinga", 20, 35, None),
@@ -271,7 +295,7 @@ def reconcile(tables, identities):
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
                 "primary_text_verified": year not in _UNVERIFIED_RULES,
-                "article_number_in_secondary_transcription": 14 if year == 2008 else None,
+                "article_number_in_secondary_transcription": 14 if year in (2006, 2008) else None,
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
                 "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
             },
