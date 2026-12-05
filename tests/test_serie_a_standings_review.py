@@ -47,13 +47,24 @@ class SerieAStandingsReviewTests(unittest.TestCase):
         self.assertEqual(len(rows), 20)
         self.assertFalse(any(r.relegation_label for r in rows))
 
+    def test_structured_implicit_tags_and_separators(self):
+        header = ["Pos", "Team", "PTS", "M", "W", "D", "L", "GF", "GA"]
+        def tr(cells):
+            return "<tr>" + "".join(f"<td>{x}" for x in cells)
+        html = "<table>" + tr(header)
+        for n in range(1, 21):
+            html += tr([n, f"Clube {n}", 38, 38, 10, 8, 20, 35, 50])
+            if n == 1:
+                html += '<tr><td colspan="23">\n'
+        self.assertEqual(len(parse_table((html + "</table>").encode(), 2018)), 20)
+
     def test_archive_real_tables(self):
         report = build_review()
         tables = {t["year"]: t for t in report["tables"]}
         self.assertEqual(set(tables) | {g["year"] for g in report["gaps"]},
                          set(range(2003, 2026)))
         print("SERIE_A_REVIEW", {k: v for k, v in report.items() if k != "tables"}, flush=True)
-        self.assertGreaterEqual(len(tables), 18, f"Edições rejeitadas: {report['gaps']}")
+        self.assertGreaterEqual(len(tables), 19, f"Edições rejeitadas: {report['gaps']}")
         self.assertEqual(len(tables[2003]["rows"]), 24)
         self.assertEqual(len(tables[2005]["rows"]), 22)
         self.assertEqual(tables[2007]["rows"][-1]["played"], 38)

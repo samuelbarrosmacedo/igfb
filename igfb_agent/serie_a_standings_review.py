@@ -72,10 +72,24 @@ class _Cells(HTMLParser):
         self.row = None
         self.cell = None
 
+    def _finish_cell(self):
+        if self.cell is not None and self.row is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+        self.cell = None
+
+    def _finish_row(self):
+        self._finish_cell()
+        if self.row is not None and any(self.row):
+            self.rows.append(self.row)
+        self.row = None
+
     def handle_starttag(self, tag, attrs):
+        # O original usa tags td/tr sem fechamento, permitido pelo HTML.
         if tag == "tr":
+            self._finish_row()
             self.row = []
         elif tag in {"td", "th"} and self.row is not None:
+            self._finish_cell()
             self.cell = []
 
     def handle_data(self, data):
@@ -83,13 +97,14 @@ class _Cells(HTMLParser):
             self.cell.append(data)
 
     def handle_endtag(self, tag):
-        if tag in {"td", "th"} and self.cell is not None and self.row is not None:
-            self.row.append(" ".join("".join(self.cell).split()))
-            self.cell = None
-        elif tag == "tr" and self.row is not None:
-            self.rows.append(self.row)
-            self.row = None
-            self.cell = None
+        if tag in {"td", "th"}:
+            self._finish_cell()
+        elif tag in {"tr", "table"}:
+            self._finish_row()
+
+    def close(self):
+        super().close()
+        self._finish_row()
 
 
 def _structured_2018(text):
