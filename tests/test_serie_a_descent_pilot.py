@@ -13,7 +13,7 @@ class DescentPilotTest(unittest.TestCase):
         cls.tables = build_review()["tables"]
         cls.identities = build_identity_review()["rows"]
 
-    def test_corroborates_twelve_editions_without_approval(self):
+    def test_corroborates_fourteen_editions_without_approval(self):
         result = build_descent_pilot()
         self.assertEqual(result, reconcile(self.tables, self.identities))
         self.assertEqual(result["approved_results"], 0)
@@ -24,6 +24,10 @@ class DescentPilotTest(unittest.TestCase):
             for e in result["editions"]
         }
         self.assertEqual(summaries, {
+            2012: [("sport", 17, 41, None), ("palmeiras", 18, 34, None),
+                   ("atletico_go", 19, 30, None), ("figueirense", 20, 30, None)],
+            2013: [("portuguesa", 17, 44, None), ("vasco", 18, 44, None),
+                   ("ponte_preta", 19, 37, None), ("nautico", 20, 20, None)],
             2014: [("vitoria", 17, 38, None), ("bahia", 18, 37, None),
                    ("botafogo", 19, 34, None), ("criciuma", 20, 32, None)],
             2015: [("avai", 17, 42, None), ("vasco", 18, 41, None),
@@ -50,25 +54,42 @@ class DescentPilotTest(unittest.TestCase):
                    ("juventude", 19, 35, 2), ("sport", 20, 17, 9)],
         })
         for e in result["editions"]:
-            self.assertEqual(e["regulation"]["article"], {2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
+            self.assertEqual(e["regulation"]["article"], {2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
             self.assertEqual(e["next_serie_b_year"], e["year"] + 1)
             if e["year"] >= 2018:
                 self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
-            if e["year"] not in (2014, 2016, 2018):
+            if e["year"] not in (2013, 2014, 2016, 2018):
                 self.assertEqual(e["administrative_sanctions_review"], "out_of_scope_not_determined")
             self.assertTrue(all(r["approved"] is False for r in e["rows"]))
         self.assertEqual(
             [e["year"] for e in result["editions"] if e["cbf_direct_descent_report_url"]], [2015, 2025]
         )
-        for e in result["editions"][8:10]:
+        for e in result["editions"][10:12]:
             self.assertIn(f"regulamento-campeonato-brasileiro-{e['year']}.pdf#page=6",
                           e["regulation"]["document_url"])
 
+    def test_2013_actual_divisions_are_not_counterfactual_sporting_results(self):
+        result = reconcile(self.tables, self.identities)
+        e2012, e2013 = result["editions"][:2]
+        self.assertEqual(e2012["regulation"]["article"], 12)
+        self.assertIsNone(e2013["regulation"]["article"])
+        self.assertEqual(result["observed_serie_b_cases_with_separate_administrative_review"], 1)
+        self.assertNotIn("fluminense", {r["club_id_candidate"] for r in e2013["rows"]})
+        portuguesa = next(r for r in e2013["rows"] if r["club_id_candidate"] == "portuguesa")
+        self.assertEqual(portuguesa["status"], "observed_serie_b_administrative_review")
+        self.assertEqual(portuguesa["serie_a_points"], 44)
+        self.assertEqual(len([r for r in e2013["rows"] if r["status"] ==
+                              "documentary_candidate_rule_primary_text_unverified"]), 3)
+        dossier = e2013["separate_administrative_review"]
+        self.assertIs(dossier["sporting_classification_authorized"], False)
+        self.assertEqual(dossier["observed_2014_divisions"]["Fluminense"]["division"], "Série A")
+        self.assertEqual(dossier["observed_2014_divisions"]["Portuguesa"]["division"], "Série B")
+
     def test_2014_primary_rule_remains_unverified_and_2015_is_corroborated(self):
         result = reconcile(self.tables, self.identities)
-        e2014, e2015 = result["editions"][:2]
-        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 44)
-        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 4)
+        e2014, e2015 = result["editions"][2:4]
+        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 48)
+        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 8)
         self.assertIsNone(e2014["regulation"]["article"])
         self.assertIsNone(e2014["regulation"]["document_url"])
         self.assertIs(e2014["regulation"]["primary_text_verified"], False)
@@ -98,7 +119,7 @@ class DescentPilotTest(unittest.TestCase):
 
     def test_2016_2017_preserve_nominal_evidence_without_inventing_cbf_positions(self):
         result = reconcile(self.tables, self.identities)
-        for edition in result["editions"][2:4]:
+        for edition in result["editions"][4:6]:
             self.assertIsNone(edition["serie_a_cbf_table_url"])
             self.assertIsNone(edition["next_serie_b_cbf_table_url"])
             for row in edition["rows"]:
@@ -106,7 +127,7 @@ class DescentPilotTest(unittest.TestCase):
                 self.assertIsNone(row["serie_a_cbf_observed_points"])
                 self.assertIsNone(row["next_serie_b_observed_position"])
                 self.assertIn(f'/serie-b/{edition["year"] + 1}/', row["next_serie_b_participation_evidence_url"])
-        reported = result["editions"][2]["reported_administrative_observation"]
+        reported = result["editions"][4]["reported_administrative_observation"]
         self.assertEqual(reported["club_id_candidate"], "santa_cruz")
         self.assertEqual(reported["points_after_deduction_reported"], 28)
         self.assertIs(reported["descent_causality_established"], False)
