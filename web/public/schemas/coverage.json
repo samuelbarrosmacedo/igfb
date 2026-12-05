@@ -35,8 +35,9 @@
       "maximum": 9007199254740991
     },
     "approved_results": {
-      "type": "number",
-      "const": 0
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 54
     },
     "catalogued_sources": {
       "type": "integer",

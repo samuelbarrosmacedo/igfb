@@ -74,8 +74,9 @@
       "additionalProperties": false
     },
     "approved_results": {
-      "type": "number",
-      "const": 0
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 54
     },
     "scope": {
       "type": "object",

@@ -11,8 +11,9 @@
       "const": "research_in_progress"
     },
     "approved_results": {
-      "type": "number",
-      "const": 0
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 54
     },
     "source_commit": {
       "type": "string",
@@ -60,7 +61,10 @@
     },
     "audit_status": {
       "type": "string",
-      "const": "research_state_checked_results_not_homologated"
+      "enum": [
+        "research_state_checked_results_not_homologated",
+        "scoped_serie_a_champions_homologated"
+      ]
     },
     "files": {
       "minItems": 10,

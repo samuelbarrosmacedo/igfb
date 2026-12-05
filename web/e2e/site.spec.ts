@@ -133,3 +133,16 @@ test("Brasileirão 2025: mostra classificação documentada sem ligar ao ranking
   await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1987");
   await expect(page.getByText("A RDP 06/2011 revoga", { exact: false }).first()).toBeVisible();
 });
+
+test("aceite histórico limitado não desbloqueia ranking", async ({ page }) => {
+  await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1971");
+  const accepted = page.locator("section").filter({
+    has: page.getByRole("heading", { name: "Campeão homologado no IGFB" }),
+  });
+  await expect(accepted.getByRole("link", { name: "Atlético-MG" })).toBeVisible();
+  await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1987");
+  await expect(page.getByRole("heading", { name: "Campeão homologado no IGFB" })).toHaveCount(0);
+  await page.goto("./#/ranking");
+  await expect(page.getByText("Publicação bloqueada")).toBeVisible();
+  await expect(page.locator(".gate-stat strong")).toHaveText("54");
+});

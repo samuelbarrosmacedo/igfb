@@ -55,7 +55,7 @@ export function Ranking({ data }: { data: PublicData }) {
             icon: ShieldCheck,
             title: "Homologar",
             text: "Registrar decisão, revisor, justificativa e possibilidade de revogação.",
-            state: "Nenhum resultado aprovado",
+            state: coverage.approved_results ? "Campeões da Série A homologados parcialmente" : "Nenhum resultado aprovado",
           },
           {
             icon: Flag,

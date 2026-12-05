@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_champions_1971_2025_except_1987",
+  "review_version": {
+    "path": "docs/evidence/REVISAO_CAMPEOES_SERIE_A.md",
+    "commit": "b137bb65b3c637e03e79f4175fa7afd7980313da",
+    "sha256": "086c3375aa2924d21722c4281df2c08573d1503f36c65c1de12cdd79e95b7c4a"
+  },
+  "reviewer": "Mantenedor do IGFB",
+  "decided_at": "2026-12-05T03:23:26Z",
+  "rationale": "Aceite expresso do mantenedor em resposta à solicitação de revisão da lista versionada. Limitado aos campeões não controversos; 1987 exige tratamento próprio. Não aprova outros critérios, calibração nem publicação de ranking.",
+  "decisions": [
+    {
+      "year": 1971,
+      "club": "atletico_mg",
+      "evidence_id": "rsssf-a-1971"
+    },
+    {
+      "year": 1972,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-1972"
+    },
+    {
+      "year": 1973,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-1973"
+    },
+    {
+      "year": 1974,
+      "club": "vasco",
+      "evidence_id": "rsssf-a-1974"
+    },
+    {
+      "year": 1975,
+      "club": "internacional",
+      "evidence_id": "rsssf-a-1975"
+    },
+    {
+      "year": 1976,
+      "club": "internacional",
+      "evidence_id": "rsssf-a-1976"
+    },
+    {
+      "year": 1977,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-1977"
+    },
+    {
+      "year": 1978,
+      "club": "guarani",
+      "evidence_id": "rsssf-a-1978"
+    },
+    {
+      "year": 1979,
+      "club": "internacional",
+      "evidence_id": "rsssf-a-1979"
+    },
+    {
+      "year": 1980,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-1980"
+    },
+    {
+      "year": 1981,
+      "club": "gremio",
+      "evidence_id": "rsssf-a-1981"
+    },
+    {
+      "year": 1982,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-1982"
+    },
+    {
+      "year": 1983,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-1983"
+    },
+    {
+      "year": 1984,
+      "club": "fluminense",
+      "evidence_id": "rsssf-a-1984"
+    },
+    {
+      "year": 1985,
+      "club": "coritiba",
+      "evidence_id": "rsssf-a-1985"
+    },
+    {
+      "year": 1986,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-1986"
+    },
+    {
+      "year": 1988,
+      "club": "bahia",
+      "evidence_id": "rsssf-a-1988"
+    },
+    {
+      "year": 1989,
+      "club": "vasco",
+      "evidence_id": "rsssf-a-1989"
+    },
+    {
+      "year": 1990,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-1990"
+    },
+    {
+      "year": 1991,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-1991"
+    },
+    {
+      "year": 1992,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-1992"
+    },
+    {
+      "year": 1993,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-1993"
+    },
+    {
+      "year": 1994,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-1994"
+    },
+    {
+      "year": 1995,
+      "club": "botafogo",
+      "evidence_id": "rsssf-a-1995"
+    },
+    {
+      "year": 1996,
+      "club": "gremio",
+      "evidence_id": "rsssf-a-1996"
+    },
+    {
+      "year": 1997,
+      "club": "vasco",
+      "evidence_id": "rsssf-a-1997"
+    },
+    {
+      "year": 1998,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-1998"
+    },
+    {
+      "year": 1999,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-1999"
+    },
+    {
+      "year": 2000,
+      "club": "vasco",
+      "evidence_id": "rsssf-a-2000"
+    },
+    {
+      "year": 2001,
+      "club": "athletico_pr",
+      "evidence_id": "rsssf-a-2001"
+    },
+    {
+      "year": 2002,
+      "club": "santos",
+      "evidence_id": "rsssf-a-2002"
+    },
+    {
+      "year": 2003,
+      "club": "cruzeiro",
+      "evidence_id": "rsssf-a-2003"
+    },
+    {
+      "year": 2004,
+      "club": "santos",
+      "evidence_id": "rsssf-a-2004"
+    },
+    {
+      "year": 2005,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-2005"
+    },
+    {
+      "year": 2006,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-2006"
+    },
+    {
+      "year": 2007,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-2007"
+    },
+    {
+      "year": 2008,
+      "club": "sao_paulo",
+      "evidence_id": "rsssf-a-2008"
+    },
+    {
+      "year": 2009,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-2009"
+    },
+    {
+      "year": 2010,
+      "club": "fluminense",
+      "evidence_id": "rsssf-a-2010"
+    },
+    {
+      "year": 2011,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-2011"
+    },
+    {
+      "year": 2012,
+      "club": "fluminense",
+      "evidence_id": "rsssf-a-2012"
+    },
+    {
+      "year": 2013,
+      "club": "cruzeiro",
+      "evidence_id": "rsssf-a-2013"
+    },
+    {
+      "year": 2014,
+      "club": "cruzeiro",
+      "evidence_id": "rsssf-a-2014"
+    },
+    {
+      "year": 2015,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-2015"
+    },
+    {
+      "year": 2016,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-2016"
+    },
+    {
+      "year": 2017,
+      "club": "corinthians",
+      "evidence_id": "rsssf-a-2017"
+    },
+    {
+      "year": 2018,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-2018"
+    },
+    {
+      "year": 2019,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-2019"
+    },
+    {
+      "year": 2020,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-2020"
+    },
+    {
+      "year": 2021,
+      "club": "atletico_mg",
+      "evidence_id": "rsssf-a-2021"
+    },
+    {
+      "year": 2022,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-2022"
+    },
+    {
+      "year": 2023,
+      "club": "palmeiras",
+      "evidence_id": "rsssf-a-2023"
+    },
+    {
+      "year": 2024,
+      "club": "botafogo",
+      "evidence_id": "rsssf-a-2024"
+    },
+    {
+      "year": 2025,
+      "club": "flamengo",
+      "evidence_id": "rsssf-a-2025"
+    }
+  ]
+}
