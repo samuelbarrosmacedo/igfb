@@ -1,0 +1,7 @@
+# Copa João Havelange 2000: Azul e oitavas
+
+Prova isolada do arquivo RSSSF Brasil `br2000.bin`. Não é uma decisão de equivalência entre os módulos e não entra na série ordinária, em ranking ou em classificação homologada.
+
+- **Módulo Azul:** a lista nominal de 25 participantes e as duas tabelas delimitam o bloco. Foram conferidos os 300 pares distintos com placares numéricos e datas, 24 partidas por clube. Roster, tabela e jogo têm aliases explícitos da edição; América-MG não é América-RN nem Atlético-MG. As notas [1], [2] e [2*] descrevem enquadramentos de um cenário que não ocorreu ou contexto de protesto e não são política de pontuação.
+- **Oitavas gerais:** são outro papel documental, com 16 participações atestadas em oito confrontos de dois jogos. O catálogo de evidência preserva placar na ordem esquerda/direita da fonte em ambas as pernas (não implica ser mandante nas duas). São 12 do Azul, três do Amarelo (Paraná, São Caetano, Remo) e um da fase conjunta Verde/Branco (Malutrom). Para os quatro há também placar de testemunho no bloco de origem. Não se deduz status para nenhum outro integrante dos demais módulos. Os 12 do Azul já constam no primeiro conjunto; 25+16 não significa 41 clubes distintos.
+- **Exclusões:** interpretações de acesso/descenso, desempenho contrafactual, pontos e demais fases, inclusive o registro de abandono da final, não entram nesse piloto. IDs ausentes continuam nulos; nenhum candidato aprovado.

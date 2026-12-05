@@ -5,6 +5,7 @@ import json
 
 from .copa_do_brasil_final_review import build_review as copa_review
 from .copa_do_brasil_historical_final_review import build_review as copa_historical_review
+from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
@@ -12,11 +13,13 @@ from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
 from .serie_a_historical_identity_1979_1986 import build_review as overlay_79
 from .serie_a_historical_identity_1988_1990 import build_review as overlay_88
 from .serie_a_historical_identity_1991_1996 import build_review as overlay_91
+from .serie_a_historical_identity_1997_1999 import build_review as overlay_97
 from .serie_a_historical_identity_completion import build_review as overlay_71
 from .serie_a_identity_review import build_identity_review
 from .serie_a_participation_1991_1992 import build_review as review_91_92
 from .serie_a_participation_1995_1996 import build_review as review_95_96
 from .serie_a_participation_1997_1998 import build_review as review_97_98
+from .serie_a_participation_2001_2002 import build_review as review_01_02
 from .serie_a_runner_up_review import compare_candidates
 
 # Adicione aqui somente pilotos já integrados e com contrato verificado.
@@ -130,13 +133,24 @@ def build_summary():
         + [_report(f"serie_a_participation_{y}") for y in (1993, 1994)]
         + [review_95_96(y) for y in (1995, 1996)]
         + [review_97_98(y) for y in (1997, 1998)]
-        + [_report("serie_a_participation_1999")],
-        [overlay_71(), overlay_75(), overlay_77(), overlay_79(), overlay_88(), overlay_91()],
+        + [_report("serie_a_participation_1999")]
+        + [review_01_02(y) for y in (2001, 2002)],
+        [overlay_71(), overlay_75(), overlay_77(), overlay_79(), overlay_88(), overlay_91(), overlay_97()],
     )
     context = _report("serie_a_participation_1987_context")
     _candidate_only(context)
     if context["included_in_standard_participation"] is not False or context["year"] in history["years"]:
         raise ValueError("Os módulos de 1987 devem permanecer fora do agregado ordinário")
+    modular = context_2000()
+    _candidate_only(modular)
+    if modular["ordinary_participation_rollup_authorized"] is not False or modular["year"] in history["years"]:
+        raise ValueError("A Copa João Havelange deve permanecer fora do agregado ordinário")
+    azul, oitavas = modular["blue_phase_candidates"], modular["overall_round_of_16_candidates"]
+    _rows_candidate_only(azul + oitavas)
+    blue_names = {r["source_table_name"] for r in azul}
+    playoff_names = {r["match_name"] for r in oitavas}
+    if blue_names & playoff_names != {r["match_name"] for r in oitavas if r["module_origin"] == "azul"}:
+        raise ValueError("Os recortes modulares não reconciliam pelos nomes da tabela Azul")
     identities, vices, transitions = build_identity_review(), compare_candidates(), build_descent_pilot()
     for lot in [identities, vices, transitions]:
         _candidate_only(lot)
@@ -154,6 +168,11 @@ def build_summary():
         "separate_1987_module_context": {name: {"played_clubs": module["played_club_count"],
                                                    "first_stage_matches": module["numeric_fixtures"]}
                                          for name, module in context["modules"].items()},
+        "separate_2000_module_context": {
+            "blue_clubs": len(azul), "blue_matches": modular["blue_phase_numeric_fixtures"],
+            "round_of_16_clubs": len(oitavas), "round_of_16_origins": modular["overall_round_of_16_origins"],
+            "distinct_clubs_in_both_scopes": len(blue_names | playoff_names),
+        },
         "serie_a_runners_up_reviewed": vices["confirmed_for_review"],
         "transitions": {"observed": len(rows), "primary_rule_verified": verified,
                         "primary_rule_unverified": unverified,
