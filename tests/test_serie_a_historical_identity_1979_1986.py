@@ -18,13 +18,16 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 80)
+        self.assertEqual(r["proposed_count"], 87)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
             "historical:nacional_am": 7, "historical:ferroviario_ce": 6, "historical:figueirense": 1,
             "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2,
+            **dict.fromkeys(("historical:londrina", "historical:avai", "historical:chapecoense",
+                             "historical:atletico_go", "historical:mixto", "historical:dom_bosco",
+                             "historical:operario_varzea_grande"), 1),
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -64,6 +67,17 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         row["source_location"] = "Manaus-PA"
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(reports, self.archives, self.catalog)
+
+    def test_operario_varzea_grande_does_not_absorb_homonyms(self):
+        review = build_review()
+        row = next(p for p in review["proposals"] if p["club_id_candidate"] == "historical:operario_varzea_grande")
+        self.assertEqual((row["year"], row["source_location"], row["source_label"]),
+                         (1979, "Várzea Grande-MT", "Operário-MT"))
+        reports = deepcopy(self.reports)
+        impostor = next(p for p in reports[0]["participants"] if p.get("source_table_name") == "Operário-MS")
+        impostor["source_location"], impostor["source_uf"] = "Várzea Grande-MT", "MT"
+        result = build_overlay(reports, self.archives, self.catalog)
+        self.assertEqual(result, review)
 
     def test_public_snapshot_unchanged(self):
         s = dict(commit_sha="a" * 40, generated_at="2026-12-05T12:00:00Z")

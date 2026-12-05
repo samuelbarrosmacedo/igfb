@@ -1,8 +1,8 @@
 # Propostas de identidade nas edições de 1979 a 1986
 
-O overlay reúne **80 vínculos candidatos de 16 identidades**, não participações novas.
-A ampliação acrescentou 36 vínculos ao lote original de 44; preserva 144 IDs
-canônicos e mantém 179 ocorrências sem proposta, num total de 403. Cada
+O overlay reúne **87 vínculos candidatos de 23 identidades**, não participações novas.
+Após a ampliação de 44 a 80 vínculos, a revisão de 1979 acrescentou sete. Preserva 144 IDs
+canônicos e mantém 172 ocorrências sem proposta, num total de 403. Cada
 vínculo exige edição, hash do original, nome literal, rótulo documental,
 cidade ou localidade impressa e UF. A participação positiva vem dos lotes
 versionados da Série A; as páginas institucionais identificam o clube e
@@ -26,6 +26,17 @@ não servem, por si sós, para inferir em quais edições ele jogou.
 | América de Belo Horizonte | 1 | [História do clube](https://www.americafc.com.br/o-clube) |
 | Gama (DF) | 2 | [Federação de Futebol do DF](https://ffdf.com.br/pt/clubes/view.php?q=324) |
 | Criciúma (SC) | 2 | [CBF](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/20019) |
+
+Os sete vínculos adicionais estão circunscritos à edição de 1979:
+
+- [Londrina](https://www.londrinaesporteclube.com.br/clube/nossa-historia) e
+  [Atlético Goianiense](https://www.atleticogoianiense.com.br/o-clube/historia.html)
+  documentam a própria campanha naquele ano.
+- [Avaí](https://avai.com.br/clube/historia/) e [Chapecoense](https://chapecoense.com/nossa-historia/)
+  confirmam nome e origem. A campanha vem do acervo da edição.
+- O [Arquivo Público de Mato Grosso](https://www.apmt.mt.gov.br/en/w/onde-a-arena-vai-mal-mais-um-time-no-nacional-onde-vai-bem-um-time-tamb%C3%A9m)
+  identifica Mixto e Dom Bosco, ambos de Cuiabá, e o Operário de Várzea Grande
+  entre os participantes. Este não é o Operário de Campo Grande ou o de Ponta Grossa.
 
 Criciúma em 1986 exige o registro positivo de passagem do grupo H ao L
 do piloto de participação; a origem literal fica apenas SC, sem preencher
