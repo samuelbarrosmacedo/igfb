@@ -2920,3 +2920,21 @@ td small {
     font-size: 1.6rem;
   }
 }
+
+/* Compact standings: key figures fit without sideways scrolling on mobile. */
+.season-standings {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0 0 1rem;
+  font-size: .875rem;
+}
+.season-standings caption { text-align: left; padding-bottom: .65rem; color: #b3c0aa; }
+.season-standings td, .season-standings th { padding: .55rem .35rem; text-align: left; border-bottom: 1px solid var(--line); }
+.season-standings thead th { color: #aabb9e; }
+.season-standings td { font-variant-numeric: tabular-nums; }
+.season-standings tbody th { font-weight: 500; }
+.season-team { display: flex; align-items: center; gap: .5rem; }
+.season-team .club-mark { flex: none; width: 29px; height: 30px; font-size: .8rem; border-bottom-width: 1px; }
+.season-team .club-mark img { max-width: 26px; max-height: 26px; object-fit: contain; }
+.season-picker { display: flex; flex-direction: column; gap: .35rem; color: #b3c0aa; }
+.season-picker select { background: #1c281c; color: #f2f3ea; border: 1px solid #60764b; min-height: 44px; padding: .4rem .65rem; }

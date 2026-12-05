@@ -1,0 +1,134 @@
+"""Generate the public read-only cup finals view; independent of scoring and approvals."""
+
+import argparse
+from importlib import import_module
+import json
+from pathlib import Path
+from urllib.parse import urlparse
+
+from .m07_documentary_summary import CUP_RANGES
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / "web/src/data/editorial-cups.json"
+ROLES = (("champion", "Campeão"), ("runner_up", "Vice-campeão"))
+COMPETITIONS = {
+    "copa_do_brasil": (
+        "copa_do_brasil_final_review",
+        "copa_do_brasil_historical_final_review",
+    ),
+    "libertadores": tuple(f"libertadores_{start}_{end}_final_review" for start, end in CUP_RANGES)
+        + ("libertadores_final_review",),
+}
+EXPECTED_YEARS = {
+    "copa_do_brasil": set(range(1989, 2026)),
+    "libertadores": set(range(1971, 2026)),
+}
+
+
+def _name(value):
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("Nome editorial ausente")
+    return value
+
+
+def _final_rows(edition, clubs):
+    final = edition["final"]
+    if "champion" in final or "runner_up" in final:
+        finalists = {key: final[key] for key, _ in ROLES}
+    else:
+        finalists = {c["outcome_claim"]: c for c in edition["claims"]}
+        if len(finalists) != len(edition["claims"]):
+            raise ValueError(f"Papéis repetidos em {edition['edition_id']}")
+        if "external_runner_up" in final:
+            if "runner_up" in finalists or "club_id" in final["external_runner_up"]:
+                raise ValueError(f"Vice externo já identificado em {edition['edition_id']}")
+            finalists["runner_up"] = final["external_runner_up"]
+        if set(finalists) != {key for key, _ in ROLES}:
+            raise ValueError(f"Campeão e vice não identificados em {edition['edition_id']}")
+    rows = []
+    for key, role in ROLES:
+        row = finalists[key]
+        club_id = row.get("club_id")
+        if club_id is not None:
+            name = _name(clubs[club_id])
+        else:
+            name = _name(row.get("name"))
+        rows.append({"name": name, "clubId": club_id, "role": role})
+    if len({(row["clubId"], row["name"]) for row in rows}) != 2:
+        raise ValueError(f"Finalistas duplicados em {edition['edition_id']}")
+    return rows
+
+
+def _source(evidence):
+    if "sources" in evidence:
+        source = evidence["sources"][0]
+        label, url = source["publisher"], source["url"]
+    elif "cbf_url" in evidence:
+        label, url = "CBF", evidence["cbf_url"]
+    else:
+        label, url = evidence["publisher"], evidence["url"]
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or not parsed.hostname:
+        raise ValueError("Fonte editorial exige HTTPS")
+    return {"label": _name(label), "url": url}
+
+
+def build_editorial_cups(*, root=ROOT):
+    root = Path(root)
+    catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
+    clubs = {club["id"]: club["name"] for club in catalog["clubs"]}
+    items = []
+    for competition, modules in COMPETITIONS.items():
+        seasons = {}
+        for module in modules:
+            report = import_module(f".{module}", __package__).build_review(root=root)
+            if report["ranking_authorized"] is not False or report["approved_results"] != 0:
+                raise ValueError("Relatório editorial precisa manter ranking e homologação separados")
+            for edition in report["editions"]:
+                year = edition["year"]
+                if edition["edition_id"] != f"{competition}:{year}" or year in seasons:
+                    raise ValueError(f"Edição editorial inválida ou duplicada: {competition}/{year}")
+                seasons[year] = {
+                    "competition": competition,
+                    "year": year,
+                    "source": _source(edition["evidence"]),
+                    "rows": _final_rows(edition, clubs),
+                }
+        if set(seasons) != EXPECTED_YEARS[competition]:
+            raise ValueError(f"Cobertura editorial divergente: {competition}")
+        items.extend(seasons[year] for year in sorted(seasons))
+    # A edição de 2026 é editorial e não amplia o intervalo homologável.
+    items.extend([
+        {"competition": "libertadores", "year": 2026,
+         "source": {"label": "CBF", "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/palmeiras-e-campeao-da-conmebol-libertadores-pela-quarta-vez"},
+         "rows": [{"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Campeão"},
+                  {"name": "Estudiantes", "clubId": None, "role": "Vice-campeão"}]},
+        {"competition": "copa_do_brasil", "year": 2026, "scheduled": True,
+         "source": {"label": "CBF · programação da final", "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"},
+         "rows": [{"name": clubs["gremio"], "clubId": "gremio", "role": "Finalista"},
+                  {"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Finalista"}]},
+    ])
+    return items
+
+
+def render(items):
+    return "[\n" + ",\n".join(
+        json.dumps(item, ensure_ascii=False, separators=(",", ":")) for item in items
+    ) + "\n]\n"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="confere se o JSON foi gerado deste código")
+    args = parser.parse_args()
+    body = render(build_editorial_cups())
+    if args.check:
+        if OUTPUT.read_text(encoding="utf-8") != body:
+            parser.exit(1, "Arquivo editorial das copas está desatualizado.\n")
+    else:
+        OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+        OUTPUT.write_text(body, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,6 +1,7 @@
+import { EditionResults, editorialCupEditions, hasEditorialResults } from "./EditionResults";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import {
   PageHeading,
   ClubMark,
@@ -20,7 +21,7 @@ export const sportStates = {
   in_review: "Em revisão",
   disputed: "Contestado",
   provisional: "Provisório",
-  official_final: "Oficial · sem pontos no IGFB",
+  official_final: "Resultado oficial",
 };
 export const editionStates = {
   research: "Em pesquisa",
@@ -30,7 +31,8 @@ export const editionStates = {
   cancelled: "Cancelada",
 };
 export function allEditions(data: PublicData): SportingEdition[] {
-  const extra = data["observatory.json"].editions;
+  const catalogued = data["observatory.json"].editions;
+  const extra = [...catalogued, ...editorialCupEditions.filter(e => !catalogued.some(c => c.id === e.id))];
   return [
     ...data["editions.json"].editions
       .filter((e) => !extra.some((x) => x.id === e.id))
@@ -96,7 +98,7 @@ export function RecordList({
   return (
     <>
       <p className="section-note">
-        Nenhum destes registros alimenta o ranking IGFB.
+        Pontos da competição, não do ranking histórico do IGFB.
       </p>
       <Select
         label="Tipo de informação"
@@ -357,6 +359,14 @@ export function Competitions({ data }: { data: PublicData }) {
     </>
   );
 }
+function EditionPicker({ competition, edition, editions }: { competition: string; edition: string; editions: SportingEdition[] }) {
+  const navigate = useNavigate();
+  return (
+    <select value={edition} onChange={(event) => navigate(`/competicoes/${competition}/edicoes/${encodeURIComponent(event.target.value)}`)}>
+      {editions.map(option => <option value={option.id} key={option.id}>{option.label}</option>)}
+    </select>
+  );
+}
 export function CompetitionProfile({ data }: { data: PublicData }) {
   const { id, editionId } = useParams();
   const catalog = data["observatory.json"];
@@ -376,6 +386,8 @@ export function CompetitionProfile({ data }: { data: PublicData }) {
     );
   const historical =
     e && data["editions.json"].editions.find((x) => x.id === e.id);
+  const detailedRecords = e ? catalog.records.filter(r => r.edition_id === e.id) : [];
+  const editor = e && hasEditorialResults(e);
   return (
     <>
       <Link
@@ -396,7 +408,18 @@ export function CompetitionProfile({ data }: { data: PublicData }) {
           description={e ? undefined : c.eligibility_note}
         />
       </div>
-      {e && <AcceptedChampion data={data} editionId={e.id} />}
+      {e && (
+        <>
+          <div className="toolbar">
+            <label className="season-picker">
+              <span>Temporada</span>
+              <EditionPicker competition={c.id} edition={e.id} editions={editions} />
+            </label>
+          </div>
+          <EditionResults data={data} edition={e} />
+          <AcceptedChampion data={data} editionId={e.id} />
+        </>
+      )}
       <details className="method-document">
         <summary>Sobre a competição</summary>
         <div className="profile-meta">
@@ -420,19 +443,19 @@ export function CompetitionProfile({ data }: { data: PublicData }) {
                 ))}
             </div>
           </section>}
-          <section className="section">
-            <h2>Registros da edição</h2>
-            <RecordList
-              data={data}
-              records={catalog.records.filter((r) => r.edition_id === e.id)}
-            />
-            {e.id === "brasileirao:2026" && (
-              <a className="text-link" href={catalog.sources.find((source) => source.id === "cbf-brasileirao-2026-tabela" && e.source_ids.includes(source.id))?.url}>
-                Classificação completa na CBF
-              </a>
-            )}
-            <CatalogSources data={data} ids={e.source_ids} />
-          </section>
+          {detailedRecords.length > 0 && (editor ? (
+            <details className="method-document">
+              <summary>Registros e fontes da edição</summary>
+              <RecordList data={data} records={detailedRecords} />
+              <CatalogSources data={data} ids={e.source_ids} />
+            </details>
+          ) : (
+            <section className="section">
+              <h2>Registros da edição</h2>
+              <RecordList data={data} records={detailedRecords} />
+              <CatalogSources data={data} ids={e.source_ids} />
+            </section>
+          ))}
           {historical && <CandidateClaims data={data} editionId={e.id} />}
         </>
       ) : (

@@ -1,3 +1,4 @@
+import { hasEditorialResults } from "./EditionResults";
 import { useState } from "react";
 import { useSearchParams, Link } from "react-router-dom";
 import { PageHeading, StatusBadge, SourcesList } from "../components/Shared";
@@ -30,14 +31,16 @@ export function Timeline({ data }: { data: PublicData }) {
   ).sort();
   const history = (id: string) =>
     data["editions.json"].editions.find((e) => e.id === id);
+  const sourced = (e: (typeof editions)[number]) => hasEditorialResults(e) ||
+    e.source_ids.length > 0 || !!history(e.id)?.source_ids.length;
   const visible = editions
     .filter(
       (e) =>
         (decade === "all" || Math.floor(e.year / 10) * 10 === Number(decade)) &&
         (state === "all" ||
           (state === "lead_found"
-            ? !!history(e.id)?.source_ids.length
-            : !history(e.id)?.source_ids.length)),
+            ? sourced(e)
+            : !sourced(e))),
     )
     .sort((a, b) => a.year - b.year);
   const choose = (id: string) => {
@@ -104,15 +107,13 @@ export function Timeline({ data }: { data: PublicData }) {
             {visible.map((e) => (
               <button
                 key={e.id}
-                className={`${history(e.id)?.source_ids.length ? "lead_found" : "no_lead"} ${selected.id === e.id ? "selected" : ""}`}
+                className={`${sourced(e) ? "lead_found" : "no_lead"} ${selected.id === e.id ? "selected" : ""}`}
                 onClick={() => choose(e.id)}
                 aria-pressed={selected.id === e.id}
               >
                 <strong>{e.year}</strong>
                 <span>
-                  {history(e.id)?.source_ids.length
-                    ? "Com pistas"
-                    : editionStates[e.status]}
+                  {e.status === "research" && sourced(e) ? "Com fontes" : editionStates[e.status]}
                 </span>
               </button>
             ))}

@@ -1,5 +1,6 @@
+import json
 import unittest
-from igfb_agent.observatory import build_observatory
+from igfb_agent.observatory import ROOT, build_observatory
 from igfb_agent.serie_a_runner_up_review import _read_final_table, compare_candidates
 
 
@@ -32,4 +33,10 @@ class RunnerUpEvidenceTests(unittest.TestCase):
         for cid in ("bangu", "bragantino", "vitoria", "portuguesa", "sao_caetano"):
             self.assertTrue(ids[cid]["identity_source_ids"])
             self.assertLessEqual(set(ids[cid]["identity_source_ids"]), sources)
-            self.assertIsNone(ids[cid]["crest"])
+            crest = ids[cid]["crest"]
+            if crest is not None:
+                self.assertEqual(cid, "vitoria")
+                entries = json.loads((ROOT / "config/crest_sources.json").read_text())["sources"]
+                reviewed = next(item for item in entries if item["club_id"] == cid)
+                self.assertEqual(crest["source_url"], reviewed["source_url"])
+                self.assertEqual(crest["license"], reviewed["license"])
