@@ -1,0 +1,11 @@
+# Libertadores 2006–2010: finais documentadas, sem homologação
+
+O recorte científico contém cinco finais, dez partidas e seis alegações candidatas de clubes brasileiros: dois títulos do Internacional e quatro vices (São Paulo, Grêmio, Fluminense e Cruzeiro). Os demais finalistas contextualizam as partidas e não geram alegações. Nenhuma aprovação, pontuação, exportação pública ou alteração do ranking.
+
+- **2006**: internacional × sao_paulo, 08-09 2–1, 08-16 2–2. [São Paulo (1)](https://www.saopaulofc.net/sao-paulo-luta-muito-mas-perde-no-morumbi/); [Internacional (2)](https://tour.internacional.com.br/clube/titulos/campeao-da-libertadores-da-america).
+- **2007**: Boca Juniors × gremio, 06-13 3–0, 06-20 2–0. [AFA (1 e 2)](https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america); [Boca Juniors (1 e 2)](https://www.bocajuniors.com.ar/copas/copa-libertadores).
+- **2008**: LDU Quito × fluminense, 06-25 4–2, 07-02 1–3. [FERJ (1)](https://fferj.com.br/noticias/ldu-surpreende-o-fluminense--4-a-2); [FERJ (2)](https://fferj.com.br/noticias/nos-penaltis--flu-perde-a-libertadores); [CONMEBOL (2)](https://gol.conmebol.com/libertadores/pt-br/video/fluminense-1-3-x-1-3-ldu-final-libertadores-2008); [Fluminense (2)](https://fluminense.com.br/noticia/vitoria-sobre-o-cuiaba-reafirma-forca-da-torcida-do-fluminense-no-maracana).
+- **2009**: Estudiantes de La Plata × cruzeiro, 07-08 0–0, 07-15 2–1. [AFA (1 e 2)](https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america); [Estudiantes (1 e 2)](https://estudiantesdelaplata.com/historia/).
+- **2010**: internacional × Chivas Guadalajara, 08-11 2–1, 08-18 3–2. [Chivas (1)](https://www.chivasdecorazon.com.mx/es/noticias/22617/Celebra-el-Estadio-Omnilife-su-cuarto-aniversario); [Internacional (1 e 2)](https://internacional.com.br/clube/titulos/bicampeao-da-libertadores-da-america).
+
+As datas são mês-dia, e os placares seguem campeão/vice, não mandante/visitante. Em 2008 a volta foi 1–3 nos 90 minutos na ordem LDU/Fluminense, com 0–0 na prorrogação; o acumulado terminou 5–5 e a LDU venceu nos pênaltis por 3–1. As cobranças não integram o placar de campo nem o agregado. A FERJ registrou a realização da prorrogação, distinta do resultado nos pênaltis; Fluminense confirma a data do jogo, pois a matéria pós-jogo saiu no dia seguinte.
