@@ -51,9 +51,10 @@ class HistoricalIdentityOverlayTest(unittest.TestCase):
             build_overlay(editions)
 
     def test_public_export_is_unchanged(self):
-        before = build_public_data()
+        export_options = {"generated_at": "2026-12-05T00:00:00Z"}
+        before = build_public_data(**export_options)
         result = build_review()
-        self.assertEqual(build_public_data(), before)
+        self.assertEqual(build_public_data(**export_options), before)
         self.assertEqual(before["manifest.json"]["approved_results"], 54)
         self.assertEqual(before["ranking.json"]["ranking"], [])
         self.assertIs(before["ranking.json"]["publication_authorized"], False)
