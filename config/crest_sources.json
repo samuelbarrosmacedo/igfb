@@ -91,6 +91,20 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Madureira_EC_(RJ).svg",
       "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
       "attribution": "Madureira Esporte Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "mirassol",
+      "file": "Mirassol_Futebol_Clube_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mirassol_Futebol_Clube_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Mirassol Futebol Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "vitoria",
+      "file": "Esporte_Clube_Vitória_(2024).svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_%282024%29.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Esporte Clube Vitória; Wikimedia Commons"
     }
   ]
 }

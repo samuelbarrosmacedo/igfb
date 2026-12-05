@@ -1,0 +1,34 @@
+{
+  "Remo": {
+    "path": "assets/identities/editorial-remo-9dc1d20b2396.svg",
+    "sha256": "9dc1d20b23966300a6479c640a7715e5382d9bff9413230ea5e4a545c4682a26",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clube_do_Remo.svg",
+    "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+    "attribution": "Clube do Remo; Wikimedia Commons",
+    "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+  },
+  "Chapecoense": {
+    "path": "assets/identities/editorial-chapecoense-26ecc3ee650e.svg",
+    "sha256": "26ecc3ee650eb28f85ccf73a393705468eb33704a92c0244c31fb006076395e3",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg",
+    "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+    "attribution": "Associação Chapecoense de Futebol; Wikimedia Commons",
+    "usage_note": "Uso editorial de identificação; sem endosso. Arquivo sem alterações."
+  },
+  "Fluminense": {
+    "path": "assets/identities/editorial-fluminense-a88cd584c456.svg",
+    "sha256": "a88cd584c456d9d352b169e683214517778cb4bee07781629c62df7a5f1259bc",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fluminense_Football_Club.svg",
+    "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+    "attribution": "Fluminense Football Club; Wikimedia Commons",
+    "usage_note": "Uso editorial de identificação; sem endosso. Removida apenas a declaração DTD externa legada; desenho inalterado. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+  },
+  "Coritiba": {
+    "path": "assets/identities/editorial-coritiba-adb3f155d118.svg",
+    "sha256": "adb3f155d1185bf8f1c186d4e05c14a42d6767e08371efccfd91c13c7d7205d3",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coritiba_Foot_Ball_Club_logo.svg",
+    "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+    "attribution": "Coritiba Foot Ball Club; Wikimedia Commons",
+    "usage_note": "Uso editorial de identificação; sem endosso. Uma referência local interna foi substituída pelo retângulo idêntico; desenho inalterado. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+  }
+}

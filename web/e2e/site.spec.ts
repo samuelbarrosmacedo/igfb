@@ -77,9 +77,8 @@ test("clubes, comparação e filtros do almanaque", async ({ page }) => {
   ).toBeVisible();
   await page.getByRole("combobox", { name: "Competição" }).click();
   await page.getByRole("option", { name: "Libertadores", exact: true }).click();
-  await expect(page.getByRole("status")).toContainText(
-    "ainda não foi incorporado",
-  );
+  await expect(page.getByRole("button", { name: /2026/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("link", { name: "Ver resultados da edição" })).toHaveAttribute("href", /libertadores%3A2026/);
 });
 test("simulação separada, restauração e teclado", async ({ page }) => {
   await page.goto("./#/laboratorio");
@@ -126,10 +125,13 @@ test("erros de rede são visíveis e não fabricam dados", async ({ page }) => {
 test("Brasileirão 2025: mostra classificação documentada sem ligar ao ranking", async ({ page }) => {
   await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:2025");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2025");
+  const standings = page.getByRole("table", { name: "20 clubes · pontos da competição" });
+  await expect(standings.locator("tbody tr")).toHaveCount(20);
+  await expect(standings.getByRole("row").filter({ hasText: /Mirassol.*67/ })).toBeVisible();
+  await page.getByText("Registros e fontes da edição", { exact: true }).click();
   const table = page.getByRole("table", { name: "Registros esportivos e sua procedência — separados da pontuação IGFB" });
-  await expect(table.getByRole("row").filter({ hasText: /Mirassol.*67 pontos/ })).toBeVisible();
   await expect(table.getByRole("row").filter({ hasText: "Rebaixamento esportivo" })).toHaveCount(4);
-  await expect(page.getByText("Nenhum destes registros alimenta", { exact: false })).toBeVisible();
+  await expect(page.getByText("Pontos da competição, não do ranking", { exact: false })).toBeVisible();
   await page.goto("./#/competicoes/brasileirao/edicoes/brasileirao:1987");
   const disputed = page.getByRole("row").filter({ hasText: "Contestado" });
   await disputed.getByText("Fontes e revisão", { exact: true }).click();
@@ -156,16 +158,34 @@ test("Brasileirão 2026 aparece para consulta e fica fora do ranking", async ({ 
   await expect(page.getByText("Consulta · fora do ranking")).toBeVisible();
   await page.getByRole("link", { name: /Campeonato Brasileiro/ }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2026");
-  const table = page.getByRole("table");
-  await expect(table.getByRole("row").filter({ hasText: /Flamengo.*82 pontos/ })).toBeVisible();
-  await expect(table.getByRole("row").filter({ hasText: /Palmeiras.*75 pontos/ })).toBeVisible();
+  const table = page.getByRole("table", { name: "20 clubes · pontos da competição" });
+  await expect(table.locator("tbody tr")).toHaveCount(20);
+  await expect(table.getByRole("row").filter({ hasText: /Flamengo.*82/ })).toBeVisible();
+  await expect(table.getByRole("row").filter({ hasText: /Chapecoense.*25/ })).toBeVisible();
+  await expect(table.getByRole("row", { name: /Remo/ }).locator("img")).toBeVisible();
+  await expect(table.getByRole("row", { name: /Chapecoense/ }).locator("img")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Campeão homologado no IGFB" })).toHaveCount(0);
-  await expect(page.getByRole("link", { name: "Classificação completa na CBF" })).toBeVisible();
-  const titleRow = table.getByRole("row").filter({ hasText: /Flamengo.*82 pontos/ });
-  await expect(titleRow.getByText(/Primeiros quatro colocados conforme a CBF/)).not.toBeVisible();
-  await titleRow.getByText("Fontes e revisão", { exact: true }).click();
-  await expect(titleRow.getByText(/Primeiros quatro colocados conforme a CBF/)).toBeVisible();
+  await expect(page.getByRole("link", { name: "Fonte: CBF", exact: true })).toBeVisible();
+  await page.getByRole("combobox", { name: "Temporada" }).selectOption("brasileirao:2024");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2024");
+  await expect(page.getByRole("table", { name: "20 clubes · pontos da competição" }).locator("tbody tr")).toHaveCount(20);
   await page.goto("./#/linha-do-tempo");
   await expect(page.getByRole("button", { name: /2026/ })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByText("Campeão:", { exact: true })).toBeVisible();
+});
+
+test("Libertadores e Copa do Brasil abrem na mesma navegação de temporadas", async ({ page }) => {
+  await page.goto("./#/temporada?ano=2026");
+  await page.getByRole("link", { name: /Libertadores/ }).click();
+  const final = page.getByRole("table", { name: "Campeão e vice da edição" });
+  await expect(final.getByRole("row").filter({ hasText: /Campeão.*Palmeiras/ })).toBeVisible();
+  await expect(final.getByRole("row").filter({ hasText: /Vice-campeão.*Estudiantes/ })).toBeVisible();
+  await page.getByRole("combobox", { name: "Temporada" }).selectOption("libertadores:2023");
+  await expect(final.getByRole("row").filter({ hasText: /Vice-campeão.*Boca Juniors/ })).toBeVisible();
+  await page.goto("./#/temporada?ano=2026");
+  await page.getByRole("link", { name: /Copa do Brasil/ }).click();
+  const scheduled = page.getByRole("table", { name: "Finalistas anunciados pela CBF" });
+  await expect(scheduled.locator("tbody tr")).toHaveCount(2);
+  await expect(scheduled.getByText("Palmeiras", { exact: true })).toBeVisible();
+  await expect(scheduled.getByText("Grêmio", { exact: true })).toBeVisible();
 });

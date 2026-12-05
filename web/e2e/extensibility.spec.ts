@@ -142,7 +142,7 @@ test("novo clube, estadual, edição, 2027 e registros provisórios aparecem sem
   pack = packageData(d);
   await page.reload();
   await expect(
-    page.getByText("Oficial · sem pontos no IGFB", { exact: true }),
+    page.getByText("Resultado oficial", { exact: true }),
   ).toBeVisible();
   await page.getByText("Fontes e revisão", { exact: true }).click();
   await expect(page.getByText(/revisão 2: Correção sintética/)).toBeVisible();
