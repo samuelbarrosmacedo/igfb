@@ -64,7 +64,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 17, 1978: 28}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 17, 1978: 31}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")

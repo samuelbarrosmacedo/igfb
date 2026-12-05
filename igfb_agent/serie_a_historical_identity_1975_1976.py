@@ -44,6 +44,12 @@ _BANGU = "https://siurblab.rio.rj.gov.br/armazenzinho/pages/reguaTempo/"
 # A ocorrência vem do roster. A URL sustenta a identidade, não substitui o roster
 # nem determina a divisão. Um PR literal não é reescrito como Londrina-PR.
 _YEAR_ANCHORS = {
+    (1978, "Clube de Regatas Brasil - CRB", "Maceió-AL", "AL", "CRB"): (
+        "crb", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao"),
+    (1978, "Volta Redonda FC", "Volta Redonda-RJ", "RJ", "Volta Redonda"): (
+        "volta_redonda", "https://voltaco.com.br/clube/nossa-historia"),
+    (1978, "AD Confiança", "Aracaju-SE", "SE", "Confiança"): (
+        "confianca", "https://fsf-se.com.br/times/confianca/"),
     (1978, "EC Comercial", "Campo Grande-MT", "MT", "Comercial-MT"): (
         "comercial_campo_grande", "https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/"),
     (1978, "Comercial FC", "Ribeirão Preto-SP", "SP", "Comercial-SP"): (
