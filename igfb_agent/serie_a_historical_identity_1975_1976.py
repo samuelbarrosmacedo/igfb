@@ -44,6 +44,12 @@ _BANGU = "https://siurblab.rio.rj.gov.br/armazenzinho/pages/reguaTempo/"
 # A ocorrência vem do roster. A URL sustenta a identidade, não substitui o roster
 # nem determina a divisão. Um PR literal não é reescrito como Londrina-PR.
 _YEAR_ANCHORS = {
+    (1978, "EC Comercial", "Campo Grande-MT", "MT", "Comercial-MT"): (
+        "comercial_campo_grande", "https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/"),
+    (1978, "Comercial FC", "Ribeirão Preto-SP", "SP", "Comercial-SP"): (
+        "comercial_ribeirao_preto", "https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1"),
+    (1978, "Joinville EC", "Joinville-SC", "SC", "Joinville"): (
+        "joinville", "https://jec.com.br/o-clube/"),
     **{(y, "Avaí FC", "Florianópolis-SC", "SC", "Avaí"): ("avai", _AVAI) for y in (1976, 1977)},
     **{(y, "SER Caxias", "Caxias do Sul-RS", "RS", "Caxias"): ("caxias", _CAXIAS)
        for y in (1976, 1977, 1978)},

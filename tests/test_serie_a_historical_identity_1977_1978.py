@@ -10,13 +10,13 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 42, 51))
-        self.assertEqual(p["proposed_by_year"], {1977: 17, 1978: 25})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 45, 48))
+        self.assertEqual(p["proposed_by_year"], {1977: 17, 1978: 28})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
         for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
-                                             "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz"})]:
+                                             "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
@@ -42,7 +42,7 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
             self.assertFalse(row["approved"])
             self.assertTrue(row["identity_anchor_url"].startswith("https://"))
         self.assertIsNone(rows[1978, "Americano"]["club_id_candidate"])
-        self.assertIsNone(rows[1978, "Comercial-MT"]["club_id_candidate"])
+        self.assertEqual(rows[1978, "Comercial-MT"]["club_id_candidate"], "comercial_campo_grande")
 
     def test_conflicting_precedent_rejected_and_public_data_unchanged(self):
         p = prior_review()
@@ -66,3 +66,17 @@ class OperarioCampoGrandeTest(unittest.TestCase):
                            r["club_id_candidate"], r["approved"]) for r in rows],
                          [(1977, "Campo Grande-MT", "MT", "Operário/CG", "operario_campo_grande", False),
                           (1978, "Campo Grande-MT", "MT", "Operário/CG-MT", None, False)])
+
+
+class Comercial1978Test(unittest.TestCase):
+    def test_comercial_homonyms_remain_distinct(self):
+        rows = {r["source_table_name"]: r for r in build_review()["rows"] if r["year"] == 1978}
+        for label, name, literal_place, uf, candidate in (
+            ("Comercial-MT", "EC Comercial", "Campo Grande-MT", "MT", "comercial_campo_grande"),
+            ("Comercial-SP", "Comercial FC", "Ribeirão Preto-SP", "SP", "comercial_ribeirao_preto"),
+            ("Joinville", "Joinville EC", "Joinville-SC", "SC", "joinville"),
+        ):
+            row = rows[label]
+            self.assertEqual((row["source_name"], row["source_location"], row["source_uf"],
+                              row["club_id_candidate"], row["approved"]),
+                             (name, literal_place, uf, candidate, False))
