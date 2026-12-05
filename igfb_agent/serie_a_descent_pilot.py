@@ -1,4 +1,4 @@
-"""Piloto documental de descenso de 2010 a 2025; sem integrar resultado público."""
+"""Piloto documental de descenso de 2008 a 2025; sem integrar resultado público."""
 from .serie_a_admin_2013 import CBF_2014, STJ_RETROSPECTIVE, STJ_THEME
 from .serie_a_identity_review import build_identity_review
 from .serie_a_standings_review import ROOT, build_review
@@ -18,6 +18,21 @@ CBF_2025_EXPLICIT = (
 
 CBF_2015_EXPLICIT = CBF + "noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015"
 _B_PRESENCE = {
+    2008: {
+        "figueirense": ("https://www.jb.com.br/capa/noticias/2009/08/25/amp/"
+                        "figueirense-deixa-escapar-vitoria-de-virada-contra-o-ipatinga.html"),
+        "vasco": ("https://vasco.com.br/vasco/"
+                   "vasco-acerta-a-renovacao-de-alex-teixeira-por-mais-uma-temporada/"),
+        "portuguesa": "https://tribunadonorte.com.br/esportes/em-barueri-lusa-vence-outra-com-benazzi-3-a-1-no-figueira/",
+        "ipatinga": ("https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/serie-b/"
+                     "ultimas-noticias/2009/08/22/ult7377u1551.jhtm"),
+    },
+    2009: {
+        "coritiba": CBF + "jogos/campeonato-brasileiro/serie-b/2010/coritiba-x-parana/765378?view=escala-de-arbitros",
+        "santo_andre": CBF + "jogos/undefined/santo-andre-x-nautico/765443",
+        "nautico": CBF + "jogos/undefined/santo-andre-x-nautico/765443",
+        "sport": CBF + "jogos/campeonato-brasileiro/serie-a/2010/santo-andre-x-sport-recife/765237?view=escalacao",
+    },
     2010: {
         "vitoria": CBF + "jogos/campeonato-brasileiro/serie-a/2011/vila-nova-x-vitoria/765649?view=escalacao",
         "guarani": CBF + "jogos/campeonato-brasileiro/serie-a/2011/guarani-x-portuguesa/765683?view=escalacao",
@@ -79,14 +94,19 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2008: None, 2009: None, 2010: 14, 2011: 12, 2012: 12, 2013: None, 2014: None, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
+    2008: (None, "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html"),
+    2009: (None, ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
+                  "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html")),
     2013: ("https://imagens.cbf.com.br/201308/1939216081.pdf",
            "https://www.bolanaarea.com/brasileirao_2013.htm"),
     2014: ("https://conteudo.cbf.com.br/cdn/201403/48489904.pdf",
            "https://futeboldegoyaz.com.br/campeonatos/566/edicao?aba=rg"),
 }
 _REGULATIONS = {
+    2008: (None, None),
+    2009: (None, None),
     2010: ("https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5", None),
     2011: ("https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5", None),
     2012: ("https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5", None),
@@ -110,6 +130,14 @@ _REGULATIONS = {
 
 # ID, posição A, pontos A, posição B na fase de pontos (sem inferir causalidade isoladamente).
 _OBSERVATIONS = {
+    2008: (
+        ("figueirense", 17, 44, None), ("vasco", 18, 40, None),
+        ("portuguesa", 19, 38, None), ("ipatinga", 20, 35, None),
+    ),
+    2009: (
+        ("coritiba", 17, 45, None), ("santo_andre", 18, 41, None),
+        ("nautico", 19, 38, None), ("sport", 20, 31, None),
+    ),
     2010: (
         ("vitoria", 17, 42, None), ("guarani", 18, 37, None),
         ("goias", 19, 33, None), ("gremio_barueri", 20, 28, None),
@@ -214,6 +242,14 @@ def reconcile(tables, identities):
                 "serie_a_cbf_observed_points": cbf_points,
                 "next_serie_b_observed_position": b_position,
                 "next_serie_b_participation_evidence_url": _B_PRESENCE.get(year, {}).get(club),
+                "next_serie_b_participation_source_kind": (
+                    ("club_primary" if club == "vasco" else "contemporary_secondary") if year == 2008
+                    else "cbf_match_or_club_record" if year in _B_PRESENCE else "cbf_standings"
+                ),
+                "next_serie_b_cbf_entry_indexed_unverified_url": (
+                    CBF + "jogos/campeonato-brasileiro/serie-d/2009/vasco-da-gama-x-guarani/764936?view=documentos"
+                    if year == 2008 and club == "vasco" else None
+                ),
                 "status": (
                     "observed_serie_b_administrative_review" if year == 2013 and club == "portuguesa"
                     else "documentary_candidate_rule_primary_text_unverified" if year in _UNVERIFIED_RULES
@@ -235,6 +271,7 @@ def reconcile(tables, identities):
                 "document_url": _REGULATIONS[year][0],
                 "cbf_listing_url": _REGULATIONS[year][1],
                 "primary_text_verified": year not in _UNVERIFIED_RULES,
+                "article_number_in_secondary_transcription": 14 if year == 2008 else None,
                 "unverified_cited_cbf_document_url": _UNVERIFIED_RULES.get(year, (None, None))[0],
                 "secondary_rule_transcription_url": _UNVERIFIED_RULES.get(year, (None, None))[1],
             },
@@ -298,6 +335,14 @@ def reconcile(tables, identities):
             ),
             "candidates_with_unverified_primary_rule_text": sum(
                 len(e["rows"]) for e in editions if not e["regulation"]["primary_text_verified"]
+            ),
+            "candidates_with_primary_serie_b_presence": sum(
+                r["next_serie_b_participation_source_kind"] != "contemporary_secondary"
+                for e in editions for r in e["rows"]
+            ),
+            "candidates_with_secondary_only_serie_b_presence": sum(
+                r["next_serie_b_participation_source_kind"] == "contemporary_secondary"
+                for e in editions for r in e["rows"]
             ),
             "observed_serie_b_cases_with_separate_administrative_review": sum(
                 r["status"] == "observed_serie_b_administrative_review" for e in editions for r in e["rows"]
