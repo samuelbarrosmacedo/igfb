@@ -18,10 +18,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 44)
+        self.assertEqual(r["proposed_count"], 80)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
+            "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
+            "historical:nacional_am": 7, "historical:ferroviario_ce": 6, "historical:figueirense": 1,
+            "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -41,6 +44,25 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         reports = deepcopy(self.reports)
         reports[0]["archived_sha256"] = "0" * 64
         with self.assertRaisesRegex(ValueError, "arquivo"):
+            build_overlay(reports, self.archives, self.catalog)
+
+    def test_additions_preserve_homonyms_and_limited_location(self):
+        r = build_review()
+        proposals = {(p["year"], p["club_id_candidate"]): p for p in r["proposals"]}
+        self.assertEqual([proposals[(1979, f"historical:america_{suffix}")]["source_uf"]
+                          for suffix in ("gb", "mg", "rn")], ["RJ", "MG", "RN"])
+        criciuma = proposals[(1986, "historical:criciuma")]
+        self.assertEqual(criciuma["source_location"], "SC")
+        self.assertIsNone(criciuma["source_city"])
+        reports = deepcopy(self.reports)
+        row = next(x for x in reports[-1]["participants"] if x.get("match_name") == "Criciúma")
+        row["source_parallel_group"] = "G"
+        with self.assertRaisesRegex(ValueError, "ingresso"):
+            build_overlay(reports, self.archives, self.catalog)
+        reports = deepcopy(self.reports)
+        row = next(x for x in reports[0]["participants"] if x.get("match_name") == "Nacional")
+        row["source_location"] = "Manaus-PA"
+        with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(reports, self.archives, self.catalog)
 
     def test_public_snapshot_unchanged(self):

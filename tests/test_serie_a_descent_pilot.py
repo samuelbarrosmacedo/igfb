@@ -71,7 +71,7 @@ class DescentPilotTest(unittest.TestCase):
                    ("juventude", 19, 35, 2), ("sport", 20, 17, 9)],
         })
         for e in result["editions"]:
-            self.assertEqual(e["regulation"]["article"], {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
+            self.assertEqual(e["regulation"]["article"], {2003: 15, 2004: 18, 2005: 14, 2006: 14, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}.get(e["year"], 8))
             self.assertEqual(e["next_serie_b_year"], e["year"] + 1)
             if e["year"] >= 2018:
                 self.assertNotEqual(e["serie_a_cbf_table_url"], e["next_serie_b_cbf_table_url"])
@@ -89,9 +89,19 @@ class DescentPilotTest(unittest.TestCase):
         e2003, e2004, e2005 = reconcile(self.tables, self.identities)["editions"][:3]
         self.assertEqual([len(e["rows"]) for e in (e2003, e2004, e2005)], [2, 4, 4])
         for e in (e2003, e2004, e2005):
-            self.assertIs(e["regulation"]["primary_text_verified"], False)
-            self.assertIsNone(e["regulation"]["article"])
             self.assertTrue(all(r["next_serie_b_observed_position"] is None for r in e["rows"]))
+        self.assertIs(e2003["regulation"]["primary_text_verified"], True)
+        self.assertEqual(e2003["regulation"]["article"], 15)
+        self.assertIn("20060512162114id_", e2003["regulation"]["document_url"])
+        self.assertTrue(e2003["regulation"]["document_url"].endswith("#page=4"))
+        self.assertIs(e2004["regulation"]["primary_text_verified"], True)
+        self.assertEqual(e2004["regulation"]["article"], 18)
+        self.assertIn("20060512162040id_", e2004["regulation"]["document_url"])
+        self.assertTrue(e2004["regulation"]["document_url"].endswith("#page=5"))
+        self.assertIs(e2005["regulation"]["primary_text_verified"], True)
+        self.assertEqual(e2005["regulation"]["article"], 14)
+        self.assertIn("20060512162126id_", e2005["regulation"]["document_url"])
+        self.assertTrue(e2005["regulation"]["document_url"].endswith("#page=4"))
         self.assertEqual(e2003["regulation"]["article_number_in_secondary_transcription"], 15)
         self.assertIn("netvasco", e2003["regulation"]["secondary_rule_transcription_url"])
         bras = next(r for r in e2005["rows"] if r["club_id_candidate"] == "brasiliense")
@@ -112,12 +122,15 @@ class DescentPilotTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, str(year)):
                     reconcile(tables, self.identities)
 
-    def test_2006_2007_cbf_nominal_presence_without_primary_rec(self):
+    def test_2006_2007_cbf_nominal_presence_and_distinct_rule_evidence(self):
         e2006, e2007 = [e for e in reconcile(self.tables, self.identities)["editions"] if e["year"] in (2006, 2007)]
+        self.assertEqual(e2006["regulation"]["article"], 14)
+        self.assertIs(e2006["regulation"]["primary_text_verified"], True)
+        self.assertIn("20060512162058id_", e2006["regulation"]["document_url"])
+        self.assertTrue(e2006["regulation"]["document_url"].endswith("#page=5"))
+        self.assertIsNone(e2007["regulation"]["article"])
+        self.assertIs(e2007["regulation"]["primary_text_verified"], False)
         for e in (e2006, e2007):
-            reg = e["regulation"]
-            self.assertIsNone(reg["article"])
-            self.assertIs(reg["primary_text_verified"], False)
             self.assertIsNone(e["next_serie_b_cbf_table_url"])
             for r in e["rows"]:
                 self.assertEqual(r["next_serie_b_participation_source_kind"], "cbf_match_or_club_record")
@@ -129,8 +142,8 @@ class DescentPilotTest(unittest.TestCase):
     def test_2008_and_2009_distinguish_presence_from_regulation_evidence(self):
         result = reconcile(self.tables, self.identities)
         e2008, e2009 = [e for e in result["editions"] if e["year"] in (2008, 2009)]
-        self.assertEqual(result["candidates_with_primary_serie_b_presence"], 86)
-        self.assertEqual(result["candidates_with_secondary_only_serie_b_presence"], 4)
+        self.assertEqual(result["candidates_with_primary_serie_b_presence"], 89)
+        self.assertEqual(result["candidates_with_secondary_only_serie_b_presence"], 1)
         self.assertIs(e2008["regulation"]["primary_text_verified"], True)
         self.assertEqual(e2008["regulation"]["article"], 14)
         self.assertIn("20090206000607id_", e2008["regulation"]["document_url"])
@@ -142,11 +155,12 @@ class DescentPilotTest(unittest.TestCase):
         self.assertTrue(all(e["next_serie_b_cbf_table_url"] is None for e in (e2008, e2009)))
         self.assertEqual(e2008["regulation"]["article_number_in_secondary_transcription"], 14)
         self.assertIsNone(e2009["regulation"]["article_number_in_secondary_transcription"])
-        r = next(r for r in e2008["rows"] if r["club_id_candidate"] == "vasco")
-        self.assertEqual(r["next_serie_b_participation_source_kind"], "club_primary")
-        self.assertIn("764936", r["next_serie_b_cbf_entry_indexed_unverified_url"])
-        self.assertEqual(sum(r["next_serie_b_participation_source_kind"] ==
-                             "contemporary_secondary" for r in e2008["rows"]), 3)
+        link_ids = {"figueirense": 764885, "vasco": 764936, "portuguesa": 764902, "ipatinga": 764885}
+        for row in e2008["rows"]:
+            self.assertEqual(row["next_serie_b_participation_source_kind"], "cbf_match_or_club_record")
+            self.assertIn(f"/{link_ids[row['club_id_candidate']]}?", row["next_serie_b_participation_evidence_url"])
+            self.assertIsNone(row["next_serie_b_cbf_entry_indexed_unverified_url"])
+            self.assertIsNone(row["next_serie_b_observed_position"])
         self.assertTrue(all(r["next_serie_b_participation_source_kind"] ==
                             "cbf_match_or_club_record" for r in e2009["rows"]))
 
@@ -187,8 +201,8 @@ class DescentPilotTest(unittest.TestCase):
     def test_2014_primary_rule_is_verified_but_administrative_case_stays_separate(self):
         result = reconcile(self.tables, self.identities)
         e2014, e2015 = [e for e in result["editions"] if e["year"] in (2014, 2015)]
-        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 72)
-        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 18)
+        self.assertEqual(result["candidates_with_verified_primary_rule_text"], 86)
+        self.assertEqual(result["candidates_with_unverified_primary_rule_text"], 4)
         self.assertEqual(e2014["regulation"]["article"], 12)
         self.assertTrue(e2014["regulation"]["document_url"].endswith("48489904.pdf#page=6"))
         self.assertIs(e2014["regulation"]["primary_text_verified"], True)
