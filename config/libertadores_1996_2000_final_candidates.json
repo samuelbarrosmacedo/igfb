@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "scope_note": "Cinco finais documentadas, quatro alegações brasileiras. Placares na ordem campeão/vice. Em 1999 e 2000, pênaltis após o tempo regulamentar, sem integrar os placares de campo.",
+  "editions": [
+    {
+      "year": 1996,
+      "edition_id": "libertadores:1996",
+      "evidence": {
+        "evidence_id": "libertadores-final-1996",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "River Plate"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "América de Cali"
+        },
+        "matches": [
+          {
+            "played_on": "1996-06-19",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1996-06-26",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          2,
+          1
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1997,
+      "edition_id": "libertadores:1997",
+      "evidence": {
+        "evidence_id": "libertadores-final-1997",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Revista CONMEBOL (fac-símile)",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-05-03_revista-conmebol_050.pdf#page=35",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/pt-br/news/cruzeiro-en-la-conmebol-libertadores-2026-resultados-plantel-y-calendario",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "cruzeiro"
+        },
+        "runner_up": {
+          "country": "PE",
+          "name": "Sporting Cristal"
+        },
+        "matches": [
+          {
+            "played_on": "1997-08-06",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1997-08-13",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          1,
+          0
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "libertadores-final-1997",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "edition_id": "libertadores:1998",
+      "evidence": {
+        "evidence_id": "libertadores-final-1998",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Vasco",
+            "url": "https://vasco.com.br/futebol/jogos-memoraveis-e-zagueiro-historico-a-relacao-entre-vasco-e-equador/",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/sudamericana/pt-br/news/vasco-da-gama-busca-reconquistar-o-continente-com-conmebol-sul-americana",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": null
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "vasco"
+        },
+        "runner_up": {
+          "country": "EC",
+          "name": "Barcelona SC"
+        },
+        "matches": [
+          {
+            "played_on": "1998-08-12",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1998-08-26",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          }
+        ],
+        "aggregate": [
+          4,
+          1
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "vasco",
+          "evidence_id": "libertadores-final-1998",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "edition_id": "libertadores:1999",
+      "evidence": {
+        "evidence_id": "libertadores-final-1999",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "Palmeiras",
+            "url": "https://palmeiras.com.br/libertadores-1999/",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Palmeiras",
+            "url": "https://www.palmeiras.com.br/linha-do-tempo/1991-2000-era-parmalat-e-campeao-do-seculo/",
+            "legs": [
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "secondary_corroboration",
+          "url": "https://imortaisdofutebol.com/palmeiras-2x1-deportivo-cali-1999/"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "palmeiras"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "Deportivo Cali"
+        },
+        "matches": [
+          {
+            "played_on": "1999-06-02",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "1999-06-16",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": [
+              4,
+              3
+            ]
+          }
+        ],
+        "aggregate": [
+          2,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "palmeiras",
+          "evidence_id": "libertadores-final-1999",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "edition_id": "libertadores:2000",
+      "evidence": {
+        "evidence_id": "libertadores-final-2000",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "legs": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/6493/posts/boca-campeon-de-la-copa-libertadores-a-20-anos",
+            "legs": [
+              1,
+              2
+            ]
+          }
+        ],
+        "time_format_support": {
+          "kind": "secondary_corroboration",
+          "url": "https://www.infobae.com/2012/07/04/657212-un-cambio-en-el-reglamento-al-que-boca-no-esta-acostumbrado/?outputType=amp-type"
+        }
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Boca Juniors"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "palmeiras"
+        },
+        "matches": [
+          {
+            "played_on": "2000-06-14",
+            "score_90": [
+              2,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "played_on": "2000-06-21",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": [
+              4,
+              2
+            ]
+          }
+        ],
+        "aggregate": [
+          2,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "palmeiras",
+          "evidence_id": "libertadores-final-2000",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    }
+  ]
+}
