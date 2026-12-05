@@ -36,8 +36,34 @@ ANCHORS = {
 }
 
 
+_AVAI = "https://avai.com.br/avai-se-prepara-para-a-11a-participacao-na-primeira-divisao-nacional/"
+_CAXIAS = "https://sercaxias.com.br/o-clube/nossa-historia/"
+_MT = "https://www.apmt.mt.gov.br/en/w/onde-a-arena-vai-mal-mais-um-time-no-nacional-onde-vai-bem-um-time-tamb%C3%A9m"
+_BANGU = "https://siurblab.rio.rj.gov.br/armazenzinho/pages/reguaTempo/"
+
+# A ocorrência vem do roster. A URL sustenta a identidade, não substitui o roster
+# nem determina a divisão. Um PR literal não é reescrito como Londrina-PR.
+_YEAR_ANCHORS = {
+    **{(y, "Avaí FC", "Florianópolis-SC", "SC", "Avaí"): ("avai", _AVAI) for y in (1976, 1977)},
+    **{(y, "SER Caxias", "Caxias do Sul-RS", "RS", "Caxias"): ("caxias", _CAXIAS)
+       for y in (1976, 1977, 1978)},
+    **{(y, "Mixto EC", "Cuiabá-MT", "MT", "Mixto"): ("mixto", _MT) for y in (1976, 1978)},
+    **{(y, "CE Dom Bosco", "Cuiabá-MT", "MT", "Dom Bosco"): ("dom_bosco", _MT) for y in (1977, 1978)},
+    (1976, "Londrina EC", "PR", "PR", "Londrina"): (
+        "londrina", "https://www.londrinaesporteclube.com.br/noticia/2021/9/1/flashback-alviceleste--londrina-x-coritiba---serie-b"),
+    (1977, "Londrina EC", "PR", "PR", "Londrina"): (
+        "londrina", "https://www.londrinaesporteclube.com.br/noticia/2021/11/27/flashback-alviceleste--londrina-x-vasco-da-gama"),
+    (1978, "Londrina EC", "Londrina-PR", "PR", "Londrina"): (
+        "londrina", "https://www.londrinaesporteclube.com.br/noticia/2022/2/8/memoria-alviceleste--londrina-x-coritiba"),
+    (1978, "Bangu AC", "Rio de Janeiro-RJ", "RJ", "Bangu"): ("bangu", _BANGU),
+}
+
+
 def apply_institutional_anchor(row, coordinate):
-    candidate = ANCHORS.get(coordinate)
+    candidate, url = _YEAR_ANCHORS.get((row["year"], *coordinate), (None, None))
+    if candidate is None:
+        candidate = ANCHORS.get(coordinate)
+        url = ANCHOR_URLS.get(candidate)
     if not candidate:
         return False
     if row["club_id_candidate"] not in (None, candidate):
@@ -45,7 +71,7 @@ def apply_institutional_anchor(row, coordinate):
     if row["club_id_candidate"] is not None:
         return False
     row.update(club_id_candidate=candidate, identity_method="exact_roster_place_uf_and_institutional_anchor",
-               identity_anchor_url=ANCHOR_URLS[candidate])
+               identity_anchor_url=url)
     return True
 
 
@@ -92,7 +118,7 @@ def _overlay(previous, report):
     canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
     if (len(rows) != 96 or sum(row["club_id"] is not None for row in rows) != 42
-            or counts != {1975: 12, 1976: 14} or canonical & {r["club_id_candidate"] for r in proposals}
+            or counts != {1975: 12, 1976: 18} or canonical & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
     return {"schema_version": 1, "scope": "historical_identity_overlay_1975_1976",

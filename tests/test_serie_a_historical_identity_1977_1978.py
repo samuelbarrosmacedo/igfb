@@ -10,11 +10,12 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 26, 67))
-        self.assertEqual(p["proposed_by_year"], {1977: 12, 1978: 14})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 35, 58))
+        self.assertEqual(p["proposed_by_year"], {1977: 16, 1978: 19})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
-        for year, ids in [(1977, expected), (1978, expected | {"nautico", "figueirense"})]:
+        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco"}),
+                          (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False

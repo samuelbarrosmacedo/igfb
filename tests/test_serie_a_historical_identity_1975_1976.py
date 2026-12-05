@@ -7,15 +7,28 @@ from igfb_agent.serie_a_participation_1975_1976 import build_review as participa
 
 
 class HistoricalIdentity1975And1976Test(unittest.TestCase):
+
+    def test_state_only_londrina_does_not_fabricate_a_city_or_extend_to_other_years(self):
+        from igfb_agent.serie_a_historical_identity_1975_1976 import apply_institutional_anchor
+        coord = ("Londrina EC", "PR", "PR", "Londrina")
+        for year in (1976, 1977):
+            row = {"year": year, "source_location": "PR", "club_id_candidate": None}
+            self.assertTrue(apply_institutional_anchor(row, coord))
+            self.assertEqual((row["club_id_candidate"], row["source_location"]), ("londrina", "PR"))
+            self.assertTrue(row["identity_anchor_url"].startswith("https://"))
+        row = {"year": 1978, "source_location": "PR", "club_id_candidate": None}
+        self.assertFalse(apply_institutional_anchor(row, coord))
+        self.assertIsNone(row["club_id_candidate"])
+
     def test_continuity_is_exact_and_candidate_only(self):
         report = build_review()
         self.assertEqual((report["canonical_count"], report["base_null_count"],
-                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 26, 28))
-        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 14})
+                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 30, 24))
+        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 18})
         anchors = {"america_gb", "america_rn", "paysandu", "goias", "csa", "desportiva_es", "figueirense"}
         existing = {"america_mg", "nacional_am", "nautico", "santa_cruz"}
         expected = {1975: existing | anchors | {"remo"},
-                    1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta"}}
+                    1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta", "avai", "caxias", "londrina", "mixto"}}
         for year, ids in expected.items():
             candidates = [r for r in report["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in candidates}, ids)
