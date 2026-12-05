@@ -13,8 +13,8 @@ Atualizado em 2026-12-05 (classificações de 2003–2025 e fila de vices corrig
 | Registros de fontes institucionais e históricas cadastrados | **84** | Registros de `sources` no arquivo de pistas |
 | Afirmações candidatas | **121** | Soma de `claim_years`; não são registros aprovados |
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
-| Tabelas de pontos corridos extraídas para revisão (PR #5) | **19/23** | 2003–2025; relatório gerado em CI; não homologado |
-| Linhas candidatas de participação (PR #5) | **386/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
+| Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
+| Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
 | Escudos presentes no último build publicado | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
