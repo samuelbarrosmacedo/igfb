@@ -1,4 +1,4 @@
-"""Vínculos documentais isolados para sete identidades, sem efeito esportivo."""
+"""Vínculos documentais isolados para identidades históricas, sem efeito esportivo."""
 from collections import Counter
 from importlib import import_module
 import json
@@ -13,6 +13,15 @@ SOURCES = {
     "joinville": "https://jec.com.br/o-clube/",
     "paysandu": "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4",
     "remo": EARLY_SOURCES["remo"],
+    "ponte_preta": "https://pontepreta.com.br/nossa-historia/",
+    "america_rn": "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao",
+    "csa": "https://www.futeboldealagoas.net/novo/clube/csa",
+    "nacional_am": "https://www.fafamazonas.com.br/site/clubes/nacional/",
+    "ferroviario_ce": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/materialegislativa/2025/108180/pl06412025.pdf#page=3",
+    "figueirense": "https://figueirense.com.br/wp-content/uploads/2025/07/GUIA-DO-JOGO-FFC-x-ANA.pdf#page=3",
+    "america_mg": "https://www.americafc.com.br/o-clube",
+    "gama": "https://ffdf.com.br/pt/clubes/view.php?q=324",
+    "criciuma": LATE_SOURCES["criciuma"],
 }
 
 # Nome literal + cidade ou localidade impressa + UF + rótulo indexado.
@@ -34,20 +43,40 @@ LITERALS = {
     ("PAYSANDU Sport Club", None, "Belém", "PA", "Paysandu"): "paysandu",
     ("Clube do Remo", "Belém-PA", None, "PA", "Remo"): "remo",
     ("Clube do REMO", None, "Belém", "PA", "Remo"): "remo",
+    ("Associação Atlética PONTE PRETA", None, "Campinas", "SP", "Ponte Preta"): "ponte_preta",
+    ("AA Ponte Preta", "Campinas-SP", None, "SP", "Ponte Preta"): "ponte_preta",
+    ("América FC", "Natal-RN", None, "RN", "América-RN"): "america_rn",
+    ("AMÉRICA Futebol Clube", None, "Natal", "RN", "América-RN"): "america_rn",
+    ("Centro Sport. Alagoano - CSA", "Maceió-AL", None, "AL", "CSA"): "csa",
+    ("Centro Sportivo Alagoano - CSA", "Maceió-AL", None, "AL", "CSA"): "csa",
+    ("Centro Sportivo Alagoano - CSA", None, "Maceió", "AL", "CSA"): "csa",
+    ("Centro Sportivo Alagoano", "Maceió-AL", None, "AL", "CSA"): "csa",
+    ("Nacional FC", "Manaus-AM", None, "AM", "Nacional"): "nacional_am",
+    ("NACIONAL Futebol Clube", None, "Manaus", "AM", "Nacional"): "nacional_am",
+    ("NACIONAL Futebol Clube", None, "Manaus", "AM", "Nacional-AM"): "nacional_am",
+    ("Ferroviário AC", "Fortaleza-CE", None, "CE", "Ferroviário"): "ferroviario_ce",
+    ("FERROVIÁRIO Atlético Clube", None, "Fortaleza", "CE", "Ferroviário"): "ferroviario_ce",
+    ("Figueirense FC", "Florianópolis-SC", None, "SC", "Figueirense"): "figueirense",
+    ("América FC", "Belo Horizonte-MG", None, "MG", "América-MG"): "america_mg",
+    ("SE Gama", "Brasília-DF", None, "DF", "Gama"): "gama",
+    ("Sociedade Esportiva do GAMA", None, "Brasília", "DF", "Gama"): "gama",
+    ("Criciúma EC", "Criciúma-SC", None, "SC", "Criciúma"): "criciuma",
+    ("Criciúma EC", "SC", None, "SC", "Criciúma"): "criciuma",
     ("Santa Cruz FC", "Recife-PE", None, "PE", "Santa Cruz"): "santa_cruz",
     ("SANTA CRUZ Futebol Clube", None, "Recife", "PE", "Santa Cruz"): "santa_cruz",
 }
 
 # Fixar ocorrência e coordenada documental, inclusive 1981 e 1986 com rotas distintas.
 KEY_YEARS = {
-    1979: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"},
-    1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"},
-    1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"},
-    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"},
-    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"},
-    1984: {"america_gb", "goias", "nautico", "santa_cruz"},
-    1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"},
-    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"},
+    1979: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"}
+    | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"},
+    1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
+    1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
+    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta"},
+    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce"},
+    1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce"},
+    1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
+    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
 
 
@@ -72,6 +101,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             coord = (raw.get("source_name"), raw.get("source_location"), raw.get("source_city"),
                      raw.get("source_uf"), label)
             cid, slot = row["club_id"], LITERALS.get(coord)
+            if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
+                year != 1986 or row.get("entry_route") != "parallel_to_main"
+                or row.get("source_parallel_group") != "H" or row.get("source_main_group") != "L"
+            ):
+                raise ValueError("Coordenada de ingresso de Criciúma divergente")
             if cid is not None and (cid not in catalog_ids or cid in mapped or slot is not None):
                 raise ValueError("Vínculo canônico divergente")
             if cid is not None:

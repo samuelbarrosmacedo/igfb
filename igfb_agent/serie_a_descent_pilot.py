@@ -48,13 +48,10 @@ _B_PRESENCE = {
         "america_rn": CBF + "jogos/campeonato-brasileiro/serie-b/2008/america-x-corinthians/764688",
     },
     2008: {
-        "figueirense": ("https://www.jb.com.br/capa/noticias/2009/08/25/amp/"
-                        "figueirense-deixa-escapar-vitoria-de-virada-contra-o-ipatinga.html"),
-        "vasco": ("https://vasco.com.br/vasco/"
-                   "vasco-acerta-a-renovacao-de-alex-teixeira-por-mais-uma-temporada/"),
-        "portuguesa": "https://tribunadonorte.com.br/esportes/em-barueri-lusa-vence-outra-com-benazzi-3-a-1-no-figueira/",
-        "ipatinga": ("https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/serie-b/"
-                     "ultimas-noticias/2009/08/22/ult7377u1551.jhtm"),
+        "figueirense": CBF + "jogos/campeonato-brasileiro/serie-b/2009/ipatinga-x-figueirense/764885?view=documentos",
+        "vasco": CBF + "jogos/campeonato-brasileiro/serie-b/2009/vasco-da-gama-x-guarani/764936?view=documentos",
+        "portuguesa": CBF + "jogos/campeonato-brasileiro/serie-b/2009/portuguesa-x-figueirense/764902?view=documentos",
+        "ipatinga": CBF + "jogos/campeonato-brasileiro/serie-b/2009/ipatinga-x-figueirense/764885?view=documentos",
     },
     2009: {
         "coritiba": CBF + "jogos/campeonato-brasileiro/serie-b/2010/coritiba-x-parana/765378?view=escala-de-arbitros",
@@ -123,24 +120,24 @@ _SPORT_2018_REPORT = (
     "stjd-pune-sport-por-atrasos-salariais-em-2018-377067.php"
 )
 
-_REGULATION_ARTICLES = {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
+_REGULATION_ARTICLES = {2003: 15, 2004: 18, 2005: 14, 2006: 14, 2007: None, 2008: 14, 2009: 14, 2010: 14, 2011: 12, 2012: 12, 2013: 12, 2014: 12, 2015: 12, 2016: 12, 2017: 13, 2018: 7}
 _UNVERIFIED_RULES = {
-    2003: (None, "https://www.netvasco.com.br/futebol/brasileiro2003/regulamento.html"),
-    2004: (None, "https://coxanautas.com.br/noticia/brasileirao/regulamento-do-brasileirao-20043/"),
-    2005: (None, "https://www.netvasco.com.br/futebol/brasileiro2005/regulamento.html"),
-    2006: (None, "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html"),
     2007: (None, "https://www1.folha.uol.com.br/folha/especial/2007/campeonatobrasileiro/regulamento.shtml"),
 }
 _REC_EARLY_SECONDARY = {
+    2003: "https://www.netvasco.com.br/futebol/brasileiro2003/regulamento.html",
+    2004: "https://coxanautas.com.br/noticia/brasileirao/regulamento-do-brasileirao-20043/",
+    2005: "https://www.netvasco.com.br/futebol/brasileiro2005/regulamento.html",
+    2006: "https://www.netvasco.com.br/futebol/brasileiro2006/regulamento.html",
     2008: "https://www.campeoesdofutebol.com.br/regulamento_seriea08.html",
     2009: ("https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/"
            "brasileiro-2009-regulamento-serie-a%2C2008208756eed310VgnCLD200000bbcceb0aRCRD.html"),
 }
 _REGULATIONS = {
-    2003: (None, None),
-    2004: (None, None),
-    2005: (None, None),
-    2006: (None, None),
+    2003: ("https://web.archive.org/web/20060512162114id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2003.pdf#page=4", None),
+    2004: ("https://web.archive.org/web/20060512162040id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2004.pdf#page=5", None),
+    2005: ("https://web.archive.org/web/20060512162126id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2005.pdf#page=4", None),
+    2006: ("https://web.archive.org/web/20060512162058id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2006.pdf#page=5", None),
     2007: (None, None),
     2008: ("https://web.archive.org/web/20090206000607id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2008.pdf#page=5", None),
     2009: ("https://web.archive.org/web/20090611172121id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2009.pdf#page=5", None),
@@ -315,13 +312,9 @@ def reconcile(tables, identities):
                 "next_serie_b_participation_evidence_url": _B_PRESENCE.get(year, {}).get(club),
                 "next_serie_b_participation_source_kind": (
                     _EARLY_PRESENCE_KINDS[(year, club)] if year in _EARLY_FORMAT
-                    else ("club_primary" if club == "vasco" else "contemporary_secondary") if year == 2008
                     else "cbf_match_or_club_record" if year in _B_PRESENCE else "cbf_standings"
                 ),
-                "next_serie_b_cbf_entry_indexed_unverified_url": (
-                    CBF + "jogos/campeonato-brasileiro/serie-d/2009/vasco-da-gama-x-guarani/764936?view=documentos"
-                    if year == 2008 and club == "vasco" else None
-                ),
+                "next_serie_b_cbf_entry_indexed_unverified_url": None,
                 "status": (
                     "observed_serie_b_administrative_review" if year == 2013 and club == "portuguesa"
                     else "documentary_candidate_rule_primary_text_unverified" if year in _UNVERIFIED_RULES

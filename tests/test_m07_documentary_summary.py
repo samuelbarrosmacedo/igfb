@@ -18,7 +18,7 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         h = summary["historical_participations"]
         self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 2000)) + [2001, 2002])
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (1097, 574, 174, 349))
+                         (1097, 574, 210, 313))
         self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
         self.assertEqual(h["by_year"][1991]["canonical_links"], 18)
         self.assertEqual(h["by_year"][1992]["unresolved"], 0)
@@ -40,8 +40,8 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         })
         self.assertEqual(summary["modern_participation_links"], 470)
         self.assertEqual(summary["serie_a_runners_up_reviewed"], 54)
-        self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 72,
-                         "primary_rule_unverified": 18, "rule_years_pending": list(range(2003, 2008))})
+        self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 86,
+                         "primary_rule_unverified": 4, "rule_years_pending": [2007]})
         self.assertEqual((summary["copa_do_brasil"]["finals_documented"],
                           summary["copa_do_brasil"]["candidate_claims"]), (37, 62))
         self.assertEqual(summary["copa_do_brasil"]["years"], list(range(1989, 2026)))
