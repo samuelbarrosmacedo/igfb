@@ -1,0 +1,67 @@
+"""Render the read-only M07 review packet from the documentary summary."""
+from .m07_documentary_summary import build_summary
+
+
+def render_packet(summary):
+    if summary["scope"] != "m07_documentary_only":
+        raise ValueError("Modo documental obrigatório")
+    public = summary["public_baseline"]
+    if public["ranking_authorized"] is not False or public["ranked_entries"] != 0:
+        raise ValueError("Este roteiro não se aplica a um ranking autorizado")
+    history = summary["historical_participations"]
+    transitions = summary["transitions"]
+    copa, lib = summary["copa_do_brasil"], summary["libertadores"]
+    contextual = summary["separate_2000_module_context"]
+    verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
+    priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
+    gap_rows = "\n".join(
+        f"| {year} | {data['candidates']} | {data['canonical_links']} | "
+        f"{data['identity_proposals']} | {data['unresolved']} |" for year, data in priority
+    )
+    missing = ", ".join(str(y) for y in transitions["rule_years_pending"]) or "nenhum"
+    return f"""# IGFB | Dossiê de revisão M07
+
+Roteiro documental. Sua geração não homologa dados, não atribui notas e não libera o ranking.
+Para reproduzir: `python -m igfb_agent.m07_review_packet`.
+
+## Ponto de partida
+
+A base publicada tem {public["datasets"]} conjuntos de dados e {public["approved_results"]}
+resultados homologados, correspondentes ao lote de campeões sem controvérsia, excluída a edição de 1987.
+O ranking permanece desautorizado e vazio. A cobertura de pesquisa abaixo não é cobertura de
+dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora do cálculo.
+
+| Dimensão | Evidência disponível para revisão | O que exige decisão ou evidência |
+| --- | --- | --- |
+| Campeões da Série A | [Lote homologado](REVISAO_CAMPEOES_SERIE_A.md), sem estender a aprovação ao restante. | 1987 é tratado à parte: convenção metodológica Flamengo não equivale à atribuição oficial/legal a Sport. |
+| Vices da Série A | {summary["serie_a_runners_up_reviewed"]} [resultados conferidos para revisão](FILA_VICES_SERIE_A.md). | Aceite explícito do lote de vices antes de qualquer uso. |
+| Participação ordinária | {summary["modern_participation_links"]} vínculos modernos e {history["candidates"]} ocorrências históricas: {history["canonical_links"]} vínculos existentes, {history["identity_proposals"]} propostas, {history["unresolved"]} em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
+| [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | {transitions["primary_next_tier_presence"]}/{transitions["observed"]} presenças seguintes com fonte primária; {transitions["primary_rule_verified"]} casos com regulamento original da A, {transitions["rule_corroborated_only_by_next_tier_regulation"]} corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: {missing}. Decidir os casos administrativos e a regra da penalidade separadamente. |
+| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["finals_documented"]} finais; {copa["candidate_claims"]} alegações com ID de catálogo em {copa["finals_with_catalog_ids"]} finais. | Separar {copa["isolated_identity_result_proposals"]} [propostas de identidade](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md) e homologar resultados por lote. |
+| [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais documentadas e {lib["candidate_claims"]} alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
+
+## Contextos que ficam fora da participação ordinária
+
+- [1987](PILOTO_CONTEXTO_MODULOS_1987.md): Verde, {verde["played_clubs"]} clubes e {verde["first_stage_matches"]} jogos na fase inicial; Amarelo, {amarelo["played_clubs"]} e {amarelo["first_stage_matches"]}. Não equiparar presença modular a participação ordinária.
+- [2000](PILOTO_COPA_JOAO_HAVELANGE_2000.md): Azul, {contextual["blue_clubs"]} clubes e {contextual["blue_matches"]} jogos; {contextual["round_of_16_clubs"]} nas oitavas gerais, {contextual["distinct_clubs_in_both_scopes"]} distintos nos dois recortes. Não somar membros e classificados como se fossem a mesma lista.
+
+## Fila de identidade histórica
+
+Cinco temporadas com mais ocorrências não resolvidas. A prioridade abaixo é documental e não
+tem efeito sobre pontuação. Vincular só com prova de identidade da época; manter o resto em aberto.
+
+| Temporada | Ocorrências | Vínculos | Propostas | Em aberto |
+| --- | ---: | ---: | ---: | ---: |
+{gap_rows}
+
+## Regra de aceite
+
+Registrar dimensão, versão do lote, linhas incluídas, exclusões e quem aprovou. Aceites parciais
+não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
+A análise de sensibilidade real de M08 deve usar somente dados homologados; a publicação do
+ranking definitivo depende de aceite explícito adicional. Este relatório não é uma aprovação.
+"""
+
+
+if __name__ == "__main__":
+    print(render_packet(build_summary()), end="")
