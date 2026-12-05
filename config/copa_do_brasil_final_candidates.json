@@ -48,6 +48,423 @@
       ]
     },
     {
+      "year": 1993,
+      "edition_id": "copa_do_brasil:1993",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1993",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/cruzeiro-o-campeao-da-copa-do-brasil-1993"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-1993",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-1993",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "edition_id": "copa_do_brasil:1996",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-1996",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/cruzeiro-o-campeao-da-copa-do-brasil-de-1996"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          3,
+          2
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-1996",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "palmeiras",
+          "evidence_id": "cbf-copa-do-brasil-final-1996",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "edition_id": "copa_do_brasil:2000",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2000",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-2000",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "sao_paulo",
+          "evidence_id": "cbf-copa-do-brasil-final-2000",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "edition_id": "copa_do_brasil:2001",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2001",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "aggregate": [
+          5,
+          3
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "cbf-copa-do-brasil-final-2001",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2001",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "edition_id": "copa_do_brasil:2003",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2003",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "aggregate": [
+          4,
+          2
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "cruzeiro",
+          "evidence_id": "cbf-copa-do-brasil-final-2003",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2003",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "edition_id": "copa_do_brasil:2006",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2006",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-2006",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          0
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "flamengo",
+          "evidence_id": "cbf-copa-do-brasil-final-2006",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "vasco",
+          "evidence_id": "cbf-copa-do-brasil-final-2006",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "edition_id": "copa_do_brasil:2008",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2008",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sport-o-campeao-da-copa-do-brasil-2008",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "aggregate": [
+          3,
+          3
+        ],
+        "penalties": null,
+        "away_goals_tiebreak": {
+          "home_order": [
+            "runner_up",
+            "champion"
+          ],
+          "away_goals": [
+            1,
+            0
+          ],
+          "source_url": "https://sportrecife.com.br/futebol/62209/"
+        }
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "sport",
+          "evidence_id": "cbf-copa-do-brasil-final-2008",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2008",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "edition_id": "copa_do_brasil:2009",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2009",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-2009",
+        "checked_on": "2026-12-05",
+        "source_archived": false
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "aggregate": [
+          4,
+          2
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "corinthians",
+          "evidence_id": "cbf-copa-do-brasil-final-2009",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "internacional",
+          "evidence_id": "cbf-copa-do-brasil-final-2009",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "edition_id": "copa_do_brasil:2010",
+      "evidence": {
+        "evidence_id": "cbf-copa-do-brasil-final-2010",
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/santos-o-campeao-da-copa-do-brasil-2010",
+        "checked_on": "2026-12-05",
+        "source_archived": false,
+        "supporting_urls": [
+          "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2010/santos-fc-x-vitoria/771320",
+          "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2010/vitoria-x-santos-fc/771321"
+        ]
+      },
+      "final": {
+        "legs": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "aggregate": [
+          3,
+          2
+        ],
+        "penalties": null
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "santos",
+          "evidence_id": "cbf-copa-do-brasil-final-2010",
+          "status": "candidate_requires_review",
+          "approved": false
+        },
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "vitoria",
+          "evidence_id": "cbf-copa-do-brasil-final-2010",
+          "status": "candidate_requires_review",
+          "approved": false
+        }
+      ]
+    },
+    {
       "year": 2011,
       "edition_id": "copa_do_brasil:2011",
       "evidence": {

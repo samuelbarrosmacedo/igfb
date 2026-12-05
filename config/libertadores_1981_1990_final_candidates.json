@@ -1,0 +1,831 @@
+{
+  "schema_version": 1,
+  "competition": "libertadores",
+  "score_order": [
+    "champion",
+    "runner_up"
+  ],
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1981,
+      "edition_id": "libertadores:1981",
+      "evidence": {
+        "evidence_id": "libertadores-final-1981",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "CONMEBOL",
+            "url": "https://gol.conmebol.com/libertadores/pt-br/news/la-conmebol-libertadores-1981-el-flamengo-de-zico-rumbo-la-gloria",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=47",
+            "kind": "federation_facsimile",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "BR",
+          "club_id": "flamengo"
+        },
+        "runner_up": {
+          "country": "CL",
+          "name": "Cobreloa"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1981-11-13",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1981-11-20",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1981-11-23",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "flamengo",
+          "evidence_id": "libertadores-final-1981",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "edition_id": "libertadores:1982",
+      "evidence": {
+        "evidence_id": "libertadores-final-1982",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/pe-ntilde-arol-campe-oacute-n-de-am-eacute-rica-1982/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "UY",
+          "name": "Peñarol"
+        },
+        "runner_up": {
+          "country": "CL",
+          "name": "Cobreloa"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1982-11-26",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1982-11-30",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1983,
+      "edition_id": "libertadores:1983",
+      "evidence": {
+        "evidence_id": "libertadores-final-1983",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Grêmio",
+            "url": "https://gremio.net/titulos/titulo/41",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "BR",
+          "club_id": "gremio"
+        },
+        "runner_up": {
+          "country": "UY",
+          "name": "Peñarol"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1983-07-22",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1983-07-28",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "champion",
+          "club_id": "gremio",
+          "evidence_id": "libertadores-final-1983",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "edition_id": "libertadores:1984",
+      "evidence": {
+        "evidence_id": "libertadores-final-1984",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AFA",
+            "url": "https://www.afa.com.ar/4444/posts/campeones-argentinos-de-america",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "Independiente"
+        },
+        "runner_up": {
+          "country": "BR",
+          "club_id": "gremio"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1984-07-24",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1984-07-27",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "outcome_claim": "runner_up",
+          "club_id": "gremio",
+          "evidence_id": "libertadores-final-1984",
+          "approved": false,
+          "status": "candidate_requires_review"
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "edition_id": "libertadores:1985",
+      "evidence": {
+        "evidence_id": "libertadores-final-1985",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=48",
+            "kind": "federation_facsimile",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "Argentinos Juniors",
+            "url": "https://argentinosjuniors.com.ar/noticias/depto-de-historia/campeones-de-america/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "Argentinos Juniors",
+            "url": "https://argentinosjuniors.com.ar/noticias/depto-de-historia/gloria-eterna/",
+            "kind": "institutional",
+            "matches": [
+              3
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "AR",
+          "name": "Argentinos Juniors"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "América de Cali"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1985-10-17",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1985-10-22",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1985-10-24",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              0,
+              0
+            ],
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": [
+              5,
+              4
+            ]
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1986,
+      "edition_id": "libertadores:1986",
+      "evidence": {
+        "evidence_id": "libertadores-final-1986",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=48",
+            "kind": "federation_facsimile",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "AR",
+          "name": "River Plate"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "América de Cali"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1986-10-22",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1986-10-29",
+            "score_90": [
+              1,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1987,
+      "edition_id": "libertadores:1987",
+      "evidence": {
+        "evidence_id": "libertadores-final-1987",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/pe-ntilde-arol-campe-oacute-n-de-am-eacute-rica-1987/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "publisher": "FIFA",
+            "url": "https://inside.fifa.com/es/news/friday--the-week-in-numbers-3010952",
+            "kind": "institutional",
+            "matches": [
+              3
+            ]
+          },
+          {
+            "publisher": "RSSSF",
+            "url": "https://rsssf.org/sacups/copalibcol.html",
+            "kind": "supplementary_date",
+            "matches": [
+              1
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "playoff",
+        "champion": {
+          "country": "UY",
+          "name": "Peñarol"
+        },
+        "runner_up": {
+          "country": "CO",
+          "name": "América de Cali"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1987-10-21",
+            "score_90": [
+              0,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1987-10-28",
+            "score_90": [
+              2,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 3,
+            "stage": "playoff",
+            "played_on": "1987-10-31",
+            "score_90": [
+              0,
+              0
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              1,
+              0
+            ],
+            "score_final": [
+              1,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1988,
+      "edition_id": "libertadores:1988",
+      "evidence": {
+        "evidence_id": "libertadores-final-1988",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "AUF",
+            "url": "https://www.auf.org.uy/nacional-campe-oacute-n-de-1988/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=48",
+            "kind": "federation_facsimile",
+            "matches": [
+              1
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "UY",
+          "name": "Nacional"
+        },
+        "runner_up": {
+          "country": "AR",
+          "name": "Newell’s Old Boys"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1988-10-19",
+            "score_90": [
+              0,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              1
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1988-10-26",
+            "score_90": [
+              3,
+              0
+            ],
+            "extra_time": true,
+            "extra_time_goals": [
+              0,
+              0
+            ],
+            "score_final": [
+              3,
+              0
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1989,
+      "edition_id": "libertadores:1989",
+      "evidence": {
+        "evidence_id": "libertadores-final-1989",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Atlético Nacional",
+            "url": "https://atlnacional.com.co/el-camino-hacia-el-titulo/",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=48",
+            "kind": "federation_facsimile",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "CO",
+          "name": "Atlético Nacional"
+        },
+        "runner_up": {
+          "country": "PY",
+          "name": "Olimpia"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1989-05-24",
+            "score_90": [
+              0,
+              2
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              0,
+              2
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1989-05-31",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": [
+              5,
+              4
+            ]
+          }
+        ]
+      },
+      "claims": []
+    },
+    {
+      "year": 1990,
+      "edition_id": "libertadores:1990",
+      "evidence": {
+        "evidence_id": "libertadores-final-1990",
+        "source_archived": false,
+        "checked_on": "2026-12-05",
+        "sources": [
+          {
+            "publisher": "Revista CONMEBOL",
+            "url": "https://www.spfcpedia.com.br/ebooks/2021-04-29_revista-conmebol_026.pdf#page=48",
+            "kind": "federation_facsimile",
+            "matches": [
+              1,
+              2
+            ]
+          },
+          {
+            "publisher": "Olimpia",
+            "url": "https://www.clubolimpia.com.py/historia",
+            "kind": "institutional",
+            "matches": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "final": {
+        "format": "two_legs",
+        "champion": {
+          "country": "PY",
+          "name": "Olimpia"
+        },
+        "runner_up": {
+          "country": "EC",
+          "name": "Barcelona SC"
+        },
+        "matches": [
+          {
+            "number": 1,
+            "stage": "first_leg",
+            "played_on": "1990-10-03",
+            "score_90": [
+              2,
+              0
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              2,
+              0
+            ],
+            "penalties": null
+          },
+          {
+            "number": 2,
+            "stage": "second_leg",
+            "played_on": "1990-10-10",
+            "score_90": [
+              1,
+              1
+            ],
+            "extra_time": false,
+            "extra_time_goals": null,
+            "score_final": [
+              1,
+              1
+            ],
+            "penalties": null
+          }
+        ]
+      },
+      "claims": []
+    }
+  ]
+}

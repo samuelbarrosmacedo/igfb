@@ -1,10 +1,19 @@
 # Fila piloto das finais da Copa do Brasil
 
-Evidência consultada em 5 de dezembro de 2026. São 16 edições (1989 e 2011–2025) e 32 alegações candidatas, sem homologação ou impacto no ranking. As páginas são referências oficiais consultadas, não originais arquivados: não foram registradas cópias, hashes ou licenças.
+Evidência consultada em 5 de dezembro de 2026. São 25 edições (1989, 1993, 1996, 2000, 2001, 2003, 2006 e 2008–2025) e 50 alegações candidatas, sem homologação ou impacto no ranking. As páginas são referências oficiais consultadas, não originais arquivados: não foram registradas cópias, hashes ou licenças.
 
 | Edição | Campeão candidato | Vice candidato | Ida e volta, em gols do campeão × vice | Agregado | Pênaltis | Fonte |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1989 | Grêmio | Sport | 0–0; 2–1 | 2–1 | — | [CBF, edição inaugural](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-primeiro-campeao-da-copa-do-brasil) |
+| 1993 | Cruzeiro | Grêmio | 0–0; 2–1 | 2–1 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil) |
+| 1996 | Cruzeiro | Palmeiras | 1–1; 2–1 | 3–2 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil) |
+| 2000 | Cruzeiro | São Paulo | 0–0; 2–1 | 2–1 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil) |
+| 2001 | Grêmio | Corinthians | 2–2; 3–1 | 5–3 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001) e [Grêmio, placares](https://gremio.net/titulos/titulo/50) |
+| 2003 | Cruzeiro | Flamengo | 1–1; 3–1 | 4–2 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil) |
+| 2006 | Flamengo | Vasco | 2–0; 1–0 | 3–0 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-2006) |
+| 2008 | Sport | Corinthians | 1–3; 2–0 | 3–3 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sport-o-campeao-da-copa-do-brasil-2008) e [Sport, critério de desempate](https://sportrecife.com.br/futebol/62209/) |
+| 2009 | Corinthians | Internacional | 2–0; 2–2 | 4–2 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-2009) |
+| 2010 | Santos | Vitória-BA | 2–0; 1–2 | 3–2 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/santos-o-campeao-da-copa-do-brasil-2010) |
 | 2011 | Vasco | Coritiba | 1–0; 2–3 | 3–3 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/vasco-campeao-da-copa-do-brasil-2011) e [Vasco, critério de desempate](https://vasco.com.br/futebol/eder-luis-relembra-titulo-da-copa-do-brasil-e-gol-marcante-na-final-o-mais-importante-da-minha-vida/) |
 | 2012 | Palmeiras | Coritiba | 2–0; 1–1 | 3–1 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-2012) |
 | 2013 | Flamengo | Athletico-PR | 1–1; 2–0 | 3–1 | — | [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-campeao-da-copa-do-brasil-2013) |
@@ -21,10 +30,14 @@ Evidência consultada em 5 de dezembro de 2026. São 16 edições (1989 e 2011�
 | 2024 | Flamengo | Atlético-MG | 3–1; 1–0 | 4–1 | — | [CBF, retrospectiva da final](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/flamengo-e-campeao-da-copa-betano-do-brasil) |
 | 2025 | Corinthians | Vasco | 0–0; 2–1 | 2–1 | — | [CBF, tabela detalhada, jogos 121 e 122](https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/profissional/2025/1875?documento=Tabela+Detalhada) e [notícia do título](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/corinthians-vence-vasco-e-conquista-seu-quarto-titulo-da-copa-do-brasil) |
 
-**2011:** o agregado de 3–3 foi desempatado por gols fora de casa. O Vasco fez dois no Couto Pereira, e o Coritiba não fez nenhum em São Januário. A CBF confirma os dois resultados e a conquista; a retrospectiva institucional do Vasco identifica o critério. O registro indica os dois mandantes e não atribui pênaltis à final. O campo de gols fora é específico a 2011 e não substitui os pênaltis de 2015.
+**2001:** a introdução da CBF é imprecisa quanto ao número de vitórias; sua narrativa da final e tabela coincidem com os dados do Grêmio: empate na ida e vitória na volta.
+
+**2008:** empate de 3–3 no agregado; o Sport marcou uma vez no Morumbi e o Corinthians não marcou na Ilha do Retiro. A retrospectiva do Sport documenta os mandos e o critério de gols fora. Não confundir com os pênaltis da semifinal.
+
+**2011:** o agregado de 3–3 foi desempatado por gols fora de casa. O Vasco fez dois no Couto Pereira, e o Coritiba não fez nenhum em São Januário. A CBF confirma os dois resultados e a conquista; a retrospectiva institucional do Vasco identifica o critério. O registro indica os dois mandantes e não atribui pênaltis à final. O campo de gols fora é restrito aos casos documentados de 2008 e 2011 e não substitui os pênaltis de 2015.
 
 A decisão da edição **2020** foi jogada em fevereiro e março de 2021, mas continua identificada pelo ano da edição.
 
 Os placares são orientados pelo par campeão–vice, não por mandante–visitante. Pênaltis não entram nos gols do agregado. O [lote versionado](../../config/copa_do_brasil_final_candidates.json) liga as alegações ao ID da edição e ao ID da referência CBF. Para verificar a consistência local, execute `python -m igfb_agent.copa_do_brasil_final_review`. O comando não acessa a rede e não modifica a exportação.
 
-**Fora do lote:** 1990–2010, semifinais e arquivamento verificável sob permissão. Nenhum registro está pronto para pontuar sem revisão e aceite explícitos.
+**Fora do lote:** 1990–1992, 1994–1995, 1997–1999, 2002, 2004–2005 e 2007; semifinais e arquivamento verificável sob permissão. A [final de 2007 tem fonte CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/fluminense-campeao-da-copa-do-brasil-2007), mas o vínculo do Figueirense não está no catálogo usado pelo piloto. Nenhum registro está pronto para pontuar sem revisão e aceite explícitos.

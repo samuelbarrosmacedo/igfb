@@ -3,21 +3,30 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from igfb_agent.copa_do_brasil_final_review import PATH, VASCO_2011_AWAY_GOALS, _validate_away_goals, build_review
+from igfb_agent.copa_do_brasil_final_review import (
+    PATH, SPORT_2008_AWAY_GOALS, VASCO_2011_AWAY_GOALS, _validate_away_goals, build_review,
+)
 from igfb_agent.public_export import build_public_data
 
 
 class CopaDoBrasilFinalReviewTests(unittest.TestCase):
-    def test_sixteen_editions_thirty_two_candidates_no_approval(self):
+    def test_twenty_five_editions_fifty_candidates_no_approval(self):
         report = build_review()
-        self.assertEqual(len(report["editions"]), 16)
-        self.assertEqual(len(report["candidates"]), 32)
-        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 32)
+        self.assertEqual(len(report["editions"]), 25)
+        self.assertEqual(len(report["candidates"]), 50)
+        self.assertEqual(len({(c["edition_id"], c["outcome_claim"]) for c in report["candidates"]}), 50)
         self.assertTrue(all(c["source_page_checked"] and not c["source_archived"] and not c["approved"]
                             for c in report["candidates"]))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
         finals = {r["year"]: r["final"] for r in report["editions"]}
+        self.assertEqual(finals[2001], {"legs": [[2, 2], [3, 1]], "aggregate": [5, 3], "penalties": None})
+        self.assertEqual(finals[2008], {
+            "legs": [[1, 3], [2, 0]], "aggregate": [3, 3], "penalties": None,
+            "away_goals_tiebreak": {"home_order": ["runner_up", "champion"],
+                                   "away_goals": [1, 0], "source_url": SPORT_2008_AWAY_GOALS},
+        })
+        self.assertEqual(finals[2010], {"legs": [[2, 0], [1, 2]], "aggregate": [3, 2], "penalties": None})
         self.assertEqual(finals[2011], {
             "legs": [[1, 0], [2, 3]], "aggregate": [3, 3], "penalties": None,
             "away_goals_tiebreak": {"home_order": ["champion", "runner_up"],
@@ -39,6 +48,9 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
         _validate_away_goals(2011, legs, aggregate, None, rule)
         for year, penalties, altered in (
                 (2011, [5, 3], rule),
+                (2008, None, rule),
+                (2008, [1, 0], {"home_order": ["runner_up", "champion"], "away_goals": [1, 0],
+                                  "source_url": SPORT_2008_AWAY_GOALS}),
                 (2015, None, rule),
                 (2011, None, {**rule, "home_order": ["runner_up", "champion"]}),
                 (2011, None, {**rule, "away_goals": [3, 0]}),
@@ -59,6 +71,12 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
         def include_penalties(rows):
             next(r for r in rows if r["year"] == 2022)["final"]["aggregate"] = [7, 6]
 
+        def fake_2008_aggregate_winner(rows):
+            final = next(r for r in rows if r["year"] == 2008)["final"]
+            del final["away_goals_tiebreak"]
+            final["legs"][1][0] += 1
+            final["aggregate"][0] += 1
+
         def fake_archive_hash(rows):
             rows[0]["evidence"]["sha256"] = "a" * 64
 
@@ -76,7 +94,8 @@ class CopaDoBrasilFinalReviewTests(unittest.TestCase):
                 "https://example.com/futebol-brasileiro/final"
             ]
 
-        for change in (inject_non_cbf_support, include_penalties, fake_archive_hash, unauthorized_approval,
+        for change in (inject_non_cbf_support, include_penalties, fake_2008_aggregate_winner,
+                       fake_archive_hash, unauthorized_approval,
                        wrong_edition_evidence, duplicate_club):
             with self.subTest(change=change.__name__), tempfile.TemporaryDirectory() as folder:
                 payload = json.loads(PATH.read_text())

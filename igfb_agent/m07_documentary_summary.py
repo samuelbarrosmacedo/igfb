@@ -13,9 +13,9 @@ from .serie_a_identity_review import build_identity_review
 from .serie_a_runner_up_review import compare_candidates
 
 # Adicione aqui somente pilotos já integrados e com contrato verificado.
-HISTORICAL_THROUGH = 1989
+HISTORICAL_THROUGH = 1990
 SEPARATE_CONTEXT_YEARS = (1987,)
-CUP_RANGES = ((1991, 1995), (1996, 2000), (2001, 2005), (2006, 2010), (2011, 2015), (2016, 2020))
+CUP_RANGES = ((1981, 1990), (1991, 1995), (1996, 2000), (2001, 2005), (2006, 2010), (2011, 2015), (2016, 2020))
 
 
 def _report(module_name):
