@@ -1,0 +1,10 @@
+# Participações candidatas no Brasileiro de 1983: Taça de Ouro
+
+`python -m igfb_agent.serie_a_participation_1983` valida o SHA-256 de `br1983.bin` pelo inventário e cruza roster, jogos efetivos e tabelas da fase de entrada. Mantém o recorte do Brasileiro a partir de 1971.
+
+- **Primeira fase:** 40 participantes em A–H, verificados em 160 jogos. São 38 via roster estadual, Santos sob o cabeçalho literal de ranking histórico da CBF, e Campo Grande listado separadamente como vindo da Prata anterior. Para Campo Grande, o cabeçalho RSSSF diz literalmente **1981**, enquanto o [Correio de Notícias de 1984](https://hemeroteca-pdf.bn.gov.br/325538/per325538_1984_01037.pdf#page=9) registra o título do clube em **1982**. O ano da rota fica **sem validação**, sem corrigir o original. A participação na Ouro é confirmada independentemente por jogos e tabela.
+- **Repescagem:** quatro confrontos entre clubes já contabilizados. Campo Grande, Sport, Goiás e Botafogo-RJ avançam. Goiás–Juventus tem 2–2 e nota literal `aet 1-0`; registramos a nota e a confirmação do avanço na fase seguinte, mas não inferimos um placar agregado oficial.
+- **Segunda fase:** 96 jogos, 32 clubes: 24 classificados diretos, os quatro da repescagem e **Guarani (I), Uberaba (K), Americano (M) e Botafogo-SP (O)** da Prata de 1983. As tabelas e jogos da Ouro comprovam os ingressos; o [Diário da Manhã de 11 de março](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_11.pdf#page=15) informa a programação da CBF e o de [22 de março](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_22.pdf#page=15) contextualiza as tabelas posteriores. Não se incorpora a Taça de Prata inteira.
+- Botafogo-SP e Botafogo-RJ não compartilham ID. Campo Grande do Rio não é o Comercial de Campo Grande-MS. Ferroviária-SP e Ferroviário-CE conservam entidades distintas. A nota de artilharia em duas linhas no grupo D não entra na contagem de partidas.
+
+São 44 participações candidatas, 17 com vínculos canônicos já existentes e 27 sem ID; nenhum novo aceite. Não altera originais, catálogo, pontuação, ranking ou exportação.
