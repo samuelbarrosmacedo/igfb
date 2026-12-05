@@ -57,10 +57,74 @@ def expected_clubs(year):
     return 24 if year <= 2004 else 22 if year == 2005 else 20
 
 
+def _expected_games(year, club, count):
+    # 2016: Atlético-MG e Chapecoense encerraram a edição com 37 jogos.
+    if year == 2016 and club in {"Atlético/MG", "Chapecoense"}:
+        return 37
+    return 2 * (count - 1)
+
+
+class _Cells(HTMLParser):
+    """Preserva as células da tabela HTML de 2018, sem depender do layout."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows = []
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.row = []
+        elif tag in {"td", "th"} and self.row is not None:
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in {"td", "th"} and self.cell is not None and self.row is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+            self.cell = None
+
+
+def _structured_2018(text):
+    parser = _Cells()
+    parser.feed(text)
+    parser.close()
+    tables = set()
+    for index, header in enumerate(parser.rows):
+        if header[:9] != ["Pos", "Team", "PTS", "M", "W", "D", "L", "GF", "GA"]:
+            continue
+        rows = []
+        for cells in parser.rows[index + 1:index + 21]:
+            if len(cells) < 9 or not cells[1]:
+                break
+            try:
+                rank, points, games, wins, draws, losses, gf, ga = map(
+                    int, [cells[0], *cells[2:9]])
+            except ValueError:
+                break
+            if rank != len(rows) + 1 or games != 38 or games != wins + draws + losses:
+                break
+            rows.append(Standing(rank, cells[1], games, wins, draws, losses,
+                                 gf, ga, points, False))
+        if len(rows) == 20 and len({r.source_club.casefold() for r in rows}) == 20:
+            tables.add(tuple(rows))
+    if len(tables) != 1:
+        raise ValueError("Tabela HTML de 2018 ausente ou ambígua")
+    return next(iter(tables))
+
+
 def parse_table(raw, year):
     """Só aceita uma tabela integral inequívoca com todos os jogos disputados.
 
-    Repetições idênticas são deduplicadas. Uma linha aritmeticamente inválida
+    A exceção documentada de 2016 é explícita. Repetições idênticas são
+    deduplicadas. Uma linha aritmeticamente inválida
     invalida aquele bloco; não corrige números nem infere descensos por posição.
     """
     count = expected_clubs(year)
@@ -68,6 +132,8 @@ def parse_table(raw, year):
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError:
         text = raw.decode("latin-1")
+    if year == 2018:
+        return _structured_2018(text)
     parser = _Text()
     parser.feed(text)
     parser.close()
@@ -85,11 +151,12 @@ def parse_table(raw, year):
         )
         if rank == 1:
             current = []
-        if (rank != len(current) + 1 or games != 2 * (count - 1)
+        club = " ".join(club.split())
+        if (rank != len(current) + 1 or games != _expected_games(year, club, count)
                 or games != wins + draws + losses):
             current = []
             continue
-        current.append(Standing(rank, " ".join(club.split()), games, wins, draws,
+        current.append(Standing(rank, club, games, wins, draws,
                                 losses, gf, ga, points, bool(DESCENT.search(tail or ""))))
         if rank == count:
             if len({row.source_club.casefold() for row in current}) == count:
@@ -128,7 +195,8 @@ def build_review(root=ROOT):
                 "review_notes": [
                     "Identidades preservadas como na fonte: resolver aliases antes de homologar.",
                     "Relegation_label registra apenas texto explícito; false não significa permanência.",
-                    "Conferir penalidades administrativas, classificação e descenso em fontes complementares."
+                    "Conferir penalidades administrativas, classificação e descenso em fontes complementares.",
+                    *(["2016: Atlético/MG e Chapecoense têm 37 jogos; os demais, 38."] if year == 2016 else []),
                 ],
             })
     return {

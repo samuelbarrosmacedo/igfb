@@ -36,6 +36,17 @@ class SerieAStandingsReviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_table(fixture(), 2002)
 
+    def test_structured_table_2018(self):
+        header = ["Pos", "Team", "PTS", "M", "W", "D", "L", "GF", "GA"]
+        def tr(cells):
+            return "<tr>" + "".join(f"<td>{x}</td>" for x in cells) + "</tr>"
+        html = "<table>" + tr(header) + "".join(
+            tr([n, f"Clube {n}", 38, 38, 10, 8, 20, 35, 50])
+            for n in range(1, 21)) + "</table>"
+        rows = parse_table(html.encode(), 2018)
+        self.assertEqual(len(rows), 20)
+        self.assertFalse(any(r.relegation_label for r in rows))
+
     def test_archive_real_tables(self):
         report = build_review()
         tables = {t["year"]: t for t in report["tables"]}
@@ -47,6 +58,8 @@ class SerieAStandingsReviewTests(unittest.TestCase):
         self.assertEqual(len(tables[2005]["rows"]), 22)
         self.assertEqual(tables[2007]["rows"][-1]["played"], 38)
         self.assertEqual(tables[2013]["rows"][16]["source_club"], "Portuguesa")
+        self.assertEqual({r["source_club"] for r in tables[2016]["rows"] if r["played"] == 37}, {"Atlético/MG", "Chapecoense"})
+        self.assertEqual(len(tables[2018]["rows"]), 20)
         self.assertEqual([r["points"] for r in tables[2025]["rows"][:4]], [79, 76, 70, 67])
         self.assertEqual(report["approved_results"], 0)
         self.assertFalse(report["ranking_authorized"])

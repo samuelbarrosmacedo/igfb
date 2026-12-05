@@ -18,7 +18,7 @@ confronto com decisões disciplinares e a regra IGFB para descensos.
 Os nomes são preservados como na fonte; não se cria um clube novo nem se
 funde automaticamente homônimos ou aliases. Uma tabela com linhas faltantes,
 jogos inconsistentes ou duas versões conflitantes não entra no lote.
-Tabelas HTML de outro formato e snapshots parciais aparecem como lacunas.
+A tabela HTML de 2018 tem um leitor específico de células, sem inferência de descenso. O caso de 2016 aceita os 37 jogos de Atlético/MG e Chapecoense explicitamente documentados; outras inconsistências não são corrigidas. Tabelas de formato não suportado e snapshots parciais aparecem como lacunas.
 
 **Critério de aceite deste lote:** uma tabela por edição, posições 1 a N,
 N clubes distintos e jogos completos, hash e origem verificados; revisão
