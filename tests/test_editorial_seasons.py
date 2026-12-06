@@ -24,7 +24,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 100)
+        self.assertEqual(len(index), 105)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -44,8 +44,21 @@ class EditorialSeasonsTests(TestCase):
             self.assertEqual(entry["source"]["label"], source)
         data = build_public_data(current_year=2026)
         states = {c["id"]:c for c in data["observatory.json"]["competitions"] if c["jurisdiction"]=="state"}
-        self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho"})
-        self.assertTrue(all(states[x]["scoring_category"] is None for x in ("paulista","mineiro","gaucho")))
+        expected = {
+            "baiano": ("BA", "Bahia", "Vitória", "www.fbf.org.br"),
+            "pernambucano": ("PE", "Sport", "Náutico", "www.fpf-pe.com.br"),
+            "cearense": ("CE", "Fortaleza", "Ceará", "futebolcearense.com.br"),
+            "paranaense": ("PR", "Operário Ferroviário", "Londrina", "federacaopr.com.br"),
+            "catarinense": ("SC", "Barra FC", "Chapecoense", "fcf.com.br"),
+        }
+        self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho", *expected})
+        for competition, (uf, winner, runner, domain) in expected.items():
+            entry = sources[competition, 2026]
+            self.assertEqual(states[competition]["state"], uf)
+            self.assertEqual([(r["name"], r["role"]) for r in entry["rows"]],
+                             [(winner, "Campeão"), (runner, "Vice-campeão")])
+            self.assertEqual(urlparse(entry["source"]["url"]).hostname, domain)
+        self.assertTrue(all(states[x]["scoring_category"] is None for x in states if x != "carioca"))
 
     def test_editorial_assets_link_to_reviewed_bytes(self):
         assets = json.loads((self.base / "editorial-crests.json").read_text())

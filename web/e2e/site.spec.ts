@@ -197,6 +197,9 @@ test("Estaduais têm filtro direto e a mesma página de temporada", async ({ pag
   await expect(page.getByRole("heading", { name: "Campeonato Paulista" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Campeonato Mineiro" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Campeonato Gaúcho" })).toBeVisible();
+  for (const competition of ["Baiano", "Pernambucano", "Cearense", "Paranaense", "Catarinense"]) {
+    await expect(page.getByRole("heading", { name: `Campeonato ${competition}`, exact: true })).toBeVisible();
+  }
   await expect(page.getByRole("heading", { name: "Libertadores", exact: true })).toHaveCount(0);
   await page.getByRole("heading", { name: "Campeonato Carioca" }).click();
   await page.getByRole("link", { name: /2026/ }).click();
@@ -206,4 +209,16 @@ test("Estaduais têm filtro direto e a mesma página de temporada", async ({ pag
   await expect(results.getByText("Fluminense", { exact: true })).toBeVisible();
   await page.getByRole("combobox", { name: "Temporada" }).selectOption("carioca:2024");
   await expect(results.getByText("Nova Iguaçu", { exact: true })).toBeVisible();
+});
+
+test("Final do Catarinense mostra os dois clubes e a fonte da federação", async ({ page }) => {
+  await page.goto("./#/competicoes?abrangencia=state");
+  const header = page.getByRole("heading", { name: "Campeonato Catarinense", exact: true });
+  await header.click();
+  await page.getByRole("link", { name: /2026/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Catarinense · 2026");
+  const results = page.getByRole("table", { name: "Campeão e vice da edição" });
+  await expect(results.getByText("Barra FC", { exact: true })).toBeVisible();
+  await expect(results.getByText("Chapecoense", { exact: true })).toBeVisible();
+  await expect(page.locator('a[href^="https://fcf.com.br/barra-fc-e-o-campeao"]')).toHaveCount(1);
 });

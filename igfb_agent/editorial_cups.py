@@ -111,19 +111,24 @@ def build_editorial_cups(*, root=ROOT):
     # Finalistas estaduais verificados nas federações. Identidades fora do
     # catálogo, como Novorizontino e Nova Iguaçu, permanecem nomes literais.
     states = [
-        ("carioca", 2024, "FERJ", "https://www.fferj.com.br/Noticias/View/21437", "flamengo", (None, "Nova Iguaçu")),
-        ("carioca", 2025, "FERJ", "https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet", "flamengo", ("fluminense", None)),
-        ("carioca", 2026, "FERJ", "https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet", "flamengo", ("fluminense", None)),
-        ("paulista", 2026, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103", "palmeiras", (None, "Novorizontino")),
-        ("mineiro", 2026, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_533.pdf#page=1", "cruzeiro", ("atletico_mg", None)),
-        ("gaucho", 2026, "FGF", "https://www.fgf.com.br/public/uploads/noticias/6a5a97979bc4e-PORTARIA_DCO_001_2026_GAUCHAO%20SUPERBET_A1%20-%20OK.pdf#page=1", "gremio", ("internacional", None)),
+        ("carioca", 2024, "FERJ", "https://www.fferj.com.br/Noticias/View/21437", ("flamengo", None), (None, "Nova Iguaçu")),
+        ("carioca", 2025, "FERJ", "https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet", ("flamengo", None), ("fluminense", None)),
+        ("carioca", 2026, "FERJ", "https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet", ("flamengo", None), ("fluminense", None)),
+        ("paulista", 2026, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103", ("palmeiras", None), (None, "Novorizontino")),
+        ("mineiro", 2026, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_533.pdf#page=1", ("cruzeiro", None), ("atletico_mg", None)),
+        ("gaucho", 2026, "FGF", "https://www.fgf.com.br/public/uploads/noticias/6a5a97979bc4e-PORTARIA_DCO_001_2026_GAUCHAO%20SUPERBET_A1%20-%20OK.pdf#page=1", ("gremio", None), ("internacional", None)),
+        ('baiano', 2026, 'FBF', 'https://www.fbf.org.br/noticias/detalhe/12818', ('bahia', None), ('vitoria', None)),
+        ('pernambucano', 2026, 'FPF-PE', 'https://www.fpf-pe.com.br/pt/conteudo/?q=85&sc=14', ('sport', None), (None, 'Náutico')),
+        ('cearense', 2026, 'FCF-CE', 'https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3', ('fortaleza', None), ('ceara', None)),
+        ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', (None, 'Operário Ferroviário'), (None, 'Londrina')),
+        ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', (None, 'Barra FC'), (None, 'Chapecoense')),
     ]
-    for competition, year, label, url, winner, (runner, literal) in states:
+    for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
             "competition": competition, "year": year,
             "source": _source({"publisher": label, "url": url}),
-            "rows": [{"name": clubs[winner], "clubId": winner, "role": "Campeão"},
-                     {"name": clubs[runner] if runner else literal, "clubId": runner, "role": "Vice-campeão"}],
+            "rows": [{"name": clubs[champion_id] if champion_id else champion_name, "clubId": champion_id, "role": "Campeão"},
+                     {"name": clubs[runner_id] if runner_id else runner_name, "clubId": runner_id, "role": "Vice-campeão"}],
         })
     return items
 
