@@ -20,7 +20,7 @@ class EditorialSeasonsTests(TestCase):
         self.assertEqual([x[3] for x in current], [82,75,72,63,60,58,56,53,53,52,49,47,47,44,44,44,43,41,32,25])
         self.assertEqual(current[-2:], [[19,"Remo",None,32,38,-25],[20,"Chapecoense",None,25,38,-37]])
 
-    def test_other_competitions_and_scheduled_not_a_result(self):
+    def test_other_competitions_include_official_2026_cup_final(self):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
@@ -28,8 +28,13 @@ class EditorialSeasonsTests(TestCase):
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
-        self.assertTrue(current["scheduled"])
-        self.assertEqual([(r["name"],r["role"]) for r in current["rows"]], [("Grêmio","Finalista"),("Palmeiras","Finalista")])
+        self.assertNotIn("scheduled", current)
+        self.assertEqual([(r["clubId"], r["role"]) for r in current["rows"]],
+                         [("palmeiras", "Campeão"), ("gremio", "Vice-campeão")])
+        self.assertEqual(current["source"]["label"], "CBF")
+        source = urlparse(current["source"]["url"])
+        self.assertEqual(source.hostname, "www.cbf.com.br")
+        self.assertTrue(source.path.endswith("/palmeiras-e-penta-da-copa-do-brasil"))
 
     def test_state_finals_have_federation_sources_and_do_not_change_scoring(self):
         sources = {(t["competition"],t["year"]):t for t in build_editorial_cups()}

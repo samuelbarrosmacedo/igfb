@@ -184,10 +184,9 @@ test("Libertadores e Copa do Brasil abrem na mesma navegação de temporadas", a
   await expect(final.getByRole("row").filter({ hasText: /Vice-campeão.*Boca Juniors/ })).toBeVisible();
   await page.goto("./#/temporada?ano=2026");
   await page.getByRole("link", { name: /Copa do Brasil/ }).click();
-  const scheduled = page.getByRole("table", { name: "Finalistas anunciados pela CBF" });
-  await expect(scheduled.locator("tbody tr")).toHaveCount(2);
-  await expect(scheduled.getByText("Palmeiras", { exact: true })).toBeVisible();
-  await expect(scheduled.getByText("Grêmio", { exact: true })).toBeVisible();
+  await expect(final.locator("tbody tr")).toHaveCount(2);
+  await expect(final.getByRole("row").filter({ hasText: /Campeão.*Palmeiras/ })).toBeVisible();
+  await expect(final.getByRole("row").filter({ hasText: /Vice-campeão.*Grêmio/ })).toBeVisible();
 });
 
 test("Estaduais têm filtro direto e a mesma página de temporada", async ({ page }) => {
