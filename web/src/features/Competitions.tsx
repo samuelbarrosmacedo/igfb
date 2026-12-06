@@ -293,7 +293,9 @@ export function EditionLinks({
 }
 export function Competitions({ data }: { data: PublicData }) {
   const [search, setSearch] = useState("");
-  const [jurisdiction, setJurisdiction] = useState("all");
+  const [params, setParams] = useSearchParams();
+  const selected = params.get("abrangencia");
+  const jurisdiction = selected && ["national", "state", "continental", "world"].includes(selected) ? selected : "all";
   const catalog = data["observatory.json"];
   const editions = allEditions(data);
   return (
@@ -315,7 +317,7 @@ export function Competitions({ data }: { data: PublicData }) {
         <Select
           label="Abrangência"
           value={jurisdiction}
-          onChange={setJurisdiction}
+          onChange={(v) => setParams(v === "all" ? {} : { abrangencia: v })}
           options={[
             { value: "all", label: "Todas" },
             ...Array.from(
@@ -324,7 +326,7 @@ export function Competitions({ data }: { data: PublicData }) {
               value,
               label: {
                 national: "Nacional",
-                state: "Estadual",
+                state: "Estaduais",
                 continental: "Continental",
                 world: "Mundial",
               }[value],
@@ -488,6 +490,7 @@ export function Season({ data }: { data: PublicData }) {
           onChange={(v) => setParams({ ano: v })}
           options={years.map((y) => ({ value: String(y), label: String(y) }))}
         />
+        <Link className="text-link" to="/competicoes?abrangencia=state">Estaduais</Link>
         <StatusBadge kind="gold">
           {year > catalog.historical_scope.last_year
             ? "Consulta · fora do ranking"
