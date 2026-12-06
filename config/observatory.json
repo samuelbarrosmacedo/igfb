@@ -560,6 +560,51 @@
         "ferj-carioca-2026-formato"
       ],
       "eligibility_note": "Campeonato estadual do Rio de Janeiro. Cada edição tem regras próprias; os resultados dependem de revisão documental."
+    },
+    {
+      "id": "paulista",
+      "name": "Campeonato Paulista",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "SP",
+      "organizer": "Federação Paulista de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [],
+      "eligibility_note": "Resultados disponíveis para consulta. O estadual ainda não integra a pontuação do IGFB."
+    },
+    {
+      "id": "mineiro",
+      "name": "Campeonato Mineiro",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "MG",
+      "organizer": "Federação Mineira de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [],
+      "eligibility_note": "Resultados disponíveis para consulta. O estadual ainda não integra a pontuação do IGFB."
+    },
+    {
+      "id": "gaucho",
+      "name": "Campeonato Gaúcho",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "RS",
+      "organizer": "Federação Gaúcha de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [],
+      "eligibility_note": "Resultados disponíveis para consulta. O estadual ainda não integra a pontuação do IGFB."
     }
   ],
   "editions": [
@@ -568,13 +613,14 @@
       "competition_id": "carioca",
       "year": 2026,
       "label": "2026",
-      "status": "research",
+      "status": "finished",
       "format": "mixed",
       "participant_ids": [],
       "source_ids": [
-        "ferj-carioca-2026-formato"
+        "ferj-carioca-2026-formato",
+        "ferj-carioca-2026-final"
       ],
-      "updated_at": "2026-11-25T18:00:00Z"
+      "updated_at": "2026-12-06T00:01:26Z"
     },
     {
       "id": "brasileirao:2025",
@@ -696,6 +742,13 @@
       "publisher": "CBF",
       "note": "Confirma o título do Flamengo e os 82 pontos em 38 rodadas.",
       "checked_on": "2026-12-05"
+    },
+    {
+      "id": "ferj-carioca-2026-final",
+      "url": "https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet",
+      "publisher": "FERJ",
+      "note": "Flamengo campeão e Fluminense vice na decisão de 2026.",
+      "checked_on": "2026-12-06"
     }
   ],
   "records": [

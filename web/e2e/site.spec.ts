@@ -189,3 +189,21 @@ test("Libertadores e Copa do Brasil abrem na mesma navegação de temporadas", a
   await expect(scheduled.getByText("Palmeiras", { exact: true })).toBeVisible();
   await expect(scheduled.getByText("Grêmio", { exact: true })).toBeVisible();
 });
+
+test("Estaduais têm filtro direto e a mesma página de temporada", async ({ page }) => {
+  await page.goto("./#/temporada?ano=2026");
+  await page.getByRole("link", { name: "Estaduais", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Campeonato Carioca" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Campeonato Paulista" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Campeonato Mineiro" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Campeonato Gaúcho" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Libertadores", exact: true })).toHaveCount(0);
+  await page.getByRole("heading", { name: "Campeonato Carioca" }).click();
+  await page.getByRole("link", { name: /2026/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Carioca · 2026");
+  const results = page.getByRole("table", { name: "Campeão e vice da edição" });
+  await expect(results.getByText("Flamengo", { exact: true })).toBeVisible();
+  await expect(results.getByText("Fluminense", { exact: true })).toBeVisible();
+  await page.getByRole("combobox", { name: "Temporada" }).selectOption("carioca:2024");
+  await expect(results.getByText("Nova Iguaçu", { exact: true })).toBeVisible();
+});

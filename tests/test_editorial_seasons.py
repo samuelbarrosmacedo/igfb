@@ -24,12 +24,28 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 94)
+        self.assertEqual(len(index), 100)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
         self.assertTrue(current["scheduled"])
         self.assertEqual([(r["name"],r["role"]) for r in current["rows"]], [("Grêmio","Finalista"),("Palmeiras","Finalista")])
+
+    def test_state_finals_have_federation_sources_and_do_not_change_scoring(self):
+        sources = {(t["competition"],t["year"]):t for t in build_editorial_cups()}
+        self.assertEqual([sources["carioca",year]["rows"][1]["name"] for year in (2024,2025,2026)],
+                         ["Nova Iguaçu","Fluminense","Fluminense"])
+        for comp, champion, runner, source in [
+            ("paulista", "palmeiras", None, "FPF"), ("mineiro", "cruzeiro", "atletico_mg", "FMF"),
+            ("gaucho","gremio","internacional","FGF")
+        ]:
+            entry = sources[comp,2026]
+            self.assertEqual([row["clubId"] for row in entry["rows"]],[champion,runner])
+            self.assertEqual(entry["source"]["label"], source)
+        data = build_public_data(current_year=2026)
+        states = {c["id"]:c for c in data["observatory.json"]["competitions"] if c["jurisdiction"]=="state"}
+        self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho"})
+        self.assertTrue(all(states[x]["scoring_category"] is None for x in ("paulista","mineiro","gaucho")))
 
     def test_editorial_assets_link_to_reviewed_bytes(self):
         assets = json.loads((self.base / "editorial-crests.json").read_text())

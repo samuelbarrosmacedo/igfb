@@ -108,6 +108,23 @@ def build_editorial_cups(*, root=ROOT):
          "rows": [{"name": clubs["gremio"], "clubId": "gremio", "role": "Finalista"},
                   {"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Finalista"}]},
     ])
+    # Finalistas estaduais verificados nas federações. Identidades fora do
+    # catálogo, como Novorizontino e Nova Iguaçu, permanecem nomes literais.
+    states = [
+        ("carioca", 2024, "FERJ", "https://www.fferj.com.br/Noticias/View/21437", "flamengo", (None, "Nova Iguaçu")),
+        ("carioca", 2025, "FERJ", "https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet", "flamengo", ("fluminense", None)),
+        ("carioca", 2026, "FERJ", "https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet", "flamengo", ("fluminense", None)),
+        ("paulista", 2026, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103", "palmeiras", (None, "Novorizontino")),
+        ("mineiro", 2026, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_533.pdf#page=1", "cruzeiro", ("atletico_mg", None)),
+        ("gaucho", 2026, "FGF", "https://www.fgf.com.br/public/uploads/noticias/6a5a97979bc4e-PORTARIA_DCO_001_2026_GAUCHAO%20SUPERBET_A1%20-%20OK.pdf#page=1", "gremio", ("internacional", None)),
+    ]
+    for competition, year, label, url, winner, (runner, literal) in states:
+        items.append({
+            "competition": competition, "year": year,
+            "source": _source({"publisher": label, "url": url}),
+            "rows": [{"name": clubs[winner], "clubId": winner, "role": "Campeão"},
+                     {"name": clubs[runner] if runner else literal, "clubId": runner, "role": "Vice-campeão"}],
+        })
     return items
 
 
