@@ -103,10 +103,10 @@ def build_editorial_cups(*, root=ROOT):
          "source": {"label": "CBF", "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/palmeiras-e-campeao-da-conmebol-libertadores-pela-quarta-vez"},
          "rows": [{"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Campeão"},
                   {"name": "Estudiantes", "clubId": None, "role": "Vice-campeão"}]},
-        {"competition": "copa_do_brasil", "year": 2026, "scheduled": True,
-         "source": {"label": "CBF · programação da final", "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"},
-         "rows": [{"name": clubs["gremio"], "clubId": "gremio", "role": "Finalista"},
-                  {"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Finalista"}]},
+        {"competition": "copa_do_brasil", "year": 2026,
+         "source": {"label": "CBF", "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"},
+         "rows": [{"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Campeão"},
+                  {"name": clubs["gremio"], "clubId": "gremio", "role": "Vice-campeão"}]},
     ])
     # Finalistas estaduais verificados nas federações. Identidades fora do
     # catálogo, como Novorizontino e Nova Iguaçu, permanecem nomes literais.
