@@ -32,6 +32,8 @@ jobs:
           python -m igfb_agent.research_report --format csv --output /tmp/igfb-research-plan.csv
       - name: Gerar fila de revisão de classificações
         run: python -m igfb_agent.serie_a_standings_review --output /tmp/igfb-serie-a-review.json
+      - name: Verificar lote documental de títulos mundiais
+        run: python -m igfb_agent.world_champion_review
       - name: Validar exportação pública do frontend
         run: |
           python -m igfb_agent.public_export --output /tmp/igfb-public-data
