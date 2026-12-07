@@ -1,6 +1,6 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-05 (recontagem documental reproduzível do M07). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-07 (conciliação das entregas integradas, publicação e lote mundial PR #84). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
 
 ## Painel de métricas
 
@@ -15,14 +15,15 @@ Atualizado em 2026-12-05 (recontagem documental reproduzível do M07). Fonte de 
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
 | Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
-| Participações históricas candidatas | **1097** | 1971–1986, 1988–1999 e 2001–2002; 574 IDs existentes, 243 propostas, 280 sem proposta. 1987 e 2000 em contextos separados |
+| Participações históricas candidatas | **1097** | 1971–1986, 1988–1999 e 2001–2002; 574 IDs existentes, 284 propostas, 239 sem proposta (dossiê M07 versionado; conferir novamente pelo resumo). 1987 e 2000 em contextos separados |
 | Copa João Havelange 2000, em separado | **25 clubes e 300 jogos no Azul** | Oitavas: 16 clubes, 12 do Azul, três do Amarelo e um do Verde/Branco; 29 clubes distintos nos dois recortes. [Evidências](docs/evidence/PILOTO_COPA_JOAO_HAVELANGE_2000.md). Fora do agregado ordinário |
 | Finais de copas documentadas | **92** | 37 da Copa do Brasil (31 com IDs de catálogo e seis finais com uma identidade proposta) e 55 da Libertadores (1971–2025); nenhuma homologação |
 | Transições documentadas para a Série B | **90** | 2003–2025; 86 com REC da Série A; quatro de 2007 corroboradas pelo REC oficial da Série B de 2008, sem REC A recuperado; 90 presenças na Série B com fonte primária |
+| Títulos mundiais candidatos (PR #84) | **8** | 55 edições realizadas pesquisadas em quatro séries; sete testes novos aprovados; sem arquivo original ou homologação | 
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado, zero vices homologados. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
-| Escudos presentes no build auditado nessa edição | **12/22** | CI 47451156793: dez importações e dois escudos locais; inspeção individual pendente |
-| Clubes com fonte de escudo cadastrada | **15/22** | 13 fontes configuradas + 2 escudos locais; quatro novos clubes têm fallback |
+| Escudos presentes no último build publicado | **14/27** | CI 47854737910: doze importações e dois escudos locais; inspeção individual pendente |
+| Clubes com fonte de escudo cadastrada | **17/27** | 15 fontes configuradas + 2 escudos locais; três fontes rejeitadas no build |
 | Estimativa histórica de conclusão | **38% (não auditada)** | Valor legado, **não utilizar como progresso real** |
 | Progresso global auditado | **indisponível** | Não há denominador nem pesos aprovados para todos os pilares |
 
@@ -37,13 +38,13 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M01 | P0 | Recorte 1971–2025 e exclusões expressas no calendário e nas regras | **Concluído — CI 47272774097** |
 | M02 | P0 | Auditoria distingue cobertura medida, progresso legado e homologação | **Concluído — CI 47272774097** |
 | M03 | P0 | Exportação JSON conservadora com manifesto SHA-256 e fila de pesquisa | **Concluído — CI 47272774097** |
-| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 165 Python, 21 Vitest, 18 Playwright na main anterior; 175 Python no PR #3 independente** |
+| M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 401 Python, 21 Vitest e 28 Playwright na publicação 47854737910; 408 Python no PR #84** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
 | M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento: 54 campeões homologados**. Pesquisa: 54 vices conferidos, 23 tabelas modernas com 470 vínculos candidatos, 90 transições à Série B, 1097 participações de 1971–1986, 1988–1999 e 2001–2002, 37 finais da Copa do Brasil e 55 da Libertadores. O lote de pesquisa e os recortes modulares de 1987 e 2000 não acrescentam homologações. |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
-| M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47272774097** |
+| M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47854737910** |
 
 **Contagem de metas integralmente concluídas e validadas: 8/10 (M01–M06, M09–M10).** Controle de aceite das dez metas existentes, não percentual global de conclusão. M07–M08 permanecem abertas. A validação da interface inclui acessibilidade automatizada; não implica auditoria universal de acessibilidade ou inspeção visual de todos os escudos.
 
@@ -117,9 +118,9 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 Ordem finita até o aceite do projeto; as metas M01–M04 e M09–M10 não devem ser reabertas sem regressão concreta.
 
 1. **Concluído — M06:** 55 originais recuperáveis no [acervo RSSSF](docs/evidence/RSSSF_ATRIBUICAO.md), com autoria, SHA-256 e validade conferida no inventário. Não equivale a homologação.
-2. **P0 — M07, revisão esportiva:** (a) resolver as lacunas de regulamento em sete temporadas modernas, preservando a situação em campo, a classificação oficial e a evidência de sanção em trilhas distintas; (b) documentar 1990–2002 por formato, preservar o contexto separado de 1987 e resolver as identidades que continuam em aberto a partir de 1975, sem equiparar módulos ou divisões; (c) completar os lotes de finais já iniciados e as fontes faltantes de semifinais previstas na matriz; (d) submeter lotes verificáveis a aceite explícito. Preservar os 54 campeões aceitos. Para 1987, Flamengo é convenção do IGFB, Sport é o campeão oficialmente reconhecido e não há pontuação enquanto a edição está em revisão. Aceite: resultados exigidos pela matriz com identidade e evidência por edição, divergências resolvidas ou delimitadas, nenhuma duplicidade e aprovação explícita.
+2. **P0 — M07, revisão esportiva:** (a) preparar os 54 vices e os resultados modernos já documentados para aceite explícito, mantendo separadas as divergências administrativas, a classificação e a penalidade; regulamento original da Série A de 2007 continua pendente, embora a Série B de 2008 corrobore quatro transições; (b) resolver as 239 ocorrências históricas ainda sem proposta no dossiê M07, com prioridade para 1979, 1978 e 1977; 1990–2002 já têm lotes documentais, e 1987/2000 permanecem contextos separados; (c) finalizar o PR #84 de títulos mundiais, preparar os lotes de finais da Libertadores/Copa do Brasil já documentados para aceite e cobrir semifinais e demais categorias previstas na matriz que ainda não dispõem de lotes; (d) registrar evidência arquivável e submeter cada lote a aceite explícito, sem propagar a aprovação dos campeões. Preservar os 54 campeões aceitos. Para 1987, Flamengo é convenção do IGFB, Sport é o campeão oficialmente reconhecido e não há pontuação enquanto a edição está em revisão. Aceite: resultados exigidos pela matriz com identidade e evidência por edição, divergências resolvidas ou delimitadas, nenhuma duplicidade e aprovação explícita.
 3. **P1 — M08, pesos e ranking:** calibrar os pesos exclusivamente sobre dados homologados, executar análise de sensibilidade, verificar invariantes e obter aprovação da metodologia final antes de liberar ranking real. Aceite: modelo reproduzível e relatório de sensibilidade.
-4. **Pendência de apresentação já existente — escudos:** concluir os dez escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
+4. **Pendência de apresentação já existente — escudos:** concluir os treze escudos ausentes ou documentar a indisponibilidade de fontes adequadas, sem relaxar as verificações de segurança. Não bloquear pesquisa histórica por esta pendência. Aceite: fonte adequada, importação validada e arquivo presente no snapshot publicado, ou fallback explícito quando a fonte não for utilizável.
 5. **Encerramento:** repetir a suíte e a conferência de publicação após alterações relevantes; revisar M01–M10 e registrar a decisão de encerramento. Não adicionar novos critérios, referências ou funcionalidades fora do escopo aprovado para prolongar a entrega.
 
 As referências de produto aprovadas estão em [catálogo](docs/REFERENCIAS_PRODUTO_DESIGN_ANALISE.md). São insumos para melhorias pontuais de UX, não uma nova frente obrigatória de implementação e não autorizam mudanças em dados ou metodologia. Novas referências exigem aprovação do proprietário.
@@ -283,3 +284,12 @@ Workflow 45873497907 confirmou rejeição de Santos_logo.svg (Unsafe SVG); motiv
 - Os 90 movimentos documentados de 2003–2025 continuam em trilha separada: 64 casos com texto oficial do regulamento conferido, 26 pendentes em sete edições. Conferir a regra não confirma a causa de cada movimento. O dossiê administrativo também permanece separado de qualquer pontuação.
 - As 16 finais da Copa do Brasil somam 32 alegações candidatas; as 35 finais da Libertadores somam 34 alegações brasileiras candidatas. Finais sem clubes brasileiros são contexto de cobertura, não candidatos estrangeiros. Semifinais ficam fora desses lotes.
 - Os 54 campeões da Série A já aceitos são a única homologação no recorte. M07/M08 seguem abertos, 8/10 metas concluídas e ranking sem autorização de publicação.
+
+
+### 07/12/2026 — conciliação de continuidade e títulos mundiais
+
+- Main recuperada em `063894b6925a43b934ab760d14c7a4e45ccb047d`; PRs #79–83 incorporaram classificação de 2026, interface mais limpa, copas, cinco finais estaduais adicionais e resultado da Copa do Brasil de 2026. O [deploy 47854737910](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47854737910) terminou com sucesso; logs: 401 Python, 21 frontend, 28 Playwright, 10 datasets válidos, doze escudos importados e dois locais. Catálogo: 27 clubes, 15 fontes de importação. Os três SVG rejeitados seguem protegidos; 14/27 presentes no build.
+- O dossiê M07 versionado registra 1097 ocorrências antigas, 574 vínculos, 284 propostas e 239 sem proposta; tabela principal conciliada com esse registro, não com suposição de aprovação. Pontos corridos: 23/23 tabelas, 470/470 vínculos; vices: 54/54 para revisão; 90 transições; 92 finais nacionais/continentais documentadas. Nenhuma dessas linhas foi promovida automaticamente.
+- [PR #84](https://github.com/samuelbarrosmacedo/igfb/pull/84), commit `4b0dbcc2bda58ed533970a52892fc2d47e53dd3e`: ledger, extrato validado, testes e documentação para oito títulos brasileiros mundiais candidatos no recorte 1971–2025. Pesquisa de 55 eventos realizados (32 clássicos, 20 Mundial FIFA anterior, dois Intercontinental moderna e um Mundial expandido); fontes FIFA/RSSSF consultadas por texto recuperado/índice. Separação de 2000/2025 preservada; não atribui categoria de pontuação à Intercontinental moderna. Nenhum original FIFA arquivado, nenhuma homologação ou mudança de pesos.
+- [CI 47910814860](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47910814860) concluída: 408 testes Python, incluindo sete novos; comando do lote, exportação e demais verificações passaram. [CI web 47910814886](https://github.com/samuelbarrosmacedo/igfb/actions/runs/47910814886) ainda em execução neste registro; integração do PR não confirmada. A fila de execução é unificada pelo repositório; o histórico interno completo do Dot não pôde ser recuperado. Não atribuir autoria específica a commits sem evidência.
+- Próximo: confirmar CI web e integrar o PR; preparar aceites dos lotes documentais existentes e fechar as lacunas de critérios ainda sem evidência antes de M08. O projeto permanece 8/10 metas, 54 campeões homologados e ranking bloqueado.
