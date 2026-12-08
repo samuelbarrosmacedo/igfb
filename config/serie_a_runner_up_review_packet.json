@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_runner_up_1971_2025_archived_only_v1",
+  "status": "awaiting_explicit_owner_acceptance",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "excluded": [
+    {
+      "year": 1987,
+      "reason": "convention_disputed"
+    },
+    {
+      "year": 2019,
+      "reason": "institutional_only_original_partial"
+    },
+    {
+      "year": 2021,
+      "reason": "institutional_only_original_partial"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1971,
+      "edition_id": "brasileirao:1971",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1971",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1971.htm",
+      "sha256": "3b82e3014a146fb6807d0c7f403f741824209cddc0cdb06e4ae8508d8b79e6ce",
+      "approved": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "club_id": "botafogo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1972",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1972.htm",
+      "sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "approved": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1973",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1973.htm",
+      "sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "approved": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "club_id": "cruzeiro",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1974",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1974.htm",
+      "sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "approved": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "club_id": "cruzeiro",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1975",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1975.htm",
+      "sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "approved": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "club_id": "corinthians",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1976",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1976.htm",
+      "sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "approved": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "club_id": "atletico_mg",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1977",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1977.htm",
+      "sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "approved": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "club_id": "palmeiras",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1978",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1978.htm",
+      "sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "approved": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "club_id": "vasco",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1979",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1979.htm",
+      "sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "approved": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "club_id": "atletico_mg",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1980",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1980.htm",
+      "sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "approved": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1981",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1981.htm",
+      "sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "approved": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "club_id": "gremio",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1982",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1982.htm",
+      "sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "approved": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "club_id": "santos",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1983",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1983.htm",
+      "sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "approved": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "club_id": "vasco",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1984",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1984.htm",
+      "sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "approved": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "club_id": "bangu",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1985",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1985.htm",
+      "sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "approved": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "club_id": "guarani",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1986",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1986.htm",
+      "sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "approved": false
+    },
+    {
+      "year": 1988,
+      "edition_id": "brasileirao:1988",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1988",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1988.htm",
+      "sha256": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+      "approved": false
+    },
+    {
+      "year": 1989,
+      "edition_id": "brasileirao:1989",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1989",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1989.htm",
+      "sha256": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+      "approved": false
+    },
+    {
+      "year": 1990,
+      "edition_id": "brasileirao:1990",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1990",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1990.htm",
+      "sha256": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+      "approved": false
+    },
+    {
+      "year": 1991,
+      "edition_id": "brasileirao:1991",
+      "club_id": "bragantino",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1991",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1991.htm",
+      "sha256": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+      "approved": false
+    },
+    {
+      "year": 1992,
+      "edition_id": "brasileirao:1992",
+      "club_id": "botafogo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1992",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1992.htm",
+      "sha256": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+      "approved": false
+    },
+    {
+      "year": 1993,
+      "edition_id": "brasileirao:1993",
+      "club_id": "vitoria",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1993",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1993.htm",
+      "sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "approved": false
+    },
+    {
+      "year": 1994,
+      "edition_id": "brasileirao:1994",
+      "club_id": "corinthians",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1994",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1994.htm",
+      "sha256": "86042ac326f434d38f5ad97cf90286ce3f4aad139596e519ae73009ed38f3723",
+      "approved": false
+    },
+    {
+      "year": 1995,
+      "edition_id": "brasileirao:1995",
+      "club_id": "santos",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1995",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1995.htm",
+      "sha256": "acb9a2fa54fa0dff3d41db56bc13f7c0a7dfe878a2cb4d021de64b007d65f76b",
+      "approved": false
+    },
+    {
+      "year": 1996,
+      "edition_id": "brasileirao:1996",
+      "club_id": "portuguesa",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1996",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1996.htm",
+      "sha256": "49c7c804f998efcc6cc533edd2c781e4f75093199eaf5a7ca950a4ed38b968a5",
+      "approved": false
+    },
+    {
+      "year": 1997,
+      "edition_id": "brasileirao:1997",
+      "club_id": "palmeiras",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1997",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1997.htm",
+      "sha256": "889fa65d3ca0741d74f08858b671c077feb82f3c1a5419d6af86442b1f176ece",
+      "approved": false
+    },
+    {
+      "year": 1998,
+      "edition_id": "brasileirao:1998",
+      "club_id": "cruzeiro",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1998",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1998.htm",
+      "sha256": "8eca7b274694553701d50473792f5e26a248c2faad04bd75dfce8df249fb0cb1",
+      "approved": false
+    },
+    {
+      "year": 1999,
+      "edition_id": "brasileirao:1999",
+      "club_id": "atletico_mg",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-1999",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br1999.htm",
+      "sha256": "f715fd77cdcfc6a15b875f6ebab4ecd766f3e6b99d9632efb08d895ff75bb476",
+      "approved": false
+    },
+    {
+      "year": 2000,
+      "edition_id": "brasileirao:2000",
+      "club_id": "sao_caetano",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2000",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2000.htm",
+      "sha256": "787d3c867dd0f4901523c93558f32994fcdf049300796cf62d0824167088fa5b",
+      "approved": false
+    },
+    {
+      "year": 2001,
+      "edition_id": "brasileirao:2001",
+      "club_id": "sao_caetano",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2001",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2001.htm",
+      "sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+      "approved": false
+    },
+    {
+      "year": 2002,
+      "edition_id": "brasileirao:2002",
+      "club_id": "corinthians",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2002",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2002.htm",
+      "sha256": "3d320024f1f90e508a5e235584e90dac5cc2a3daf872e46da36df58bebfa1a63",
+      "approved": false
+    },
+    {
+      "year": 2003,
+      "edition_id": "brasileirao:2003",
+      "club_id": "santos",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2003",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2003.htm",
+      "sha256": "0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f",
+      "approved": false
+    },
+    {
+      "year": 2004,
+      "edition_id": "brasileirao:2004",
+      "club_id": "athletico_pr",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2004",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2004.htm",
+      "sha256": "355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f",
+      "approved": false
+    },
+    {
+      "year": 2005,
+      "edition_id": "brasileirao:2005",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2005",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2005.htm",
+      "sha256": "af01cb9741fba0c210a229184fd28e78f4961d0d82edf1ddbbbf6f8b54161e65",
+      "approved": false
+    },
+    {
+      "year": 2006,
+      "edition_id": "brasileirao:2006",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2006",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2006.htm",
+      "sha256": "5e337da963f54a200829f045945ada5fbc96e542f58fb598c71be79b98378056",
+      "approved": false
+    },
+    {
+      "year": 2007,
+      "edition_id": "brasileirao:2007",
+      "club_id": "santos",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2007",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2007.htm",
+      "sha256": "5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef",
+      "approved": false
+    },
+    {
+      "year": 2008,
+      "edition_id": "brasileirao:2008",
+      "club_id": "gremio",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2008",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2008.htm",
+      "sha256": "2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62",
+      "approved": false
+    },
+    {
+      "year": 2009,
+      "edition_id": "brasileirao:2009",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2009",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2009.htm",
+      "sha256": "22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed",
+      "approved": false
+    },
+    {
+      "year": 2010,
+      "edition_id": "brasileirao:2010",
+      "club_id": "cruzeiro",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2010",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2010.htm",
+      "sha256": "c91411b3495bdaf45b43fc2bd604119fe567cbb70dd6da05814d1b40dbe7208b",
+      "approved": false
+    },
+    {
+      "year": 2011,
+      "edition_id": "brasileirao:2011",
+      "club_id": "vasco",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2011",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2011.htm",
+      "sha256": "c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f",
+      "approved": false
+    },
+    {
+      "year": 2012,
+      "edition_id": "brasileirao:2012",
+      "club_id": "atletico_mg",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2012",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2012.htm",
+      "sha256": "8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e",
+      "approved": false
+    },
+    {
+      "year": 2013,
+      "edition_id": "brasileirao:2013",
+      "club_id": "gremio",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2013",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2013.htm",
+      "sha256": "d7631d3a9ab62bd27d96772e8d56f35875a372cfe1b51be7f1ab646548d1a9de",
+      "approved": false
+    },
+    {
+      "year": 2014,
+      "edition_id": "brasileirao:2014",
+      "club_id": "sao_paulo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2014",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2014.htm",
+      "sha256": "f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116",
+      "approved": false
+    },
+    {
+      "year": 2015,
+      "edition_id": "brasileirao:2015",
+      "club_id": "atletico_mg",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2015",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2015.htm",
+      "sha256": "9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5",
+      "approved": false
+    },
+    {
+      "year": 2016,
+      "edition_id": "brasileirao:2016",
+      "club_id": "santos",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2016",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2016.htm",
+      "sha256": "f16bdd0a7cd1e2c8746f71fa5076843aadc1107735a186c8ee1b90c4f8b36f08",
+      "approved": false
+    },
+    {
+      "year": 2017,
+      "edition_id": "brasileirao:2017",
+      "club_id": "palmeiras",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2017",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2017.htm",
+      "sha256": "a24135ee5e1cde4024662d8e76e713ffc81d556d4a16d8eb2a225958071adc50",
+      "approved": false
+    },
+    {
+      "year": 2018,
+      "edition_id": "brasileirao:2018",
+      "club_id": "flamengo",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2018",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2018.htm",
+      "sha256": "95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329",
+      "approved": false
+    },
+    {
+      "year": 2020,
+      "edition_id": "brasileirao:2020",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2020",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2020.htm",
+      "sha256": "e04082541c3d8331c8996bfaee18a2b66466e2f26c1dd8294362dcbbe5dbfe2f",
+      "approved": false
+    },
+    {
+      "year": 2022,
+      "edition_id": "brasileirao:2022",
+      "club_id": "internacional",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2022",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2022.htm",
+      "sha256": "0bae666f27de4c69f75c132c292f18c6fb3ca1c4221dac1442e28eedfff404d0",
+      "approved": false
+    },
+    {
+      "year": 2023,
+      "edition_id": "brasileirao:2023",
+      "club_id": "gremio",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2023",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2023.htm",
+      "sha256": "d25d4f21f3a438ae9f07004e4a88a09e1e500667438cafd72cb5e7f99cf31514",
+      "approved": false
+    },
+    {
+      "year": 2024,
+      "edition_id": "brasileirao:2024",
+      "club_id": "palmeiras",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2024",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2024.htm",
+      "sha256": "f10b7d6c9ac868273dbfe1a49a0844c901417f19eba297893185f02ab04e1b62",
+      "approved": false
+    },
+    {
+      "year": 2025,
+      "edition_id": "brasileirao:2025",
+      "club_id": "palmeiras",
+      "outcome": "runner_up",
+      "evidence_id": "rsssf-a-2025",
+      "source_url": "https://www.rsssfbrasil.com/tablesae/br2025.htm",
+      "sha256": "e6f052bf8db648a42fa5235df1ca5f2f22c75ce19c95234baee4a43d54bf04b0",
+      "approved": false
+    }
+  ]
+}
