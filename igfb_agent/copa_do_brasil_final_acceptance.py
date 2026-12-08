@@ -16,6 +16,8 @@ ALIASES = {
     "Atlético-MG": "atletico_mg", "Athletico-PR": "athletico_pr",
     "Flamengo": "flamengo", "Corinthians": "corinthians",
     "São Paulo": "sao_paulo", "Vasco da Gama": "vasco",
+    "Grêmio": "gremio", "Cruzeiro": "cruzeiro",
+    "Internacional": "internacional", "Palmeiras": "palmeiras",
 }
 CBF_2022_SECOND_LEG = (
     "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/"
@@ -23,14 +25,14 @@ CBF_2022_SECOND_LEG = (
 )
 
 
-def decode_finals(raw):
-    if sha256(raw).hexdigest() != DIGEST:
+def decode_finals(raw, *, years=YEARS, digest=DIGEST):
+    if sha256(raw).hexdigest() != digest:
         raise ValueError("Hash da evidência da Copa do Brasil diverge")
     body = raw.decode("utf-8")
     if "Authors: Miguel Angel Hemzo and Ricardo Pontes" not in body or SOURCE not in body:
         raise ValueError("Atribuição da fonte ausente")
     matches = re.findall(
-        r"^(202[1-5]) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +([^\n]+?)"
+        r"^(20\d{2}) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +([^\n]+?)"
         r"(?: +\[(\d+)-(\d+) pen\])?$", body, re.M,
     )
     finals = {}
@@ -40,14 +42,15 @@ def decode_finals(raw):
             [[int(a), int(b)], [int(c), int(d)]],
             [int(p), int(q)] if p else None,
         )
-    if len(matches) != len(YEARS) or tuple(sorted(finals)) != YEARS:
+    if len(matches) != len(years) or tuple(sorted(finals)) != years:
         raise ValueError("Edições ausentes ou duplicadas")
     return finals
 
 
-def reconcile_finals(review, finals):
-    rows = [row for row in review["editions"] if row["year"] in YEARS]
-    if tuple(row["year"] for row in rows) != YEARS:
+def reconcile_finals(review, finals, *, years=YEARS, evidence_id=EVIDENCE_ID,
+                     checked_at="2026-12-08T23:00:00Z"):
+    rows = [row for row in review["editions"] if row["year"] in years]
+    if tuple(row["year"] for row in rows) != years:
         raise ValueError("Lote institucional incompleto")
     decisions = []
     for row in rows:
@@ -63,8 +66,8 @@ def reconcile_finals(review, finals):
         for club, outcome in claims:
             decisions.append(Decision(
                 f"copa-do-brasil-final-{year}-{outcome}-documental-v1",
-                row["edition_id"], club, outcome, EVIDENCE_ID,
-                "igfb:validacao-documental-v1", "2026-12-08T23:00:00Z",
+                row["edition_id"], club, outcome, evidence_id,
+                "igfb:validacao-documental-v1", checked_at,
                 f"Finalistas, placares e desempate conciliados com a CBF: {cbf}",
             ))
     return decisions
