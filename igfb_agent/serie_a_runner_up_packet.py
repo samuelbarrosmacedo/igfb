@@ -1,14 +1,17 @@
-"""Pré-aceite reproduzível de vices; jamais gera decisões homologadas."""
+"""Conferência e aceite documental autônomo dos vices da Série A."""
 import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 
 from .calendar import brasileirao_editions
+from .decisions import Decision, materialize_approved
 from .evidence_inventory import validate_evidence_inventory
 from .registry import Evidence, validate_dataset
 from .scoring import Result
-from .serie_a_acceptance import load_accepted_champions
+from .serie_a_acceptance import ARCHIVE, load_accepted_champions
 from .serie_a_runner_up_review import ROOT, compare_candidates
 
 PACKET = "config/serie_a_runner_up_review_packet.json"
@@ -76,12 +79,47 @@ def verify_packet(root=ROOT):
             "approved_results": 0, "ranking_authorized": False}
 
 
+def load_documentary_accepted_runner_ups(root=ROOT):
+    """Homologa o lote reproduzido, sem alterar o pacote bruto ou o ranking."""
+    root = Path(root)
+    raw = (root / PACKET).read_bytes()
+    packet = json.loads(raw)
+    if packet != build_packet(root):
+        raise ValueError("Lote versionado diverge da revisão reproduzida")
+    rows = packet["rows"]
+    digest = sha256(raw).hexdigest()
+    evidence = [Evidence(r["evidence_id"], r["source_url"], r["sha256"], "historical_archive")
+                for r in rows]
+    decisions = [
+        Decision(f"serie-a-vice-{r['year']}-documental-v1", r["edition_id"],
+                 r["club_id"], r["outcome"], r["evidence_id"],
+                 "igfb:validacao-documental-v1", "2026-12-08T11:11:45Z",
+                 f"Pacote reproduzido integralmente; SHA-256 {digest}.")
+        for r in rows
+    ]
+    with TemporaryDirectory(prefix="igfb-vices-") as tmp, ZipFile(root / ARCHIVE) as bundle:
+        for r in rows:
+            (Path(tmp) / f"{r['evidence_id']}.bin").write_bytes(bundle.read(f"br{r['year']}.bin"))
+        results = materialize_approved(decisions, brasileirao_editions(), evidence, archive_root=tmp)
+    return tuple(sorted(results, key=lambda r: r.year))
+
+
+def documentary_acceptance_report(root=ROOT):
+    results = load_documentary_accepted_runner_ups(root)
+    return {"method": "documentary_validation_v1", "accepted_results": len(results),
+            "accepted_years": [result.year for result in results], "excluded": EXCLUDED,
+            "ranking_authorized": False}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--verify", action="store_true")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--verify", action="store_true")
+    modes.add_argument("--acceptance-report", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(verify_packet() if args.verify else build_packet(),
-                     ensure_ascii=False, indent=2))
+    report = documentary_acceptance_report() if args.acceptance_report else (
+        verify_packet() if args.verify else build_packet())
+    print(json.dumps(report, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

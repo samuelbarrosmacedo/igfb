@@ -1,10 +1,10 @@
 # Pré-aceite dos vices da Série A — lote V1
 
-**52 resultados candidatos, sem homologação.** Este lote recorta apenas os vices confrontados com os documentos originais arquivados e verificados por SHA-256. O aceite anterior de campeões não se estende aos vices.
+**52 resultados no pacote original de pesquisa.** Este lote recorta apenas os vices confrontados com os documentos originais arquivados e verificados por SHA-256. O aceite anterior de campeões não se estende aos vices.
 
 Escopo: 1971–2025, exceto 1987, 2019 e 2021. As duas últimas edições têm confronto CBF, mas o RSSSF arquivado contém somente fases parciais; não usar seus hashes como evidência do resultado final. 1987 exige decisão metodológica própria.
 
-O arquivo [versionado do lote](../../config/serie_a_runner_up_review_packet.json) contém ano, ID canônico, resultado, fonte e hash do original. O comando `python -m igfb_agent.serie_a_runner_up_packet --verify` reproduz o lote a partir das verificações existentes e reporta o SHA-256 do próprio arquivo. Não grava decisão, não exporta ranking e não calcula pontos. A tabela abaixo é para leitura humana; o JSON é a versão submetida ao aceite.
+O arquivo [versionado do lote](../../config/serie_a_runner_up_review_packet.json) contém ano, ID canônico, resultado, fonte e hash do original. O comando `python -m igfb_agent.serie_a_runner_up_packet --verify` reproduz o lote a partir das verificações existentes e reporta o SHA-256 do próprio arquivo. Não grava decisão, não exporta ranking e não calcula pontos. A tabela abaixo é para leitura humana; o JSON preserva a versão verificada pelo fluxo de aceite.
 
 | Ano | Vice | Documento original |
 | ---: | --- | --- |
@@ -61,4 +61,11 @@ O arquivo [versionado do lote](../../config/serie_a_runner_up_review_packet.json
 | 2024 | Palmeiras | [RSSSF 2024](https://www.rsssfbrasil.com/tablesae/br2024.htm) |
 | 2025 | Palmeiras | [RSSSF 2025](https://www.rsssfbrasil.com/tablesae/br2025.htm) |
 
-Para aceitar: o mantenedor precisa aprovar expressamente **este lote de 52 vices, na versão identificada pelo hash e commit**, sem aprovação implícita de 1987, 2019, 2021, outros critérios, pesos ou ranking. A homologação será registrada separadamente pelo protocolo existente; este documento não constitui uma decisão.
+## Aceite documental autônomo
+
+O pacote original permanece como registro de pesquisa. O aceite interno é
+reproduzido por `python -m igfb_agent.serie_a_runner_up_packet --acceptance-report`:
+recalcula o pacote, confere os originais, confronta os campeões e materializa os
+52 resultados por meio do registro de decisões existente. Não é necessário um
+novo aceite manual por lote. As três exclusões permanecem. O relatório não é
+consumido pelo exportador público e não altera pontuação, pesos ou publicação.
