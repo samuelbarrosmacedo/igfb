@@ -16,7 +16,6 @@ ALIASES = {
     "Flamengo": "flamengo", "Palmeiras": "palmeiras", "Santos": "santos",
 }
 MATCH = r"([^\n]+?) +([0-9]+)-([0-9]+) +([^\n]+?)(?: {2,}([^\n]*))? *"
-FIRST = re.compile(r'^<A HREF="copa(201[6-9]|2020)\.html">\1</A> +' + MATCH + r"$", re.I)
 SECOND = re.compile(r"^ {5}" + MATCH + r"$")
 
 
@@ -28,30 +27,36 @@ def _match(groups):
             bool(note and note.startswith("AET")))
 
 
-def decode_archive(raw):
+def decode_score_rows(raw, years, paired_until):
     if sha256(raw).hexdigest() != DIGEST:
         raise ValueError("Hash do acervo RSSSF diverge")
     html = raw.decode("latin-1")
     if "Author: Karel Stokkermans" not in html or "free to copy this document" not in html:
         raise ValueError("Atribuição ou permissão do acervo não localizada")
+    year_pattern = "|".join(str(year) for year in years)
+    first = re.compile(r'^<A HREF="copa(' + year_pattern + r')\.html">\1</A> +' + MATCH + r"$", re.I)
     lines = html.splitlines()
     found = {}
     for i, line in enumerate(lines[:-1]):
-        match = FIRST.fullmatch(line)
+        match = first.fullmatch(line)
         if not match:
             continue
         year = int(match[1])
         if year in found:
             raise ValueError(f"Final duplicada: {year}")
-        found[year] = [_match(match.groups()[1:])]
-        if year <= 2018:
+        found[year] = [match.groups()[1:]]
+        if year <= paired_until:
             second = SECOND.fullmatch(lines[i + 1])
             if not second:
                 raise ValueError(f"Partida de volta ausente: {year}")
-            found[year].append(_match(second.groups()))
-    if tuple(sorted(found)) != YEARS:
+            found[year].append(second.groups())
+    if tuple(sorted(found)) != tuple(years):
         raise ValueError("Edições ausentes no acervo de finais")
     return found
+
+def decode_archive(raw):
+    return {year: [_match(groups) for groups in rows]
+            for year, rows in decode_score_rows(raw, YEARS, 2018).items()}
 
 
 def reconcile_finals(review, finals):
