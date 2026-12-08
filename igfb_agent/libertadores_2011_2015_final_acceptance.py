@@ -21,14 +21,14 @@ def decode_archive(raw):
     return decode_score_rows(raw, YEARS, 2015)
 
 
-def reconcile_finals(review, archive):
+def reconcile_finals(review, archive, *, aliases=ALIASES, checked_at="2026-12-08T15:30:00Z"):
     decisions = []
     for row in review["editions"]:
         year, final = row["year"], row["final"]
         champion, runner_up = (final[r].get("club_id", final[r].get("name"))
                                for r in ("champion", "runner_up"))
         for (home, a, b, away, note), match in zip(archive[year], final["matches"], strict=True):
-            home, away = (ALIASES.get(s.strip(), s.strip()) for s in (home, away))
+            home, away = (aliases.get(s.strip(), s.strip()) for s in (home, away))
             if champion == runner_up or (home, away) not in {
                     (champion, runner_up), (runner_up, champion)}:
                 raise ValueError(f"Identidade divergente: {year}")
@@ -44,30 +44,38 @@ def reconcile_finals(review, archive):
                     penalties.reverse()
             if goals != match["score_final"] or penalties != match["penalties"]:
                 raise ValueError(f"Placar ou pênaltis divergentes: {year}")
-            # Em 2013 o resumo RSSSF comprova o desempate; os detalhes da
-            # prorrogação sem gols vêm do registro institucional validado.
+            # O resumo comprova o desempate; uma prorrogação sem gols
+            # é verificada no registro institucional, não inferida da nota.
         sources = ", ".join(s["url"] for s in row["evidence"]["sources"])
         for claim in row["claims"]:
             role = claim["outcome_claim"]
             decisions.append(Decision(
                 f"libertadores-final-{year}-{role}-documental-v1", row["edition_id"],
                 claim["club_id"], role, EVIDENCE_ID, "igfb:validacao-documental-v1",
-                "2026-12-08T15:30:00Z", f"Resultado corroborado no RSSSF e em fonte institucional: {sources}.",
+                checked_at, f"Resultado corroborado no RSSSF e em fonte institucional: {sources}.",
             ))
     return decisions
 
 
-def load_documentary_accepted_libertadores_2011_2015(root=ROOT):
+def load_two_leg_results(root, *, review_builder, years, aliases, checked_at):
     root = Path(root)
     source = root / ARCHIVE
-    review = build_review(root=root)
-    decisions = reconcile_finals(review, decode_archive(source.read_bytes()))
+    review = review_builder(root=root)
+    decisions = reconcile_finals(
+        review, decode_score_rows(source.read_bytes(), years, max(years)),
+        aliases=aliases, checked_at=checked_at,
+    )
     editions = [Edition(r["edition_id"], COMPETITION, r["year"], "CONMEBOL")
                 for r in review["editions"]]
     evidence = [Evidence(EVIDENCE_ID, SOURCE, DIGEST, "historical_archive")]
     with TemporaryDirectory(prefix="igfb-libertadores-") as tmp:
         copyfile(source, Path(tmp) / f"{EVIDENCE_ID}.bin")
         return materialize_approved(decisions, editions, evidence, archive_root=tmp)
+
+
+def load_documentary_accepted_libertadores_2011_2015(root=ROOT):
+    return load_two_leg_results(root, review_builder=build_review, years=YEARS,
+                                aliases=ALIASES, checked_at="2026-12-08T15:30:00Z")
 
 
 if __name__ == "__main__":
