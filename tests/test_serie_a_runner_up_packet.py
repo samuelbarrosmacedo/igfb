@@ -1,9 +1,11 @@
 import json
 import unittest
 from unittest.mock import patch
+from zipfile import ZipFile
 
 from igfb_agent.serie_a_runner_up_packet import (ROOT, PACKET, build_packet, verify_packet,
     documentary_acceptance_report, load_documentary_accepted_runner_ups,
+    SUPPLEMENT, verified_supplement_row,
 )
 from igfb_agent.serie_a_acceptance import load_accepted_champions
 
@@ -40,9 +42,22 @@ class RunnerUpPacketTests(unittest.TestCase):
     def test_accepts_only_validated_vices_and_does_not_release_ranking(self):
         results = load_documentary_accepted_runner_ups()
         self.assertEqual([r.year for r in results],
-                         [year for year in range(1971, 2026) if year not in {1987, 2019, 2021}])
+                         [year for year in range(1971, 2026) if year != 1987])
         self.assertTrue(all(r.approved and r.outcome == "runner_up" for r in results))
-        self.assertFalse(documentary_acceptance_report()["ranking_authorized"])
+        report = documentary_acceptance_report()
+        self.assertEqual(report["accepted_results"], 54)
+        self.assertEqual([row["year"] for row in report["excluded"]], [1987])
+        self.assertFalse(report["ranking_authorized"])
+        self.assertEqual({r.year: r.club for r in results if r.year in {2019, 2021}},
+                         {2019: "santos", 2021: "flamengo"})
+
+    def test_supplement_cannot_use_changed_or_wrong_season_bytes(self):
+        with ZipFile(ROOT / SUPPLEMENT) as archive:
+            raw = archive.read("braz2019.html")
+        with self.assertRaisesRegex(ValueError, "Hash"):
+            verified_supplement_row(2019, raw + b"\n")
+        with self.assertRaisesRegex(ValueError, "Hash"):
+            verified_supplement_row(2021, raw)
 
     def test_acceptance_rejects_conflicting_hash_duplicate_or_excluded_edition(self):
         for field, value in (("club_id", "atletico_mg"), ("sha256", "0" * 64),
