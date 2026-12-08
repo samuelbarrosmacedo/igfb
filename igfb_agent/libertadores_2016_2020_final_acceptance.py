@@ -34,17 +34,19 @@ def decode_score_rows(raw, years, paired_until):
     if "Author: Karel Stokkermans" not in html or "free to copy this document" not in html:
         raise ValueError("Atribuição ou permissão do acervo não localizada")
     year_pattern = "|".join(str(year) for year in years)
-    first = re.compile(r'^<A HREF="copa(' + year_pattern + r')\.html">\1</A> +' + MATCH + r"$", re.I)
+    first = re.compile(r'^<A HREF="copa([0-9]{2}|[0-9]{4})\.html">(' + year_pattern + r')</A> +' + MATCH + r"$", re.I)
     lines = html.splitlines()
     found = {}
     for i, line in enumerate(lines[:-1]):
         match = first.fullmatch(line)
         if not match:
             continue
-        year = int(match[1])
+        year = int(match[2])
+        if int(match[1]) not in {year, year % 100}:
+            raise ValueError(f"Link incompatível com a edição: {year}")
         if year in found:
             raise ValueError(f"Final duplicada: {year}")
-        found[year] = [match.groups()[1:]]
+        found[year] = [match.groups()[2:]]
         if year <= paired_until:
             second = SECOND.fullmatch(lines[i + 1])
             if not second:
