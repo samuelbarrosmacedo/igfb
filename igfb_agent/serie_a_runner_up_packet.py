@@ -2,6 +2,7 @@
 import argparse
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
@@ -20,6 +21,14 @@ EXCLUDED = [
     {"year": 2019, "reason": "institutional_only_original_partial"},
     {"year": 2021, "reason": "institutional_only_original_partial"},
 ]
+SUPPLEMENT = "docs/evidence/rsssf-vices-complemento-2019-2021.zip"
+# CBF confirms these records; its HTML is not redistributed.
+SUPPLEMENT_ROWS = {
+    2019: ("Flamengo", "Santos", 74, "santos",
+           "e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751"),
+    2021: ("Atlético/MG", "Flamengo", 71, "flamengo",
+           "e358b1201e44a7573b42f0482c982dfbb233e7aa33d517d51a1c552b5a97afb2"),
+}
 ARCHIVE_CHECKS = {"complete_table", "reviewed_archive_anchor", "final_archive_table", "final_archive_series"}
 
 
@@ -79,6 +88,28 @@ def verify_packet(root=ROOT):
             "approved_results": 0, "ranking_authorized": False}
 
 
+def verified_supplement_row(year, raw):
+    champion, vice, points, club_id, digest = SUPPLEMENT_ROWS[year]
+    if sha256(raw).hexdigest() != digest:
+        raise ValueError(f"Hash do documento complementar divergente: {year}")
+    html = raw.decode("latin-1")
+    section = re.search(
+        rf'<h2>\s*Brazil {year}\s*</h2>.*?<h4>\s*<a name="sa">\s*Série A\s*</a>\s*</h4>.*?'
+        r"Final Table:\s*(.*?)\bRound 1\b", html, re.I | re.S)
+    if not section or "Author: RSSSF Brazil" not in html or "proper acknowledgement" not in html:
+        raise ValueError(f"Classificação final ou atribuição não identificada: {year}")
+    records = re.findall(
+        r"^\s*(\d+)\.([^\n]+?)\s+38\s+\d+\s+\d+\s+\d+\s+\d+-\d+\s+(\d+)",
+        section[1], re.M)
+    table = {int(position): (name.strip(), int(score)) for position, name, score in records}
+    if (len(records) != 20 or set(table) != set(range(1, 21))
+            or table[1][0] != champion or table[2] != (vice, points)):
+        raise ValueError(f"Vice ou classificação final divergente: {year}")
+    return {"year": year, "edition_id": f"brasileirao:{year}", "club_id": club_id,
+            "outcome": "runner_up", "evidence_id": f"rsssf-international-a-{year}-final",
+            "source_url": f"https://www.rsssf.org/tablesb/braz{year}.html", "sha256": digest}
+
+
 def load_documentary_accepted_runner_ups(root=ROOT):
     """Homologa o lote reproduzido, sem alterar o pacote bruto ou o ranking."""
     root = Path(root)
@@ -86,20 +117,36 @@ def load_documentary_accepted_runner_ups(root=ROOT):
     packet = json.loads(raw)
     if packet != build_packet(root):
         raise ValueError("Lote versionado diverge da revisão reproduzida")
-    rows = packet["rows"]
     digest = sha256(raw).hexdigest()
+    rows = list(packet["rows"])
+    source_bytes = {}
+    with ZipFile(root / SUPPLEMENT) as supplement:
+        for year in SUPPLEMENT_ROWS:
+            raw = supplement.read(f"braz{year}.html")
+            row = verified_supplement_row(year, raw)
+            rows.append(row)
+            source_bytes[row["evidence_id"]] = raw
+    by_year = {result.year: result.club for result in load_accepted_champions(root)}
+    if (len(rows) != 54 or {r["year"] for r in rows} != set(by_year)
+            or any(by_year.get(r["year"]) in (None, r["club_id"]) for r in rows)
+            or by_year.get(2019) != "flamengo" or by_year.get(2021) != "atletico_mg"):
+        raise ValueError("Vices incompletos, duplicados ou incompatíveis com os campeões")
     evidence = [Evidence(r["evidence_id"], r["source_url"], r["sha256"], "historical_archive")
                 for r in rows]
     decisions = [
         Decision(f"serie-a-vice-{r['year']}-documental-v1", r["edition_id"],
                  r["club_id"], r["outcome"], r["evidence_id"],
                  "igfb:validacao-documental-v1", "2026-12-08T11:11:45Z",
-                 f"Pacote reproduzido integralmente; SHA-256 {digest}.")
+                 (f"Classificação final complementar confirmada na CBF; SHA-256 {r['sha256']}."
+                  if r["evidence_id"] in source_bytes
+                  else f"Pacote reproduzido integralmente; SHA-256 {digest}."))
         for r in rows
     ]
     with TemporaryDirectory(prefix="igfb-vices-") as tmp, ZipFile(root / ARCHIVE) as bundle:
         for r in rows:
-            (Path(tmp) / f"{r['evidence_id']}.bin").write_bytes(bundle.read(f"br{r['year']}.bin"))
+            eid = r["evidence_id"]
+            raw = source_bytes[eid] if eid in source_bytes else bundle.read(f"br{r['year']}.bin")
+            (Path(tmp) / f"{eid}.bin").write_bytes(raw)
         results = materialize_approved(decisions, brasileirao_editions(), evidence, archive_root=tmp)
     return tuple(sorted(results, key=lambda r: r.year))
 
@@ -107,7 +154,8 @@ def load_documentary_accepted_runner_ups(root=ROOT):
 def documentary_acceptance_report(root=ROOT):
     results = load_documentary_accepted_runner_ups(root)
     return {"method": "documentary_validation_v1", "accepted_results": len(results),
-            "accepted_years": [result.year for result in results], "excluded": EXCLUDED,
+            "accepted_years": [result.year for result in results],
+            "excluded": [r for r in EXCLUDED if r["year"] not in SUPPLEMENT_ROWS],
             "ranking_authorized": False}
 
 

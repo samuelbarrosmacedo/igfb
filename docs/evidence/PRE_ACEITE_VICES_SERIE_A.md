@@ -66,6 +66,23 @@ O arquivo [versionado do lote](../../config/serie_a_runner_up_review_packet.json
 O pacote original permanece como registro de pesquisa. O aceite interno é
 reproduzido por `python -m igfb_agent.serie_a_runner_up_packet --acceptance-report`:
 recalcula o pacote, confere os originais, confronta os campeões e materializa os
-52 resultados por meio do registro de decisões existente. Não é necessário um
-novo aceite manual por lote. As três exclusões permanecem. O relatório não é
+52 resultados do pacote por meio do registro de decisões existente. Não é necessário um
+novo aceite manual por lote. As exclusões do pacote bruto preservam seu escopo. O relatório não é
 consumido pelo exportador público e não altera pontuação, pesos ou publicação.
+
+
+## Complemento de 2019 e 2021
+
+| Edição | 2º lugar | Jogos | Pontos | Evidência original e confronto |
+| ---: | --- | ---: | ---: | --- |
+| 2019 | Santos | 38 | 74 | [RSSSF](https://www.rsssf.org/tablesb/braz2019.html), [CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019) |
+| 2021 | Flamengo | 38 | 71 | [RSSSF](https://www.rsssf.org/tablesb/braz2021.html), [CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021) |
+
+Os originais HTML complementares foram coletados em 8 de dezembro de 2026.
+Autoria: **RSSSF Brazil**, com manutenção de Rec.Sport.Soccer Statistics
+Foundation e RSSSF Brazil. As páginas permitem cópia com reconhecimento da
+autoria. O ZIP complementar preserva os bytes e não substitui o arquivo geral.
+As páginas da CBF são apenas referenciadas. A validação lê somente a
+classificação final para confirmar campeão e vice; não aprova outras posições.
+No total, são 54 vices aceitos internamente, com 1987 ainda separado.
+Não há exportação ou pontuação desses registros no site.
