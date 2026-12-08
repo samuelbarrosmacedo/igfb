@@ -27,7 +27,7 @@ def _match(groups):
             bool(note and note.startswith("AET")))
 
 
-def decode_score_rows(raw, years, paired_until):
+def decode_score_rows(raw, years, paired_until, *, playoff_years=()):
     if sha256(raw).hexdigest() != DIGEST:
         raise ValueError("Hash do acervo RSSSF diverge")
     html = raw.decode("latin-1")
@@ -47,11 +47,12 @@ def decode_score_rows(raw, years, paired_until):
         if year in found:
             raise ValueError(f"Final duplicada: {year}")
         found[year] = [match.groups()[2:]]
-        if year <= paired_until:
-            second = SECOND.fullmatch(lines[i + 1])
-            if not second:
-                raise ValueError(f"Partida de volta ausente: {year}")
-            found[year].append(second.groups())
+        extra_matches = 2 if year in playoff_years else int(year <= paired_until)
+        for n in range(1, extra_matches + 1):
+            followup = SECOND.fullmatch(lines[i + n]) if i + n < len(lines) else None
+            if not followup:
+                raise ValueError(f"Partida {n + 1} ausente: {year}")
+            found[year].append(followup.groups())
     if tuple(sorted(found)) != tuple(years):
         raise ValueError("Edições ausentes no acervo de finais")
     return found
