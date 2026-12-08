@@ -1,0 +1,87 @@
+"""Aceite histórico interno das finais da Copa do Brasil de 2021 a 2025."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+
+from .copa_do_brasil_final_review import COMPETITION, ROOT, build_review
+from .decisions import Decision, materialize_approved
+from .registry import Edition, Evidence
+
+YEARS = tuple(range(2021, 2026))
+EVIDENCE_ID = "rsssf-copa-do-brasil-finais-2021-2025"
+SOURCE = "https://rsssf.org/tablesb/brazcuphist.html"
+DIGEST = "f90ac15f523b119b1bd891e56d2caf975e7c5f86920a184d2c9c5b05852190b9"
+ALIASES = {
+    "Atlético-MG": "atletico_mg", "Athletico-PR": "athletico_pr",
+    "Flamengo": "flamengo", "Corinthians": "corinthians",
+    "São Paulo": "sao_paulo", "Vasco da Gama": "vasco",
+}
+CBF_2022_SECOND_LEG = (
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/"
+    "masculino/2022/flamengo-x-corinthians/823444?view=documentos"
+)
+
+
+def decode_finals(raw):
+    if sha256(raw).hexdigest() != DIGEST:
+        raise ValueError("Hash da evidência da Copa do Brasil diverge")
+    body = raw.decode("utf-8")
+    if "Authors: Miguel Angel Hemzo and Ricardo Pontes" not in body or SOURCE not in body:
+        raise ValueError("Atribuição da fonte ausente")
+    matches = re.findall(
+        r"^(202[1-5]) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +([^\n]+?)"
+        r"(?: +\[(\d+)-(\d+) pen\])?$", body, re.M,
+    )
+    finals = {}
+    for year, winner, a, b, c, d, other, p, q in matches:
+        finals[int(year)] = (
+            [ALIASES[winner], ALIASES[other]],
+            [[int(a), int(b)], [int(c), int(d)]],
+            [int(p), int(q)] if p else None,
+        )
+    if len(matches) != len(YEARS) or tuple(sorted(finals)) != YEARS:
+        raise ValueError("Edições ausentes ou duplicadas")
+    return finals
+
+
+def reconcile_finals(review, finals):
+    rows = [row for row in review["editions"] if row["year"] in YEARS]
+    if tuple(row["year"] for row in rows) != YEARS:
+        raise ValueError("Lote institucional incompleto")
+    decisions = []
+    for row in rows:
+        year = row["year"]
+        clubs, legs, penalties = finals[year]
+        claims = [(claim["club_id"], claim["outcome_claim"]) for claim in row["claims"]]
+        if (claims != list(zip(clubs, ("champion", "runner_up")))
+                or row["final"]["legs"] != legs or row["final"]["penalties"] != penalties):
+            raise ValueError(f"Acervo e CBF divergem: {year}")
+        cbf = row["evidence"]["url"]
+        if year == 2022:
+            cbf += f"; jogo 122: {CBF_2022_SECOND_LEG}"
+        for club, outcome in claims:
+            decisions.append(Decision(
+                f"copa-do-brasil-final-{year}-{outcome}-documental-v1",
+                row["edition_id"], club, outcome, EVIDENCE_ID,
+                "igfb:validacao-documental-v1", "2026-12-08T23:00:00Z",
+                f"Finalistas, placares e desempate conciliados com a CBF: {cbf}",
+            ))
+    return decisions
+
+
+def load_documentary_accepted_copa_do_brasil_2021_2025(root=ROOT):
+    root = Path(root)
+    archive_root = root / "docs/evidence"
+    finals = decode_finals((archive_root / f"{EVIDENCE_ID}.bin").read_bytes())
+    review = build_review(root / "config/copa_do_brasil_final_candidates.json", root=root)
+    decisions = reconcile_finals(review, finals)
+    editions = [Edition(f"{COMPETITION}:{year}", COMPETITION, year, "CBF") for year in YEARS]
+    evidence = [Evidence(EVIDENCE_ID, SOURCE, DIGEST, "historical_archive")]
+    return materialize_approved(decisions, editions, evidence, archive_root=archive_root)
+
+
+if __name__ == "__main__":
+    rows = load_documentary_accepted_copa_do_brasil_2021_2025()
+    print(json.dumps({"accepted_results": len(rows), "editions": list(YEARS),
+                      "ranking_authorized": False}))
