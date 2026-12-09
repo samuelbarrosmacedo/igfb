@@ -17,7 +17,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 574 vínculos existentes, 378 propostas, 145 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | 90/90 presenças seguintes com fonte primária; 86 casos com regulamento original da A, 4 corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: 2007. Decidir os casos administrativos e a regra da penalidade separadamente. |
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
-| [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais documentadas e 41 alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
+| [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais no acervo e 41 resultados de clubes brasileiros com aceite interno reproduzido (23 campeões e 18 vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
 ## Contextos que ficam fora da participação ordinária
 

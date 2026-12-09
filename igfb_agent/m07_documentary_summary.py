@@ -8,6 +8,7 @@ from .copa_do_brasil_historical_final_review import build_review as copa_histori
 from .copa_do_brasil_historical_result_overlay import summarize_internal_coverage
 from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
+from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_historical_identity_2001_2002 import build_review as overlay_01
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
@@ -106,6 +107,31 @@ def summarize_finals(reports, competition):
                 raise ValueError("Alegação duplicada ou sem final no acervo")
             claims.add(key)
     return {"finals_documented": len(years), "candidate_claims": len(claims), "years": sorted(years)}
+
+
+def reconcile_libertadores(reports, accepted):
+    summary = summarize_finals(reports, "libertadores")
+    expected = {(r["year"], r["edition_id"], r["club_id"], r["outcome_claim"])
+                for report in reports for r in report["candidates"]}
+    actual = {(r.year, r.edition_id, r.club, r.outcome) for r in accepted}
+    if (len(expected) != summary["candidate_claims"] or len(actual) != len(accepted)
+            or actual != expected or any(r.competition != "libertadores" or r.approved is not True
+                                         for r in accepted)):
+        raise ValueError("Aceite interno da Libertadores diverge da revisão documental")
+    return {**summary, "accepted_internal_results": len(actual),
+            "accepted_internal_outcomes": dict(sorted(Counter(r.outcome for r in accepted).items()))}
+
+
+def summarize_libertadores():
+    reports, accepted = [], []
+    for first, last in CUP_RANGES:
+        suffix = f"{first}_{last}"
+        reports.append(_report(f"libertadores_{suffix}_final_review"))
+        existing = import_module(f".libertadores_{suffix}_final_acceptance", __package__)
+        accepted.extend(getattr(existing, f"load_documentary_accepted_libertadores_{suffix}")())
+    reports.append(_report("libertadores_final_review"))
+    accepted.extend(load_documentary_accepted_libertadores_finals())
+    return reconcile_libertadores(reports, accepted)
 
 
 def summarize_copa(catalog, historical):
@@ -226,9 +252,7 @@ def build_summary():
                                                if not e["regulation"]["primary_text_verified"]]},
         "copa_do_brasil": summarize_copa_with_acceptance(
             copa_review(), copa_historical_review(), summarize_internal_coverage()),
-        "libertadores": summarize_finals(
-            [_report(f"libertadores_{a}_{b}_final_review") for a, b in CUP_RANGES]
-            + [_report("libertadores_final_review")], "libertadores"),
+        "libertadores": summarize_libertadores(),
         "public_baseline": {"approved_results": manifest["approved_results"],
                             "datasets": len(manifest["datasets"]),
                             "ranking_authorized": ranking["publication_authorized"],

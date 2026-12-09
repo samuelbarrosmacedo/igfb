@@ -3,7 +3,7 @@ from dataclasses import replace
 import unittest
 
 from igfb_agent.m07_documentary_summary import (build_summary, summarize_copa, summarize_copa_with_acceptance,
-                                               summarize_finals, summarize_history, reconcile_runner_ups)
+                                               summarize_finals, summarize_history, reconcile_runner_ups, reconcile_libertadores)
 from igfb_agent.public_export import build_public_data
 from igfb_agent.scoring import Result
 from igfb_agent.serie_a_historical_identity_1977_1978 import build_review as overlay_77
@@ -23,6 +23,17 @@ class M07DocumentarySummaryTest(unittest.TestCase):
                         replace(result, competition="libertadores")):
             with self.assertRaises(ValueError):
                 reconcile_runner_ups(review, [invalid])
+
+    def test_libertadores_reconciliation_rejects_duplicate_or_wrong_outcome(self):
+        row = {"year": 2021, "edition_id": "libertadores:2021", "club_id": "palmeiras",
+               "outcome_claim": "champion", "approved": False}
+        report = {"competition": "libertadores", "editions": [{"year": 2021}],
+                  "candidates": [row], "approved_results": 0, "ranking_authorized": False}
+        result = Result("palmeiras", 2021, "libertadores", "champion", "source", True, "libertadores:2021")
+        self.assertEqual(reconcile_libertadores([report], [result])["accepted_internal_results"], 1)
+        for invalid in ([result, result], [replace(result, outcome="runner_up")]):
+            with self.assertRaises(ValueError):
+                reconcile_libertadores([report], invalid)
 
     def test_counts_are_reconciled_without_publication(self):
         options = {"generated_at": "2026-12-05T00:00:00Z"}
@@ -72,6 +83,9 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         self.assertEqual((summary["libertadores"]["finals_documented"],
                           summary["libertadores"]["candidate_claims"]), (55, 41))
         self.assertEqual(summary["libertadores"]["years"], list(range(1971, 2026)))
+        self.assertEqual(summary["libertadores"]["accepted_internal_results"], 41)
+        self.assertEqual(summary["libertadores"]["accepted_internal_outcomes"],
+                         {"champion": 23, "runner_up": 18})
         self.assertEqual(summary["public_baseline"], {"approved_results": 54, "datasets": 10,
                          "ranking_authorized": False, "ranked_entries": 0})
         self.assertEqual(build_public_data(**options), before)
