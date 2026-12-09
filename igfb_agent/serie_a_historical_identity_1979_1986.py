@@ -25,6 +25,13 @@ SOURCES = {
     "operario_campo_grande": "https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2",
     "comercial_campo_grande": "https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/",
     "anapolina": "https://www.fgf.esp.br/pt/clubes/view.php?q=323",
+    "caxias": "https://sercaxias.com.br/o-clube/nossa-historia/",
+    "crb": EARLY_SOURCES["crb"],
+    "confianca": "https://fsf-se.com.br/times/confianca/",
+    "desportiva_es": EARLY_SOURCES["desportiva_es"],
+    "uberaba": "https://esumula.fmf.com.br/Estadios/Foto_Laudo_56.pdf#page=2",
+    "uberlandia": "https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/",
+    "comercial_ribeirao_preto": "https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1",
     "londrina": "https://www.londrinaesporteclube.com.br/clube/nossa-historia",
     "avai": "https://avai.com.br/clube/historia/",
     "chapecoense": "https://chapecoense.com/nossa-historia/",
@@ -88,6 +95,13 @@ LITERALS_1979 = {
     ("Mixto EC", "Cuiabá-MT", None, "MT", "Mixto"): "mixto",
     ("CE Dom Bosco", "Cuiabá-MT", None, "MT", "Dom Bosco"): "dom_bosco",
     ("EC Operário Varz.", "Várzea Grande-MT", None, "MT", "Operário-MT"): "operario_varzea_grande",
+    ("SER Caxias", "Caxias do Sul-RS", None, "RS", "Caxias"): "caxias",
+    ("Clube de Regatas Brasil - CRB", "Maceió-AL", None, "AL", "CRB"): "crb",
+    ("AD Confiança", "Aracaju-SE", None, "SE", "Confiança"): "confianca",
+    ("Assoc. Desportiva FVRD", "Cariacica-ES", None, "ES", "Desportiva"): "desportiva_es",
+    ("Uberaba SC", "Uberaba-MG", None, "MG", "Uberaba"): "uberaba",
+    ("Uberlândia EC", "Uberlândia-MG", None, "MG", "Uberlândia"): "uberlandia",
+    ("Comercial FC", "Ribeirão Preto-SP", None, "SP", "Comercial-SP"): "comercial_ribeirao_preto",
 }
 
 
