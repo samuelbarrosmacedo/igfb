@@ -12,6 +12,7 @@ FINAL_IDENTITY_SOURCES = {
     **IDENTITY_SOURCES,
     "america_rio_preto": "https://futebolpaulista.com.br/Repositorio/Noticia/16850/16850_1.pdf#page=18",
     "flamengo_pi": "https://www.ffp-pi.com.br/assets/uploads/157364817384.pdf#page=1",
+    "vitoria_es": "https://www.futebolcapixaba.com/arquivo/vitoria-lanca-novo-site-2/",
     "sport": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/sport-completa-119-anos-de-historia",
 }
 
@@ -63,7 +64,17 @@ SPFC_COORDINATES_1977 = {
 }
 CBD_DRAW_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718832.pdf#page=8"
 NATIONAL_FIXTURES_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718854.pdf#page=3"
+FIRST_ROUND_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718849.pdf#page=8"
+SECOND_PHASE_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718905.pdf#page=15"
 PRESS_COORDINATES_1977 = {
+    ("Goiânia EC", "GO", "GO", "Goiânia", "Goiânia", "D"): ("goiania", FIRST_ROUND_1977),
+    ("Vila Nova FC", "Goiânia-GO", "GO", "Vila Nova", "Vila Nova", "D"):
+        ("vila_nova_go", FIRST_ROUND_1977),
+    ("Vitória FC", "ES", "ES", "Vitória-ES", "Vitória-ES", "E"):
+        ("vitoria_es", SECOND_PHASE_1977),
+    ("Nacional Futebol Clube", "Manaus-AM", "AM", "Nacional", "Nacional", "F"):
+        ("nacional_am", FIRST_ROUND_1977),
+    ("Uberaba SC", "MG", "MG", "Uberaba", "Uberaba", "F"): ("uberaba", FIRST_ROUND_1977),
     ("Grêmio de Esportes Maringá", "PR", "PR", "Grêmio Maringá", "Grêmio Maringá", "A"):
         ("gremio_maringa", CBD_DRAW_1977),
     ("Joinville EC", "SC", "SC", "Joinville", "Joinville", "A"):
@@ -189,7 +200,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [(r["edition_id"], r["club_id"]) for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 35, 1978: 53}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 40, 1978: 53}
             or set(canonical) & {(r["edition_id"], r["club_id_candidate"]) for r in proposals}
             or {cid for _, cid in canonical} & {r["club_id_candidate"] for r in proposals} != {"sport"}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
