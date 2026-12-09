@@ -25,3 +25,7 @@ O mesmo cruzamento literal com as fichas de 1979 sustenta quatro vínculos de 19
 | 1978 | E | Moto Clube (São Luís); River (Teresina) |
 
 Apenas a linha literal da edição indicada recebe a proposta. Colorado não vira Paraná Clube; Villa Nova de Nova Lima não vira Vila Nova de Goiânia; os casos de Itabuna e Rio Branco de 1978 continuam fora deste lote.
+
+## Rio Branco em 1978: estádio não é sede
+
+A ficha de 1978 traz `Rio Branco AC`, `Cariacica-ES`, grupo C. Em [jornal contemporâneo na Biblioteca Nacional, p. 2](https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00104.pdf#page=2), a grade do dia 26, quarta-feira, lista Rio Branco x Comercial (MT) no Engenheiro Araripe. O [arquivo da competição](https://www.rsssfbrasil.com/tablesae/br1978.htm) registra o mesmo confronto em 26/4/1978, 0 a 1, gol de Cruz; o [próprio jogador relembrou o jogo](https://ge.globo.com/ms/futebol/times/comercial-ms/noticia/2015/07/ex-zagueiro-cruz-relembra-gol-sobre-rio-branco-es-no-brasileiro-de-1978.html). A [Prefeitura de Cariacica](https://descubra.cariacica.es.gov.br/referencia/estadio-engenheiro-araripe/) situa o estádio no município; a [Federação estadual](https://www.futebolcapixaba.com/arquivo/historia-9/) identifica o clube fundado em Vitória. O depoimento retrospectivo não é a fonte da localização. Preservada a localidade impressa, sem inferir sede ou o motivo da redação do arquivo. Somente a identificação interna do clube é proposta; Itabuna de 1978 permanece em aberto.
