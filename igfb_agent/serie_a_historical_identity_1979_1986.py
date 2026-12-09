@@ -213,7 +213,9 @@ KEY_YEARS = {
     | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"}
     | set(LITERALS_1979.values()) | {"anapolina"},
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
-    1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
+    1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"}
+    | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
+       "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
@@ -253,6 +255,15 @@ LAST_COORDS_1983 = {
     ("UBERABA Sport Clube", "Uberaba-MG", None, "MG", "Uberaba"): ("uberaba", 2, "K", "current_taca_de_prata_to_second_phase"),
     ("AMERICANO Futebol Clube", "Campos-RJ", None, "RJ", "Americano"): ("americano_campos", 2, "M", "current_taca_de_prata_to_second_phase"),
     ("BOTAFOGO Futebol Clube", "Ribeirão Preto-SP", None, "SP", "Botafogo-SP"): ("botafogo_ribeirao", 2, "O", "current_taca_de_prata_to_second_phase"),
+}
+
+
+GROUP_A_1981 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/02/DIARIO_DA_MANHA_1981_02_07.pdf#page=18"
+GROUP_A_COORDS_1981 = {
+    ("COLORADO Esporte Clube", None, "Curitiba", "PR", "Colorado"): ("colorado_curitiba", "state_roster"),
+    ("Associação Atlética INTERNACIONAL", None, "Limeira", "SP", "Internacional-SP"): ("inter_limeira", "state_roster"),
+    ("VILA NOVA Futebol Clube", None, "Goiânia", "GO", "Vila Nova"): ("vila_nova_go", "state_roster"),
+    ("LONDRINA Esporte Clube", "Londrina-PR", None, "PR", "Londrina"): ("londrina", "prior_year_taca_de_prata"),
 }
 
 
@@ -302,6 +313,12 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                            phase, group, route, label):
                     raise ValueError("Coordenada de ingresso de 1983 divergente")
                 slot, matchday_anchor = matchday_slot, SECOND_PHASE_1983
+            if year == 1981 and coord in GROUP_A_COORDS_1981:
+                matchday_slot, route = GROUP_A_COORDS_1981[coord]
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (1, "A", route, label):
+                    raise ValueError("Coordenada de ingresso de 1981 divergente")
+                slot, matchday_anchor = matchday_slot, GROUP_A_1981
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
