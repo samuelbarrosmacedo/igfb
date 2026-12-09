@@ -20,6 +20,7 @@ ALIASES = {
     "Internacional": "internacional", "Palmeiras": "palmeiras",
     "Atlético-PR": "athletico_pr", "Coritiba": "coritiba", "Santos": "santos",
     "Sport Recife": "sport", "Vitória": "vitoria",
+    "Juventude": "juventude", "Botafogo": "botafogo",
 }
 CBF_2022_SECOND_LEG = (
     "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/"
@@ -34,7 +35,7 @@ def decode_finals(raw, *, years=YEARS, digest=DIGEST):
     if "Authors: Miguel Angel Hemzo and Ricardo Pontes" not in body or SOURCE not in body:
         raise ValueError("Atribuição da fonte ausente")
     matches = re.findall(
-        r"^(20\d{2}) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +([^\n]+?)"
+        r"^((?:19|20)\d{2}) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +([^\n]+?)"
         r"(?: +\[(\d+)-(\d+) pen\])?$", body, re.M,
     )
     finals = {}
@@ -63,6 +64,8 @@ def reconcile_finals(review, finals, *, years=YEARS, evidence_id=EVIDENCE_ID,
                 or row["final"]["legs"] != legs or row["final"]["penalties"] != penalties):
             raise ValueError(f"Acervo e CBF divergem: {year}")
         cbf = row["evidence"]["url"]
+        if "club_scores_url" in row["evidence"]:
+            cbf += f"; placares: {row['evidence']['club_scores_url']}"
         if "away_goals_tiebreak" in row["final"]:
             cbf += f"; critério: {row['final']['away_goals_tiebreak']['source_url']}"
         if year == 2022:
