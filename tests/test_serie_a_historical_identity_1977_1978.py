@@ -10,14 +10,17 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 58, 35))
-        self.assertEqual(p["proposed_by_year"], {1977: 23, 1978: 35})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 70, 23))
+        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 43})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
                     "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
-        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande", "volta_redonda", "crb"}),
+        for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande", "volta_redonda", "crb",
+                                             "treze", "goytacaz", "confianca", "fluminense_feira"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
-                                             "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca"})]:
+                                             "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca",
+                                             "gremio_maringa", "colorado_curitiba", "villa_nova_mg", "campinense",
+                                             "brasilia_ec", "vila_nova_go", "moto_club", "river_pi"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
@@ -92,7 +95,7 @@ class GrupoRegional1978Test(unittest.TestCase):
         for label, place, cid in (("CRB", "Maceió-AL", "crb"), ("Volta Redonda", "RJ", "volta_redonda")):
             row = rows[1977, label]
             self.assertEqual((row["source_location"], row["club_id_candidate"], row["approved"]), (place, cid, False))
-        self.assertIsNone(rows[1977, "Confiança"]["club_id_candidate"])
+        self.assertEqual(rows[1977, "Confiança"]["club_id_candidate"], "confianca")
         self.assertIsNone(rows[1978, "Itabuna"]["club_id_candidate"])
 
 
@@ -114,3 +117,14 @@ class Continuity1977And1978Test(unittest.TestCase):
         for r in rows:
             self.assertEqual(r["club_id_candidate"], "fast_am" if r["match_name"] == "Fast" else None)
             self.assertFalse(r["approved"])
+
+
+    def test_preserves_edition_and_does_not_merge_regional_homonyms(self):
+        rows = {(r["year"], r["source_table_name"]): r for r in build_review()["rows"]}
+        for label in ("Grêmio Maringá", "Brasília", "Vila Nova", "Ríver"):
+            self.assertIsNone(rows[1977, label]["club_id_candidate"])
+        self.assertEqual(rows[1978, "Villa Nova-MG"]["club_id_candidate"], "villa_nova_mg")
+        self.assertEqual(rows[1978, "Vila Nova-GO"]["club_id_candidate"], "vila_nova_go")
+        self.assertEqual(rows[1978, "Colorado"]["club_id_candidate"], "colorado_curitiba")
+        for label in ("Rio Branco", "Itabuna"):
+            self.assertIsNone(rows[1978, label]["club_id_candidate"])
