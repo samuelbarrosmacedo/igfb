@@ -1,9 +1,11 @@
 from copy import deepcopy
+from dataclasses import replace
 import unittest
 
 from igfb_agent.m07_documentary_summary import (build_summary, summarize_copa, summarize_copa_with_acceptance,
-                                               summarize_finals, summarize_history)
+                                               summarize_finals, summarize_history, reconcile_runner_ups)
 from igfb_agent.public_export import build_public_data
+from igfb_agent.scoring import Result
 from igfb_agent.serie_a_historical_identity_1977_1978 import build_review as overlay_77
 from igfb_agent.serie_a_participation_1977_1978 import build_review as history_77
 from igfb_agent.libertadores_final_review import build_review as lib_review
@@ -12,6 +14,16 @@ from igfb_agent.copa_do_brasil_historical_final_review import build_review as co
 
 
 class M07DocumentarySummaryTest(unittest.TestCase):
+    def test_vice_reconciliation_rejects_wrong_club_and_unapproved_result(self):
+        review = {"rows": [{"year": 1987, "club_id": None}, {"year": 2019, "club_id": "santos"}],
+                  "confirmed_for_review": 1, "approved_results": 0, "ranking_authorized": False}
+        result = Result("santos", 2019, "brasileirao", "runner_up", "source", True, "brasileirao:2019")
+        self.assertEqual(reconcile_runner_ups(review, [result]), 1)
+        for invalid in (replace(result, club="flamengo"), replace(result, approved=False),
+                        replace(result, competition="libertadores")):
+            with self.assertRaises(ValueError):
+                reconcile_runner_ups(review, [invalid])
+
     def test_counts_are_reconciled_without_publication(self):
         options = {"generated_at": "2026-12-05T00:00:00Z"}
         before = build_public_data(**options)
@@ -43,6 +55,7 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         })
         self.assertEqual(summary["modern_participation_links"], 470)
         self.assertEqual(summary["serie_a_runners_up_reviewed"], 54)
+        self.assertEqual(summary["serie_a_runners_up_accepted_internal"], 54)
         self.assertEqual(summary["transitions"], {"observed": 90, "primary_rule_verified": 86,
                          "primary_rule_unverified": 4, "rule_years_pending": [2007],
                          "primary_next_tier_presence": 90, "secondary_only_next_tier_presence": 0,

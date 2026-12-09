@@ -22,6 +22,7 @@ from .serie_a_participation_1991_1992 import build_review as review_91_92
 from .serie_a_participation_1995_1996 import build_review as review_95_96
 from .serie_a_participation_1997_1998 import build_review as review_97_98
 from .serie_a_participation_2001_2002 import build_review as review_01_02
+from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .serie_a_runner_up_review import compare_candidates
 
 # Adicione aqui somente pilotos já integrados e com contrato verificado.
@@ -141,6 +142,20 @@ def summarize_copa_with_acceptance(catalog, historical, accepted):
             "ranking_authorized": False}
 
 
+def reconcile_runner_ups(review, accepted):
+    """Separe o pacote de pesquisa, o aceite interno e a publicação."""
+    _candidate_only(review)
+    candidates = {r["year"]: (r["edition_id"] if "edition_id" in r else f'brasileirao:{r["year"]}',
+                             r["club_id"]) for r in review["rows"] if r["year"] != 1987}
+    actual = {r.year: (r.edition_id, r.club) for r in accepted}
+    if (len(actual) != len(accepted) or len(candidates) != review["confirmed_for_review"]
+            or len(review["rows"]) != len(candidates) + 1
+            or actual != candidates or any(r.outcome != "runner_up" or r.approved is not True
+                                          or r.competition != "brasileirao" for r in accepted)):
+        raise ValueError("Aceite interno de vices diverge das edições e dos clubes conferidos")
+    return len(actual)
+
+
 def build_summary():
     history = summarize_history(
         [_report(f"serie_a_participation_{a}_{a + 1}") for a in (1971, 1973, 1975, 1977)]
@@ -200,6 +215,8 @@ def build_summary():
             "distinct_clubs_in_both_scopes": len(blue_names | playoff_names),
         },
         "serie_a_runners_up_reviewed": vices["confirmed_for_review"],
+        "serie_a_runners_up_accepted_internal": reconcile_runner_ups(
+            vices, load_documentary_accepted_runner_ups()),
         "transitions": {"observed": len(rows), "primary_rule_verified": verified,
                         "primary_rule_unverified": unverified,
                         "primary_next_tier_presence": primary_presence,
