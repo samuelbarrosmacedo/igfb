@@ -10,8 +10,8 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 72, 21))
-        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 45})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 76, 17))
+        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 49})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
                     "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
@@ -20,7 +20,8 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca",
                                              "gremio_maringa", "colorado_curitiba", "villa_nova_mg", "campinense",
-                                             "brasilia_ec", "vila_nova_go", "moto_club", "river_pi", "rio_branco_es", "itabuna_ec"})]:
+                                             "brasilia_ec", "vila_nova_go", "moto_club", "river_pi", "rio_branco_es", "itabuna_ec",
+                                             "brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
@@ -69,7 +70,7 @@ class OperarioCampoGrandeTest(unittest.TestCase):
         self.assertEqual([(r["year"], r["source_location"], r["source_uf"], r["source_table_name"],
                            r["club_id_candidate"], r["approved"]) for r in rows],
                          [(1977, "Campo Grande-MT", "MT", "Operário/CG", "operario_campo_grande", False),
-                          (1978, "Campo Grande-MT", "MT", "Operário/CG-MT", None, False)])
+                          (1978, "Campo Grande-MT", "MT", "Operário/CG-MT", "operario_campo_grande", False)])
 
 
 class Comercial1978Test(unittest.TestCase):
@@ -120,7 +121,8 @@ class Continuity1977And1978Test(unittest.TestCase):
         rows = [r for r in build_review()["rows"] if r["match_name"] in ("Fast", "Nacional")]
         self.assertEqual(len(rows), 4)
         for r in rows:
-            self.assertEqual(r["club_id_candidate"], "fast_am" if r["match_name"] == "Fast" else None)
+            expected = "fast_am" if r["match_name"] == "Fast" else ("nacional_am" if r["year"] == 1978 else None)
+            self.assertEqual(r["club_id_candidate"], expected)
             self.assertFalse(r["approved"])
 
 
@@ -143,3 +145,16 @@ class Continuity1977And1978Test(unittest.TestCase):
         self.assertTrue(row["identity_anchor_url"].startswith("https://www.futebolcapixaba.com/"))
         self.assertTrue(row["identity_fixture_url"].endswith("per829587_1978_00104.pdf#page=2"))
         self.assertFalse(row["approved"])
+
+    def test_split_labels_require_the_city_and_exact_table_label(self):
+        rows = {(r["year"], r["source_table_name"]): r for r in build_review()["rows"]}
+        for name, cid in (("Brasil (Pelotas)", "brasil_pelotas"), ("XV de Novembro (Pir.)", "xv_piracicaba")):
+            row = rows[1978, name]
+            self.assertEqual(row["club_id_candidate"], cid)
+            self.assertFalse(row["approved"])
+            self.assertTrue(row["identity_draw_url"].endswith("1978_00101.pdf#page=2"))
+            base = participation_review()
+            next(p for e in base["editions"] if e["year"] == 1978
+                 for p in e["participants"] if p["source_table_name"] == name)["source_table_name"] = row["match_name"]
+            with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
+                apply_overlay(prior_review(), base)

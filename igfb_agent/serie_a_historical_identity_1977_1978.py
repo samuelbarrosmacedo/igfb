@@ -33,9 +33,18 @@ CONTINUITY = {
     ("River AC", "Teresina-PI", "PI", "River"): ("river_pi", None, "E"),
     ("Rio Branco AC", "Cariacica-ES", "ES", "Rio Branco"): ("rio_branco_es", None, "C"),
     ("Itabuna AC", "Itabuna-BA", "BA", "Itabuna"): ("itabuna_ec", None, "D"),
+    ("Nacional Futebol Clube", "Manaus-AM", "AM", "Nacional"): ("nacional_am", None, "F"),
+    ("Operário FC", "Campo Grande-MT", "MT", "Operário/CG-MT"): ("operario_campo_grande", None, "C"),
 }
 
 # As fontes da partida são distintas das âncoras institucionais.
+DRAW_1978 = "https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00101.pdf#page=2"
+DRAW_ANCHORS = {"brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande"}
+SPLIT_LABELS_1978 = {
+    ("GE Brasil", "Pelotas-RS", "RS", "Brasil", "Brasil (Pelotas)", "A"): "brasil_pelotas",
+    ("EC XV de Novembro", "Piracicaba-SP", "SP", "XV de Novembro", "XV de Novembro (Pir.)", "F"):
+        "xv_piracicaba",
+}
 FIXTURE_ANCHORS = {
     (1978, "rio_branco_es"): "https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00104.pdf#page=2",
     (1978, "itabuna_ec"): "https://jornaisdesergipe.ufs.br/bitstream/123456789/45755/1/Jornal%20da%20Cidade%201978.05.14.pdf#page=12",
@@ -95,7 +104,19 @@ def apply_overlay(prior, current):
                         row["identity_fixture_url"] = fixture
                     if (row["year"], cid) == (1978, "itabuna_ec"):
                         row["identity_edition_guide_url"] = "https://placar.com.br/revista/edicao-413/"
+                    if row["year"] == 1978 and cid in DRAW_ANCHORS:
+                        row["identity_draw_url"] = DRAW_1978
                     counts[row["year"]] += 1
+            if row["year"] == 1978 and row["roster_listed"] is True and row["club_id"] is None:
+                cid = SPLIT_LABELS_1978.get((*_coordinates(row, label), row["source_table_name"],
+                                              row["source_group"]))
+                if cid:
+                    if row["club_id_candidate"] is not None:
+                        raise ValueError("Identidade histórica já proposta")
+                    row.update(club_id_candidate=cid,
+                               identity_method="exact_split_labels_and_institutional_anchor",
+                               identity_anchor_url=IDENTITY_SOURCES[cid], identity_draw_url=DRAW_1978)
+                    counts[1978] += 1
             # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
             # Fixe ambos, bem como o grupo, para não aproximar homônimos.
             if (row["year"], *_coordinates(row, label), row["source_table_name"],
@@ -109,7 +130,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 45}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 49}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
