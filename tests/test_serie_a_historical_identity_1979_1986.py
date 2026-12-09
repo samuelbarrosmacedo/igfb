@@ -18,8 +18,19 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 116)
+        self.assertEqual(r["proposed_count"], 127)
         self.assertEqual(r["coverage"], {
+            "historical:novo_hamburgo": 1,
+            "historical:brasil_pelotas": 1,
+            "historical:caldense": 1,
+            "historical:operario_ponta_grossa": 1,
+            "historical:sao_paulo_rio_grande": 1,
+            "historical:villa_nova_mg": 1,
+            "historical:tuna_luso": 1,
+            "historical:asa": 1,
+            "historical:itumbiara": 1,
+            "historical:brasilia_ec": 1,
+            "historical:river_pi": 1,
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
@@ -105,7 +116,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         row["source_location"] = "Campo Grande-MS"
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(tampered, self.archives, self.catalog)
-        self.assertNotIn("Operário FEC", candidates)
+        self.assertEqual(candidates["Operário FEC"]["club_id_candidate"], "historical:operario_ponta_grossa")
 
     def test_preserves_two_xv_clubs_and_two_campos_clubs(self):
         rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1979}
@@ -133,6 +144,18 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         reports = deepcopy(self.reports)
         row = next(p for p in reports[0]["participants"] if p.get("source_table_name") == "Botafogo-PB")
         row["source_location"], row["source_uf"] = "Rio de Janeiro-RJ", "RJ"
+        with self.assertRaisesRegex(ValueError, "coordenada"):
+            build_overlay(reports, self.archives, self.catalog)
+
+    def test_operario_from_parana_remains_distinct_from_ms_and_mt(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1979}
+        for slug, city in (("operario_ponta_grossa", "Ponta Grossa-PR"),
+                           ("operario_campo_grande", "Campo Grande-MS"),
+                           ("operario_varzea_grande", "Várzea Grande-MT")):
+            self.assertEqual(rows[f"historical:{slug}"]["source_location"], city)
+        reports = deepcopy(self.reports)
+        row = next(p for p in reports[0]["participants"] if p.get("source_table_name") == "Operário-PR")
+        row["source_location"], row["source_uf"] = "Campo Grande-MS", "MS"
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(reports, self.archives, self.catalog)
 
