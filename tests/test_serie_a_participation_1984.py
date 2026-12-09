@@ -11,12 +11,14 @@ class Participation1984Test(unittest.TestCase):
         report = build_review()
         rows = {r["group_match_label"]: r for r in report["participants"]}
         self.assertEqual((report["state_roster_entries"], report["historical_ranking_source_entries"],
-                          report["current_taca_cbf_entries"], report["mapped_count"]), (38, 2, 1, 17))
+                          report["current_taca_cbf_entries"], report["mapped_count"]), (38, 2, 1, 18))
         self.assertEqual(len(rows), 41)
         self.assertEqual({r["group_match_label"] for r in rows.values()
                           if r["entry_route"] == "source_historical_ranking_route"}, {"Vasco da Gama", "Grêmio"})
         self.assertEqual({r["group_match_label"]: (r["entry_phase"], r["entry_group"]) for r in rows.values()
                           if r["entry_phase"] != 1}, {"Uberlândia": (3, "Q")})
+        self.assertEqual((rows["Bangu"]["club_id"], rows["Bangu"]["entry_group"],
+                          rows["Bangu"]["entry_route"]), ("bangu", "B", "state_roster"))
         self.assertIsNone(rows["Uberlândia"]["club_id"])
         self.assertIsNone(rows["Santo André"]["source_city"])
         self.assertEqual(rows["Operário-MT"]["source_uf"], "MT")

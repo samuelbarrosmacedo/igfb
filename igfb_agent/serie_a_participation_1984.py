@@ -48,7 +48,7 @@ ROSTER_MAP = {
     ("SP", "Sociedade Esportiva PALMEIRAS"): ("Palmeiras", "palmeiras"),
     ("SP", "Sport Club CORINTHIANS Paulista"): ("Corinthians", "corinthians"),
     ("RJ", "AMÉRICA Futebol Clube"): ("América-RJ", None),
-    ("RJ", "BANGU Atlético Clube"): ("Bangu", None),
+    ("RJ", "BANGU Atlético Clube"): ("Bangu", "bangu"),
     ("RJ", "BOTAFOGO de Futebol e Regatas"): ("Botafogo", "botafogo"),
     ("RJ", "Clube de Regatas FLAMENGO"): ("Flamengo", "flamengo"),
     ("RJ", "FLUMINENSE Football Clube"): ("Fluminense", "fluminense"),
