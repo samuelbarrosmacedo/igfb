@@ -18,7 +18,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 106)
+        self.assertEqual(r["proposed_count"], 116)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
@@ -33,7 +33,10 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:desportiva_es", "historical:uberaba", "historical:uberlandia",
                              "historical:francana", "historical:sao_bento_sorocaba", "historical:inter_limeira",
                              "historical:xv_piracicaba", "historical:xv_jau", "historical:goytacaz",
-                             "historical:americano_campos"), 1),
+                             "historical:americano_campos", "historical:sergipe", "historical:itabaiana",
+                             "historical:campinense", "historical:botafogo_pb", "historical:treze",
+                             "historical:abc", "historical:goiania", "historical:vila_nova_go",
+                             "historical:moto_club", "historical:sampaio_correa"), 1),
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -118,6 +121,18 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         reports = deepcopy(self.reports)
         jau = next(r for r in reports[0]["participants"] if r.get("source_table_name") == "XV de Novembro/J")
         jau["source_location"] = "Piracicaba-SP"
+        with self.assertRaisesRegex(ValueError, "coordenada"):
+            build_overlay(reports, self.archives, self.catalog)
+
+    def test_1979_botafogo_only_matches_joao_pessoa(self):
+        r = build_review()
+        botafogo = next(p for p in r["proposals"] if p["club_id_candidate"] == "historical:botafogo_pb")
+        self.assertEqual((botafogo["year"], botafogo["source_location"], botafogo["source_uf"]),
+                         (1979, "João Pessoa-PB", "PB"))
+        self.assertIsNone(botafogo["club_id"])
+        reports = deepcopy(self.reports)
+        row = next(p for p in reports[0]["participants"] if p.get("source_table_name") == "Botafogo-PB")
+        row["source_location"], row["source_uf"] = "Rio de Janeiro-RJ", "RJ"
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(reports, self.archives, self.catalog)
 
