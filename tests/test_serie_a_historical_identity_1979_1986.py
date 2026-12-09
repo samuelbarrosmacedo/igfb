@@ -104,9 +104,24 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "ingresso"):
                 build_overlay(reports, self.archives, self.catalog)
 
+    def test_1981_uberaba_stays_in_second_phase_and_bangu_is_canonical(self):
+        review = build_review()
+        rows = [p for p in review["rows"] if p["year"] == 1981]
+        self.assertEqual(len(rows), 44)
+        self.assertTrue(all(p["club_id"] or p["club_id_candidate"] for p in rows))
+        self.assertEqual(sum(p["club_id"] == "bangu" for p in rows), 1)
+        self.assertFalse(any(p["club_id_candidate"] == "historical:bangu" for p in rows))
+        row = next(p for p in review["proposals"] if p["year"] == 1981 and p["source_label"] == "Uberaba")
+        self.assertTrue(row["identity_fixture_url"].endswith("03_12.pdf#page=20"))
+        reports = deepcopy(self.reports)
+        edition = next(r for r in reports if r["year"] == 1981)
+        next(r for r in edition["participants"] if r["group_match_label"] == "Uberaba")["entry_phase"] = 1
+        with self.assertRaisesRegex(ValueError, "ingresso"):
+            build_overlay(reports, self.archives, self.catalog)
+
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 176)
+        self.assertEqual(r["proposed_count"], 177)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 2,
             "historical:colorado_curitiba": 3,
@@ -154,7 +169,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:sampaio_correa"), 1),
             "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 2,
             "historical:comercial_campo_grande": 2, "historical:mixto": 3, "historical:vila_nova_go": 3,
-            "historical:uberaba": 2, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
+            "historical:uberaba": 3, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
             "historical:inter_limeira": 2, "historical:londrina": 2,
             "historical:operario_campo_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 1,
             "historical:campinense": 2, "historical:crb": 2, "historical:itabaiana": 2, "historical:sampaio_correa": 2,

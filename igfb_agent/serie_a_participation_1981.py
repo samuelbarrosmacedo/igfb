@@ -48,7 +48,7 @@ ROSTER_MAP = {
     ("SP", "SANTOS Futebol Clube"): ("Santos", "santos"),
     ("SP", "SÃO PAULO Futebol Clube"): ("São Paulo", "sao_paulo"),
     ("SP", "Sport Club CORINTHIANS Paulista"): ("Corinthians", "corinthians"),
-    ("RJ", "BANGU Atlético Clube"): ("Bangu", None),
+    ("RJ", "BANGU Atlético Clube"): ("Bangu", "bangu"),
     ("RJ", "BOTAFOGO de Futebol e Regatas"): ("Botafogo", "botafogo"),
     ("RJ", "Clube de Regatas FLAMENGO"): ("Flamengo", "flamengo"),
     ("RJ", "Clube de Regatas VASCO DA GAMA"): ("Vasco da Gama", "vasco"),
@@ -277,6 +277,8 @@ def review_lines(lines, catalog_ids):
                 row = dict(source[label])
                 if "expected_group" in row and row.pop("expected_group") != group:
                     raise ValueError("Clube vindo da Taça de Prata em grupo divergente")
+                if label == "Bangu" and (phase, group, row["entry_route"]) != (1, "A", "state_roster"):
+                    raise ValueError("Coordenada de ingresso do Bangu divergente")
                 participants.append({**row, "entry_group": group, "source_group": summary["source_group"],
                                      "group_match_label": label, "entry_phase": phase,
                                      "status": "candidate_requires_review", "approved": False})

@@ -11,13 +11,15 @@ class Participation1981Test(unittest.TestCase):
         report = build_review()
         rows = {r["group_match_label"]: r for r in report["participants"]}
         self.assertEqual((report["state_roster_entries"], report["prior_prata_entries"],
-                          report["current_prata_to_ouro_entries"], report["mapped_count"]), (38, 2, 4, 17))
+                          report["current_prata_to_ouro_entries"], report["mapped_count"]), (38, 2, 4, 18))
         self.assertEqual(len(rows), 44)
         self.assertEqual({r["group_match_label"]: r["entry_group"] for r in rows.values() if r["entry_phase"] == 2},
                          {"Bahia": "F", "Náutico": "H", "Palmeiras": "J", "Uberaba": "L"})
         self.assertEqual({r["group_match_label"]: r["entry_group"] for r in rows.values()
                           if r["entry_route"] == "prior_year_taca_de_prata"}, {"Londrina": "A", "CSA": "C"})
         self.assertEqual(rows["Internacional-RS"]["club_id"], "internacional")
+        self.assertEqual((rows["Bangu"]["club_id"], rows["Bangu"]["entry_group"], rows["Bangu"]["source_city"]),
+                         ("bangu", "A", "Rio de Janeiro"))
         self.assertIsNone(rows["Internacional-SP"]["club_id"])
         self.assertEqual(rows["Palmeiras"]["source_location"], "São Paulo-SP")
         evidence = report["group_evidence"]
