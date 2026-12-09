@@ -6,8 +6,20 @@ from .serie_a_historical_identity_completion import build_review as prior_review
 from .serie_a_historical_identity_1975_1976 import apply_institutional_anchor
 from .serie_a_participation_1977_1978 import ROOT, build_review as participation_review
 
+from .serie_a_historical_identity_1979_1986 import SOURCES as IDENTITY_SOURCES
+
 KEYS = ("source_name", "source_location", "source_uf")
 PROVENANCE = ("year", "edition_id", "evidence_id", "source_url", "archived_sha256")
+
+
+# Os mesmos quatro nomes, localidades, UFs e rótulos já têm âncoras
+# institucionais no lote seguinte. As coordenadas são fixas por edição.
+CONTINUITY = {
+    ("Botafogo FC", "João Pessoa-PB", "PB", "Botafogo-PB"): ("botafogo_pb", "B", "B"),
+    ("Americano FC", "Campos-RJ", "RJ", "Americano"): ("americano_campos", "D", "F"),
+    ("Sampaio Corrêa FC", "São Luís-MA", "MA", "Sampaio Corrêa"): ("sampaio_correa", "C", "E"),
+    ("Nacional Fast Clube", "Manaus-AM", "AM", "Fast"): ("fast_am", "F", "F"),
+}
 
 
 def _coordinates(row, match_label):
@@ -51,6 +63,15 @@ def apply_overlay(prior, current):
                     counts[row["year"]] += 1
                 if apply_institutional_anchor(row, _coordinates(row, label)):
                     counts[row["year"]] += 1
+                slot = CONTINUITY.get(_coordinates(row, label))
+                if slot and row["source_group"] == slot[row["year"] - 1976]:
+                    cid = slot[0]
+                    if row["club_id_candidate"] is not None:
+                        raise ValueError("Identidade histórica já proposta")
+                    row.update(club_id_candidate=cid,
+                               identity_method="exact_roster_place_uf_and_institutional_anchor",
+                               identity_anchor_url=IDENTITY_SOURCES[cid])
+                    counts[row["year"]] += 1
             # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
             # Fixe ambos, bem como o grupo, para não aproximar homônimos.
             if (row["year"], *_coordinates(row, label), row["source_table_name"],
@@ -64,7 +85,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 19, 1978: 31}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 23, 1978: 35}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
