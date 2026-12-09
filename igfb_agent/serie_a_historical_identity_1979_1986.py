@@ -32,6 +32,13 @@ SOURCES = {
     "uberaba": "https://esumula.fmf.com.br/Estadios/Foto_Laudo_56.pdf#page=2",
     "uberlandia": "https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/",
     "comercial_ribeirao_preto": "https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1",
+    "francana": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=13225",
+    "sao_bento_sorocaba": "https://futebolpaulista.com.br/Repositorio/Institucional/2021/RELAUDI%20S%C3%83O%20BENTO%2031122021.pdf#page=15",
+    "inter_limeira": "https://futebolpaulista.com.br/Repositorio/Noticia/16850/16850_3082021142018_2.pdf#page=37",
+    "xv_piracicaba": "https://www.futebolpaulista.com.br/Repositorio/Institucional/2023/Relat%C3%B3rio%20final%20XV.pdf#page=14",
+    "xv_jau": "https://futebolpaulista.com.br/Repositorio/Noticia/18802/18802_254202219162_3.pdf#page=23",
+    "goytacaz": "https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090",
+    "americano_campos": "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053",
     "londrina": "https://www.londrinaesporteclube.com.br/clube/nossa-historia",
     "avai": "https://avai.com.br/clube/historia/",
     "chapecoense": "https://chapecoense.com/nossa-historia/",
@@ -102,6 +109,13 @@ LITERALS_1979 = {
     ("Uberaba SC", "Uberaba-MG", None, "MG", "Uberaba"): "uberaba",
     ("Uberlândia EC", "Uberlândia-MG", None, "MG", "Uberlândia"): "uberlandia",
     ("Comercial FC", "Ribeirão Preto-SP", None, "SP", "Comercial-SP"): "comercial_ribeirao_preto",
+    ("AA Francana", "Franca-SP", None, "SP", "Francana"): "francana",
+    ("EC São Bento", "Sorocaba-SP", None, "SP", "São Bento"): "sao_bento_sorocaba",
+    ("AA Internacional", "Limeira-SP", None, "SP", "Internacional-SP"): "inter_limeira",
+    ("EC XV de Novembro", "Piracicaba-SP", None, "SP", "XV de Novembro/P"): "xv_piracicaba",
+    ("EC XV de Novembro de Jaú", "Jaú-SP", None, "SP", "XV de Novembro/J"): "xv_jau",
+    ("Goytacaz FC", "Campos-RJ", None, "RJ", "Goytacaz"): "goytacaz",
+    ("Americano FC", "Campos-RJ", None, "RJ", "Americano"): "americano_campos",
 }
 
 
