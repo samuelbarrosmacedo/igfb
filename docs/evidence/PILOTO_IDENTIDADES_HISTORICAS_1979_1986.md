@@ -92,3 +92,7 @@ Bangu já consta do catálogo; será avaliado na trilha de vínculos canônicos,
 ## Taça de Ouro de 1981: grupo B
 
 A mesma [edição de 7/2, p. 18](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/02/DIARIO_DA_MANHA_1981_02_07.pdf#page=18) confirma o grupo de Operário de Campo Grande, Galícia, Pinheiros, Brasília e Desportiva. Cidades, UFs e rota estadual são as da ficha arquivada. A [Prefeitura de Curitiba](https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565) documenta que Pinheiros e Colorado eram clubes distintos antes da fusão que originou o Paraná Clube. A Desportiva de Cariacica não foi confundida com a Ferroviária de Araraquara. São vínculos de identidade, sem aceitar participação ou alterar pontos.
+
+## Taça de Ouro de 1981: grupos C e D
+
+A classificação contemporânea do [Diário de 7/2, p. 18](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/02/DIARIO_DA_MANHA_1981_02_07.pdf#page=18) cruza com os grupos do arquivo RSSSF para Mixto, Campinense e River no C e CRB, Sampaio Corrêa e Itabaiana no D. Mantidos cidade, UF, fase e ingresso estadual literais, com referências institucionais para distinguir clubes homônimos. A tabela parcial não substitui resultados e não gera pontos.

@@ -90,9 +90,23 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ingresso"):
             build_overlay(reports, self.archives, self.catalog)
 
+    def test_1981_groups_c_d_preserve_labels_and_state_roster(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1981}
+        for key, uf in (("mixto", "MT"), ("campinense", "PB"), ("river_pi", "PI"),
+                        ("crb", "AL"), ("sampaio_correa", "MA"), ("itabaiana", "SE")):
+            row = rows[f"historical:{key}"]
+            self.assertEqual(row["source_uf"], uf)
+            self.assertTrue(row["identity_fixture_url"].endswith("02_07.pdf#page=18"))
+        for label, wrong in (("Mixto", "D"), ("Sampaio Corrêa", "C")):
+            reports = deepcopy(self.reports)
+            edition = next(r for r in reports if r["year"] == 1981)
+            next(r for r in edition["participants"] if r["group_match_label"] == label)["entry_group"] = wrong
+            with self.assertRaisesRegex(ValueError, "ingresso"):
+                build_overlay(reports, self.archives, self.catalog)
+
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 170)
+        self.assertEqual(r["proposed_count"], 176)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 2,
             "historical:colorado_curitiba": 3,
@@ -120,7 +134,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:asa": 1,
             "historical:itumbiara": 1,
             "historical:brasilia_ec": 3,
-            "historical:river_pi": 1,
+            "historical:river_pi": 2,
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
@@ -130,19 +144,20 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:atletico_go", "historical:dom_bosco",
                              "historical:operario_varzea_grande",
                              "historical:comercial_ribeirao_preto",
-                             "historical:caxias", "historical:crb", "historical:confianca",
+                             "historical:caxias", "historical:confianca",
                              "historical:uberlandia",
                              "historical:francana", "historical:sao_bento_sorocaba",
                              "historical:xv_piracicaba", "historical:xv_jau", "historical:goytacaz",
                              "historical:itabaiana",
-                             "historical:campinense", "historical:botafogo_pb",
+                             "historical:botafogo_pb",
                              "historical:abc", "historical:goiania",
                              "historical:sampaio_correa"), 1),
             "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 2,
-            "historical:comercial_campo_grande": 2, "historical:mixto": 2, "historical:vila_nova_go": 3,
+            "historical:comercial_campo_grande": 2, "historical:mixto": 3, "historical:vila_nova_go": 3,
             "historical:uberaba": 2, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
             "historical:inter_limeira": 2, "historical:londrina": 2,
             "historical:operario_campo_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 1,
+            "historical:campinense": 2, "historical:crb": 2, "historical:itabaiana": 2, "historical:sampaio_correa": 2,
             "historical:sergipe": 2, "historical:moto_club": 2,
         })
         self.assertEqual(len(r["rows"]), 403)

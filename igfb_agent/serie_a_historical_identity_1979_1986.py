@@ -217,7 +217,8 @@ KEY_YEARS = {
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"}
     | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
-       "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es"},
+       "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
+       "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
@@ -269,12 +270,18 @@ GROUP_A_COORDS_1981 = {
 }
 
 
-GROUP_B_COORDS_1981 = {
-    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): "operario_campo_grande",
-    ("Esporte Clube GALÍCIA", None, "Salvador", "BA", "Galícia"): "galicia",
-    ("Esporte Clube PINHEIROS", None, "Curitiba", "PR", "Pinheiros"): "pinheiros_curitiba",
-    ("BRASÍLIA Esporte Clube", None, "Brasília", "DF", "Brasília"): "brasilia_ec",
-    ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"): "desportiva_es",
+STATE_COORDS_1981 = {
+    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): ("operario_campo_grande", "B"),
+    ("Esporte Clube GALÍCIA", None, "Salvador", "BA", "Galícia"): ("galicia", "B"),
+    ("Esporte Clube PINHEIROS", None, "Curitiba", "PR", "Pinheiros"): ("pinheiros_curitiba", "B"),
+    ("BRASÍLIA Esporte Clube", None, "Brasília", "DF", "Brasília"): ("brasilia_ec", "B"),
+    ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"): ("desportiva_es", "B"),
+    ("MIXTO Esporte Clube", None, "Cuiabá", "MT", "Mixto"): ("mixto", "C"),
+    ("CAMPINENSE Clube", None, "Campina Grande", "PB", "Campinense"): ("campinense", "C"),
+    ("RIVER Atlético Clube", None, "Teresina", "PI", "River"): ("river_pi", "C"),
+    ("Clube de Regatas Brasil - CRB", None, "Maceió", "AL", "CRB"): ("crb", "D"),
+    ("SAMPAIO CORRÊA Futebol Clube", None, "São Luís", "MA", "Sampaio Corrêa"): ("sampaio_correa", "D"),
+    ("Associação Olímpica de ITABAIANA", None, "Itabaiana", "SE", "Itabaiana"): ("itabaiana", "D"),
 }
 
 
@@ -330,11 +337,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                        row.get("entry_route"), row.get("group_match_label")) != (1, "A", route, label):
                     raise ValueError("Coordenada de ingresso de 1981 divergente")
                 slot, matchday_anchor = matchday_slot, STANDINGS_1981
-            if year == 1981 and coord in GROUP_B_COORDS_1981:
-                matchday_slot = GROUP_B_COORDS_1981[coord]
+            if year == 1981 and coord in STATE_COORDS_1981:
+                matchday_slot, group = STATE_COORDS_1981[coord]
                 if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
                                        row.get("entry_route"), row.get("group_match_label")) != (
-                                           1, "B", "state_roster", label):
+                                           1, group, "state_roster", label):
                     raise ValueError("Coordenada de ingresso de 1981 divergente")
                 slot, matchday_anchor = matchday_slot, STANDINGS_1981
             cid = row["club_id"]
