@@ -10,10 +10,11 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 50, 43))
-        self.assertEqual(p["proposed_by_year"], {1977: 19, 1978: 31})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 58, 35))
+        self.assertEqual(p["proposed_by_year"], {1977: 23, 1978: 35})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
-                    "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp"}
+                    "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
+                    "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
         for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande", "volta_redonda", "crb"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca"})]:
@@ -26,7 +27,7 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
         rows = {(r["year"], r["match_name"]): r for r in p["rows"]}
         self.assertEqual(rows[1977, "América-RJ"]["club_id_candidate"], "america_gb")
         self.assertTrue(rows[1977, "América-RJ"]["identity_anchor_url"].startswith("https://"))
-        self.assertIsNone(rows[1978, "Botafogo-PB"]["club_id_candidate"])
+        self.assertEqual(rows[1978, "Botafogo-PB"]["club_id_candidate"], "botafogo_pb")
         self.assertIsNone(rows[1978, "América-SP"]["club_id_candidate"])
         missing = [r for r in p["rows"] if not r["roster_listed"]]
         self.assertEqual({r["match_name"] for r in missing}, {"Santa Cruz", "Sport"})
@@ -41,7 +42,7 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
             self.assertEqual(row["club_id_candidate"], cid)
             self.assertFalse(row["approved"])
             self.assertTrue(row["identity_anchor_url"].startswith("https://"))
-        self.assertIsNone(rows[1978, "Americano"]["club_id_candidate"])
+        self.assertEqual(rows[1978, "Americano"]["club_id_candidate"], "americano_campos")
         self.assertEqual(rows[1978, "Comercial-MT"]["club_id_candidate"], "comercial_campo_grande")
 
     def test_conflicting_precedent_rejected_and_public_data_unchanged(self):
@@ -93,3 +94,23 @@ class GrupoRegional1978Test(unittest.TestCase):
             self.assertEqual((row["source_location"], row["club_id_candidate"], row["approved"]), (place, cid, False))
         self.assertIsNone(rows[1977, "Confiança"]["club_id_candidate"])
         self.assertIsNone(rows[1978, "Itabuna"]["club_id_candidate"])
+
+
+class Continuity1977And1978Test(unittest.TestCase):
+    def test_exact_literal_and_group_are_required(self):
+        for field, altered in (("source_location", "Ribeirão Preto-SP"), ("source_group", "Z"),
+                               ("source_uf", "SP"), ("source_table_name", "America"), ("roster_listed", False)):
+            with self.subTest(field=field):
+                base = participation_review()
+                row = next(p for e in base["editions"] if e["year"] == 1978
+                           for p in e["participants"] if p["match_name"] == "Americano")
+                row[field] = altered
+                with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
+                    apply_overlay(prior_review(), base)
+
+    def test_fast_stays_distinct_from_nacional(self):
+        rows = [r for r in build_review()["rows"] if r["match_name"] in ("Fast", "Nacional")]
+        self.assertEqual(len(rows), 4)
+        for r in rows:
+            self.assertEqual(r["club_id_candidate"], "fast_am" if r["match_name"] == "Fast" else None)
+            self.assertFalse(r["approved"])
