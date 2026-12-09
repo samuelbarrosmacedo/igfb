@@ -18,6 +18,7 @@ SOURCES = {
     "csa": "https://www.futeboldealagoas.net/novo/clube/csa",
     "nacional_am": "https://www.fafamazonas.com.br/site/clubes/nacional/",
     "ferroviaria_araraquara": "https://ferroviariasaf.com/sobre-a-ferroviaria/",
+    "pinheiros_curitiba": "https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565",
     "botafogo_ribeirao": "https://botafogofutebolsa.com.br/wp-content/uploads/2021/05/RTA-219-2021-Botafogo-Futebol-Demonstra%C3%A7%C3%B5es_002.pdf#page=7",
     "juventus_sp": "https://www.juventus.com.br/wp-content/uploads/2022/08/ESTATUTO-2022.pdf#page=4",
     "ferroviario_ce": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/materialegislativa/2025/108180/pl06412025.pdf#page=3",
@@ -215,7 +216,8 @@ KEY_YEARS = {
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"}
     | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
-       "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina"},
+       "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
+       "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
@@ -258,12 +260,21 @@ LAST_COORDS_1983 = {
 }
 
 
-GROUP_A_1981 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/02/DIARIO_DA_MANHA_1981_02_07.pdf#page=18"
+STANDINGS_1981 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/02/DIARIO_DA_MANHA_1981_02_07.pdf#page=18"
 GROUP_A_COORDS_1981 = {
     ("COLORADO Esporte Clube", None, "Curitiba", "PR", "Colorado"): ("colorado_curitiba", "state_roster"),
     ("Associação Atlética INTERNACIONAL", None, "Limeira", "SP", "Internacional-SP"): ("inter_limeira", "state_roster"),
     ("VILA NOVA Futebol Clube", None, "Goiânia", "GO", "Vila Nova"): ("vila_nova_go", "state_roster"),
     ("LONDRINA Esporte Clube", "Londrina-PR", None, "PR", "Londrina"): ("londrina", "prior_year_taca_de_prata"),
+}
+
+
+GROUP_B_COORDS_1981 = {
+    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): "operario_campo_grande",
+    ("Esporte Clube GALÍCIA", None, "Salvador", "BA", "Galícia"): "galicia",
+    ("Esporte Clube PINHEIROS", None, "Curitiba", "PR", "Pinheiros"): "pinheiros_curitiba",
+    ("BRASÍLIA Esporte Clube", None, "Brasília", "DF", "Brasília"): "brasilia_ec",
+    ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"): "desportiva_es",
 }
 
 
@@ -318,7 +329,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
                                        row.get("entry_route"), row.get("group_match_label")) != (1, "A", route, label):
                     raise ValueError("Coordenada de ingresso de 1981 divergente")
-                slot, matchday_anchor = matchday_slot, GROUP_A_1981
+                slot, matchday_anchor = matchday_slot, STANDINGS_1981
+            if year == 1981 and coord in GROUP_B_COORDS_1981:
+                matchday_slot = GROUP_B_COORDS_1981[coord]
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           1, "B", "state_roster", label):
+                    raise ValueError("Coordenada de ingresso de 1981 divergente")
+                slot, matchday_anchor = matchday_slot, STANDINGS_1981
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
