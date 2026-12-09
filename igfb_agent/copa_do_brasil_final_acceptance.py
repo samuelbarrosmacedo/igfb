@@ -18,6 +18,7 @@ ALIASES = {
     "São Paulo": "sao_paulo", "Vasco da Gama": "vasco",
     "Grêmio": "gremio", "Cruzeiro": "cruzeiro",
     "Internacional": "internacional", "Palmeiras": "palmeiras",
+    "Atlético-PR": "athletico_pr", "Coritiba": "coritiba", "Santos": "santos",
 }
 CBF_2022_SECOND_LEG = (
     "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/"
@@ -61,6 +62,8 @@ def reconcile_finals(review, finals, *, years=YEARS, evidence_id=EVIDENCE_ID,
                 or row["final"]["legs"] != legs or row["final"]["penalties"] != penalties):
             raise ValueError(f"Acervo e CBF divergem: {year}")
         cbf = row["evidence"]["url"]
+        if "away_goals_tiebreak" in row["final"]:
+            cbf += f"; critério: {row['final']['away_goals_tiebreak']['source_url']}"
         if year == 2022:
             cbf += f"; jogo 122: {CBF_2022_SECOND_LEG}"
         for club, outcome in claims:
@@ -73,15 +76,22 @@ def reconcile_finals(review, finals, *, years=YEARS, evidence_id=EVIDENCE_ID,
     return decisions
 
 
-def load_documentary_accepted_copa_do_brasil_2021_2025(root=ROOT):
+def load_standard_window(root, *, years, evidence_id, digest, checked_at):
     root = Path(root)
     archive_root = root / "docs/evidence"
-    finals = decode_finals((archive_root / f"{EVIDENCE_ID}.bin").read_bytes())
+    finals = decode_finals((archive_root / f"{evidence_id}.bin").read_bytes(),
+                           years=years, digest=digest)
     review = build_review(root / "config/copa_do_brasil_final_candidates.json", root=root)
-    decisions = reconcile_finals(review, finals)
-    editions = [Edition(f"{COMPETITION}:{year}", COMPETITION, year, "CBF") for year in YEARS]
-    evidence = [Evidence(EVIDENCE_ID, SOURCE, DIGEST, "historical_archive")]
+    decisions = reconcile_finals(review, finals, years=years, evidence_id=evidence_id,
+                                 checked_at=checked_at)
+    editions = [Edition(f"{COMPETITION}:{year}", COMPETITION, year, "CBF") for year in years]
+    evidence = [Evidence(evidence_id, SOURCE, digest, "historical_archive")]
     return materialize_approved(decisions, editions, evidence, archive_root=archive_root)
+
+
+def load_documentary_accepted_copa_do_brasil_2021_2025(root=ROOT):
+    return load_standard_window(root, years=YEARS, evidence_id=EVIDENCE_ID,
+                                digest=DIGEST, checked_at="2026-12-08T23:00:00Z")
 
 
 if __name__ == "__main__":
