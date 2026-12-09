@@ -61,6 +61,18 @@ SPFC_COORDINATES_1977 = {
         "xv_piracicaba",
     ("Brasília EC", "DF", "DF", "Brasília", "Brasília", "D"): "brasilia_ec",
 }
+CBD_DRAW_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718832.pdf#page=8"
+NATIONAL_FIXTURES_1977 = "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718854.pdf#page=3"
+PRESS_COORDINATES_1977 = {
+    ("Grêmio de Esportes Maringá", "PR", "PR", "Grêmio Maringá", "Grêmio Maringá", "A"):
+        ("gremio_maringa", CBD_DRAW_1977),
+    ("Joinville EC", "SC", "SC", "Joinville", "Joinville", "A"):
+        ("joinville", CBD_DRAW_1977),
+    ("Ríver AC", "Teresina-PI", "PI", "Ríver", "Ríver", "C"):
+        ("river_pi", NATIONAL_FIXTURES_1977),
+    ("EC Flamengo", "Teresina-PI", "PI", "Flamengo-PI", "Flamengo-PI", "C"):
+        ("flamengo_pi", NATIONAL_FIXTURES_1977),
+}
 SPLIT_LABELS_1978 = {
     ("GE Brasil", "Pelotas-RS", "RS", "Brasil", "Brasil (Pelotas)", "A"): "brasil_pelotas",
     ("EC XV de Novembro", "Piracicaba-SP", "SP", "XV de Novembro", "XV de Novembro (Pir.)", "F"):
@@ -164,10 +176,20 @@ def apply_overlay(prior, current):
                     row.update(club_id_candidate=cid, identity_method="archived_roster_and_opponent_match",
                                identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_fixture_url=SPFC_1977)
                     counts[1977] += 1
+            if row["year"] == 1977 and row["roster_listed"] is True and row["club_id"] is None:
+                hit = PRESS_COORDINATES_1977.get((*_coordinates(row, label), row["source_table_name"],
+                                                 row["source_group"]))
+                if hit:
+                    if row["club_id_candidate"] is not None:
+                        raise ValueError("Identidade histórica já proposta")
+                    cid, source = hit
+                    row.update(club_id_candidate=cid, identity_method="archived_roster_and_contemporary_press",
+                               identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_fixture_url=source)
+                    counts[1977] += 1
             rows.append(row)
     canonical = [(r["edition_id"], r["club_id"]) for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 31, 1978: 53}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 35, 1978: 53}
             or set(canonical) & {(r["edition_id"], r["club_id_candidate"]) for r in proposals}
             or {cid for _, cid in canonical} & {r["club_id_candidate"] for r in proposals} != {"sport"}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
