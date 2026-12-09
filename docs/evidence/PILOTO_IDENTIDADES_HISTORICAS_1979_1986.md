@@ -104,3 +104,7 @@ Bangu do Rio já está no catálogo e foi ligado pelo nome literal, grupo A e in
 ## Taça de Ouro de 1984: cinco identidades nos grupos A a C
 
 O [Guia CB da Placar de 27/1/1984](https://placar.com.br/revista/edicao-714/) indexa Tuna Luso (pp. 4, 5 e 7), CRB e Treze (pp. 12 e 13) e ABC e Confiança (pp. 20 e 21). O cruzamento com a ficha arquivada e as referências institucionais preserva respectivamente os grupos A, B, B, C e C e a rota estadual da primeira fase. O guia corrobora a identidade; os grupos e a participação efetiva vêm dos jogos e tabelas do arquivo. Não há homologação esportiva ou pontos.
+
+## Taça de Ouro de 1984: Bangu e grupos E a H
+
+O [índice do Guia CB da Placar](https://placar.com.br/revista/edicao-714/) corrobora o Bangu (pp. 12–14), Operário-MS e Brasília (pp. 36, 39 e 48), Brasil de Pelotas (pp. 50 e 53), Operário-MT (pp. 58, 59 e 64) e Moto Clube (pp. 66, 67 e 69). Com a ficha arquivada e as fontes institucionais, o Bangu fica ligado ao seu registro existente do catálogo; os demais são propostas documentais. Preservados os grupos B, E, E, F, G e H, a entrada estadual, o município não informado no registro de Brasília e as grafias distintas de Brasil na tabela e nas partidas. Não há pontuação nova.

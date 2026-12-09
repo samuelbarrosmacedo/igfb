@@ -225,7 +225,8 @@ KEY_YEARS = {
         "comercial_campo_grande", "mixto", "vila_nova_go",
         "colorado_curitiba", "uberaba", "americano_campos", "botafogo_ribeirao"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina",
-        "tuna_luso", "crb", "treze", "abc", "confianca"},
+        "tuna_luso", "crb", "treze", "abc", "confianca", "operario_campo_grande", "brasilia_ec",
+        "brasil_pelotas", "operario_varzea_grande", "moto_club"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
@@ -292,6 +293,11 @@ UBERABA_COORD_1981 = ("UBERABA Sport Club", "Uberaba-MG", None, "MG", "Uberaba")
 
 GUIDE_1984 = "https://placar.com.br/revista/edicao-714/"
 GUIDE_COORDS_1984 = {
+    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): ("operario_campo_grande", "E"),
+    ("BRASÍLIA Esporte Clube", None, None, "DF", "Brasília"): ("brasilia_ec", "E"),
+    ("Grêmio Esportivo BRASIL", None, "Pelotas", "RS", "Brasil (Pelotas)"): ("brasil_pelotas", "F"),
+    ("Clube Esportivo OPERÁRIO Varzeograndense", None, "Várzea Grande", "MT", "Operário-MT"): ("operario_varzea_grande", "G"),
+    ("MOTO CLUBE", None, "São Luís", "MA", "Moto Clube"): ("moto_club", "H"),
     ("TUNA LUSO Brasileira", None, "Belém", "PA", "Tuna Luso"): ("tuna_luso", "A"),
     ("Clube de Regatas Brasil - CRB", None, "Maceió", "AL", "CRB"): ("crb", "B"),
     ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): ("treze", "B"),
@@ -367,9 +373,10 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 slot, matchday_anchor = "uberaba", GROUP_L_1981
             if year == 1984 and coord in GUIDE_COORDS_1984:
                 guide_slot, group = GUIDE_COORDS_1984[coord]
+                match_label = "Brasil" if guide_slot == "brasil_pelotas" else label
                 if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
                                        row.get("entry_route"), row.get("group_match_label")) != (
-                                           1, group, "state_roster", label):
+                                           1, group, "state_roster", match_label):
                     raise ValueError("Coordenada de ingresso de 1984 divergente")
                 slot, matchday_anchor = guide_slot, GUIDE_1984
             cid = row["club_id"]
