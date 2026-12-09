@@ -10,8 +10,8 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 76, 17))
-        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 49})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 80, 13))
+        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 53})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
                     "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
@@ -21,21 +21,28 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca",
                                              "gremio_maringa", "colorado_curitiba", "villa_nova_mg", "campinense",
                                              "brasilia_ec", "vila_nova_go", "moto_club", "river_pi", "rio_branco_es", "itabuna_ec",
-                                             "brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande"})]:
+                                             "brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande",
+                                             "america_rio_preto", "flamengo_pi", "santa_cruz", "sport"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
-                                and r["roster_listed"] is True for r in rows))
+                                and (r["roster_listed"] is True or r["identity_method"] == "exact_group_and_match_sheet_no_roster")
+                                for r in rows))
             self.assertTrue(all(len(h["archived_sha256"]) == 64 and h["identity_evidence_url"].startswith("https://")
                                 for r in rows for h in r["identity_precedents"]))
         rows = {(r["year"], r["match_name"]): r for r in p["rows"]}
         self.assertEqual(rows[1977, "América-RJ"]["club_id_candidate"], "america_gb")
         self.assertTrue(rows[1977, "América-RJ"]["identity_anchor_url"].startswith("https://"))
         self.assertEqual(rows[1978, "Botafogo-PB"]["club_id_candidate"], "botafogo_pb")
-        self.assertIsNone(rows[1978, "América-SP"]["club_id_candidate"])
+        self.assertEqual(rows[1978, "América-SP"]["club_id_candidate"], "america_rio_preto")
         missing = [r for r in p["rows"] if not r["roster_listed"]]
         self.assertEqual({r["match_name"] for r in missing}, {"Santa Cruz", "Sport"})
-        self.assertTrue(all(r["source_name"] is None and r["club_id_candidate"] is None for r in missing))
+        self.assertEqual({r["club_id_candidate"] for r in missing}, {"santa_cruz", "sport"})
+        self.assertTrue(all(r["source_name"] is None and r["source_location"] is None
+                            and r["source_uf"] is None and r["club_id"] is None and not r["approved"]
+                            for r in missing))
+        self.assertEqual(rows[1977, "Sport"]["club_id"], "sport")
+        self.assertIsNone(rows[1977, "Sport"]["club_id_candidate"])
 
     def test_1978_fixture_corroboration_does_not_merge_homonyms(self):
         r = build_review()
@@ -156,5 +163,15 @@ class Continuity1977And1978Test(unittest.TestCase):
             base = participation_review()
             next(p for e in base["editions"] if e["year"] == 1978
                  for p in e["participants"] if p["source_table_name"] == name)["source_table_name"] = row["match_name"]
+            with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
+                apply_overlay(prior_review(), base)
+
+    def test_missing_roster_cannot_be_fabricated_or_move_groups(self):
+        for field, value in (("roster_listed", True), ("source_name", "Santa Cruz Futebol Clube"),
+                             ("source_group", "E")):
+            base = participation_review()
+            row = next(p for e in base["editions"] if e["year"] == 1978
+                       for p in e["participants"] if p["source_table_name"] == "Santa Cruz")
+            row[field] = value
             with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
                 apply_overlay(prior_review(), base)

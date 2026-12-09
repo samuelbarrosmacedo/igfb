@@ -8,6 +8,13 @@ from .serie_a_participation_1977_1978 import ROOT, build_review as participation
 
 from .serie_a_historical_identity_1979_1986 import SOURCES as IDENTITY_SOURCES
 
+FINAL_IDENTITY_SOURCES = {
+    **IDENTITY_SOURCES,
+    "america_rio_preto": "https://futebolpaulista.com.br/Repositorio/Noticia/16850/16850_1.pdf#page=18",
+    "flamengo_pi": "https://www.ffp-pi.com.br/assets/uploads/157364817384.pdf#page=1",
+    "sport": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/sport-completa-119-anos-de-historia",
+}
+
 KEYS = ("source_name", "source_location", "source_uf")
 PROVENANCE = ("year", "edition_id", "evidence_id", "source_url", "archived_sha256")
 
@@ -35,11 +42,17 @@ CONTINUITY = {
     ("Itabuna AC", "Itabuna-BA", "BA", "Itabuna"): ("itabuna_ec", None, "D"),
     ("Nacional Futebol Clube", "Manaus-AM", "AM", "Nacional"): ("nacional_am", None, "F"),
     ("Operário FC", "Campo Grande-MT", "MT", "Operário/CG-MT"): ("operario_campo_grande", None, "C"),
+    ("América FC", "São José do Rio Preto-SP", "SP", "América-SP"): ("america_rio_preto", None, "E"),
+    ("EC Flamengo", "Teresina-PI", "PI", "Flamengo-PI"): ("flamengo_pi", None, "E"),
 }
 
 # As fontes da partida são distintas das âncoras institucionais.
 DRAW_1978 = "https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00101.pdf#page=2"
-DRAW_ANCHORS = {"brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande"}
+DRAW_ANCHORS = {"brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_campo_grande",
+                "america_rio_preto", "flamengo_pi"}
+# Identidade cotejada com a lista contemporânea e com a tabela/jogos.
+# Não simular campos de elenco para preencher omissões do arquivo.
+MATCH_ONLY_1978 = {"Santa Cruz": "santa_cruz", "Sport": "sport"}
 SPLIT_LABELS_1978 = {
     ("GE Brasil", "Pelotas-RS", "RS", "Brasil", "Brasil (Pelotas)", "A"): "brasil_pelotas",
     ("EC XV de Novembro", "Piracicaba-SP", "SP", "XV de Novembro", "XV de Novembro (Pir.)", "F"):
@@ -99,7 +112,7 @@ def apply_overlay(prior, current):
                         raise ValueError("Identidade histórica já proposta")
                     row.update(club_id_candidate=cid,
                                identity_method="exact_roster_place_uf_and_institutional_anchor",
-                               identity_anchor_url=IDENTITY_SOURCES[cid])
+                               identity_anchor_url=FINAL_IDENTITY_SOURCES[cid])
                     if fixture := FIXTURE_ANCHORS.get((row["year"], cid)):
                         row["identity_fixture_url"] = fixture
                     if (row["year"], cid) == (1978, "itabuna_ec"):
@@ -115,7 +128,7 @@ def apply_overlay(prior, current):
                         raise ValueError("Identidade histórica já proposta")
                     row.update(club_id_candidate=cid,
                                identity_method="exact_split_labels_and_institutional_anchor",
-                               identity_anchor_url=IDENTITY_SOURCES[cid], identity_draw_url=DRAW_1978)
+                               identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_draw_url=DRAW_1978)
                     counts[1978] += 1
             # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
             # Fixe ambos, bem como o grupo, para não aproximar homônimos.
@@ -127,11 +140,19 @@ def apply_overlay(prior, current):
                            identity_method="exact_roster_place_uf_and_institutional_anchor",
                            identity_anchor_url="https://www.saopaulofc.net/campeao-brasileiro-de-1977/")
                 counts[1977] += 1
+            if (row["year"], *_coordinates(row, label)[:3], row["source_group"],
+                    row["roster_listed"], row["club_id"]) == (1978, None, None, None, "B", False, None):
+                cid = MATCH_ONLY_1978.get(label) if label == row["source_table_name"] else None
+                if cid:
+                    row.update(club_id_candidate=cid, identity_method="exact_group_and_match_sheet_no_roster",
+                               identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_draw_url=DRAW_1978)
+                    counts[1978] += 1
             rows.append(row)
-    canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
+    canonical = [(r["edition_id"], r["club_id"]) for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 49}
-            or set(canonical) & {r["club_id_candidate"] for r in proposals}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 53}
+            or set(canonical) & {(r["edition_id"], r["club_id_candidate"]) for r in proposals}
+            or {cid for _, cid in canonical} & {r["club_id_candidate"] for r in proposals} != {"sport"}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
     return {"schema_version": 1, "scope": "historical_identity_overlay_1977_1978", "rows": rows,
