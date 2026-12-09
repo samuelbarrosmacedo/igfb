@@ -10,8 +10,8 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 71, 22))
-        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 44})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 72, 21))
+        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 45})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
                     "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
@@ -20,7 +20,7 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca",
                                              "gremio_maringa", "colorado_curitiba", "villa_nova_mg", "campinense",
-                                             "brasilia_ec", "vila_nova_go", "moto_club", "river_pi", "rio_branco_es"})]:
+                                             "brasilia_ec", "vila_nova_go", "moto_club", "river_pi", "rio_branco_es", "itabuna_ec"})]:
             rows = [r for r in p["rows"] if r["year"] == year and r["club_id_candidate"]]
             self.assertEqual({r["club_id_candidate"] for r in rows}, ids)
             self.assertTrue(all(r["club_id"] is None and r["approved"] is False
@@ -87,7 +87,7 @@ class Comercial1978Test(unittest.TestCase):
 
 
 class GrupoRegional1978Test(unittest.TestCase):
-    def test_three_identities_and_itabuna_guard(self):
+    def test_three_identities_and_itabuna_is_not_grapiuna(self):
         rows = {(r["year"], r["source_table_name"]): r for r in build_review()["rows"]}
         for label, cid in (("CRB", "crb"), ("Volta Redonda", "volta_redonda"), ("Confiança", "confianca")):
             self.assertEqual(rows[1978, label]["club_id_candidate"], cid)
@@ -96,7 +96,12 @@ class GrupoRegional1978Test(unittest.TestCase):
             row = rows[1977, label]
             self.assertEqual((row["source_location"], row["club_id_candidate"], row["approved"]), (place, cid, False))
         self.assertEqual(rows[1977, "Confiança"]["club_id_candidate"], "confianca")
-        self.assertIsNone(rows[1978, "Itabuna"]["club_id_candidate"])
+        itabuna = rows[1978, "Itabuna"]
+        self.assertEqual((itabuna["source_name"], itabuna["source_group"], itabuna["club_id_candidate"]),
+                         ("Itabuna AC", "D", "itabuna_ec"))
+        self.assertFalse(itabuna["approved"])
+        self.assertTrue(itabuna["identity_fixture_url"].endswith("1978.05.14.pdf#page=12"))
+        self.assertEqual(itabuna["identity_edition_guide_url"], "https://placar.com.br/revista/edicao-413/")
 
 
 class Continuity1977And1978Test(unittest.TestCase):
@@ -126,7 +131,12 @@ class Continuity1977And1978Test(unittest.TestCase):
         self.assertEqual(rows[1978, "Villa Nova-MG"]["club_id_candidate"], "villa_nova_mg")
         self.assertEqual(rows[1978, "Vila Nova-GO"]["club_id_candidate"], "vila_nova_go")
         self.assertEqual(rows[1978, "Colorado"]["club_id_candidate"], "colorado_curitiba")
-        self.assertIsNone(rows[1978, "Itabuna"]["club_id_candidate"])
+        itabuna = rows[1978, "Itabuna"]
+        self.assertEqual((itabuna["source_name"], itabuna["source_group"], itabuna["club_id_candidate"]),
+                         ("Itabuna AC", "D", "itabuna_ec"))
+        self.assertFalse(itabuna["approved"])
+        self.assertTrue(itabuna["identity_fixture_url"].endswith("1978.05.14.pdf#page=12"))
+        self.assertEqual(itabuna["identity_edition_guide_url"], "https://placar.com.br/revista/edicao-413/")
         row = rows[1978, "Rio Branco"]
         self.assertEqual((row["club_id_candidate"], row["source_location"], row["source_group"]),
                          ("rio_branco_es", "Cariacica-ES", "C"))
