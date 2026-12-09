@@ -18,8 +18,22 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 127)
+        self.assertEqual(r["proposed_count"], 141)
         self.assertEqual(r["coverage"], {
+            "historical:colorado_curitiba": 1,
+            "historical:gremio_maringa": 1,
+            "historical:aa_colatina": 1,
+            "historical:fluminense_feira": 1,
+            "historical:guara_df": 1,
+            "historical:campo_grande_rj": 1,
+            "historical:fast_am": 1,
+            "historical:rio_negro_am": 1,
+            "historical:maranhao_ac": 1,
+            "historical:central_caruaru": 1,
+            "historical:piaui_ec": 1,
+            "historical:tiradentes_pi": 1,
+            "historical:leonico": 1,
+            "historical:potiguar_mossoro": 1,
             "historical:novo_hamburgo": 1,
             "historical:brasil_pelotas": 1,
             "historical:caldense": 1,
@@ -158,6 +172,16 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         row["source_location"], row["source_uf"] = "Campo Grande-MS", "MS"
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(reports, self.archives, self.catalog)
+
+    def test_colorado_predecessor_and_three_manaus_clubs_remain_distinct(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1979}
+        self.assertEqual(rows["historical:colorado_curitiba"]["source_name"], "Colorado EC")
+        self.assertNotIn("historical:parana_clube", rows)
+        self.assertEqual({rows[f"historical:{slug}"]["source_label"]
+                          for slug in ("nacional_am", "fast_am", "rio_negro_am")},
+                         {"Nacional", "Fast", "Rio Negro"})
+        self.assertTrue(all(rows[f"historical:{slug}"]["source_location"] == "Manaus-AM"
+                            for slug in ("nacional_am", "fast_am", "rio_negro_am")))
 
     def test_anapolina_matches_three_exact_coordinates(self):
         r = build_review()
