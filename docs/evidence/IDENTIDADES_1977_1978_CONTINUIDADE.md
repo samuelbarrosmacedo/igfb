@@ -43,3 +43,16 @@ A [publicação contemporânea dos grupos e jogos](https://hemeroteca-pdf.bn.gov
 O [jornal contemporâneo, p. 2](https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00101.pdf#page=2) lista Santa Cruz e Sport Recife no grupo B, América-SP e Flamengo-PI no E. O [índice do guia da PLACAR nº 413](https://placar.com.br/revista/edicao-413/) discrimina esses quatro clubes nas pp. 46, 44, 57 e 47. A tabela e os jogos do [arquivo de 1978](https://www.rsssfbrasil.com/tablesae/br1978.htm) reproduzem os grupos e rótulos. A [FPF](https://futebolpaulista.com.br/Repositorio/Noticia/16850/16850_1.pdf#page=18) e a [FFP](https://www.ffp-pi.com.br/assets/uploads/157364817384.pdf#page=1) confirmam América Futebol Clube de São José do Rio Preto e Esporte Clube Flamengo do Piauí; não são os homônimos cariocas.
 
 Para Santa Cruz e Sport, a lista de elenco do arquivo não tem entrada: a identificação usa a tabela, os jogos e a lista contemporânea, com [estatuto do Santa Cruz](https://www.fpf-pe.com.br/assets/uploads/159623660831.pdf#page=11) e [perfil do Sport pela CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/sport-completa-119-anos-de-historia). Os campos ausentes permanecem nulos. Sport já é canônico em 1977, mas o vínculo de 1978 permanece apenas como proposta documental na ocorrência daquela edição. São 74 identidades documentadas em 1978: 21 vínculos existentes e 53 propostas. Participações não homologadas, catálogo e ranking intactos.
+
+## Quatro adversários do São Paulo em 1977
+
+O [histórico oficial do São Paulo](https://www.saopaulofc.net/campeao-brasileiro-de-1977/) informa nomes completos, datas e placares que coincidem com a [ficha arquivada do Brasileiro de 1977](https://www.rsssfbrasil.com/tablesae/br1977.htm):
+
+| Clube | Grupo inicial na ficha | Confronto com o São Paulo |
+|---|---|---|
+| Náutico Capibaribe | B | 16/10, São Paulo 1 a 0 |
+| XV de Novembro de Piracicaba | B | 02/11, empate por 1 a 1 |
+| Santa Cruz Futebol Clube | B | 13/11, São Paulo 1 a 0 |
+| Brasília Esporte Clube | D | 07/12, São Paulo 5 a 0 na segunda fase |
+
+PE e DF continuam literais, sem preencher cidade ausente. Para o XV separam-se os dois rótulos da mesma ficha, sem incorporar XV de Jaú. O jogo de Brasília é da segunda fase e não muda o grupo inicial. Somente identidade documental; sem homologação, pontuação ou mudança no catálogo.
