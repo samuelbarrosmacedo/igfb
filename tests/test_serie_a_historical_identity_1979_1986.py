@@ -18,7 +18,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 99)
+        self.assertEqual(r["proposed_count"], 106)
         self.assertEqual(r["coverage"], {
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 6,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
@@ -30,7 +30,10 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:operario_varzea_grande", "historical:operario_campo_grande",
                              "historical:comercial_campo_grande", "historical:comercial_ribeirao_preto",
                              "historical:caxias", "historical:crb", "historical:confianca",
-                             "historical:desportiva_es", "historical:uberaba", "historical:uberlandia"), 1),
+                             "historical:desportiva_es", "historical:uberaba", "historical:uberlandia",
+                             "historical:francana", "historical:sao_bento_sorocaba", "historical:inter_limeira",
+                             "historical:xv_piracicaba", "historical:xv_jau", "historical:goytacaz",
+                             "historical:americano_campos"), 1),
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -100,6 +103,23 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "coordenada"):
             build_overlay(tampered, self.archives, self.catalog)
         self.assertNotIn("Operário FEC", candidates)
+
+    def test_preserves_two_xv_clubs_and_two_campos_clubs(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1979}
+        expected = {"xv_piracicaba": ("Piracicaba-SP", "XV de Novembro/P"),
+                    "xv_jau": ("Jaú-SP", "XV de Novembro/J"),
+                    "goytacaz": ("Campos-RJ", "Goytacaz"),
+                    "americano_campos": ("Campos-RJ", "Americano")}
+        for key, coord in expected.items():
+            row = rows[f"historical:{key}"]
+            self.assertEqual((row["source_location"], row["source_label"]), coord)
+            self.assertIsNone(row["club_id"])
+            self.assertIs(row["approved"], False)
+        reports = deepcopy(self.reports)
+        jau = next(r for r in reports[0]["participants"] if r.get("source_table_name") == "XV de Novembro/J")
+        jau["source_location"] = "Piracicaba-SP"
+        with self.assertRaisesRegex(ValueError, "coordenada"):
+            build_overlay(reports, self.archives, self.catalog)
 
     def test_anapolina_matches_three_exact_coordinates(self):
         r = build_review()
