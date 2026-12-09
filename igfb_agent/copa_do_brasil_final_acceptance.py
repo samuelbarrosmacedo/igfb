@@ -19,6 +19,7 @@ ALIASES = {
     "Grêmio": "gremio", "Cruzeiro": "cruzeiro",
     "Internacional": "internacional", "Palmeiras": "palmeiras",
     "Atlético-PR": "athletico_pr", "Coritiba": "coritiba", "Santos": "santos",
+    "Sport Recife": "sport", "Vitória": "vitoria",
 }
 CBF_2022_SECOND_LEG = (
     "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/"
