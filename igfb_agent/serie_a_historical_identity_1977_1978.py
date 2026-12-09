@@ -31,6 +31,13 @@ CONTINUITY = {
     ("Vila Nova FC", "Goiânia-GO", "GO", "Vila Nova-GO"): ("vila_nova_go", None, "C"),
     ("Moto Clube", "São Luís-MA", "MA", "Moto Clube"): ("moto_club", None, "E"),
     ("River AC", "Teresina-PI", "PI", "River"): ("river_pi", None, "E"),
+    ("Rio Branco AC", "Cariacica-ES", "ES", "Rio Branco"): ("rio_branco_es", None, "C"),
+}
+
+# Para Rio Branco a localidade impressa coincide com o estádio do
+# confronto, não com a sede. Mantemos as três evidências separadas.
+FIXTURE_ANCHORS = {
+    (1978, "rio_branco_es"): "https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00104.pdf#page=2",
 }
 
 
@@ -83,6 +90,8 @@ def apply_overlay(prior, current):
                     row.update(club_id_candidate=cid,
                                identity_method="exact_roster_place_uf_and_institutional_anchor",
                                identity_anchor_url=IDENTITY_SOURCES[cid])
+                    if fixture := FIXTURE_ANCHORS.get((row["year"], cid)):
+                        row["identity_fixture_url"] = fixture
                     counts[row["year"]] += 1
             # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
             # Fixe ambos, bem como o grupo, para não aproximar homônimos.
@@ -97,7 +106,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 43}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 44}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
