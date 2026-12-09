@@ -10,13 +10,14 @@ class HistoricalIdentity1977And1978Test(unittest.TestCase):
     def test_only_literals_with_a_roster_and_traceable_precedent(self):
         p = build_review()
         self.assertEqual((p["canonical_count"], p["base_null_count"],
-                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 80, 13))
-        self.assertEqual(p["proposed_by_year"], {1977: 27, 1978: 53})
+                          p["proposed_count"], p["remaining_unproposed_count"]), (43, 93, 84, 9))
+        self.assertEqual(p["proposed_by_year"], {1977: 31, 1978: 53})
         expected = {"abc_rn", "sergipe", "america_mg", "remo", "america_gb", "america_rn", "paysandu",
                     "goias", "csa", "desportiva_es", "ponte_preta", "botafogo_sp",
                     "botafogo_pb", "americano_campos", "sampaio_correa", "fast_am"}
         for year, ids in [(1977, expected | {"avai", "caxias", "londrina", "dom_bosco", "operario_campo_grande", "volta_redonda", "crb",
-                                             "treze", "goytacaz", "confianca", "fluminense_feira"}),
+                                             "treze", "goytacaz", "confianca", "fluminense_feira",
+                                             "nautico", "santa_cruz", "xv_piracicaba", "brasilia_ec"}),
                           (1978, expected | {"nautico", "figueirense", "caxias", "londrina", "dom_bosco", "mixto", "bangu",
                                              "chapecoense", "uberaba", "uberlandia", "anapolina", "noroeste_bauru", "goytacaz", "comercial_campo_grande", "comercial_ribeirao_preto", "joinville", "crb", "volta_redonda", "confianca",
                                              "gremio_maringa", "colorado_curitiba", "villa_nova_mg", "campinense",
@@ -135,7 +136,7 @@ class Continuity1977And1978Test(unittest.TestCase):
 
     def test_preserves_edition_and_does_not_merge_regional_homonyms(self):
         rows = {(r["year"], r["source_table_name"]): r for r in build_review()["rows"]}
-        for label in ("Grêmio Maringá", "Brasília", "Vila Nova", "Ríver"):
+        for label in ("Grêmio Maringá", "Vila Nova", "Ríver"):
             self.assertIsNone(rows[1977, label]["club_id_candidate"])
         self.assertEqual(rows[1978, "Villa Nova-MG"]["club_id_candidate"], "villa_nova_mg")
         self.assertEqual(rows[1978, "Vila Nova-GO"]["club_id_candidate"], "vila_nova_go")
@@ -175,3 +176,20 @@ class Continuity1977And1978Test(unittest.TestCase):
             row[field] = value
             with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
                 apply_overlay(prior_review(), base)
+
+    def test_archived_opponent_coordinates_and_incomplete_places_are_preserved(self):
+        rows = {r["source_table_name"]: r for r in build_review()["rows"] if r["year"] == 1977}
+        for label, cid, place, group in (("Náutico", "nautico", "Recife-PE", "B"),
+                                        ("Santa Cruz", "santa_cruz", "PE", "B"),
+                                        ("XV/Novembro (P)", "xv_piracicaba", "Piracicaba-SP", "B"),
+                                        ("Brasília", "brasilia_ec", "DF", "D")):
+            row = rows[label]
+            self.assertEqual((row["club_id_candidate"], row["source_location"], row["source_group"]),
+                             (cid, place, group))
+            self.assertTrue(row["identity_fixture_url"].endswith("campeao-brasileiro-de-1977/"))
+            self.assertFalse(row["approved"])
+        base = participation_review()
+        next(p for e in base["editions"] if e["year"] == 1977
+             for p in e["participants"] if p["source_table_name"] == "XV/Novembro (P)")["source_location"] = "Jaú-SP"
+        with self.assertRaisesRegex(ValueError, "Cobertura ou segregação"):
+            apply_overlay(prior_review(), base)

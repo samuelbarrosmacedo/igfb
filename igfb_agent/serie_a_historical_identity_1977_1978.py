@@ -53,6 +53,14 @@ DRAW_ANCHORS = {"brasil_pelotas", "xv_piracicaba", "nacional_am", "operario_camp
 # Identidade cotejada com a lista contemporânea e com a tabela/jogos.
 # Não simular campos de elenco para preencher omissões do arquivo.
 MATCH_ONLY_1978 = {"Santa Cruz": "santa_cruz", "Sport": "sport"}
+SPFC_1977 = "https://www.saopaulofc.net/campeao-brasileiro-de-1977/"
+SPFC_COORDINATES_1977 = {
+    ("Clube Náutico Capibaribe", "Recife-PE", "PE", "Náutico", "Náutico", "B"): "nautico",
+    ("Santa Cruz FC", "PE", "PE", "Santa Cruz", "Santa Cruz", "B"): "santa_cruz",
+    ("EC XV de Novembro", "Piracicaba-SP", "SP", "XV de Novembro", "XV/Novembro (P)", "B"):
+        "xv_piracicaba",
+    ("Brasília EC", "DF", "DF", "Brasília", "Brasília", "D"): "brasilia_ec",
+}
 SPLIT_LABELS_1978 = {
     ("GE Brasil", "Pelotas-RS", "RS", "Brasil", "Brasil (Pelotas)", "A"): "brasil_pelotas",
     ("EC XV de Novembro", "Piracicaba-SP", "SP", "XV de Novembro", "XV de Novembro (Pir.)", "F"):
@@ -147,10 +155,19 @@ def apply_overlay(prior, current):
                     row.update(club_id_candidate=cid, identity_method="exact_group_and_match_sheet_no_roster",
                                identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_draw_url=DRAW_1978)
                     counts[1978] += 1
+            if row["year"] == 1977 and row["roster_listed"] is True and row["club_id"] is None:
+                cid = SPFC_COORDINATES_1977.get((*_coordinates(row, label), row["source_table_name"],
+                                                      row["source_group"]))
+                if cid:
+                    if row["club_id_candidate"] is not None:
+                        raise ValueError("Identidade histórica já proposta")
+                    row.update(club_id_candidate=cid, identity_method="archived_roster_and_opponent_match",
+                               identity_anchor_url=FINAL_IDENTITY_SOURCES[cid], identity_fixture_url=SPFC_1977)
+                    counts[1977] += 1
             rows.append(row)
     canonical = [(r["edition_id"], r["club_id"]) for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 53}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 31, 1978: 53}
             or set(canonical) & {(r["edition_id"], r["club_id_candidate"]) for r in proposals}
             or {cid for _, cid in canonical} & {r["club_id_candidate"] for r in proposals} != {"sport"}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
