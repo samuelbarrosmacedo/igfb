@@ -215,7 +215,8 @@ KEY_YEARS = {
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
-        "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze"},
+        "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
+        "comercial_campo_grande", "mixto", "vila_nova_go"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
@@ -223,6 +224,12 @@ KEY_YEARS = {
 
 
 MATCHDAY_1983 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_06.pdf#page=24"
+JANUARY_1983 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/01/DIARIO_DA_MANHA_1983_01_27.pdf#page=22"
+JANUARY_COORDS_1983 = {
+    ("Esporte Clube COMERCIAL", None, "Campo Grande", "MS", "Comercial"): ("comercial_campo_grande", "E"),
+    ("MIXTO Esporte Clube", None, "Cuiabá", "MT", "Mixto"): ("mixto", "E"),
+    ("VILA NOVA Futebol Clube", None, "Goiânia", "GO", "Vila Nova"): ("vila_nova_go", "F"),
+}
 MATCHDAY_COORDS_1983 = {
     ("Atlético RIO NEGRO Clube", None, "Manaus", "AM", "Rio Negro"): ("rio_negro_am", "A"),
     ("MOTO CLUBE", None, "São Luís", "MA", "Moto Clube"): ("moto_club", "A"),
@@ -267,15 +274,16 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             matchday_anchor = None
-            if year == 1983 and coord in MATCHDAY_COORDS_1983:
-                matchday_slot, group = MATCHDAY_COORDS_1983[coord]
+            if year == 1983 and (coord in MATCHDAY_COORDS_1983 or coord in JANUARY_COORDS_1983):
+                january = coord in JANUARY_COORDS_1983
+                matchday_slot, group = (JANUARY_COORDS_1983 if january else MATCHDAY_COORDS_1983)[coord]
                 route = ("prior_taca_de_prata_year_disputed" if matchday_slot == "campo_grande_rj"
                          else "state_roster")
                 if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
                                        row.get("entry_route"), row.get("group_match_label")) != (
                                            1, group, route, label):
                     raise ValueError("Coordenada de ingresso de 1983 divergente")
-                slot, matchday_anchor = matchday_slot, MATCHDAY_1983
+                slot, matchday_anchor = matchday_slot, JANUARY_1983 if january else MATCHDAY_1983
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
