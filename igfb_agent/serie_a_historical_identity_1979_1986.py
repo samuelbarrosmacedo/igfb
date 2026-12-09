@@ -224,7 +224,8 @@ KEY_YEARS = {
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
         "comercial_campo_grande", "mixto", "vila_nova_go",
         "colorado_curitiba", "uberaba", "americano_campos", "botafogo_ribeirao"},
-    1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina"},
+    1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina",
+        "tuna_luso", "crb", "treze", "abc", "confianca"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
@@ -287,6 +288,16 @@ STATE_COORDS_1981 = {
 
 GROUP_L_1981 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/03/DIARIO_DA_MANHA_1981_03_12.pdf#page=20"
 UBERABA_COORD_1981 = ("UBERABA Sport Club", "Uberaba-MG", None, "MG", "Uberaba")
+
+
+GUIDE_1984 = "https://placar.com.br/revista/edicao-714/"
+GUIDE_COORDS_1984 = {
+    ("TUNA LUSO Brasileira", None, "Belém", "PA", "Tuna Luso"): ("tuna_luso", "A"),
+    ("Clube de Regatas Brasil - CRB", None, "Maceió", "AL", "CRB"): ("crb", "B"),
+    ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): ("treze", "B"),
+    ("ABC Futebol Clube", None, "Natal", "RN", "ABC"): ("abc", "C"),
+    ("Associação Desportiva CONFIANÇA", None, "Aracaju", "SE", "Confiança"): ("confianca", "C"),
+}
 
 
 def build_overlay(reports, archive_hashes, catalog_ids):
@@ -354,6 +365,13 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                            2, "L", "current_taca_de_prata_to_second_phase", label):
                     raise ValueError("Coordenada de ingresso do Uberaba em 1981 divergente")
                 slot, matchday_anchor = "uberaba", GROUP_L_1981
+            if year == 1984 and coord in GUIDE_COORDS_1984:
+                guide_slot, group = GUIDE_COORDS_1984[coord]
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           1, group, "state_roster", label):
+                    raise ValueError("Coordenada de ingresso de 1984 divergente")
+                slot, matchday_anchor = guide_slot, GUIDE_1984
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
