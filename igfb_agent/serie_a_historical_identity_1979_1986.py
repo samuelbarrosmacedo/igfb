@@ -17,6 +17,8 @@ SOURCES = {
     "america_rn": "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao",
     "csa": "https://www.futeboldealagoas.net/novo/clube/csa",
     "nacional_am": "https://www.fafamazonas.com.br/site/clubes/nacional/",
+    "ferroviaria_araraquara": "https://ferroviariasaf.com/sobre-a-ferroviaria/",
+    "juventus_sp": "https://www.juventus.com.br/wp-content/uploads/2022/08/ESTATUTO-2022.pdf#page=4",
     "ferroviario_ce": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/materialegislativa/2025/108180/pl06412025.pdf#page=3",
     "figueirense": "https://figueirense.com.br/wp-content/uploads/2025/07/GUIA-DO-JOGO-FFC-x-ANA.pdf#page=3",
     "america_mg": "https://www.americafc.com.br/o-clube",
@@ -212,7 +214,8 @@ KEY_YEARS = {
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
-    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi"},
+    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
+        "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
@@ -226,6 +229,12 @@ MATCHDAY_COORDS_1983 = {
     ("Clube Sportivo SERGIPE", None, "Aracaju", "SE", "Sergipe"): ("sergipe", "C"),
     ("Esporte Clube GALÍCIA", None, "Salvador", "BA", "Galícia"): ("galicia", "C"),
     ("Sociedade Esportiva TIRADENTES", None, "Teresina", "PI", "Tiradentes"): ("tiradentes_pi", "D"),
+    ("CAMPO GRANDE Atlético Clube", "Rio de Janeiro-RJ", None, "RJ", "Campo Grande"): ("campo_grande_rj", "B"),
+    ("CLUBE Atlético JUVENTUS", None, "São Paulo", "SP", "Juventus"): ("juventus_sp", "F"),
+    ("RIO BRANCO Atlético Clube", None, "Cariacica", "ES", "Rio Branco"): ("rio_branco_es", "F"),
+    ("Associação FERROVIÁRIA de Esportes", None, "Araraquara", "SP", "Ferroviária"): ("ferroviaria_araraquara", "G"),
+    ("BRASÍLIA Esporte Clube", None, "Brasília", "DF", "Brasília"): ("brasilia_ec", "G"),
+    ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): ("treze", "H"),
 }
 
 
@@ -260,9 +269,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             matchday_anchor = None
             if year == 1983 and coord in MATCHDAY_COORDS_1983:
                 matchday_slot, group = MATCHDAY_COORDS_1983[coord]
+                route = ("prior_taca_de_prata_year_disputed" if matchday_slot == "campo_grande_rj"
+                         else "state_roster")
                 if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
                                        row.get("entry_route"), row.get("group_match_label")) != (
-                                           1, group, "state_roster", label):
+                                           1, group, route, label):
                     raise ValueError("Coordenada de ingresso de 1983 divergente")
                 slot, matchday_anchor = matchday_slot, MATCHDAY_1983
             cid = row["club_id"]
