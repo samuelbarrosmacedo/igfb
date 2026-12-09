@@ -72,3 +72,7 @@ atestam as entidades. O literal arquivado `EC Comerical` é preservado e só rec
 Não há vínculo com Comercial de Ribeirão Preto, Operário de Ponta Grossa ou Operário de Várzea Grande.
 
 Verificação: `python -m igfb_agent.serie_a_historical_identity_1979_1986`.
+
+### Cinco identidades na Taça de Ouro de 1983
+
+O [Diário da Manhã de 6/3/1983, p. 24 do PDF](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_06.pdf#page=24) situa Moto Clube x Santos e Paysandu x Rio Negro no grupo A, Sergipe x Galícia no C e Tiradentes x CSA (Teresina) no D. Os confrontos e a data coincidem com a [ficha de 1983](https://www.rsssfbrasil.com/tablesae/br1983.htm). As referências institucionais do cadastro confirmam os nomes; para o Galícia, a [Federação Bahiana](https://www.fbf.org.br/index.php/noticias/detalhe/9976) também confirma a edição nacional. Preservam-se Manaus-AM, São Luís-MA, Aracaju-SE, Salvador-BA e Teresina-PI como cidade e UF literais, sem preencher o campo separado de localidade. As cinco propostas são da primeira fase de Ouro, rota estadual; não homologam participações nem atribuem pontos.

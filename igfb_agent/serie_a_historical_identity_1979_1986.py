@@ -39,6 +39,7 @@ SOURCES = {
     "xv_jau": "https://futebolpaulista.com.br/Repositorio/Noticia/18802/18802_254202219162_3.pdf#page=23",
     "goytacaz": "https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090",
     "americano_campos": "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053",
+    "galicia": "https://www.fbf.org.br/index.php/noticias/detalhe/9976",
     "sergipe": "https://fsf-se.com.br/tjd-se-julga-processos-do-sergipano-da-serie-a1-2/",
     "itabaiana": "https://itabaiana.se.gov.br/lei/lei1759/4080",
     "campinense": "https://campinagrande.pb.gov.br/wp-content/uploads/2025/02/Projeto-de-Lei-Patrocinio-aos-Clubes-de-Futebol-da-Cidade-Com-contrapartidas-sociais.pdf#page=3",
@@ -211,10 +212,20 @@ KEY_YEARS = {
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"} | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
-    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce"},
+    1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
+}
+
+
+MATCHDAY_1983 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_06.pdf#page=24"
+MATCHDAY_COORDS_1983 = {
+    ("Atlético RIO NEGRO Clube", None, "Manaus", "AM", "Rio Negro"): ("rio_negro_am", "A"),
+    ("MOTO CLUBE", None, "São Luís", "MA", "Moto Clube"): ("moto_club", "A"),
+    ("Clube Sportivo SERGIPE", None, "Aracaju", "SE", "Sergipe"): ("sergipe", "C"),
+    ("Esporte Clube GALÍCIA", None, "Salvador", "BA", "Galícia"): ("galicia", "C"),
+    ("Sociedade Esportiva TIRADENTES", None, "Teresina", "PI", "Tiradentes"): ("tiradentes_pi", "D"),
 }
 
 
@@ -246,6 +257,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 row.get("entry_group") != {"itabuna_ec": "C", "rio_branco_es": "G"}[slot]
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
+            matchday_anchor = None
+            if year == 1983 and coord in MATCHDAY_COORDS_1983:
+                matchday_slot, group = MATCHDAY_COORDS_1983[coord]
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           1, group, "state_roster", label):
+                    raise ValueError("Coordenada de ingresso de 1983 divergente")
+                slot, matchday_anchor = matchday_slot, MATCHDAY_1983
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
@@ -266,7 +285,8 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             proposals.append({**rows[-1], "edition_id": report["edition_id"],
                               "evidence_id": report["evidence_id"], "archived_sha256": report["archived_sha256"],
                               "source_name": coord[0], "source_location": coord[1], "source_city": coord[2],
-                              "source_uf": coord[3], "source_label": coord[4], "identity_source_url": SOURCES[slot]})
+                              "source_uf": coord[3], "source_label": coord[4], "identity_source_url": SOURCES[slot],
+                              **({"identity_fixture_url": matchday_anchor} if matchday_anchor else {})})
         if found != KEY_YEARS[year] or len(mapped) != report["mapped_count"]:
             raise ValueError("Cobertura ou coordenada literal divergente")
     if seen_years != KEY_YEARS.keys():

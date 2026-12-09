@@ -16,9 +16,19 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         config = json.loads((ROOT / "config/observatory.json").read_text(encoding="utf-8"))
         cls.catalog = {c["id"] for c in config["clubs"]}
 
+    def test_1983_matchday_anchors_preserve_group_and_source(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1983}
+        for cid in ("rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi"):
+            self.assertTrue(rows[f"historical:{cid}"]["identity_fixture_url"].endswith("03_06.pdf#page=24"))
+        reports = deepcopy(self.reports)
+        edition = next(r for r in reports if r["year"] == 1983)
+        next(r for r in edition["participants"] if r["source_table_name"] == "Galícia")["entry_group"] = "D"
+        with self.assertRaises(ValueError):
+            build_overlay(reports, self.archives, self.catalog)
+
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 143)
+        self.assertEqual(r["proposed_count"], 148)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 1,
             "historical:colorado_curitiba": 1,
@@ -28,11 +38,12 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:guara_df": 1,
             "historical:campo_grande_rj": 1,
             "historical:fast_am": 1,
-            "historical:rio_negro_am": 1,
+            "historical:rio_negro_am": 2,
             "historical:maranhao_ac": 1,
             "historical:central_caruaru": 1,
             "historical:piaui_ec": 1,
-            "historical:tiradentes_pi": 1,
+            "historical:tiradentes_pi": 2,
+            "historical:galicia": 1,
             "historical:leonico": 1,
             "historical:potiguar_mossoro": 1,
             "historical:novo_hamburgo": 1,
@@ -59,10 +70,11 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:desportiva_es", "historical:uberaba", "historical:uberlandia",
                              "historical:francana", "historical:sao_bento_sorocaba", "historical:inter_limeira",
                              "historical:xv_piracicaba", "historical:xv_jau", "historical:goytacaz",
-                             "historical:americano_campos", "historical:sergipe", "historical:itabaiana",
+                             "historical:americano_campos", "historical:itabaiana",
                              "historical:campinense", "historical:botafogo_pb", "historical:treze",
                              "historical:abc", "historical:goiania", "historical:vila_nova_go",
-                             "historical:moto_club", "historical:sampaio_correa"), 1),
+                             "historical:sampaio_correa"), 1),
+            "historical:sergipe": 2, "historical:moto_club": 2,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
