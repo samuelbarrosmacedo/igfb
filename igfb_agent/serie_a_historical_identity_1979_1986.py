@@ -18,6 +18,7 @@ SOURCES = {
     "csa": "https://www.futeboldealagoas.net/novo/clube/csa",
     "nacional_am": "https://www.fafamazonas.com.br/site/clubes/nacional/",
     "ferroviaria_araraquara": "https://ferroviariasaf.com/sobre-a-ferroviaria/",
+    "botafogo_ribeirao": "https://botafogofutebolsa.com.br/wp-content/uploads/2021/05/RTA-219-2021-Botafogo-Futebol-Demonstra%C3%A7%C3%B5es_002.pdf#page=7",
     "juventus_sp": "https://www.juventus.com.br/wp-content/uploads/2022/08/ESTATUTO-2022.pdf#page=4",
     "ferroviario_ce": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/materialegislativa/2025/108180/pl06412025.pdf#page=3",
     "figueirense": "https://figueirense.com.br/wp-content/uploads/2025/07/GUIA-DO-JOGO-FFC-x-ANA.pdf#page=3",
@@ -216,7 +217,8 @@ KEY_YEARS = {
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
-        "comercial_campo_grande", "mixto", "vila_nova_go"},
+        "comercial_campo_grande", "mixto", "vila_nova_go",
+        "colorado_curitiba", "uberaba", "americano_campos", "botafogo_ribeirao"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
@@ -242,6 +244,15 @@ MATCHDAY_COORDS_1983 = {
     ("Associação FERROVIÁRIA de Esportes", None, "Araraquara", "SP", "Ferroviária"): ("ferroviaria_araraquara", "G"),
     ("BRASÍLIA Esporte Clube", None, "Brasília", "DF", "Brasília"): ("brasilia_ec", "G"),
     ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): ("treze", "H"),
+}
+
+
+SECOND_PHASE_1983 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/03/DIARIO_DA_MANHA_1983_03_11.pdf#page=15"
+LAST_COORDS_1983 = {
+    ("COLORADO Esporte Clube", None, "Curitiba", "PR", "Colorado"): ("colorado_curitiba", 1, "G", "state_roster"),
+    ("UBERABA Sport Clube", "Uberaba-MG", None, "MG", "Uberaba"): ("uberaba", 2, "K", "current_taca_de_prata_to_second_phase"),
+    ("AMERICANO Futebol Clube", "Campos-RJ", None, "RJ", "Americano"): ("americano_campos", 2, "M", "current_taca_de_prata_to_second_phase"),
+    ("BOTAFOGO Futebol Clube", "Ribeirão Preto-SP", None, "SP", "Botafogo-SP"): ("botafogo_ribeirao", 2, "O", "current_taca_de_prata_to_second_phase"),
 }
 
 
@@ -284,6 +295,13 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                            1, group, route, label):
                     raise ValueError("Coordenada de ingresso de 1983 divergente")
                 slot, matchday_anchor = matchday_slot, JANUARY_1983 if january else MATCHDAY_1983
+            if year == 1983 and coord in LAST_COORDS_1983:
+                matchday_slot, phase, group, route = LAST_COORDS_1983[coord]
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           phase, group, route, label):
+                    raise ValueError("Coordenada de ingresso de 1983 divergente")
+                slot, matchday_anchor = matchday_slot, SECOND_PHASE_1983
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
