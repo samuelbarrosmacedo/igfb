@@ -32,12 +32,13 @@ CONTINUITY = {
     ("Moto Clube", "São Luís-MA", "MA", "Moto Clube"): ("moto_club", None, "E"),
     ("River AC", "Teresina-PI", "PI", "River"): ("river_pi", None, "E"),
     ("Rio Branco AC", "Cariacica-ES", "ES", "Rio Branco"): ("rio_branco_es", None, "C"),
+    ("Itabuna AC", "Itabuna-BA", "BA", "Itabuna"): ("itabuna_ec", None, "D"),
 }
 
-# Para Rio Branco a localidade impressa coincide com o estádio do
-# confronto, não com a sede. Mantemos as três evidências separadas.
+# As fontes da partida são distintas das âncoras institucionais.
 FIXTURE_ANCHORS = {
     (1978, "rio_branco_es"): "https://hemeroteca-pdf.bn.gov.br/829587/per829587_1978_00104.pdf#page=2",
+    (1978, "itabuna_ec"): "https://jornaisdesergipe.ufs.br/bitstream/123456789/45755/1/Jornal%20da%20Cidade%201978.05.14.pdf#page=12",
 }
 
 
@@ -92,6 +93,8 @@ def apply_overlay(prior, current):
                                identity_anchor_url=IDENTITY_SOURCES[cid])
                     if fixture := FIXTURE_ANCHORS.get((row["year"], cid)):
                         row["identity_fixture_url"] = fixture
+                    if (row["year"], cid) == (1978, "itabuna_ec"):
+                        row["identity_edition_guide_url"] = "https://placar.com.br/revista/edicao-413/"
                     counts[row["year"]] += 1
             # A ficha arquivada usa rótulos distintos na tabela e nos jogos.
             # Fixe ambos, bem como o grupo, para não aproximar homônimos.
@@ -106,7 +109,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 44}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 45}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
