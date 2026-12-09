@@ -74,6 +74,8 @@ SOURCES = {
     "tiradentes_pi": "https://www.pm.pi.gov.br/set.php",
     "leonico": "https://fbf.org.br/documentos/noticia/202603141231reg_serie_B_2026_130326.pdf#page=5",
     "potiguar_mossoro": "https://www.fnf.org.br/potiguar",
+    "itabuna_ec": "https://www.fbf.org.br/index.php/noticias/detalhe/10605",
+    "rio_branco_es": "https://www.futebolcapixaba.com/arquivo/historia-9/",
     "londrina": "https://www.londrinaesporteclube.com.br/clube/nossa-historia",
     "avai": "https://avai.com.br/clube/historia/",
     "chapecoense": "https://chapecoense.com/nossa-historia/",
@@ -186,6 +188,10 @@ LITERALS_1979 = {
     ("SE Tiradentes", "Teresina-PI", None, "PI", "Tiradentes"): "tiradentes_pi",
     ("AD Leônico", "Salvador-BA", None, "BA", "Leônico"): "leonico",
     ("ACD Potiguar", "Mossoró-RN", None, "RN", "Potiguar"): "potiguar_mossoro",
+    # Identidades conciliadas sem reescrever a denominação/localidade do roster.
+    # Ver docs/evidence/IDENTIDADES_1979_DUAS_DIVERGENCIAS.md.
+    ("Itabuna AC", "Itabuna-BA", None, "BA", "Itabuna"): "itabuna_ec",
+    ("Rio Branco AC", "Cariacica-ES", None, "ES", "Rio Branco"): "rio_branco_es",
 }
 
 
@@ -235,6 +241,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             slot = LITERALS.get(coord) or (LITERALS_1979.get(coord) if year == 1979 else None)
             if coord == ANAPOLINA_COORDS.get(year):
                 slot = "anapolina"
+            if slot in ("itabuna_ec", "rio_branco_es") and (
+                row.get("entry_phase") != 1 or
+                row.get("entry_group") != {"itabuna_ec": "C", "rio_branco_es": "G"}[slot]
+            ):
+                raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"

@@ -18,8 +18,9 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 141)
+        self.assertEqual(r["proposed_count"], 143)
         self.assertEqual(r["coverage"], {
+            "historical:itabuna_ec": 1, "historical:rio_branco_es": 1,
             "historical:colorado_curitiba": 1,
             "historical:gremio_maringa": 1,
             "historical:aa_colatina": 1,
@@ -182,6 +183,19 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                          {"Nacional", "Fast", "Rio Negro"})
         self.assertTrue(all(rows[f"historical:{slug}"]["source_location"] == "Manaus-AM"
                             for slug in ("nacional_am", "fast_am", "rio_negro_am")))
+
+    def test_two_1979_conflicts_preserve_original_coordinates_and_check_group(self):
+        rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1979}
+        self.assertEqual(rows["historical:itabuna_ec"]["source_name"], "Itabuna AC")
+        self.assertEqual(rows["historical:rio_branco_es"]["source_location"], "Cariacica-ES")
+        self.assertNotIn("historical:grapiuna", rows)
+        for label in ("Itabuna", "Rio Branco"):
+            with self.subTest(label=label):
+                reports = deepcopy(self.reports)
+                row = next(r for r in reports[0]["participants"] if r.get("source_table_name") == label)
+                row["entry_group"] = "X"
+                with self.assertRaisesRegex(ValueError, "Grupo"):
+                    build_overlay(reports, self.archives, self.catalog)
 
     def test_anapolina_matches_three_exact_coordinates(self):
         r = build_review()
