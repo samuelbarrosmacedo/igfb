@@ -14,7 +14,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | --- | --- | --- |
 | Campeões da Série A | [Lote homologado](REVISAO_CAMPEOES_SERIE_A.md), sem estender a aprovação ao restante. | 1987 é tratado à parte: convenção metodológica Flamengo não equivale à atribuição oficial/legal a Sport. |
 | Vices da Série A | 54 [resultados conferidos para revisão](FILA_VICES_SERIE_A.md). | Aceite explícito do lote de vices antes de qualquer uso. |
-| Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 574 vínculos existentes, 343 propostas, 180 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
+| Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 574 vínculos existentes, 355 propostas, 168 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | 90/90 presenças seguintes com fonte primária; 86 casos com regulamento original da A, 4 corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: 2007. Decidir os casos administrativos e a regra da penalidade separadamente. |
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais documentadas e 41 alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
@@ -31,11 +31,11 @@ tem efeito sobre pontuação. Vincular só com prova de identidade da época; ma
 
 | Temporada | Ocorrências | Vínculos | Propostas | Em aberto |
 | --- | ---: | ---: | ---: | ---: |
-| 1978 | 74 | 21 | 35 | 18 |
 | 1983 | 44 | 17 | 9 | 18 |
-| 1977 | 62 | 22 | 23 | 17 |
 | 1981 | 44 | 17 | 10 | 17 |
 | 1984 | 41 | 17 | 7 | 17 |
+| 1986 | 48 | 21 | 10 | 17 |
+| 1982 | 44 | 17 | 11 | 16 |
 
 ## Regra de aceite
 

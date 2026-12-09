@@ -12,13 +12,25 @@ KEYS = ("source_name", "source_location", "source_uf")
 PROVENANCE = ("year", "edition_id", "evidence_id", "source_url", "archived_sha256")
 
 
-# Os mesmos quatro nomes, localidades, UFs e rótulos já têm âncoras
+# Os mesmos nomes, localidades, UFs e rótulos já têm âncoras
 # institucionais no lote seguinte. As coordenadas são fixas por edição.
 CONTINUITY = {
     ("Botafogo FC", "João Pessoa-PB", "PB", "Botafogo-PB"): ("botafogo_pb", "B", "B"),
     ("Americano FC", "Campos-RJ", "RJ", "Americano"): ("americano_campos", "D", "F"),
     ("Sampaio Corrêa FC", "São Luís-MA", "MA", "Sampaio Corrêa"): ("sampaio_correa", "C", "E"),
     ("Nacional Fast Clube", "Manaus-AM", "AM", "Fast"): ("fast_am", "F", "F"),
+    ("Treze FC", "Campina Grande-PB", "PB", "Treze"): ("treze", "B", None),
+    ("Goytacaz FC", "Campos-RJ", "RJ", "Goytacaz"): ("goytacaz", "D", None),
+    ("AD Confiança", "Aracaju-SE", "SE", "Confiança"): ("confianca", "E", None),
+    ("Fluminense FC", "Feira de Santana-BA", "BA", "Fluminense-BA"): ("fluminense_feira", "E", None),
+    ("Grêmio de Esp. Maringá", "Maringá-PR", "PR", "Grêmio Maringá"): ("gremio_maringa", None, "A"),
+    ("Colorado EC", "Curitiba-PR", "PR", "Colorado"): ("colorado_curitiba", None, "A"),
+    ("Villa Nova AC", "Nova Lima-MG", "MG", "Villa Nova-MG"): ("villa_nova_mg", None, "B"),
+    ("Campinense Clube", "Campina Grande-PB", "PB", "Campinense"): ("campinense", None, "B"),
+    ("Brasília EC", "Brasília-DF", "DF", "Brasília"): ("brasilia_ec", None, "C"),
+    ("Vila Nova FC", "Goiânia-GO", "GO", "Vila Nova-GO"): ("vila_nova_go", None, "C"),
+    ("Moto Clube", "São Luís-MA", "MA", "Moto Clube"): ("moto_club", None, "E"),
+    ("River AC", "Teresina-PI", "PI", "River"): ("river_pi", None, "E"),
 }
 
 
@@ -64,7 +76,7 @@ def apply_overlay(prior, current):
                 if apply_institutional_anchor(row, _coordinates(row, label)):
                     counts[row["year"]] += 1
                 slot = CONTINUITY.get(_coordinates(row, label))
-                if slot and row["source_group"] == slot[row["year"] - 1976]:
+                if slot and slot[row["year"] - 1976] is not None and row["source_group"] == slot[row["year"] - 1976]:
                     cid = slot[0]
                     if row["club_id_candidate"] is not None:
                         raise ValueError("Identidade histórica já proposta")
@@ -85,7 +97,7 @@ def apply_overlay(prior, current):
             rows.append(row)
     canonical = [r["club_id"] for r in rows if r["club_id"] is not None]
     proposals = [r for r in rows if r["club_id_candidate"] is not None]
-    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 23, 1978: 35}
+    if (len(rows) != 136 or len(canonical) != 43 or counts != {1977: 27, 1978: 43}
             or set(canonical) & {r["club_id_candidate"] for r in proposals}
             or len({(r["edition_id"], r["club_id_candidate"]) for r in proposals}) != len(proposals)):
         raise ValueError("Cobertura ou segregação divergente")
