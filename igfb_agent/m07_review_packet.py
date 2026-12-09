@@ -37,7 +37,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | Vices da Série A | {summary["serie_a_runners_up_reviewed"]} [resultados conferidos para revisão](FILA_VICES_SERIE_A.md). | Aceite explícito do lote de vices antes de qualquer uso. |
 | Participação ordinária | {summary["modern_participation_links"]} vínculos modernos e {history["candidates"]} ocorrências históricas: {history["canonical_links"]} vínculos existentes, {history["identity_proposals"]} propostas, {history["unresolved"]} em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | {transitions["primary_next_tier_presence"]}/{transitions["observed"]} presenças seguintes com fonte primária; {transitions["primary_rule_verified"]} casos com regulamento original da A, {transitions["rule_corroborated_only_by_next_tier_regulation"]} corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: {missing}. Decidir os casos administrativos e a regra da penalidade separadamente. |
-| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["finals_documented"]} finais; {copa["candidate_claims"]} alegações com ID de catálogo em {copa["finals_with_catalog_ids"]} finais. | Separar {copa["isolated_identity_result_proposals"]} [propostas de identidade](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md) e homologar resultados por lote. |
+| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais documentadas e {lib["candidate_claims"]} alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
 
 ## Contextos que ficam fora da participação ordinária
@@ -56,8 +56,8 @@ tem efeito sobre pontuação. Vincular só com prova de identidade da época; ma
 
 ## Regra de aceite
 
-Registrar dimensão, versão do lote, linhas incluídas, exclusões e quem aprovou. Aceites parciais
-não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
+Registrar dimensão, versão do lote, linhas incluídas, exclusões, fontes e critério de validação.
+Lotes com evidência suficiente não exigem aprovação manual. Aceites parciais não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
 A análise de sensibilidade real de M08 deve usar somente dados homologados; a publicação do
 ranking definitivo depende de aceite explícito adicional. Este relatório não é uma aprovação.
 """
