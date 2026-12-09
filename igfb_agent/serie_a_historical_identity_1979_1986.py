@@ -218,7 +218,7 @@ KEY_YEARS = {
     | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
        "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
-       "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana"},
+       "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana", "uberaba"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
@@ -285,6 +285,10 @@ STATE_COORDS_1981 = {
 }
 
 
+GROUP_L_1981 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/03/DIARIO_DA_MANHA_1981_03_12.pdf#page=20"
+UBERABA_COORD_1981 = ("UBERABA Sport Club", "Uberaba-MG", None, "MG", "Uberaba")
+
+
 def build_overlay(reports, archive_hashes, catalog_ids):
     seen_years, rows, proposals = set(), [], []
     for report in reports:
@@ -344,6 +348,12 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                            1, group, "state_roster", label):
                     raise ValueError("Coordenada de ingresso de 1981 divergente")
                 slot, matchday_anchor = matchday_slot, STANDINGS_1981
+            if year == 1981 and coord == UBERABA_COORD_1981:
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           2, "L", "current_taca_de_prata_to_second_phase", label):
+                    raise ValueError("Coordenada de ingresso do Uberaba em 1981 divergente")
+                slot, matchday_anchor = "uberaba", GROUP_L_1981
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"
