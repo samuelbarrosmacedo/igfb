@@ -1,7 +1,8 @@
 from copy import deepcopy
 import unittest
 
-from igfb_agent.m07_documentary_summary import build_summary, summarize_copa, summarize_finals, summarize_history
+from igfb_agent.m07_documentary_summary import (build_summary, summarize_copa, summarize_copa_with_acceptance,
+                                               summarize_finals, summarize_history)
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_1977_1978 import build_review as overlay_77
 from igfb_agent.serie_a_participation_1977_1978 import build_review as history_77
@@ -49,6 +50,10 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         self.assertEqual(summary["copa_do_brasil"]["years"], list(range(1989, 2026)))
         self.assertEqual(summary["copa_do_brasil"]["finals_with_catalog_ids"], 31)
         self.assertEqual(summary["copa_do_brasil"]["isolated_identity_result_proposals"], 6)
+        self.assertEqual(summary["copa_do_brasil"]["validated_internal_finals"], 37)
+        self.assertEqual(summary["copa_do_brasil"]["validated_internal_results"], 74)
+        self.assertEqual(summary["copa_do_brasil"]["finals_with_internal_identity"], 6)
+        self.assertIs(summary["copa_do_brasil"]["ranking_authorized"], False)
         self.assertEqual((summary["libertadores"]["finals_documented"],
                           summary["libertadores"]["candidate_claims"]), (55, 41))
         self.assertEqual(summary["libertadores"]["years"], list(range(1971, 2026)))
@@ -80,3 +85,14 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         promoted["proposals"][0]["club_id"] = "goias"
         with self.assertRaisesRegex(ValueError, "vínculo de produção"):
             summarize_copa(catalog, promoted)
+
+
+    def test_copa_rejects_lost_outcome_and_published_ranking(self):
+        catalog, historical = copa_catalog(), copa_historical()
+        good = {"validated_internal_finals": 37, "validated_internal_results": 74,
+                "finals_with_catalog_ids": 31, "finals_with_internal_identity": 6,
+                "ranking_authorized": False}
+        for modification in ({"validated_internal_results": 73}, {"ranking_authorized": True},
+                             {"finals_with_internal_identity": 5}):
+            with self.subTest(modification=modification), self.assertRaisesRegex(ValueError, "não reconcilia"):
+                summarize_copa_with_acceptance(catalog, historical, {**good, **modification})

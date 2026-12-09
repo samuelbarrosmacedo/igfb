@@ -5,6 +5,7 @@ import json
 
 from .copa_do_brasil_final_review import build_review as copa_review
 from .copa_do_brasil_historical_final_review import build_review as copa_historical_review
+from .copa_do_brasil_historical_result_overlay import summarize_internal_coverage
 from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .serie_a_descent_pilot import build_descent_pilot
@@ -125,6 +126,21 @@ def summarize_copa(catalog, historical):
             "finals_documented": len(years), "years": years}
 
 
+def summarize_copa_with_acceptance(catalog, historical, accepted):
+    """Reconcile the candidate ledger with internal acceptance, not with publication."""
+    candidates = summarize_copa(catalog, historical)
+    if (accepted["validated_internal_finals"] != candidates["finals_documented"]
+            or accepted["validated_internal_results"] != 2 * candidates["finals_documented"]
+            or accepted["finals_with_catalog_ids"] != candidates["finals_with_catalog_ids"]
+            or accepted["finals_with_internal_identity"] != candidates["isolated_identity_result_proposals"]
+            or accepted["ranking_authorized"] is not False):
+        raise ValueError("Aceite da Copa não reconcilia com o inventário documental")
+    return {**candidates, "validated_internal_finals": accepted["validated_internal_finals"],
+            "validated_internal_results": accepted["validated_internal_results"],
+            "finals_with_internal_identity": accepted["finals_with_internal_identity"],
+            "ranking_authorized": False}
+
+
 def build_summary():
     history = summarize_history(
         [_report(f"serie_a_participation_{a}_{a + 1}") for a in (1971, 1973, 1975, 1977)]
@@ -191,7 +207,8 @@ def build_summary():
                         "secondary_only_next_tier_presence": secondary_only_presence,
                         "rule_years_pending": [e["year"] for e in transitions["editions"]
                                                if not e["regulation"]["primary_text_verified"]]},
-        "copa_do_brasil": summarize_copa(copa_review(), copa_historical_review()),
+        "copa_do_brasil": summarize_copa_with_acceptance(
+            copa_review(), copa_historical_review(), summarize_internal_coverage()),
         "libertadores": summarize_finals(
             [_report(f"libertadores_{a}_{b}_final_review") for a, b in CUP_RANGES]
             + [_report("libertadores_final_review")], "libertadores"),

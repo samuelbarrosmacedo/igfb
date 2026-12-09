@@ -16,7 +16,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | Vices da Série A | 54 [resultados conferidos para revisão](FILA_VICES_SERIE_A.md). | Aceite explícito do lote de vices antes de qualquer uso. |
 | Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 574 vínculos existentes, 284 propostas, 239 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | 90/90 presenças seguintes com fonte primária; 86 casos com regulamento original da A, 4 corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: 2007. Decidir os casos administrativos e a regra da penalidade separadamente. |
-| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais; 62 alegações com ID de catálogo em 31 finais. | Separar 6 [propostas de identidade](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md) e homologar resultados por lote. |
+| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais documentadas e 41 alegações de resultados de clubes brasileiros. | Homologar as alegações por lote, sem confundir o total de finais com o total de finalistas brasileiros. |
 
 ## Contextos que ficam fora da participação ordinária
@@ -39,7 +39,7 @@ tem efeito sobre pontuação. Vincular só com prova de identidade da época; ma
 
 ## Regra de aceite
 
-Registrar dimensão, versão do lote, linhas incluídas, exclusões e quem aprovou. Aceites parciais
-não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
+Registrar dimensão, versão do lote, linhas incluídas, exclusões, fontes e critério de validação.
+Lotes com evidência suficiente não exigem aprovação manual. Aceites parciais não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
 A análise de sensibilidade real de M08 deve usar somente dados homologados; a publicação do
 ranking definitivo depende de aceite explícito adicional. Este relatório não é uma aprovação.
