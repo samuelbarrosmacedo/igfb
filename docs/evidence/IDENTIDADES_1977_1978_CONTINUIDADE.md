@@ -56,3 +56,10 @@ O [histórico oficial do São Paulo](https://www.saopaulofc.net/campeao-brasilei
 | Brasília Esporte Clube | D | 07/12, São Paulo 5 a 0 na segunda fase |
 
 PE e DF continuam literais, sem preencher cidade ausente. Para o XV separam-se os dois rótulos da mesma ficha, sem incorporar XV de Jaú. O jogo de Brasília é da segunda fase e não muda o grupo inicial. Somente identidade documental; sem homologação, pontuação ou mudança no catálogo.
+
+## Quatro identidades no jornal contemporâneo de 1977
+
+- Joinville e Grêmio de Esportes Maringá: [O Estado, 28/09/1977, p. 8](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718832.pdf#page=8) reproduz a tabela anunciada pela CBD e identifica os dois no grupo A, distinguindo o Maringá paranaense do Grêmio gaúcho. A [ficha arquivada](https://www.rsssfbrasil.com/tablesae/br1977.htm) confirma o grupo e o encontro de 27/11 (Joinville 2 a 1). As âncoras são o [JEC](https://jec.com.br/o-clube/) e a [Câmara Municipal de Maringá](https://www.cmm.pr.gov.br/?id=5254&inc=noticia); as localidades literais continuam SC e PR.
+- Ríver e Flamengo-PI: [O Estado, 20/10/1977, p. 3 do PDF](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718854.pdf#page=3) registra os placares da abertura nacional: Ríver 5 a 1 América-RN em Teresina; Ponte Preta 2 a 1 Flamengo do Piauí. Datas de 15 e 16/10 e grupo C conferidos na ficha. As âncoras são a [Prefeitura de Teresina](https://antigo.pmt.pi.gov.br/2024/01/22/nova-programacao-esportiva-da-radio-fm-cultura-estreia-em-cobertura-de-jogo-entre-river-atletico-clube-e-altos/) e a [FFP](https://www.ffp-pi.com.br/assets/uploads/157364817384.pdf#page=1). Não é o Flamengo carioca nem se confunde com partidas do estadual.
+
+A correspondência é interna, com fontes e rótulos preservados. Nenhuma homologação, pontuação, classificação ou publicação nova.
