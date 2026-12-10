@@ -9,6 +9,11 @@ def render_packet(summary):
     if public["ranking_authorized"] is not False or public["ranked_entries"] != 0:
         raise ValueError("Este roteiro não se aplica a um ranking autorizado")
     history = summary["historical_participations"]
+    cross = summary["crosschecked_participations"]
+    cross_rows = "\n".join(
+        f"| {year} | {row['occurrences']} | {row['catalog_links']} | {row['identity_proposals']} |"
+        for year, row in sorted(cross["by_year"].items(), key=lambda item: int(item[0]))
+    )
     transitions = summary["transitions"]
     copa, lib = summary["copa_do_brasil"], summary["libertadores"]
     contextual = summary["separate_2000_module_context"]
@@ -40,7 +45,15 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais no acervo e {lib["accepted_internal_results"]} resultados de clubes brasileiros com aceite interno reproduzido ({lib["accepted_internal_outcomes"]["champion"]} campeões e {lib["accepted_internal_outcomes"]["runner_up"]} vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
-Conferência documental complementar: 120 ocorrências clube-temporada em seis tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF não altera o aceite de elegibilidade.
+## Fila finita de participação ordinária: 2020–2025
+
+Conferência documental: {cross["occurrences"]} ocorrências clube-temporada em {len(cross["by_year"])} tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF comprova a presença na edição, não altera o aceite de elegibilidade.
+
+| Temporada | Presenças conferidas | Vínculos no catálogo | Identidades propostas |
+| --- | ---: | ---: | ---: |
+{cross_rows}
+
+{cross["catalog_links"]} ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As {cross["identity_proposals"]} restantes, referentes a {len(cross["proposed_club_ids"])} clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
 ## Contextos que ficam fora da participação ordinária
 
