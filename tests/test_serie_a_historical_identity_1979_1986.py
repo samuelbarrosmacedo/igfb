@@ -153,7 +153,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 206)
+        self.assertEqual(r["proposed_count"], 207)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 3,
@@ -206,7 +206,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:operario_campo_grande": 4, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 2,
             "historical:campinense": 2, "historical:crb": 3, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
             "historical:abc": 2, "historical:confianca": 2,
-            "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 3,
+            "historical:sao_jose_sp": 1, "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 3,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -234,7 +234,11 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             p = lot[(1985, f"historical:{slot}")]
             self.assertEqual(p["source_uf"], uf)
             self.assertTrue(p["identity_fixture_url"].endswith("02145.pdf#page=1"))
+        sao_jose = lot[(1982, "historical:sao_jose_sp")]
+        self.assertEqual(sao_jose["source_city"], "São José dos Campos")
+        self.assertTrue(sao_jose["identity_fixture_url"].startswith("https://museudeesportes.sjc.sp.gov.br/"))
         for year, label, field, bad in ((1982, "Treze", "entry_phase", 2),
+                                        (1982, "São José", "entry_group", "C"),
                                         (1985, "Sergipe", "source_group", "D"),
                                         (1985, "Villa Nova-MG", "source_group", "C")):
             reports = deepcopy(self.reports)

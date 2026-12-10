@@ -136,3 +136,7 @@ O [guia institucional do São Paulo, p. 39](https://www.spfcpedia.com.br/ebooks/
 ### Mixto e Sergipe no Grupo C de 1985
 
 O [Jornal do Dia de 21/03/1985, p. 1](https://hemeroteca-pdf.bn.gov.br/581577/per581577_1985_02145.pdf#page=1) documenta a vitória de 2–0 do Mixto sobre o Sergipe na noite anterior, no Verdão. O arquivo de 1985 registra o mesmo confronto e as identidades Cuiabá-MT e Aracaju-SE, ambas no Grupo C pela rota estadual. O recorte sustenta os vínculos, sem importar o placar ou homologar classificação.
+
+### São José de São José dos Campos em 1982
+
+O [Museu de Esportes municipal](https://museudeesportes.sjc.sp.gov.br/conteudo/informacoes/instituicoes/sao-jose-ec/) identifica o clube e documenta que a campanha estadual de 1981 rendeu a vaga nacional de 1982. O arquivo histórico conserva a entrada no Grupo F, primeira fase, por rota estadual. Não se trata do São José de Porto Alegre; não se homologa placar, classificação ou pontuação.
