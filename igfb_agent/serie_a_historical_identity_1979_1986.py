@@ -233,7 +233,7 @@ KEY_YEARS = {
         "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
         "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
-    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
+    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
 
 
@@ -318,6 +318,17 @@ GUIDE_COORDS_1984 = {
 }
 
 
+GOIAS_DERBY_1986 = "https://atleticogoianiense.com.br/noticias/atletico-e-goias-no-brasileiro-duelo-de-titas-que-atravessa-a-historia.html"
+JOINVILLE_MATCH_1986 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2022.pdf#page=42"
+IDENTITY_COORDS_1986 = {
+    ("EC Goiás", "Goiânia-GO", None, "GO", "Goiás"):
+        ("goias", "B", "source_historical_ranking", GOIAS_DERBY_1986),
+    ("Joinville EC", "SC", None, "SC", "Joinville"):
+        ("joinville", "B", "state_roster", JOINVILLE_MATCH_1986),
+    ("Atlético C Goianiense", "Goiânia-GO", None, "GO", "Atlético-GO"):
+        ("atletico_go", "C", "state_roster", GOIAS_DERBY_1986),
+}
+
 def build_overlay(reports, archive_hashes, catalog_ids):
     seen_years, rows, proposals = set(), [], []
     for report in reports:
@@ -347,6 +358,13 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             matchday_anchor = None
+            if year == 1986 and coord in IDENTITY_COORDS_1986:
+                new_slot, group, route, anchor = IDENTITY_COORDS_1986[coord]
+                if slot not in (None, new_slot) or (row.get("entry_level"), row.get("main_entry_phase"),
+                                        row.get("source_initial_group"), row.get("entry_route"),
+                                        row.get("source_initial_table_name")) != ("main", 1, group, route, label):
+                    raise ValueError("Coordenada de ingresso de 1986 divergente")
+                slot, matchday_anchor = new_slot, anchor
             if year == 1983 and (coord in MATCHDAY_COORDS_1983 or coord in JANUARY_COORDS_1983):
                 january = coord in JANUARY_COORDS_1983
                 matchday_slot, group = (JANUARY_COORDS_1983 if january else MATCHDAY_COORDS_1983)[coord]
