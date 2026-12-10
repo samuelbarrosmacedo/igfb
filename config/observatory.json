@@ -9,7 +9,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/atletico_mg-3bff1a1b8169.svg",
+        "sha256": "3bff1a1b81693af24870d132aa85e6bfd83fb9a08f61cac15b43bfc8f3834d30",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Clube Atlético Mineiro; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -49,7 +56,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/gremio-dbf556b43a92.svg",
+        "sha256": "dbf556b43a928cc77562f06b12b005b1631e29cef305404cdc993fca938b2a81",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gremio_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Grêmio Foot-Ball Porto Alegrense; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -71,7 +85,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/palmeiras-2c602f065bc7.svg",
+        "sha256": "2c602f065bc78a1985fbf3a7d0f35aa1b523c3e6f554d142809e712325c0bee8",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Palmeiras_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Sociedade Esportiva Palmeiras; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Removida só a declaração DTD externa legada. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -82,7 +103,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/sao_paulo-723803992eea.svg",
+        "sha256": "723803992eeac12b96f3df231ddb311886b8feb5b0c4198299034b46f340f60c",
+        "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "São Paulo Futebol Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -126,7 +154,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/cruzeiro-27e71a60eaea.svg",
+        "sha256": "27e71a60eaea5710d5a0fa0406ec05a1976b798ee87c6ad1f7b06e63211db799",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cruzeiro_Esporte_Clube_(logo).svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Cruzeiro Esporte Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -137,7 +172,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/santos-b12ee0be42df.svg",
+        "sha256": "b12ee0be42df58fda5a31f0a93fd76a6e249925b8d5de5ed4bddfb28a9f79b3d",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_two_stars_and_a_golden_crown).svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Santos Futebol Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -177,7 +219,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/bahia-f719ec4c2ea9.svg",
+        "sha256": "f719ec4c2ea9d9f88c3c6abe6e39696dcb22a1878d08d6bb09e5f42328daea60",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Esporte Clube Bahia; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -188,7 +237,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/athletico_pr-c740ddc715ef.svg",
+        "sha256": "c740ddc715ef3f8f3af34191411ce00d192a7e28eac5c2ae2550f7c2d23d8e58",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Athletico_Paranaense_(Logo_2019).svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Club Athletico Paranaense; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
@@ -223,7 +279,14 @@
       "state": "SP",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/mirassol-30318e1fdf58.svg",
+        "sha256": "30318e1fdf58df2871c022ae1b82b32c0ea4f399a91738c79b839d2fb4f548ed",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mirassol_Futebol_Clube_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Mirassol Futebol Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": [
         "cbf-brasileirao-2025-tabela"
       ]
@@ -301,7 +364,14 @@
       "state": "BA",
       "city": "Salvador",
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/vitoria-a4193a4a43c8.svg",
+        "sha256": "a4193a4a43c871ca997f02f2b1bfbd51d5adfc91e4a3e181471f258a60dfcec7",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_%282024%29.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Esporte Clube Vitória; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": [
         "cbf-vitoria-identidade"
       ]
