@@ -53,6 +53,19 @@ def render_packet(summary):
         f"{semifinal_sources(e, t)} |"
         for e in semifinals["editions"] for t in e["ties"]
     )
+    lib_semis = summary["libertadores_semifinals"]
+    if lib_semis["approved_results"] != 0 or lib_semis["ranking_authorized"] is not False:
+        raise ValueError("Semifinais da Libertadores têm escopo somente documental")
+    def label(club):
+        return club if isinstance(club, str) else f"{club['name']} ({club['country']})"
+    def lib_sources(tie):
+        return " · ".join(f"[CONMEBOL {i}]({url})" for i, url in enumerate(tie["source_urls"], 1))
+    lib_semifinal_rows = "\n".join(
+        f"| {e['year']} | {label(t['winner'])} | {label(t['eliminated'])} | "
+        f"{score(t['first_leg'])} | {score(t['return_leg'])} | {score(t['aggregate'])} | "
+        f"{score(t['penalties'])} | {lib_sources(t)} |"
+        for e in lib_semis["editions"] for t in e["ties"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -91,6 +104,16 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 {semifinal_rows}
 
 As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes CBF são citadas, sem espelhar o HTML. Edições anteriores a 2021 não foram avaliadas neste lote.
+
+## Semifinais da Libertadores
+
+{lib_semis["ties_documented"]}/6 chaves documentadas de 2023 a 2025. Duas eliminações brasileiras: Internacional e Palmeiras em 2023. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+
+| Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+{lib_semifinal_rows}
+
+O placar segue a ordem classificado × eliminado. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
 
 ## Terceiro e quarto lugares da Série A
 

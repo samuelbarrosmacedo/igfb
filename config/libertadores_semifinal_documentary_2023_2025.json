@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-10",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2023,
+      "edition_id": "libertadores:2023",
+      "ties": [
+        {
+          "winner": "fluminense",
+          "eliminated": "internacional",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/pt-br/news/o-historico-do-fluminense-nas-semifinais-da-conmebol-libertadores"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": "palmeiras",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": [
+            4,
+            2
+          ],
+          "source_urls": [
+            "https://gol.conmebol.com/sudamericana/en/news/home-brazil-boca-add-another-chapter-their-legend-brazilian-soil"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "edition_id": "libertadores:2024",
+      "ties": [
+        {
+          "winner": "atletico_mg",
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/es/fixture/view/182",
+            "https://gol.conmebol.com/libertadores/es/fixture/view/180"
+          ]
+        },
+        {
+          "winner": "botafogo",
+          "eliminated": {
+            "name": "Peñarol",
+            "country": "UY"
+          },
+          "first_leg": [
+            5,
+            0
+          ],
+          "return_leg": [
+            1,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/es/fixture/view/181",
+            "https://gol.conmebol.com/libertadores/es/fixture/view/179"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "edition_id": "libertadores:2025",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": {
+            "name": "Racing Club",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/es/fixture/view/27",
+            "https://gol.conmebol.com/libertadores/es/fixture/view/25"
+          ]
+        },
+        {
+          "winner": "palmeiras",
+          "eliminated": {
+            "name": "LDU Quito",
+            "country": "EC"
+          },
+          "first_leg": [
+            0,
+            3
+          ],
+          "return_leg": [
+            4,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-x-ldu-quito-um-reencontro-com-sabor-de-revanche"
+          ]
+        }
+      ]
+    }
+  ]
+}
