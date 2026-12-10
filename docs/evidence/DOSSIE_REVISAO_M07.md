@@ -40,7 +40,7 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-10/10 chaves documentadas de 2021 a 2025. São 4 eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+10/10 chaves documentadas de 2021 a 2025. São 4 eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As dez chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,6 +56,20 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 | 2025 | palmeiras | LDU Quito (EC) | 0–3 | 4–0 | 4–3 | não | [Fonte 1](https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-x-ldu-quito-um-reencontro-com-sabor-de-revanche) |
 
 O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
+
+## Finais da Copa Sul-Americana
+
+5/5 finais conferidas de 2021 a 2025, com 6 resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). Placar da partida e pênaltis ficam separados. Clubes estrangeiros aparecem apenas como contexto.
+
+| Edição | Campeão | Vice | Placar | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- |
+| 2021 | Athletico Paranaense | RB Bragantino | 1–0 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) |
+| 2022 | Independiente del Valle | São Paulo | 2–0 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14) |
+| 2023 | LDU (Quito) | Fortaleza | 1–1 | 4–3 | [Fonte primária](https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/) |
+| 2024 | Racing Club | Cruzeiro | 3–1 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
+| 2025 | Lanús | Atlético Mineiro | 0–0 | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
+
+Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.
 
 ## Terceiro e quarto lugares da Série A
 
