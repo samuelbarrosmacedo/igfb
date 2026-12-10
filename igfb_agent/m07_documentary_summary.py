@@ -6,6 +6,7 @@ import json
 from .copa_do_brasil_final_review import build_review as copa_review
 from .copa_do_brasil_historical_final_review import build_review as copa_historical_review
 from .copa_do_brasil_historical_result_overlay import summarize_internal_coverage
+from .copa_do_brasil_semifinal_documentary import build_semifinal_review
 from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
@@ -258,6 +259,7 @@ def build_summary():
                                                if not e["regulation"]["primary_text_verified"]]},
         "copa_do_brasil": summarize_copa_with_acceptance(
             copa_review(), copa_historical_review(), summarize_internal_coverage()),
+        "copa_do_brasil_semifinals": build_semifinal_review(),
         "libertadores": summarize_libertadores(),
         "public_baseline": {"approved_results": manifest["approved_results"],
                             "datasets": len(manifest["datasets"]),

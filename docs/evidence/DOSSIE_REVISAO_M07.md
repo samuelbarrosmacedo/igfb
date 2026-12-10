@@ -19,6 +19,19 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais no acervo e 41 resultados de clubes brasileiros com aceite interno reproduzido (23 campeões e 18 vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
+## Semifinais da Copa do Brasil
+
+4/4 chaves documentadas em 2024 e 2025. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
+
+| Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2024 | atletico_mg | vasco | 2–1 | 1–1 | 3–2 | não | [Tabela CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/cbf-divulga-tabela-detalhada-das-semifinais-da-copa-betano-do-brasil) · [Resultado CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/sorteio-dos-mandos-da-final-da-copa-betano-do-brasil-sera-na-quinta-feira) |
+| 2024 | flamengo | corinthians | 1–0 | 0–0 | 1–0 | não | [Tabela CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/cbf-divulga-tabela-detalhada-das-semifinais-da-copa-betano-do-brasil) · [Resultado CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/sorteio-dos-mandos-da-final-da-copa-betano-do-brasil-sera-na-quinta-feira) |
+| 2025 | corinthians | cruzeiro | 1–0 | 1–2 | 2–2 | 5–4 | [Tabela CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/profissional/2025/1875?documento=Tabela+Detalhada) · [Resultado CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/undefined/villa-nova-ac-x-estrela-do-norte-f-c/corinthians-e-vasco-vao-decidir-o-titulo-da-copa-do-brasil) |
+| 2025 | vasco | fluminense | 2–1 | 0–1 | 2–2 | 4–3 | [Tabela CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/profissional/2025/1875?documento=Tabela+Detalhada) · [Resultado CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/undefined/villa-nova-ac-x-estrela-do-norte-f-c/corinthians-e-vasco-vao-decidir-o-titulo-da-copa-do-brasil) |
+
+As quatro eliminações não duplicam os finalistas nem atribuem pontos. As fontes CBF são citadas, sem espelhar o HTML. Edições anteriores a 2024 não foram avaliadas neste lote.
+
 ## Terceiro e quarto lugares da Série A
 
 16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.

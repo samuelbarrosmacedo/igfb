@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-10",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2024,
+      "edition_id": "copa_do_brasil:2024",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/cbf-divulga-tabela-detalhada-das-semifinais-da-copa-betano-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-copa-brasil-masculino/sorteio-dos-mandos-da-final-da-copa-betano-do-brasil-sera-na-quinta-feira",
+      "ties": [
+        {
+          "winner": "atletico_mg",
+          "eliminated": "vasco",
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": "corinthians",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "edition_id": "copa_do_brasil:2025",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/profissional/2025/1875?documento=Tabela+Detalhada",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/undefined/villa-nova-ac-x-estrela-do-norte-f-c/corinthians-e-vasco-vao-decidir-o-titulo-da-copa-do-brasil",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "cruzeiro",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": [
+            5,
+            4
+          ]
+        },
+        {
+          "winner": "vasco",
+          "eliminated": "fluminense",
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": [
+            4,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}
