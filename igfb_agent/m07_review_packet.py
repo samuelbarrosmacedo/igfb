@@ -79,6 +79,13 @@ def render_packet(summary):
         f"{score(e['penalties'])} | [Fonte primária]({e['source_url']}) |"
         for e in sul["editions"]
     )
+    exc = summary["sul_americana_exceptional_finals"]
+    if exc["approved_results"] != 0 or exc["ranking_authorized"] is not False:
+        raise ValueError("As finais excepcionais têm escopo somente documental")
+    interrupted, administrative = exc["editions"]
+    if ((interrupted["year"], interrupted["resolution"]) != (2012, "interrupted_return_leg")
+            or (administrative["year"], administrative["resolution"]) != (2016, "administrative_award_without_play")):
+        raise ValueError("A edição e o tipo de cada exceção devem permanecer separados")
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -136,7 +143,14 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 | --- | --- | --- | --- | --- | --- | --- |
 {sul_rows}
 
-Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.
+Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo ficam fora da contagem das nove finais recentes.
+
+### Finais excepcionais: 2012 e 2016
+
+- **2012:** São Paulo campeão diante do Tigre. Ida {score(interrupted["first_leg_score"])}; a volta foi encerrada com {score(interrupted["observed_return_leg_score"])} no placar, sem segundo tempo. O marcador observado não vira uma partida íntegra. [São Paulo]({interrupted["sources"][0]}) · [CONMEBOL]({interrupted["sources"][1]}).
+- **2016:** Chapecoense campeã por atribuição da CONMEBOL, a pedido do Atlético Nacional. A final não foi disputada: não há placar nem resultado esportivo imputado à outra equipe. [CONMEBOL]({administrative["sources"][0]}).
+
+São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 ## Terceiro e quarto lugares da Série A
 
