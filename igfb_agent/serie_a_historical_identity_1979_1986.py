@@ -48,6 +48,7 @@ SOURCES = {
     "goytacaz": "https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090",
     "americano_campos": "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053",
     "galicia": "https://www.fbf.org.br/index.php/noticias/detalhe/9976",
+    "sao_jose_sp": "https://museudeesportes.sjc.sp.gov.br/conteudo/informacoes/instituicoes/sao-jose-ec/",
     "sobradinho_df": "https://www.ffdf.com.br/pt/clubes/view.php?q=331",
     "sergipe": "https://fsf-se.com.br/tjd-se-julga-processos-do-sergipano-da-serie-a1-2/",
     "itabaiana": "https://itabaiana.se.gov.br/lei/lei1759/4080",
@@ -224,7 +225,7 @@ KEY_YEARS = {
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
        "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
        "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana", "uberaba"},
-    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze"},
+    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze", "sao_jose_sp"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
         "comercial_campo_grande", "mixto", "vila_nova_go",
@@ -343,8 +344,13 @@ IDENTITY_COORDS_1986 = {
         ("atletico_go", "C", "state_roster", GOIAS_DERBY_1986),
 }
 
-TREZE_1982 = ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze")
-SPFC_1982 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39"
+STATE_COORDS_1982 = {
+    ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): (
+        "treze", "C",
+        "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39"),
+    ("SÃO JOSÉ Esporte Clube", None, "São José dos Campos", "SP", "São José"): (
+        "sao_jose_sp", "F", SOURCES["sao_jose_sp"]),
+}
 GROUP_D_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01086.pdf#page=9"
 MIXTO_SERGIPE_1985 = "https://hemeroteca-pdf.bn.gov.br/581577/per581577_1985_02145.pdf#page=1"
 GROUP_C_COORDS_1985 = {
@@ -388,13 +394,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             matchday_anchor = None
-            if year == 1982 and coord == TREZE_1982:
-                if slot not in (None, "treze") or (
+            if year == 1982 and coord in STATE_COORDS_1982:
+                new_slot, group, anchor = STATE_COORDS_1982[coord]
+                if slot not in (None, new_slot) or (
                     row.get("entry_phase"), row.get("entry_group"), row.get("entry_route"),
                     row.get("group_match_label")
-                ) != (1, "C", "state_roster", "Treze"):
+                ) != (1, group, "state_roster", label):
                     raise ValueError("Coordenada de ingresso de 1982 divergente")
-                slot, matchday_anchor = "treze", SPFC_1982
+                slot, matchday_anchor = new_slot, anchor
             if year == 1985 and (coord in GROUP_C_COORDS_1985 or coord in GROUP_D_COORDS_1985):
                 group_c = coord in GROUP_C_COORDS_1985
                 new_slot = (GROUP_C_COORDS_1985 if group_c else GROUP_D_COORDS_1985)[coord]
