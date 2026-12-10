@@ -340,7 +340,14 @@
       "state": "GO",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/goias-0cbf7092d042.svg",
+        "sha256": "0cbf7092d04270e24365e8d1a46dd615e7aac894bb6c52403bfbb6a7514befe5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Goi%C3%A1s_Esporte_Clube_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Goiás Esporte Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]
@@ -353,7 +360,14 @@
       "state": "GO",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/atletico_go-de01bd5c5f6d.svg",
+        "sha256": "de01bd5c5f6de26f478d8a64153edfcfb9344a99b0eadca2bc4dc25d0b49eedc",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Clube_Goianiense_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Atlético Clube Goianiense; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]
@@ -366,7 +380,14 @@
       "state": "SC",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/editorial-chapecoense-26ecc3ee650e.svg",
+        "sha256": "26ecc3ee650eb28f85ccf73a393705468eb33704a92c0244c31fb006076395e3",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Associação Chapecoense de Futebol; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Arquivo sem alterações."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2021-jogos-chapecoense"
       ]
@@ -379,7 +400,14 @@
       "state": "SC",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/avai-e987ee4cc0e4.svg",
+        "sha256": "e987ee4cc0e4ccb6b2e3de768b90248a2e33d44907b54029b6666be69f93b7cf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ava%C3%AD_Futebol_Clube_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Avaí Futebol Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]
@@ -392,7 +420,14 @@
       "state": "SC",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/criciuma-b3b16b0d5747.svg",
+        "sha256": "b3b16b0d57476d7c163a23116d454b6c5e877d3167edff4e3f4d9b76677e7b56",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EscudonovodoCriciumaEC.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Criciúma Esporte Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2024-lista-clubes"
       ]
@@ -405,7 +440,14 @@
       "state": "MT",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/cuiaba-074e518a4a46.svg",
+        "sha256": "074e518a4a46c460e9694f22263ebff159caee7728c03ce2894f57916fcf3dbd",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_Esporte_Clube.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Cuiabá Esporte Clube; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]
@@ -418,7 +460,14 @@
       "state": "MG",
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/america_mg-29f0d85c7530.svg",
+        "sha256": "29f0d85c7530a3fcc5aa7e1e7409f5028a5527dec3f57688ec51f3eab9bba6a6",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_%28Belo_Horizonte%2C_Minas_Gerais%29_logo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "América Futebol Clube (Belo Horizonte); Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]

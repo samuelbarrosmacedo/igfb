@@ -103,7 +103,11 @@ class SerieAIdentityReviewTests(unittest.TestCase):
         public_ids = {c["id"] for c in after["observatory.json"]["clubs"]}
         self.assertFalse(public_ids & {c["id"] for c in report["proposed_catalog_clubs"]})
         self.assertEqual(len(report["catalog_registered_from_proposals"]), 7)
-        self.assertTrue(set(report["catalog_registered_from_proposals"]) <= public_ids)
+        registered = {c["id"]: c for c in after["observatory.json"]["clubs"]
+                      if c["id"] in report["catalog_registered_from_proposals"]}
+        self.assertEqual(set(registered), set(report["catalog_registered_from_proposals"]))
+        self.assertTrue(all(c["crest"]["source_url"].startswith("https://commons.wikimedia.org/wiki/File:")
+                            and "PD-textlogo" in c["crest"]["license"] for c in registered.values()))
 
     def test_alias_cannot_repeat_same_club_in_an_edition(self):
         ids = {r["club_id_candidate"] for r in self.report["rows"] if r["status"] == "catalog_candidate"}
