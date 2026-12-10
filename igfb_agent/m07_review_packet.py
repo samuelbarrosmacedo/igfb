@@ -70,6 +70,14 @@ def render_packet(summary):
         f"{score(t['penalties'])} | {lib_sources(t)} |"
         for e in lib_semis["editions"] for t in e["ties"]
     )
+    sul = summary["sul_americana_finals"]
+    if sul["approved_results"] != 0 or sul["ranking_authorized"] is not False:
+        raise ValueError("Finais da Sul-Americana têm escopo somente documental")
+    sul_rows = "\n".join(
+        f"| {e['year']} | {e['winner']} | {e['runner_up']} | {score(e['score'])} | "
+        f"{score(e['penalties'])} | [Fonte primária]({e['source_url']}) |"
+        for e in sul["editions"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -111,13 +119,23 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-{lib_semis["ties_documented"]}/10 chaves documentadas de 2021 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+{lib_semis["ties_documented"]}/10 chaves documentadas de 2021 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As dez chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 {lib_semifinal_rows}
 
 O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
+
+## Finais da Copa Sul-Americana
+
+{len(sul["editions"])}/5 finais conferidas de 2021 a 2025, com {sul["brazilian_results_documented"]} resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). Placar da partida e pênaltis ficam separados. Clubes estrangeiros aparecem apenas como contexto.
+
+| Edição | Campeão | Vice | Placar | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- |
+{sul_rows}
+
+Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.
 
 ## Terceiro e quarto lugares da Série A
 
