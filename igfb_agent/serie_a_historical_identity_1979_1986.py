@@ -9,6 +9,9 @@ from .serie_a_historical_identity_1988_1990 import SOURCES as LATE_SOURCES
 from .serie_a_historical_identity_extension import IDENTITY_SOURCES as EARLY_SOURCES
 
 SOURCES = {
+    "santo_andre": "https://ecsantoandre.com.br/futebol/historia.php",
+    "catuense": "https://www.fbf.org.br/noticias/detalhe/10152",
+    "auto_esporte_pi": "https://www.rsssfbrasil.com/tablesfq/pi1984.htm",
     **{k: LATE_SOURCES[k] for k in ("america_gb", "goias", "nautico", "santa_cruz")},
     "joinville": "https://jec.com.br/o-clube/",
     "paysandu": "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4",
@@ -226,7 +229,8 @@ KEY_YEARS = {
         "colorado_curitiba", "uberaba", "americano_campos", "botafogo_ribeirao"},
     1984: {"america_gb", "goias", "nautico", "santa_cruz"} | {"nacional_am", "ferroviario_ce", "anapolina",
         "tuna_luso", "crb", "treze", "abc", "confianca", "operario_campo_grande", "brasilia_ec",
-        "brasil_pelotas", "operario_varzea_grande", "moto_club"},
+        "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
+        "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
@@ -292,7 +296,14 @@ UBERABA_COORD_1981 = ("UBERABA Sport Club", "Uberaba-MG", None, "MG", "Uberaba")
 
 
 GUIDE_1984 = "https://placar.com.br/revista/edicao-714/"
+UBERLANDIA_1984 = ("UBERLÂNDIA Esporte Clube", "Uberlândia-MG", None, "MG", "Uberlândia")
+TACA_CBF_1984_REPORT = "https://placar.com.br/revista/edicao-725/pagina/52/"
 GUIDE_COORDS_1984 = {
+    ("Esporte Clube SANTO ANDRÉ", None, None, "SP", "Santo André"): ("santo_andre", "D"),
+    ("Associação Esportiva CATUENSE", None, "Alagoinhas", "BA", "Catuense"): ("catuense", "D"),
+    ("RIO BRANCO Atlético Clube", None, "Cariacica", "ES", "Rio Branco"): ("rio_branco_es", "F"),
+    ("JOINVILLE Esporte Clube", None, None, "SC", "Joinville"): ("joinville", "G"),
+    ("AUTO ESPORTE Clube", None, "Teresina", "PI", "Auto Esporte"): ("auto_esporte_pi", "H"),
     ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): ("operario_campo_grande", "E"),
     ("BRASÍLIA Esporte Clube", None, None, "DF", "Brasília"): ("brasilia_ec", "E"),
     ("Grêmio Esportivo BRASIL", None, "Pelotas", "RS", "Brasil (Pelotas)"): ("brasil_pelotas", "F"),
@@ -379,6 +390,12 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                                            1, group, "state_roster", match_label):
                     raise ValueError("Coordenada de ingresso de 1984 divergente")
                 slot, matchday_anchor = guide_slot, GUIDE_1984
+            if year == 1984 and coord == UBERLANDIA_1984:
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                                       row.get("entry_route"), row.get("group_match_label")) != (
+                                           3, "Q", "current_taca_cbf_to_third_phase", label):
+                    raise ValueError("Coordenada de ingresso do Uberlândia em 1984 divergente")
+                slot, matchday_anchor = "uberlandia", TACA_CBF_1984_REPORT
             cid = row["club_id"]
             if coord == ("Criciúma EC", "SC", None, "SC", "Criciúma") and (
                 year != 1986 or row.get("entry_route") != "parallel_to_main"

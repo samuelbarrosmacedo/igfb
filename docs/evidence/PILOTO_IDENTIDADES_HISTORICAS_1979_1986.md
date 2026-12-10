@@ -44,8 +44,8 @@ município. Nacional-AM e Ferroviário-CE exigem as coordenadas de Manaus e
 Fortaleza, respectivamente. Os Américas mineiro, potiguar e carioca têm
 coordenadas e identidades distintas.
 
-Em 1984 e 1986, o registro de Joinville não traz a cidade, então ficou fora
-das propostas deste lote. Em 1986, quando existir uma referência literal
+Em 1986, o registro de Joinville não traz a cidade e fica fora das propostas deste lote.
+Para a exceção documentada de 1984, veja abaixo. Em 1986, quando existir uma referência literal
 de ingresso, ela prevalece sobre o nome já normalizado pelo relatório.
 Nomes parecidos, localidades e campeonatos distintos não são unidos.
 Não altera catálogo, aprovação, publicações ou ranking.
@@ -108,3 +108,9 @@ O [Guia CB da Placar de 27/1/1984](https://placar.com.br/revista/edicao-714/) in
 ## Taça de Ouro de 1984: Bangu e grupos E a H
 
 O [índice do Guia CB da Placar](https://placar.com.br/revista/edicao-714/) corrobora o Bangu (pp. 12–14), Operário-MS e Brasília (pp. 36, 39 e 48), Brasil de Pelotas (pp. 50 e 53), Operário-MT (pp. 58, 59 e 64) e Moto Clube (pp. 66, 67 e 69). Com a ficha arquivada e as fontes institucionais, o Bangu fica ligado ao seu registro existente do catálogo; os demais são propostas documentais. Preservados os grupos B, E, E, F, G e H, a entrada estadual, o município não informado no registro de Brasília e as grafias distintas de Brasil na tabela e nas partidas. Não há pontuação nova.
+
+## Taça de Ouro de 1984: encerramento das identidades
+
+O [índice da Placar nº 714](https://placar.com.br/revista/edicao-714/) identifica Santo André e Catuense (grupo D no arquivo), Rio Branco capixaba (F), Joinville (G) e Auto Esporte (H). As fontes de identidade incluem o [Santo André](https://ecsantoandre.com.br/futebol/historia.php), a [Federação Bahiana](https://www.fbf.org.br/noticias/detalhe/10152), a [Federação do Espírito Santo](https://www.futebolcapixaba.com/arquivo/historia-9/), o [Joinville](https://jec.com.br/o-clube/) e o [inventário estadual piauiense](https://www.rsssfbrasil.com/tablesfq/pi1984.htm), este último da mesma rede RSSSF e não contado como fonte independente. Para Joinville, nome completo, UF, grupo e guia contemporâneo sustentam o vínculo sem preencher a cidade nula do registro; o mesmo vale para o município não informado do Santo André. Auto Esporte é o de Teresina-PI, não o paraibano. O nome literal Associação Esportiva Catuense permanece como no arquivo; a FBF usa Associação Desportiva para a fundação e confirma Alagoinhas.
+
+O [relato contemporâneo da Placar nº 725](https://placar.com.br/revista/edicao-725/pagina/52/) e a [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-d/a/titulo-da-serie-d-eleva-o-uberlandia-a-bicampeao-nacional) corroboram o título do Uberlândia na Taça CBF de 1984. A ficha arquivada comprova seu ingresso na fase 3 da Ouro, grupo Q; não se confunde o título de acesso com participação na fase inicial. As 41 identidades de 1984 ficam documentadas (18 do catálogo, 23 propostas). Sem pontuação ou homologação esportiva nova.
