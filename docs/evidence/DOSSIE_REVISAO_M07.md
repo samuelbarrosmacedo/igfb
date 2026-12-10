@@ -21,10 +21,12 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 
 ## Terceiro e quarto lugares da Série A
 
-12/12 colocações conferidas no lote de 2020 a 2025 pelas mesmas tabelas finais CBF/RSSSF abaixo. Os nomes na tabela são IDs do catálogo. A referência de cada edição fica no [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json); os hashes identificam as fontes usadas no cruzamento, não uma aprovação esportiva.
+16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
 
 | Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
 | --- | --- | --- |
+| 2018 | internacional | gremio |
+| 2019 | palmeiras | gremio |
 | 2020 | atletico_mg | sao_paulo |
 | 2021 | palmeiras | fortaleza |
 | 2022 | fluminense | corinthians |
@@ -32,7 +34,13 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | 2024 | flamengo | fortaleza |
 | 2025 | cruzeiro | mirassol |
 
-Esse denominador cobre só o lote recente; 2003 a 2019 têm 17 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
+Fontes do lote de 2018–2019:
+- 2018: [CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2018.htm); SHA-256 do original RSSSF: `95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329`.
+- 2019: [CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019) e [RSSSF](https://www.rsssf.org/tablesb/braz2019.html); SHA-256 do original RSSSF: `e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751`.
+
+Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: o mesmo documento também inclui Série B e tabelas parciais.
+
+Esse denominador cobre só o lote recente; 2003 a 2017 têm 15 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
 ## Fila finita de participação ordinária: 2020–2025
 
