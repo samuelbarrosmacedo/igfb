@@ -76,7 +76,7 @@ def render_packet(summary):
     sul_rows = "\n".join(
         f"| {e['year']} | {e['winner']} | {e['runner_up']} | {score(e['score'])} | "
         f"{' / '.join(score(leg) for leg in e['legs']) if e['legs'] else 'jogo único'} | "
-        f"{score(e['penalties'])} | [Fonte primária]({e['source_url']}) |"
+        f"{score(e['penalties'])} | {score(e['away_goals'])} | [Fonte primária]({e['source_url']}) |"
         for e in sul["editions"]
     )
     exc = summary["sul_americana_exceptional_finals"]
@@ -86,6 +86,10 @@ def render_packet(summary):
     if ((interrupted["year"], interrupted["resolution"]) != (2012, "interrupted_return_leg")
             or (administrative["year"], administrative["resolution"]) != (2016, "administrative_award_without_play")):
         raise ValueError("A edição e o tipo de cada exceção devem permanecer separados")
+    completed_years = [e["year"] for e in sul["editions"]]
+    coverage = completed_years + [interrupted["year"], administrative["year"]]
+    if sorted(coverage) != list(range(2002, 2026)):
+        raise ValueError("Cada edição de 2002 a 2025 exige um único registro")
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -137,11 +141,13 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-{len(sul["editions"])} finais conferidas: 2008, 2009, 2010, 2013 e 2017 a 2025. São {sul["brazilian_results_documented"]} resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
+Cobertura documental de {len(coverage)}/24 edições de 2002 a 2025: {len(completed_years)} finais disputadas até o fim e dois casos excepcionais abaixo. São {sul["brazilian_results_documented"]} resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
-| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
-| --- | --- | --- | --- | --- | --- | --- |
+| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Gols fora | Evidência |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 {sul_rows}
+
+Em 2005, o placar de ida segue o Boca Juniors e o acervo histórico (1–1); o retrospecto da [AFA](https://www.afa.com.ar/a/posts/todos-los-campeones-argentinos-de-la-copa-sudamericana-) diverge nessa linha. Em 2007, o Arsenal foi campeão com 4–4 no agregado e 3–2 em gols fora; não houve pênaltis. O desempate está restrito àquela edição.
 
 Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo não entram nessa contagem de partidas completas.
 

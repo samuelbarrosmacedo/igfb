@@ -59,23 +59,34 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-13 finais conferidas: 2008, 2009, 2010, 2013 e 2017 a 2025. São 12 resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
+Cobertura documental de 24/24 edições de 2002 a 2025: 22 finais disputadas até o fim e dois casos excepcionais abaixo. São 12 resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
-| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2008 | Internacional (PA) | Estudiantes (LP) | 2–1 | 1–0 / 1–1 | não | [Fonte primária](https://internacional.com.br/clube/titulos/campeao-invicto-da-copa-sul-americana) |
-| 2009 | LDU (Quito) | Fluminense | 5–4 | 5–1 / 0–3 | não | [Fonte primária](https://www.fluminense.com.br/noticia/meia-marquinho-recorda-atmosfera-sensacional-no-ultimo-jogo-com-ldu) |
-| 2010 | Independiente | Goiás | 3–3 | 0–2 / 3–1 | 5–3 | [Fonte primária](https://antigo.goiasec.com.br/o-clube/goias-esporte-clube/apresentacao/) |
-| 2013 | Lanús | Ponte Preta | 3–1 | 1–1 / 2–0 | não | [Fonte primária](https://www.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020-port.pdf#page=21) |
-| 2017 | Independiente | Flamengo | 3–2 | 2–1 / 1–1 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22) |
-| 2018 | Athletico Paranaense | Junior (Barranquilla) | 2–2 | 1–1 / 1–1 | 4–3 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/barranquilla-sede-de-la-final-de-la-conmebol-sudamericana-2026) |
-| 2019 | Independiente del Valle | Colón (Santa Fe) | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/independiente-del-valle-avisa-elimino-a-tolima-y-va-por-el-campeon-defensor-en-cuartos) |
-| 2020 | Defensa y Justicia | Lanús | 3–0 | jogo único | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/la-formula-de-lanus-para-sonar-con-la-gloria-eterna) |
-| 2021 | Athletico Paranaense | RB Bragantino | 1–0 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) |
-| 2022 | Independiente del Valle | São Paulo | 2–0 | jogo único | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14) |
-| 2023 | LDU (Quito) | Fortaleza | 1–1 | jogo único | 4–3 | [Fonte primária](https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/) |
-| 2024 | Racing Club | Cruzeiro | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
-| 2025 | Lanús | Atlético Mineiro | 0–0 | jogo único | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
+| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Gols fora | Evidência |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2002 | San Lorenzo | Atlético Nacional | 4–0 | 4–0 / 0–0 | não | não | [Fonte primária](https://www.afa.com.ar/a/posts/todos-los-campeoes-argentinos-de-la-copa-sudamericana-) |
+| 2003 | Cienciano | River Plate | 4–3 | 3–3 / 1–0 | não | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=21) |
+| 2004 | Boca Juniors | Bolívar | 2–1 | 0–1 / 2–0 | não | não | [Fonte primária](https://www.afa.com.ar/a/posts/todos-los-campeoes-argentinos-de-la-copa-sudamericana-) |
+| 2005 | Boca Juniors | Pumas UNAM | 2–2 | 1–1 / 1–1 | 4–3 | não | [Fonte primária](https://www.bocajuniors.com.ar/copas/copa-sudamericana) |
+| 2006 | Pachuca | Colo Colo | 3–2 | 1–1 / 2–1 | não | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=21) |
+| 2007 | Arsenal | América (Cd. México) | 4–4 | 3–2 / 1–2 | não | 3–2 | [Fonte primária](https://www.afa.com.ar/a/posts/todos-los-campeoes-argentinos-de-la-copa-sudamericana-) |
+| 2008 | Internacional (PA) | Estudiantes (LP) | 2–1 | 1–0 / 1–1 | não | não | [Fonte primária](https://internacional.com.br/clube/titulos/campeao-invicto-da-copa-sul-americana) |
+| 2009 | LDU (Quito) | Fluminense | 5–4 | 5–1 / 0–3 | não | não | [Fonte primária](https://www.fluminense.com.br/noticia/meia-marquinho-recorda-atmosfera-sensacional-no-ultimo-jogo-com-ldu) |
+| 2010 | Independiente | Goiás | 3–3 | 0–2 / 3–1 | 5–3 | não | [Fonte primária](https://antigo.goiasec.com.br/o-clube/goias-esporte-clube/apresentacao/) |
+| 2011 | Universidad de Chile | LDU (Quito) | 4–0 | 1–0 / 3–0 | não | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=21) |
+| 2013 | Lanús | Ponte Preta | 3–1 | 1–1 / 2–0 | não | não | [Fonte primária](https://www.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020-port.pdf#page=21) |
+| 2014 | River Plate | Atlético Nacional | 3–1 | 1–1 / 2–0 | não | não | [Fonte primária](https://www.afa.com.ar/a/posts/todos-los-campeoes-argentinos-de-la-copa-sudamericana-) |
+| 2015 | Ind. Santa Fe | Huracan (Bs. Aires) | 0–0 | 0–0 / 0–0 | 3–1 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=21) |
+| 2017 | Independiente | Flamengo | 3–2 | 2–1 / 1–1 | não | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22) |
+| 2018 | Athletico Paranaense | Junior (Barranquilla) | 2–2 | 1–1 / 1–1 | 4–3 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/barranquilla-sede-de-la-final-de-la-conmebol-sudamericana-2026) |
+| 2019 | Independiente del Valle | Colón (Santa Fe) | 3–1 | jogo único | não | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/independiente-del-valle-avisa-elimino-a-tolima-y-va-por-el-campeon-defensor-en-cuartos) |
+| 2020 | Defensa y Justicia | Lanús | 3–0 | jogo único | não | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/la-formula-de-lanus-para-sonar-con-la-gloria-eterna) |
+| 2021 | Athletico Paranaense | RB Bragantino | 1–0 | jogo único | não | não | [Fonte primária](https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) |
+| 2022 | Independiente del Valle | São Paulo | 2–0 | jogo único | não | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14) |
+| 2023 | LDU (Quito) | Fortaleza | 1–1 | jogo único | 4–3 | não | [Fonte primária](https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/) |
+| 2024 | Racing Club | Cruzeiro | 3–1 | jogo único | não | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
+| 2025 | Lanús | Atlético Mineiro | 0–0 | jogo único | 5–4 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
+
+Em 2005, o placar de ida segue o Boca Juniors e o acervo histórico (1–1); o retrospecto da [AFA](https://www.afa.com.ar/a/posts/todos-los-campeones-argentinos-de-la-copa-sudamericana-) diverge nessa linha. Em 2007, o Arsenal foi campeão com 4–4 no agregado e 3–2 em gols fora; não houve pênaltis. O desempate está restrito àquela edição.
 
 Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo não entram nessa contagem de partidas completas.
 
