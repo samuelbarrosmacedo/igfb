@@ -99,10 +99,15 @@ São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 ## Finais da Recopa Sul-Americana
 
-5/5 edições no recorte 2021–2025, com 6 resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF](https://rsssf.org/sacups/recopa.html) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. Em 2023, a RSSSF também documenta o placar da volta e os pênaltis.
+10/10 edições no recorte 2016–2025, com 10 resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF](https://rsssf.org/sacups/recopa.html) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. A RSSSF complementa os placares das fontes primárias. A final de 2016 não teve clube brasileiro. A Chapecoense foi vice da Recopa em 2017, disputada em campo, distinta da Sul-Americana de 2016.
 
 | Edição | Rótulo RSSSF | Campeão | Vice | Ida / volta | Agregado | Pênaltis | Fontes primárias |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2016 | 2015 | River Plate | Independiente Santa Fe | 0–0 / 2–1 | 2–1 | não | [Fonte 1](https://www.afa.com.ar/es/posts/a-diez-anos-de-una-nueva-conquista-internacional) |
+| 2017 | 2016 | Atlético Nacional | Chapecoense | 1–2 / 4–1 | 5–3 | não | [Fonte 1](https://atlnacional.com.co/septima-corona-internacional/) |
+| 2018 | 2017 | Grêmio | Independiente | 1–1 / 0–0 | 1–1 | 5–4 | [Fonte 1](https://www.gremio.net/noticias/detalhes/21220) · [Fonte 2](https://www.afa.com.ar/11984/posts/independiente-perdio-ante-gremio) |
+| 2019 | 2018 | River Plate | Athletico Paranaense | 0–1 / 3–0 | 3–1 | não | [Fonte 1](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 2020 | 2019 | Flamengo | Independiente del Valle | 2–2 / 3–0 | 5–2 | não | [Fonte 1](https://images.flamengo.com.br/public/arquivos/transparencia/112/1620491851038.pdf#page=3) · [Fonte 2](https://www.independientedelvalle.com/noticias-novedades/idv-salvo-el-empate-ante-flamengo/) · [Fonte 3](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
 | 2021 | 2020 | Defensa y Justicia | Palmeiras | 1–2 / 2–1 | 3–3 | 4–3 | [Fonte 1](https://www.palmeiras.com.br/noticias/nos-penaltis-palmeiras-e-superado-na-final-da-recopa-pelo-defensa-y-justicia/) · [Fonte 2](https://palmeiras.com.br/noticias/palmeiras-supera-flamengo-em-brasilia-e-conquista-inedita-supercopa-do-brasil/) |
 | 2022 | 2021 | Palmeiras | Athletico Paranaense | 2–2 / 2–0 | 4–2 | não | [Fonte 1](https://www.palmeiras.com.br/noticias/palmeiras-bate-athletico-pr-em-casa-por-2-a-0-e-conquista-inedita-recopa/) · [Fonte 2](https://palmeiras.com.br/noticias/palmeiras-empata-no-fim-com-athletico-em-curitiba-e-decide-titulo-inedito-em-casa/) |
 | 2023 | 2022 | Independiente del Valle | Flamengo | 1–0 / 0–1 | 1–1 | 5–4 | [Fonte 1](https://www.independientedelvalle.com/noticias-novedades/victoria-de-idv-frente-a-flamengo/) · [Fonte 2](https://www.independientedelvalle.com/noticias-novedades/idv-campeon-de-la-recopa-2023/) |

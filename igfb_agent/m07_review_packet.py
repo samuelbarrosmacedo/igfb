@@ -170,7 +170,7 @@ São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 ## Finais da Recopa Sul-Americana
 
-{len(recopa["editions"])}/5 edições no recorte 2021–2025, com {len(recopa["brazilian_results"])} resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF]({recopa["rsssf"]}) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. Em 2023, a RSSSF também documenta o placar da volta e os pênaltis.
+{len(recopa["editions"])}/10 edições no recorte 2016–2025, com {len(recopa["brazilian_results"])} resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF]({recopa["rsssf"]}) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. A RSSSF complementa os placares das fontes primárias. A final de 2016 não teve clube brasileiro. A Chapecoense foi vice da Recopa em 2017, disputada em campo, distinta da Sul-Americana de 2016.
 
 | Edição | Rótulo RSSSF | Campeão | Vice | Ida / volta | Agregado | Pênaltis | Fontes primárias |
 | --- | --- | --- | --- | --- | --- | --- | --- |
