@@ -59,15 +59,19 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-5/5 finais conferidas de 2021 a 2025, com 6 resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). Placar da partida e pênaltis ficam separados. Clubes estrangeiros aparecem apenas como contexto.
+9/9 finais conferidas de 2017 a 2025, com 8 resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
-| Edição | Campeão | Vice | Placar | Pênaltis | Evidência |
-| --- | --- | --- | --- | --- | --- |
-| 2021 | Athletico Paranaense | RB Bragantino | 1–0 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) |
-| 2022 | Independiente del Valle | São Paulo | 2–0 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14) |
-| 2023 | LDU (Quito) | Fortaleza | 1–1 | 4–3 | [Fonte primária](https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/) |
-| 2024 | Racing Club | Cruzeiro | 3–1 | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
-| 2025 | Lanús | Atlético Mineiro | 0–0 | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
+| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2017 | Independiente | Flamengo | 3–2 | 2–1 / 1–1 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22) |
+| 2018 | Athletico Paranaense | Junior (Barranquilla) | 2–2 | 1–1 / 1–1 | 4–3 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/barranquilla-sede-de-la-final-de-la-conmebol-sudamericana-2026) |
+| 2019 | Independiente del Valle | Colón (Santa Fe) | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/independiente-del-valle-avisa-elimino-a-tolima-y-va-por-el-campeon-defensor-en-cuartos) |
+| 2020 | Defensa y Justicia | Lanús | 3–0 | jogo único | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/la-formula-de-lanus-para-sonar-con-la-gloria-eterna) |
+| 2021 | Athletico Paranaense | RB Bragantino | 1–0 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario) |
+| 2022 | Independiente del Valle | São Paulo | 2–0 | jogo único | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14) |
+| 2023 | LDU (Quito) | Fortaleza | 1–1 | jogo único | 4–3 | [Fonte primária](https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/) |
+| 2024 | Racing Club | Cruzeiro | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
+| 2025 | Lanús | Atlético Mineiro | 0–0 | jogo único | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
 
 Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.
 

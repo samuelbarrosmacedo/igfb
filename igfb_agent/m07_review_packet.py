@@ -75,6 +75,7 @@ def render_packet(summary):
         raise ValueError("Finais da Sul-Americana têm escopo somente documental")
     sul_rows = "\n".join(
         f"| {e['year']} | {e['winner']} | {e['runner_up']} | {score(e['score'])} | "
+        f"{' / '.join(score(leg) for leg in e['legs']) if e['legs'] else 'jogo único'} | "
         f"{score(e['penalties'])} | [Fonte primária]({e['source_url']}) |"
         for e in sul["editions"]
     )
@@ -129,10 +130,10 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-{len(sul["editions"])}/5 finais conferidas de 2021 a 2025, com {sul["brazilian_results_documented"]} resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). Placar da partida e pênaltis ficam separados. Clubes estrangeiros aparecem apenas como contexto.
+{len(sul["editions"])}/9 finais conferidas de 2017 a 2025, com {sul["brazilian_results_documented"]} resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
-| Edição | Campeão | Vice | Placar | Pênaltis | Evidência |
-| --- | --- | --- | --- | --- | --- |
+| Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- | --- |
 {sul_rows}
 
 Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.

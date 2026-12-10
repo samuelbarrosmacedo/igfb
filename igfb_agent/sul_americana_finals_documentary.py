@@ -1,4 +1,4 @@
-"""Conferência das finais únicas da Sul-Americana 2021–25, sem pontuação."""
+"""Conferência das finais da Sul-Americana 2017–25, sem pontuação."""
 from hashlib import sha256
 from html import unescape
 from pathlib import Path
@@ -11,17 +11,33 @@ RSSSF = "https://rsssf.org/sacups/sudamcup.html"
 CLUBS = {
     "Athletico Paranaense": "athletico_pr", "RB Bragantino": "bragantino",
     "São Paulo": "sao_paulo", "Fortaleza": "fortaleza",
-    "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg",
+    "Flamengo": "flamengo", "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg",
 }
 # Vencedor × vencido. Placar da partida e disputa por pênaltis separados.
+# Os dois jogos de 2017–18 são tratados sem impor uma ordem de clubes
+# ao texto da fonte. A linha de 2018 começa pelo vice.
+TWO_LEGS = {
+    2017: ("Independiente", "Flamengo", ((2, 1), (1, 1)), None,
+           "https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22"),
+    2018: ("Athletico Paranaense", "Junior (Barranquilla)", ((1, 1), (1, 1)), (4, 3),
+           "https://gol.conmebol.com/sudamericana/es/news/barranquilla-sede-de-la-final-de-la-conmebol-sudamericana-2026"),
+}
 FINALS = {
+    2019: ("Independiente del Valle", "Colón (Santa Fe)", (3, 1), None, "https://gol.conmebol.com/libertadores/es/news/independiente-del-valle-avisa-elimino-a-tolima-y-va-por-el-campeon-defensor-en-cuartos"),
+    2020: ("Defensa y Justicia", "Lanús", (3, 0), None, "https://gol.conmebol.com/libertadores/es/news/la-formula-de-lanus-para-sonar-con-la-gloria-eterna"),
     2021: ("Athletico Paranaense", "RB Bragantino", (1, 0), None, "https://gol.conmebol.com/sudamericana/en/news/red-bull-bragantino-en-la-conmebol-sudamericana-2026-resultados-plantel-y-calendario"),
     2022: ("Independiente del Valle", "São Paulo", (2, 0), None, "https://cdn.conmebol.com/wp-content/uploads/2023/01/Informe-Medico-Antidopaje-2022-POR-CONMEBOL.pdf#page=14"),
     2023: ("LDU (Quito)", "Fortaleza", (1, 1), (4, 3), "https://fortaleza1918.com.br/fortaleza-e-vice-campeao-da-conmebol-sudamericana/"),
     2024: ("Racing Club", "Cruzeiro", (3, 1), None, "https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506"),
     2025: ("Lanús", "Atlético Mineiro", (0, 0), (5, 4), "https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana"),
 }
-ROW = re.compile(r"^(202[1-5]) +(.+?) +([0-9]+)-([0-9]+) +(.+?)(?: +\[([0-9]+)-([0-9]+) pen\])? *$")
+ROW = re.compile(r"^(2019|202[0-5]) +(.+?) +([0-9]+)-([0-9]+) +(.+?)(?: +\[([0-9]+)-([0-9]+) pen\])? *$")
+
+
+TIE_ROW = re.compile(
+    r"^(201[78]) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +(.+?)(?: +\[(\d+)-(\d+) pen\])? *$"
+)
+YEARS = tuple(range(2017, 2026))
 
 
 def decode_finals(raw):
@@ -34,7 +50,23 @@ def decode_finals(raw):
     rows = {}
     for line in section.splitlines():
         line = unescape(re.sub(r"<[^>]*>", "", line)).strip()
-        if not re.match(r"^202[1-5]\b", line):
+        if re.match(r"^201[78]\b", line):
+            match = TIE_ROW.fullmatch(line)
+            if not match:
+                raise ValueError(f"Final de ida e volta ambígua: {line}")
+            year, first, g1, a1, g2, a2, second, p1, p2 = match.groups()
+            year = int(year)
+            if year in rows:
+                raise ValueError(f"Final duplicada: {year}")
+            legs = ((int(g1), int(a1)), (int(g2), int(a2)))
+            pens = (int(p1), int(p2)) if p1 is not None else None
+            if year == 2018:
+                first, second = second, first
+                legs = tuple((b, a) for a, b in legs)
+                pens = pens[::-1] if pens is not None else None
+            rows[year] = (first, second, legs, pens)
+            continue
+        if not re.match(r"^(2019|202[0-5])\b", line):
             continue
         match = ROW.fullmatch(line)
         if not match:
@@ -45,7 +77,7 @@ def decode_finals(raw):
             raise ValueError(f"Final duplicada: {year}")
         pens = (int(pen_for), int(pen_against)) if pen_for is not None else None
         rows[year] = (winner, runner, (int(goals_for), int(goals_against)), pens)
-    if sorted(rows) != list(FINALS):
+    if tuple(sorted(rows)) != YEARS:
         raise ValueError("Cobertura de finais incompleta")
     return rows
 
@@ -53,10 +85,13 @@ def decode_finals(raw):
 def build_documentary_finals(root=ROOT):
     rows = decode_finals((Path(root) / ARCHIVE).read_bytes())
     editions = []
-    for year, (*result, url) in FINALS.items():
+    for year, (*result, url) in (TWO_LEGS | FINALS).items():
         if rows[year] != tuple(result):
             raise ValueError(f"Fontes divergem na final de {year}")
         winner, runner, score, penalties = result
+        legs = score if year in TWO_LEGS else None
+        if legs is not None:
+            score = tuple(sum(goals) for goals in zip(*legs))
         if penalties is None and score[0] <= score[1] or penalties is not None and (
             score[0] != score[1] or penalties[0] <= penalties[1]
         ):
@@ -65,7 +100,7 @@ def build_documentary_finals(root=ROOT):
                  for club, outcome in ((winner, "champion"), (runner, "runner_up"))
                  if club in CLUBS]
         editions.append({"year": year, "winner": winner, "runner_up": runner,
-                         "score": score, "penalties": penalties, "source_url": url,
+                         "score": score, "legs": legs, "penalties": penalties, "source_url": url,
                          "brazilian_results": clubs})
     return {"editions": editions, "approved_results": 0, "ranking_authorized": False,
             "brazilian_results_documented": sum(len(e["brazilian_results"]) for e in editions)}
