@@ -1,0 +1,5 @@
+# Série A de 2021: conferência da participação documental
+
+A [classificação final da CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021), já registrada como `cbf-a-final-2021`, concorda nas 20 posições e em todos os números da [tabela final publicada em rsssf.org](https://www.rsssf.org/tablesb/braz2021.html). A [transcrição normalizada](serie-a-2021-rsssf-org-final.json) registra os números e as identidades, não é uma cópia dos bytes da fonte. O arquivo brasileiro RSSSF preservado como `rsssf-a-2021` continua sem uma tabela final completa; não foi substituído nem contado como outra confirmação.
+
+São 16 vínculos de catálogo e quatro identidades propostas (América-MG, Atlético-GO, Cuiabá e Chapecoense). A própria [CBF diferencia América-MG e Atlético-GO](https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-a/competicoes-campeonato-brasileiro-serie-a-jogos/2021-42-1-380), que terminaram respectivamente em 8º e 9º com os mesmos 53 pontos. O teste conserva as procedências distintas e compara números e IDs clube a clube. A conferência não homologa elegibilidade, pontos nem ranking.
