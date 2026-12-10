@@ -40,7 +40,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais no acervo e {lib["accepted_internal_results"]} resultados de clubes brasileiros com aceite interno reproduzido ({lib["accepted_internal_outcomes"]["champion"]} campeões e {lib["accepted_internal_outcomes"]["runner_up"]} vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
-Conferência documental complementar: 80 ocorrências clube-temporada em quatro tabelas finais ([2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF não altera o aceite de elegibilidade.
+Conferência documental complementar: 100 ocorrências clube-temporada em cinco tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF não altera o aceite de elegibilidade.
 
 ## Contextos que ficam fora da participação ordinária
 
