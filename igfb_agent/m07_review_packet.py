@@ -57,6 +57,8 @@ Conferência documental: {cross["occurrences"]} ocorrências clube-temporada em 
 
 {cross["catalog_links"]} ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. {deferred} Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
+O [registro factual versionado](presencas-documentais-serie-a-2020-2025.json) identifica somente os pares edição/clube e os dois documentos confrontados por edição. SHA-256 distingue bytes originais do acervo de transcrições versionadas. Para reproduzir: `python -m igfb_agent.serie_a_documentary_crosscheck`. O registro não inclui elegibilidade decidida, homologação esportiva nem pontuação.
+
 ## Contextos que ficam fora da participação ordinária
 
 - [1987](PILOTO_CONTEXTO_MODULOS_1987.md): Verde, {verde["played_clubs"]} clubes e {verde["first_stage_matches"]} jogos na fase inicial; Amarelo, {amarelo["played_clubs"]} e {amarelo["first_stage_matches"]}. Não equiparar presença modular a participação ordinária.

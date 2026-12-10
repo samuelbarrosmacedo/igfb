@@ -1,5 +1,6 @@
-"""Reconcile the finite 2020–2025 evidence batch without materializing results."""
+"""Reconcile the finite 2020–2025 evidence batch without materializing sporting results."""
 from collections import Counter
+from hashlib import sha256
 import json
 from pathlib import Path
 
@@ -13,11 +14,11 @@ IDENTITY_STATES = {"catalog_candidate", "proposed_identity_candidate"}
 RSSSF_2021 = "https://www.rsssf.org/tablesb/braz2021.html"
 
 
-def summarize_crosschecked_participations(root=ROOT):
+def _crosscheck(root):
     root = Path(root)
     tables = {t["year"]: t for t in build_review(root)["tables"] if t["year"] in YEARS}
     identities = build_identity_review(root)["rows"]
-    summaries, proposed_ids = {}, set()
+    summaries, proposed_ids, editions = {}, set(), []
     for year in YEARS:
         table = tables[year]
         if year == 2021:
@@ -30,7 +31,8 @@ def summarize_crosschecked_participations(root=ROOT):
             url = CBF_FINAL_URL.format(year) + ("/1779" if year == 2025 else "")
             expected_base = ("archived_rsssf", f"rsssf-a-{year}")
         path = root / f"docs/evidence/serie-a-{year}-{suffix}-final.json"
-        evidence = json.loads(path.read_text(encoding="utf-8"))
+        payload = path.read_bytes()
+        evidence = json.loads(payload)
         if (evidence["edition_id"] != table["edition_id"]
                 or (evidence["source_kind"], evidence["source_url"]) != (kind, url)
                 or (table["source_kind"], table["evidence_id"]) != expected_base
@@ -51,5 +53,34 @@ def summarize_crosschecked_participations(root=ROOT):
         proposed_ids.update(r["club_id_candidate"] for r in linked if r["status"] == "proposed_identity_candidate")
         summaries[year] = {"occurrences": len(linked), "catalog_links": counts["catalog_candidate"],
                            "identity_proposals": counts["proposed_identity_candidate"]}
+        editions.append({
+            "edition_id": table["edition_id"], "year": year,
+            "sources": [
+                {"url": table["source_url"], "sha256": table["sha256"],
+                 "digest_scope": table["digest_scope"], "evidence_id": table["evidence_id"]},
+                {"url": url, "sha256": sha256(payload).hexdigest(),
+                 "digest_scope": "repository_transcription_bytes",
+                 "repository_path": path.relative_to(root).as_posix()},
+            ],
+            "club_ids": sorted(by_position.values()),
+        })
     return {"by_year": summaries, "proposed_club_ids": sorted(proposed_ids), "ranking_authorized": False,
-            **{key: sum(s[key] for s in summaries.values()) for key in summaries[2020]}}
+            **{key: sum(s[key] for s in summaries.values()) for key in summaries[2020]}}, editions
+
+
+def summarize_crosschecked_participations(root=ROOT):
+    return _crosscheck(root)[0]
+
+
+def build_documentary_presence_ledger(root=ROOT):
+    """Materialize factual club/edition identity only; not scoring eligibility."""
+    summary, editions = _crosscheck(root)
+    if (summary["occurrences"], summary["catalog_links"], summary["identity_proposals"]) != (120, 120, 0):
+        raise ValueError("O lote factual exige 120 vínculos canônicos e nenhuma proposta")
+    return {"schema_version": 1, "scope": "serie_a_documentary_presence_2020_2025",
+            "approved_results": 0, "eligibility_decided": False, "ranking_authorized": False,
+            "total": summary["occurrences"], "editions": editions}
+
+
+if __name__ == "__main__":
+    print(json.dumps(build_documentary_presence_ledger(), ensure_ascii=False, indent=2))
