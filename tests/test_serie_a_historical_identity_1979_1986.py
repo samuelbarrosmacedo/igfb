@@ -4,6 +4,7 @@ from importlib import import_module
 import json
 import unittest
 
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_1979_1986 import KEY_YEARS, ROOT, build_overlay, build_review
 
@@ -14,7 +15,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         cls.reports = [import_module(f"igfb_agent.serie_a_participation_{y}").build_review() for y in KEY_YEARS]
         cls.archives = {r["year"]: r["archived_sha256"] for r in cls.reports}
         config = json.loads((ROOT / "config/observatory.json").read_text(encoding="utf-8"))
-        cls.catalog = {c["id"] for c in config["clubs"]}
+        cls.catalog = {c["id"] for c in config["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL
 
     def test_1983_matchday_anchors_preserve_group_and_source(self):
         rows = {p["club_id_candidate"]: p for p in build_review()["proposals"] if p["year"] == 1983}

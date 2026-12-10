@@ -25,14 +25,14 @@ Conferência documental: 120 ocorrências clube-temporada em 6 tabelas finais ([
 
 | Temporada | Presenças conferidas | Vínculos no catálogo | Identidades propostas |
 | --- | ---: | ---: | ---: |
-| 2020 | 20 | 18 | 2 |
-| 2021 | 20 | 16 | 4 |
-| 2022 | 20 | 15 | 5 |
-| 2023 | 20 | 17 | 3 |
-| 2024 | 20 | 17 | 3 |
+| 2020 | 20 | 20 | 0 |
+| 2021 | 20 | 20 | 0 |
+| 2022 | 20 | 20 | 0 |
+| 2023 | 20 | 20 | 0 |
+| 2024 | 20 | 20 | 0 |
 | 2025 | 20 | 20 | 0 |
 
-103 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As 17 restantes, referentes a 7 clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
+120 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As sete identidades documentadas foram cadastradas sem escudo e sem alterar a elegibilidade. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
 ## Contextos que ficam fora da participação ordinária
 

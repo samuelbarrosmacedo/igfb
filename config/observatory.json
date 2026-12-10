@@ -331,6 +331,97 @@
       "identity_source_ids": [
         "fpf-sao-caetano-identidade"
       ]
+    },
+    {
+      "id": "goias",
+      "name": "Goiás",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "GO",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2022-lista-clubes"
+      ]
+    },
+    {
+      "id": "atletico_go",
+      "name": "Atlético Goianiense",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "GO",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2022-lista-clubes"
+      ]
+    },
+    {
+      "id": "chapecoense",
+      "name": "Chapecoense",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SC",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2021-jogos-chapecoense"
+      ]
+    },
+    {
+      "id": "avai",
+      "name": "Avaí",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SC",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2022-lista-clubes"
+      ]
+    },
+    {
+      "id": "criciuma",
+      "name": "Criciúma",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SC",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2024-lista-clubes"
+      ]
+    },
+    {
+      "id": "cuiaba",
+      "name": "Cuiabá",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "MT",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2022-lista-clubes"
+      ]
+    },
+    {
+      "id": "america_mg",
+      "name": "América-MG",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "MG",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-serie-a-2022-lista-clubes"
+      ]
     }
   ],
   "competitions": [
@@ -824,6 +915,27 @@
       "publisher": "FERJ",
       "note": "Flamengo campeão e Fluminense vice na decisão de 2026.",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "cbf-serie-a-2022-lista-clubes",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2022",
+      "publisher": "CBF",
+      "note": "Confirma América-MG, Atlético-GO, Avaí, Cuiabá e Goiás com suas UFs.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "cbf-serie-a-2024-lista-clubes",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2024",
+      "publisher": "CBF",
+      "note": "Confirma Criciúma (SC) e separa Atlético-GO de Atlético-MG.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "cbf-serie-a-2021-jogos-chapecoense",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021?documento=Tabela+Detalhada",
+      "publisher": "CBF",
+      "note": "Jogos 101 e 277 identificam Chapecoense (SC).",
+      "checked_on": "2026-12-10"
     }
   ],
   "records": [

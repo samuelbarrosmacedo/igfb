@@ -2,6 +2,7 @@ from copy import deepcopy
 import json
 import unittest
 
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_1988_1990 import (
     ROOT, build_overlay, build_review, review_1988, review_1989, review_1990,
@@ -11,7 +12,7 @@ from igfb_agent.serie_a_historical_identity_1988_1990 import (
 class HistoricalIdentity1988To1990Test(unittest.TestCase):
     def setUp(self):
         self.reports = [read() for read in (review_1988, review_1989, review_1990)]
-        self.catalog = {r["id"] for r in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        self.catalog = {r["id"] for r in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL
 
     def test_proposed_identities_are_separate_from_originals(self):
         originals = deepcopy(self.reports)

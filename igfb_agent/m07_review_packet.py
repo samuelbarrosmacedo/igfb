@@ -10,6 +10,8 @@ def render_packet(summary):
         raise ValueError("Este roteiro não se aplica a um ranking autorizado")
     history = summary["historical_participations"]
     cross = summary["crosschecked_participations"]
+    deferred = (f'As {cross["identity_proposals"]} restantes, referentes a {len(cross["proposed_club_ids"])} clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação.'
+                if cross["identity_proposals"] else "As sete identidades documentadas foram cadastradas sem escudo e sem alterar a elegibilidade.")
     cross_rows = "\n".join(
         f"| {year} | {row['occurrences']} | {row['catalog_links']} | {row['identity_proposals']} |"
         for year, row in sorted(cross["by_year"].items(), key=lambda item: int(item[0]))
@@ -53,7 +55,7 @@ Conferência documental: {cross["occurrences"]} ocorrências clube-temporada em 
 | --- | ---: | ---: | ---: |
 {cross_rows}
 
-{cross["catalog_links"]} ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As {cross["identity_proposals"]} restantes, referentes a {len(cross["proposed_club_ids"])} clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
+{cross["catalog_links"]} ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. {deferred} Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
 ## Contextos que ficam fora da participação ordinária
 

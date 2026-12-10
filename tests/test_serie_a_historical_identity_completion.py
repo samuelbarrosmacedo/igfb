@@ -1,6 +1,7 @@
 import copy
 import unittest
 
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_extension import build_review as preceding_review
 from igfb_agent.serie_a_historical_identity_completion import (
@@ -61,4 +62,4 @@ class HistoricalIdentityCompletionTest(unittest.TestCase):
         self.assertFalse(any(row["id"].startswith("copa_do_brasil:")
                              for row in before["observatory.json"]["editions"]))
         ids = {r["club_id_candidate"] for r in result["rows"] if r["club_id_candidate"]}
-        self.assertFalse(ids & {r["id"] for r in before["observatory.json"]["clubs"]})
+        self.assertLessEqual(ids & {r["id"] for r in before["observatory.json"]["clubs"]}, CATALOG_REGISTERED_FROM_PROPOSAL)

@@ -18,7 +18,7 @@ class EditorialSeasonsTests(TestCase):
         self.assertEqual(sum(len(d["rows"]) for d in data), 490)
         current = data[-1]["rows"]
         self.assertEqual([x[3] for x in current], [82,75,72,63,60,58,56,53,53,52,49,47,47,44,44,44,43,41,32,25])
-        self.assertEqual(current[-2:], [[19,"Remo",None,32,38,-25],[20,"Chapecoense",None,25,38,-37]])
+        self.assertEqual(current[-2:], [[19,"Remo",None,32,38,-25],[20,"Chapecoense","chapecoense",25,38,-37]])
 
     def test_other_competitions_include_official_2026_cup_final(self):
         data = build_editorial_cups()
