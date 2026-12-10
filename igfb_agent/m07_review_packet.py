@@ -59,7 +59,11 @@ def render_packet(summary):
     def label(club):
         return club if isinstance(club, str) else f"{club['name']} ({club['country']})"
     def lib_sources(tie):
-        return " · ".join(f"[CONMEBOL {i}]({url})" for i, url in enumerate(tie["source_urls"], 1))
+        links = [f"[Fonte {i}]({url})" for i, url in enumerate(tie["source_urls"], 1)]
+        rule = tie.get("away_goals_tiebreak")
+        if rule:
+            links.append(f"[Regra de 2021]({rule['rule_url']})")
+        return " · ".join(links)
     lib_semifinal_rows = "\n".join(
         f"| {e['year']} | {label(t['winner'])} | {label(t['eliminated'])} | "
         f"{score(t['first_leg'])} | {score(t['return_leg'])} | {score(t['aggregate'])} | "
@@ -107,13 +111,13 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-{lib_semis["ties_documented"]}/6 chaves documentadas de 2023 a 2025. Duas eliminações brasileiras: Internacional e Palmeiras em 2023. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+{lib_semis["ties_documented"]}/10 chaves documentadas de 2021 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 {lib_semifinal_rows}
 
-O placar segue a ordem classificado × eliminado. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
+O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
 
 ## Terceiro e quarto lugares da Série A
 

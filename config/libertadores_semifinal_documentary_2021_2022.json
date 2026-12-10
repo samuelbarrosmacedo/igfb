@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-10",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2021,
+      "edition_id": "libertadores:2021",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": "atletico_mg",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://palmeiras.com.br/noticias/jogo-a-jogo-a-campanha-do-tricampeonato-palestrino/"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://www.conmebol.com/wp-content/uploads/documents/2021-libertadores-esp.pdf#page=50",
+            "winner_home_leg": 1
+          }
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": {
+            "name": "Barcelona de Guayaquil",
+            "country": "EC"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.flamengo.com.br/noticias/futebol/flamengo-desembarca-em-guyaquil-e-faz-primeiro-trabalho-em-solo-equatoriano",
+            "https://gol.conmebol.com/sudamericana/en/news/conmebol-sudamericana-searches-its-top-eight-guide-week-deciders"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "edition_id": "libertadores:2022",
+      "ties": [
+        {
+          "winner": "athletico_pr",
+          "eliminated": "palmeiras",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.palmeiras.com.br/noticias/abel-ferreira-analisa-duelo-com-athletico-pr-no-allianz-parque-pela-libertadores/",
+            "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1"
+          ]
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": {
+            "name": "Vélez Sarsfield",
+            "country": "AR"
+          },
+          "first_leg": [
+            4,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/pt-br/news/flamengo-quer-prolongar-sua-era-de-ouro-na-conmebol-libertadores"
+          ]
+        }
+      ]
+    }
+  ]
+}
