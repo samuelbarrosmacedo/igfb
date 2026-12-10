@@ -1,7 +1,7 @@
 """Identidades propostas; não altera relatórios-base ou exportação pública."""
 from collections import Counter
 from pathlib import Path
-from .serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from .serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 import json
 
 from .serie_a_historical_identity_extension import IDENTITY_SOURCES as HISTORICAL_SOURCES
@@ -99,7 +99,7 @@ def build_overlay(reports, catalog_ids):
 
 def build_review(*, root=ROOT):
     root = Path(root)
-    catalog = {c["id"] for c in json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL
+    catalog = {c["id"] for c in json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))["clubs"]} - CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
     return build_overlay([read(root=root) for read in (review_1988, review_1989, review_1990)], catalog)
 
 

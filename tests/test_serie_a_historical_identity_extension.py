@@ -1,7 +1,7 @@
 import copy
 import unittest
 
-from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_overlay import build_review as base_review
 from igfb_agent.serie_a_historical_identity_extension import build_review, extend_overlay
@@ -55,4 +55,4 @@ class HistoricalIdentityExtensionTest(unittest.TestCase):
         self.assertEqual(before["ranking.json"]["ranking"], [])
         self.assertIs(before["ranking.json"]["publication_authorized"], False)
         public_ids = {c["id"] for c in before["observatory.json"]["clubs"]}
-        self.assertLessEqual(public_ids & {r["club_id_candidate"] for r in extension["rows"] if r["club_id_candidate"]}, CATALOG_REGISTERED_FROM_PROPOSAL)
+        self.assertLessEqual(public_ids & {r["club_id_candidate"] for r in extension["rows"] if r["club_id_candidate"]}, CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW)

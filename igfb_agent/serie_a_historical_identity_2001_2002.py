@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from .candidates import ROOT
-from .serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from .serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from .serie_a_historical_identity_1991_1996 import SOURCES as PREVIOUS_EARLY
 from .serie_a_historical_identity_1997_1999 import SOURCES as PREVIOUS_RECENT
 from .serie_a_participation_2001_2002 import build_review as participation_review
@@ -87,4 +87,4 @@ def build_overlay(reports, catalog):
 def build_review(*, root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))["clubs"]
-    return build_overlay([participation_review(year, root=root) for year in ARCHIVES], {r["id"] for r in catalog} - CATALOG_REGISTERED_FROM_PROPOSAL)
+    return build_overlay([participation_review(year, root=root) for year in ARCHIVES], {r["id"] for r in catalog} - CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW)

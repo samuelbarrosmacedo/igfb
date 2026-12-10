@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from .candidates import ROOT
-from .serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from .serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from .serie_a_historical_identity_1979_1986 import SOURCES as EARLY_SOURCES
 from .serie_a_historical_identity_1988_1990 import SOURCES as LATE_SOURCES
 from .serie_a_participation_1991_1992 import build_review as review_91_92
@@ -92,7 +92,7 @@ def build_review(*, root=ROOT):
                 if x["year"] in EXPECTED and x["evidence_id"] == f"rsssf-a-{x['year']}"}
     reports = [review_91_92(y, root=root) for y in (1991, 1992)]
     reports += [review_93(root=root), review_94(root=root), review_95_96(1996, root=root)]
-    return build_overlay(reports, archives, {c["id"] for c in catalog["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL)
+    return build_overlay(reports, archives, {c["id"] for c in catalog["clubs"]} - CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW)
 
 
 if __name__ == "__main__":
