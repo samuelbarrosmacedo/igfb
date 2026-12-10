@@ -16,7 +16,7 @@ class SerieAIdentityReviewTests(unittest.TestCase):
     def test_real_coverage_never_homologates(self):
         self.assertEqual(self.report["total_rows"], 470)
         self.assertEqual(self.report["status_counts"], {
-            "catalog_candidate": 374, "proposed_identity_candidate": 96,
+            "catalog_candidate": 426, "proposed_identity_candidate": 44,
         })
         self.assertTrue(all(r["approved"] is False for r in self.report["rows"]))
         self.assertEqual(self.report["approved_results"], 0)
@@ -26,7 +26,7 @@ class SerieAIdentityReviewTests(unittest.TestCase):
         candidates = {(r["year"], r["source_club"]): r for r in self.report["rows"]}
         self.assertEqual(candidates[2019, "Atlético"]["club_id_candidate"], "atletico_mg")
         self.assertEqual(candidates[2021, "Atlético"]["club_id_candidate"], "atletico_go")
-        self.assertEqual(candidates[2021, "Atlético"]["status"], "proposed_identity_candidate")
+        self.assertEqual(candidates[2021, "Atlético"]["status"], "catalog_candidate")
         self.assertEqual(candidates[2021, "Atlético"]["documented_name_without_catalog"],
                          "Atlético Goianiense (GO)")
         self.assertEqual(candidates[2021, "America"]["documented_name_without_catalog"],
@@ -96,15 +96,14 @@ class SerieAIdentityReviewTests(unittest.TestCase):
         self.assertEqual(report["mapped_candidates"], 470)
         self.assertEqual(Counter(r["club_id_candidate"] for r in report["rows"]
                                  if r["status"] == "proposed_identity_candidate"),
-                         {"goias": 15, "figueirense": 11, "ponte_preta": 9,
-                          "atletico_go": 8, "chapecoense": 7, "avai": 7,
-                          "parana": 6, "criciuma": 5, "nautico": 5, "cuiaba": 4,
-                          "america_mg": 6, "paysandu": 3, "santa_cruz": 2, "gremio_barueri": 2,
-                          "america_rn": 1, "brasiliense": 1, "csa": 1, "ipatinga": 1,
-                          "joinville": 1, "santo_andre": 1})
+                         {"figueirense": 11, "ponte_preta": 9, "parana": 6, "nautico": 5,
+                          "paysandu": 3, "santa_cruz": 2, "gremio_barueri": 2, "america_rn": 1,
+                          "brasiliense": 1, "csa": 1, "ipatinga": 1, "joinville": 1, "santo_andre": 1})
         self.assertTrue(all(c["crest"] is None for c in report["proposed_catalog_clubs"]))
         public_ids = {c["id"] for c in after["observatory.json"]["clubs"]}
         self.assertFalse(public_ids & {c["id"] for c in report["proposed_catalog_clubs"]})
+        self.assertEqual(len(report["catalog_registered_from_proposals"]), 7)
+        self.assertTrue(set(report["catalog_registered_from_proposals"]) <= public_ids)
 
     def test_alias_cannot_repeat_same_club_in_an_edition(self):
         ids = {r["club_id_candidate"] for r in self.report["rows"] if r["status"] == "catalog_candidate"}

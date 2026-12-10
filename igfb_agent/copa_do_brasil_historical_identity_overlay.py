@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 from .copa_do_brasil_historical_final_review import ROOT, ROLES, build_review
-from .serie_a_identity_review import PROPOSED_CATALOG_CLUBS, PROPOSED_IDENTITY_SOURCES
+from .serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL, PROPOSED_CATALOG_CLUBS, PROPOSED_IDENTITY_SOURCES
 
 REUSE = {
     1990: "goias", 1991: "criciuma", 2002: "brasiliense",
@@ -59,7 +59,7 @@ def build_overlay(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     proposals = {p["id"]: p for p in PROPOSED_CATALOG_CLUBS}
-    return resolve_identities(build_review(root=root), {r["id"] for r in catalog["clubs"]}, proposals)
+    return resolve_identities(build_review(root=root), {r["id"] for r in catalog["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL, proposals)
 
 
 if __name__ == "__main__":

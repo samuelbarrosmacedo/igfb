@@ -147,12 +147,18 @@ def _alias_index(club_ids, groups):
     return result
 
 
+CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
+    "america_mg", "atletico_go", "avai", "chapecoense", "criciuma", "cuiaba", "goias",
+})
+
+
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
     index = _alias_index(club_ids, CATALOG_ALIASES)
     proposals = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
     proposal_ids = set(proposals)
-    if len(proposals) != len(PROPOSED_CATALOG_CLUBS) or proposal_ids & club_ids or set(PROPOSED_ALIASES) != proposal_ids:
+    if (len(proposals) != len(PROPOSED_CATALOG_CLUBS) or (proposal_ids & club_ids) - CATALOG_REGISTERED_FROM_PROPOSAL
+            or set(PROPOSED_ALIASES) != proposal_ids):
         raise ValueError("IDs propostos repetidos, desconhecidos ou já no catálogo")
     if any(c["crest"] is not None or not c["identity_source_ids"]
            or not set(c["identity_source_ids"]) <= set(PROPOSED_IDENTITY_SOURCES) for c in proposals.values()):
@@ -213,6 +219,14 @@ def build_identity_review(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     catalog_ids = [item["id"] for item in catalog["clubs"]]
+    proven = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
+    registered = {c["id"]: c for c in catalog["clubs"] if c["id"] in CATALOG_REGISTERED_FROM_PROPOSAL}
+    sources = {r["id"]: r for r in catalog["sources"]}
+    if (registered.keys() != CATALOG_REGISTERED_FROM_PROPOSAL
+            or any(c["state"] != proven[cid]["state"] or not c["identity_source_ids"]
+                   or any(sources.get(s, {}).get("publisher") != "CBF"
+                          for s in c["identity_source_ids"]) for cid, c in registered.items())):
+        raise ValueError("Cadastro de identidade sem a UF ou fonte CBF esperada")
     if len(set(catalog_ids)) != len(catalog_ids):
         raise ValueError("Catálogo tem IDs repetidos")
     standings = build_review(root)
@@ -222,7 +236,8 @@ def build_identity_review(root=ROOT):
         "rows": rows, "total_rows": len(rows),
         "status_counts": dict(Counter(r["status"] for r in rows)),
         "distinct_catalog_candidates": len({r["club_id_candidate"] for r in rows if r["status"] == "catalog_candidate"}),
-        "proposed_catalog_clubs": PROPOSED_CATALOG_CLUBS,
+        "proposed_catalog_clubs": tuple(c for c in PROPOSED_CATALOG_CLUBS if c["id"] not in registered),
+        "catalog_registered_from_proposals": sorted(registered),
         "proposed_identity_sources": PROPOSED_IDENTITY_SOURCES,
         "mapped_candidates": sum(r["club_id_candidate"] is not None for r in rows),
         "approved_results": 0, "ranking_authorized": False,

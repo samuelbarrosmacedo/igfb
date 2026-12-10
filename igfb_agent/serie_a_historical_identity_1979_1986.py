@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from .candidates import ROOT
+from .serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
 from .serie_a_historical_identity_1988_1990 import SOURCES as LATE_SOURCES
 from .serie_a_historical_identity_extension import IDENTITY_SOURCES as EARLY_SOURCES
 
@@ -434,7 +435,7 @@ def build_review(*, root=ROOT):
     archives = {x["year"]: x["sha256"] for x in evidence["evidence"] if x["year"] in KEY_YEARS
                 and x["evidence_id"] == f"rsssf-a-{x['year']}"}
     reports = [import_module(f".serie_a_participation_{y}", __package__).build_review(root=root) for y in KEY_YEARS]
-    return build_overlay(reports, archives, {c["id"] for c in catalog["clubs"]})
+    return build_overlay(reports, archives, {c["id"] for c in catalog["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL)
 
 
 if __name__ == "__main__":

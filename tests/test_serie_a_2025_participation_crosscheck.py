@@ -9,11 +9,11 @@ from igfb_agent.serie_a_standings_review import ROOT, CBF_FINAL_URL, build_revie
 
 class SerieACrosscheckTest(unittest.TestCase):
     def test_official_final_table_matches_rsssf_and_catalog(self):
-        cases = {2020: ("2020", {"atletico_go", "goias"}),
-                 2021: ("2021", {"america_mg", "atletico_go", "cuiaba", "chapecoense"}),
-                 2022: ("2022", {"america_mg", "goias", "cuiaba", "atletico_go", "avai"}),
-                 2023: ("2023", {"cuiaba", "goias", "america_mg"}),
-                 2024: ("2024", {"criciuma", "atletico_go", "cuiaba"}),
+        cases = {2020: ("2020", set()),
+                 2021: ("2021", set()),
+                 2022: ("2022", set()),
+                 2023: ("2023", set()),
+                 2024: ("2024", set()),
                  2025: ("2025/1779", set())}
         for year, (path, proposed) in cases.items():
             with self.subTest(year=year):
@@ -22,8 +22,8 @@ class SerieACrosscheckTest(unittest.TestCase):
     def test_documentary_queue_separates_catalog_from_proposal(self):
         summary = summarize_crosschecked_participations()
         self.assertEqual((summary["occurrences"], summary["catalog_links"], summary["identity_proposals"]),
-                         (120, 103, 17))
-        self.assertEqual(len(summary["proposed_club_ids"]), 7)
+                         (120, 120, 0))
+        self.assertEqual(summary["proposed_club_ids"], [])
         self.assertIs(summary["ranking_authorized"], False)
 
     def check_edition(self, year, path, proposed):
