@@ -234,7 +234,7 @@ KEY_YEARS = {
         "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
         "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta",
-        "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico"},
+        "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico", "mixto", "sergipe"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go", "sergipe",
            "sobradinho_df", "sampaio_correa", "operario_campo_grande"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
@@ -346,6 +346,11 @@ IDENTITY_COORDS_1986 = {
 TREZE_1982 = ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze")
 SPFC_1982 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39"
 GROUP_D_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01086.pdf#page=9"
+MIXTO_SERGIPE_1985 = "https://hemeroteca-pdf.bn.gov.br/581577/per581577_1985_02145.pdf#page=1"
+GROUP_C_COORDS_1985 = {
+    ("Mixto EC", "Cuiabá-MT", None, "MT", "Mixto"): "mixto",
+    ("CS Sergipe", "Aracaju-SE", None, "SE", "Sergipe"): "sergipe",
+}
 GROUP_D_COORDS_1985 = {
     ("EC Pinheiros", "Curitiba-PR", None, "PR", "Pinheiros"): "pinheiros_curitiba",
     ("Vila Nova FC", "Goiânia-GO", None, "GO", "Vila Nova-GO"): "vila_nova_go",
@@ -390,13 +395,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 ) != (1, "C", "state_roster", "Treze"):
                     raise ValueError("Coordenada de ingresso de 1982 divergente")
                 slot, matchday_anchor = "treze", SPFC_1982
-            if year == 1985 and coord in GROUP_D_COORDS_1985:
-                new_slot = GROUP_D_COORDS_1985[coord]
+            if year == 1985 and (coord in GROUP_C_COORDS_1985 or coord in GROUP_D_COORDS_1985):
+                group_c = coord in GROUP_C_COORDS_1985
+                new_slot = (GROUP_C_COORDS_1985 if group_c else GROUP_D_COORDS_1985)[coord]
                 if slot not in (None, new_slot) or (
                     row.get("source_group"), row.get("entry_route"), row.get("match_name")
-                ) != ("D", "state_roster", label):
+                ) != ("C" if group_c else "D", "state_roster", label):
                     raise ValueError("Coordenada de ingresso de 1985 divergente")
-                slot, matchday_anchor = new_slot, GROUP_D_1985
+                slot, matchday_anchor = new_slot, MIXTO_SERGIPE_1985 if group_c else GROUP_D_1985
             if year == 1986 and coord in IDENTITY_COORDS_1986:
                 new_slot, group, route, anchor = IDENTITY_COORDS_1986[coord]
                 if slot not in (None, new_slot) or (row.get("entry_level"), row.get("main_entry_phase"),
