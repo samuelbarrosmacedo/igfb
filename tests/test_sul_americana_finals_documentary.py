@@ -10,18 +10,27 @@ class SulAmericanaFinalsTest(unittest.TestCase):
         batch = build_documentary_finals()
         self.assertFalse(batch["ranking_authorized"])
         self.assertEqual(batch["approved_results"], 0)
-        self.assertEqual(batch["brazilian_results_documented"], 6)
-        self.assertEqual([e["year"] for e in batch["editions"]], list(range(2021, 2026)))
+        self.assertEqual(batch["brazilian_results_documented"], 8)
+        self.assertEqual([e["year"] for e in batch["editions"]], list(range(2017, 2026)))
         self.assertEqual([c["club_id"] for e in batch["editions"] for c in e["brazilian_results"]],
-                         ["athletico_pr", "bragantino", "sao_paulo", "fortaleza", "cruzeiro", "atletico_mg"])
+                         ["flamengo", "athletico_pr", "athletico_pr", "bragantino", "sao_paulo", "fortaleza", "cruzeiro", "atletico_mg"])
         self.assertEqual(sum(c["outcome"] == "champion" for e in batch["editions"]
-                             for c in e["brazilian_results"]), 1)
+                             for c in e["brazilian_results"]), 2)
 
     def test_penalties_do_not_replace_match_score(self):
         ed = {e["year"]: e for e in build_documentary_finals()["editions"]}
         self.assertEqual((ed[2023]["score"], ed[2023]["penalties"]), ((1, 1), (4, 3)))
         self.assertEqual((ed[2025]["score"], ed[2025]["penalties"]), ((0, 0), (5, 4)))
         self.assertIsNone(ed[2021]["penalties"])
+
+    def test_two_legs_and_reverse_archive_orientation(self):
+        ed = {e["year"]: e for e in build_documentary_finals()["editions"]}
+        self.assertEqual((ed[2017]["legs"], ed[2017]["score"], ed[2017]["penalties"]),
+                         (((2, 1), (1, 1)), (3, 2), None))
+        self.assertEqual((ed[2018]["winner"], ed[2018]["score"], ed[2018]["penalties"]),
+                         ("Athletico Paranaense", (2, 2), (4, 3)))
+        self.assertEqual(ed[2019]["brazilian_results"], [])
+        self.assertEqual(ed[2020]["brazilian_results"], [])
 
     def test_modified_archive_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Hash"):
