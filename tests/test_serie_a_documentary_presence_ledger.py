@@ -24,6 +24,6 @@ class DocumentaryPresenceLedgerTest(unittest.TestCase):
 
     def test_candidate_identity_cannot_enter_durable_ledger(self):
         summary = {"catalog_links": 119, "identity_proposals": 1, "occurrences": 120}
-        with patch("igfb_agent.serie_a_documentary_crosscheck._crosscheck", return_value=(summary, [])):
+        with patch("igfb_agent.serie_a_documentary_crosscheck._crosscheck", return_value=(summary, [], [])):
             with self.assertRaisesRegex(ValueError, "vínculos canônicos"):
                 build_documentary_presence_ledger()

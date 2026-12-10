@@ -90,6 +90,21 @@ class M07DocumentarySummaryTest(unittest.TestCase):
                          "ranking_authorized": False, "ranked_entries": 0})
         self.assertEqual(build_public_data(**options), before)
 
+    def test_recent_placements_preserve_order_and_do_not_authorize_results(self):
+        batch = build_summary()["crosschecked_placements"]
+        self.assertEqual(batch["positions_documented"], 12)
+        self.assertEqual(batch["approved_results"], 0)
+        self.assertIs(batch["ranking_authorized"], False)
+        self.assertEqual(
+            [(row["edition_id"], row["third_club_id"], row["fourth_club_id"]) for row in batch["editions"]],
+            [("brasileirao:2020", "atletico_mg", "sao_paulo"),
+             ("brasileirao:2021", "palmeiras", "fortaleza"),
+             ("brasileirao:2022", "fluminense", "corinthians"),
+             ("brasileirao:2023", "atletico_mg", "flamengo"),
+             ("brasileirao:2024", "flamengo", "fortaleza"),
+             ("brasileirao:2025", "cruzeiro", "mirassol")],
+        )
+
     def test_rejects_duplicate_editions_or_overlay_and_promoted_candidates(self):
         base, overlay = history_77(), overlay_77()
         with self.assertRaisesRegex(ValueError, "duplicada"):

@@ -18,7 +18,7 @@ def _crosscheck(root):
     root = Path(root)
     tables = {t["year"]: t for t in build_review(root)["tables"] if t["year"] in YEARS}
     identities = build_identity_review(root)["rows"]
-    summaries, proposed_ids, editions = {}, set(), []
+    summaries, proposed_ids, editions, placements = {}, set(), [], []
     for year in YEARS:
         table = tables[year]
         if year == 2021:
@@ -64,8 +64,12 @@ def _crosscheck(root):
             ],
             "club_ids": sorted(by_position.values()),
         })
+        placements.append({
+            "edition_id": table["edition_id"], "year": year,
+            "third_club_id": by_position[3], "fourth_club_id": by_position[4],
+        })
     return {"by_year": summaries, "proposed_club_ids": sorted(proposed_ids), "ranking_authorized": False,
-            **{key: sum(s[key] for s in summaries.values()) for key in summaries[2020]}}, editions
+            **{key: sum(s[key] for s in summaries.values()) for key in summaries[2020]}}, editions, placements
 
 
 def summarize_crosschecked_participations(root=ROOT):
@@ -74,12 +78,21 @@ def summarize_crosschecked_participations(root=ROOT):
 
 def build_documentary_presence_ledger(root=ROOT):
     """Materialize factual club/edition identity only; not scoring eligibility."""
-    summary, editions = _crosscheck(root)
+    summary, editions, _ = _crosscheck(root)
     if (summary["occurrences"], summary["catalog_links"], summary["identity_proposals"]) != (120, 120, 0):
         raise ValueError("O lote factual exige 120 vínculos canônicos e nenhuma proposta")
     return {"schema_version": 1, "scope": "serie_a_documentary_presence_2020_2025",
             "approved_results": 0, "eligibility_decided": False, "ranking_authorized": False,
             "total": summary["occurrences"], "editions": editions}
+
+
+def summarize_crosschecked_m07(root=ROOT):
+    """Read positions, not approved results. Leave the presence registry unchanged."""
+    summary, _, placements = _crosscheck(root)
+    if summary["catalog_links"] != 120 or summary["identity_proposals"] != 0:
+        raise ValueError("A conferência exige identidades canônicas nas seis tabelas")
+    return summary, {"editions": placements, "positions_documented": 2 * len(placements),
+            "approved_results": 0, "ranking_authorized": False}
 
 
 if __name__ == "__main__":
