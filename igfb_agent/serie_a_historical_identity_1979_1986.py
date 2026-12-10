@@ -224,7 +224,7 @@ KEY_YEARS = {
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
        "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
        "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana", "uberaba"},
-    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina"},
+    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
         "comercial_campo_grande", "mixto", "vila_nova_go",
@@ -233,7 +233,8 @@ KEY_YEARS = {
         "tuna_luso", "crb", "treze", "abc", "confianca", "operario_campo_grande", "brasilia_ec",
         "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
         "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
-    1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
+    1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta",
+        "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go", "sergipe",
            "sobradinho_df", "sampaio_correa", "operario_campo_grande"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
@@ -342,6 +343,17 @@ IDENTITY_COORDS_1986 = {
         ("atletico_go", "C", "state_roster", GOIAS_DERBY_1986),
 }
 
+TREZE_1982 = ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze")
+SPFC_1982 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39"
+GROUP_D_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01086.pdf#page=9"
+GROUP_D_COORDS_1985 = {
+    ("EC Pinheiros", "Curitiba-PR", None, "PR", "Pinheiros"): "pinheiros_curitiba",
+    ("Vila Nova FC", "Goiânia-GO", None, "GO", "Vila Nova-GO"): "vila_nova_go",
+    ("Villa Nova AC", "Nova Lima-MG", None, "MG", "Villa Nova-MG"): "villa_nova_mg",
+    ("AD Leônico", "Salvador-BA", None, "BA", "Leônico"): "leonico",
+}
+
+
 def build_overlay(reports, archive_hashes, catalog_ids):
     seen_years, rows, proposals = set(), [], []
     for report in reports:
@@ -371,6 +383,20 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             matchday_anchor = None
+            if year == 1982 and coord == TREZE_1982:
+                if slot not in (None, "treze") or (
+                    row.get("entry_phase"), row.get("entry_group"), row.get("entry_route"),
+                    row.get("group_match_label")
+                ) != (1, "C", "state_roster", "Treze"):
+                    raise ValueError("Coordenada de ingresso de 1982 divergente")
+                slot, matchday_anchor = "treze", SPFC_1982
+            if year == 1985 and coord in GROUP_D_COORDS_1985:
+                new_slot = GROUP_D_COORDS_1985[coord]
+                if slot not in (None, new_slot) or (
+                    row.get("source_group"), row.get("entry_route"), row.get("match_name")
+                ) != ("D", "state_roster", label):
+                    raise ValueError("Coordenada de ingresso de 1985 divergente")
+                slot, matchday_anchor = new_slot, GROUP_D_1985
             if year == 1986 and coord in IDENTITY_COORDS_1986:
                 new_slot, group, route, anchor = IDENTITY_COORDS_1986[coord]
                 if slot not in (None, new_slot) or (row.get("entry_level"), row.get("main_entry_phase"),
