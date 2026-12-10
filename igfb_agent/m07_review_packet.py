@@ -42,10 +42,15 @@ def render_packet(summary):
         raise ValueError("Semifinais deste dossiê não têm autorização de pontuação")
     def score(pair):
         return f"{pair[0]}–{pair[1]}" if pair is not None else "não"
+    def semifinal_sources(edition, tie):
+        main = [f"[CBF: fase]({edition['fixture_url']})", f"[CBF: resultado]({edition['result_url']})"]
+        return " · ".join(main + [
+            f"[{label}]({url})" for label, url in zip(("Ida", "Volta"), tie.get("match_urls", []))
+        ])
     semifinal_rows = "\n".join(
         f"| {e['year']} | {t['winner']} | {t['eliminated']} | {score(t['first_leg'])} | "
         f"{score(t['return_leg'])} | {score(t['aggregate'])} | {score(t['penalties'])} | "
-        f"[Tabela CBF]({e['fixture_url']}) · [Resultado CBF]({e['result_url']}) |"
+        f"{semifinal_sources(e, t)} |"
         for e in semifinals["editions"] for t in e["ties"]
     )
     contextual = summary["separate_2000_module_context"]
@@ -79,13 +84,13 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 
 ## Semifinais da Copa do Brasil
 
-{semifinals["ties_documented"]}/4 chaves documentadas em 2024 e 2025. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
+{semifinals["ties_documented"]}/10 chaves documentadas de 2021 a 2025. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 {semifinal_rows}
 
-As quatro eliminações não duplicam os finalistas nem atribuem pontos. As fontes CBF são citadas, sem espelhar o HTML. Edições anteriores a 2024 não foram avaliadas neste lote.
+As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes CBF são citadas, sem espelhar o HTML. Edições anteriores a 2021 não foram avaliadas neste lote.
 
 ## Terceiro e quarto lugares da Série A
 
