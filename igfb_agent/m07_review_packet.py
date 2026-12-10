@@ -11,7 +11,7 @@ def render_packet(summary):
     history = summary["historical_participations"]
     cross = summary["crosschecked_participations"]
     deferred = (f'As {cross["identity_proposals"]} restantes, referentes a {len(cross["proposed_club_ids"])} clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação.'
-                if cross["identity_proposals"] else "As sete identidades documentadas foram cadastradas sem escudo e sem alterar a elegibilidade.")
+                if cross["identity_proposals"] else "Os vínculos de catálogo identificam os clubes; não estabelecem elegibilidade esportiva nem alteram a pontuação.")
     cross_rows = "\n".join(
         f"| {year} | {row['occurrences']} | {row['catalog_links']} | {row['identity_proposals']} |"
         for year, row in sorted(cross["by_year"].items(), key=lambda item: int(item[0]))

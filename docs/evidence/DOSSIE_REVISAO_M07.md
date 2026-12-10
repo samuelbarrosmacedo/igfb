@@ -32,7 +32,7 @@ Conferência documental: 120 ocorrências clube-temporada em 6 tabelas finais ([
 | 2024 | 20 | 20 | 0 |
 | 2025 | 20 | 20 | 0 |
 
-120 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As sete identidades documentadas foram cadastradas sem escudo e sem alterar a elegibilidade. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
+120 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. Os vínculos de catálogo identificam os clubes; não estabelecem elegibilidade esportiva nem alteram a pontuação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
 ## Contextos que ficam fora da participação ordinária
 
