@@ -1,4 +1,4 @@
-"""Conferência das finais da Sul-Americana 2017–25, sem pontuação."""
+"""Conferência das finais selecionadas da Sul-Americana, sem pontuação."""
 from hashlib import sha256
 from html import unescape
 from pathlib import Path
@@ -9,14 +9,23 @@ ARCHIVE = "docs/evidence/rsssf-sul-americana-finais.bin"
 DIGEST = "69047f22b1d0b2036f608be2144a0f83623533cb408212518d01a024ab8fbb8d"
 RSSSF = "https://rsssf.org/sacups/sudamcup.html"
 CLUBS = {
+    "Internacional (PA)": "internacional", "Fluminense": "fluminense",
+    "Goiás": "goias", "Ponte Preta": "ponte_preta",
     "Athletico Paranaense": "athletico_pr", "RB Bragantino": "bragantino",
     "São Paulo": "sao_paulo", "Fortaleza": "fortaleza",
     "Flamengo": "flamengo", "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg",
 }
 # Vencedor × vencido. Placar da partida e disputa por pênaltis separados.
-# Os dois jogos de 2017–18 são tratados sem impor uma ordem de clubes
-# ao texto da fonte. A linha de 2018 começa pelo vice.
+# Algumas linhas da RSSSF começam pelo vice ou têm a volta primeiro.
 TWO_LEGS = {
+    2008: ("Internacional (PA)", "Estudiantes (LP)", ((1, 0), (1, 1)), None,
+           "https://internacional.com.br/clube/titulos/campeao-invicto-da-copa-sul-americana"),
+    2009: ("LDU (Quito)", "Fluminense", ((5, 1), (0, 3)), None,
+           "https://www.fluminense.com.br/noticia/meia-marquinho-recorda-atmosfera-sensacional-no-ultimo-jogo-com-ldu"),
+    2010: ("Independiente", "Goiás", ((0, 2), (3, 1)), (5, 3),
+           "https://antigo.goiasec.com.br/o-clube/goias-esporte-clube/apresentacao/"),
+    2013: ("Lanús", "Ponte Preta", ((1, 1), (2, 0)), None,
+           "https://www.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020-port.pdf#page=21"),
     2017: ("Independiente", "Flamengo", ((2, 1), (1, 1)), None,
            "https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22"),
     2018: ("Athletico Paranaense", "Junior (Barranquilla)", ((1, 1), (1, 1)), (4, 3),
@@ -35,9 +44,9 @@ ROW = re.compile(r"^(2019|202[0-5]) +(.+?) +([0-9]+)-([0-9]+) +(.+?)(?: +\[([0-9
 
 
 TIE_ROW = re.compile(
-    r"^(201[78]) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +(.+?)(?: +\[(\d+)-(\d+) pen\])? *$"
+    r"^(200[89]|201[0378]) +(.+?) +(\d+)-(\d+) +(\d+)-(\d+) +(.+?)(?: +\[(\d+)-(\d+) pen\])? *$"
 )
-YEARS = tuple(range(2017, 2026))
+YEARS = tuple(sorted(TWO_LEGS.keys() | FINALS.keys()))
 
 
 def decode_finals(raw):
@@ -50,7 +59,7 @@ def decode_finals(raw):
     rows = {}
     for line in section.splitlines():
         line = unescape(re.sub(r"<[^>]*>", "", line)).strip()
-        if re.match(r"^201[78]\b", line):
+        if re.match(r"^(200[89]|201[0378])\b", line):
             match = TIE_ROW.fullmatch(line)
             if not match:
                 raise ValueError(f"Final de ida e volta ambígua: {line}")
@@ -60,7 +69,10 @@ def decode_finals(raw):
                 raise ValueError(f"Final duplicada: {year}")
             legs = ((int(g1), int(a1)), (int(g2), int(a2)))
             pens = (int(p1), int(p2)) if p1 is not None else None
-            if year == 2018:
+            if year == 2008:
+                # O resumo lista a volta primeiro; a ficha do Inter confirma a ordem.
+                legs = legs[::-1]
+            if year in {2010, 2013, 2018}:
                 first, second = second, first
                 legs = tuple((b, a) for a, b in legs)
                 pens = pens[::-1] if pens is not None else None
@@ -96,7 +108,8 @@ def build_documentary_finals(root=ROOT):
             score[0] != score[1] or penalties[0] <= penalties[1]
         ):
             raise ValueError(f"Desempate inconsistente em {year}")
-        clubs = [{"club_id": CLUBS[club], "outcome": outcome}
+        clubs = [{"club_id": CLUBS[club], "outcome": outcome,
+                  "identity_scope": "documentary_only" if club == "Ponte Preta" else "catalog"}
                  for club, outcome in ((winner, "champion"), (runner, "runner_up"))
                  if club in CLUBS]
         editions.append({"year": year, "winner": winner, "runner_up": runner,
