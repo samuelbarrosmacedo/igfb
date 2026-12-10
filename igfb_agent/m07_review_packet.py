@@ -90,6 +90,16 @@ def render_packet(summary):
     coverage = completed_years + [interrupted["year"], administrative["year"]]
     if sorted(coverage) != list(range(2002, 2026)):
         raise ValueError("Cada edição de 2002 a 2025 exige um único registro")
+    recopa = summary["recopa_finals"]
+    if recopa["approved_results"] != 0 or recopa["ranking_authorized"] is not False:
+        raise ValueError("A Recopa deste dossiê tem escopo somente documental")
+    recopa_rows = "\n".join(
+        f"| {e['year']} | {e['rsssf_label']} | {e['champion']} | {e['runner_up']} | "
+        f"{score(e['first_leg'])} / {score(e['return_leg'])} | {score(e['aggregate'])} | "
+        f"{score(e['penalties'])} | "
+        + " · ".join(f"[Fonte {i}]({url})" for i, url in enumerate(e["sources"], 1)) + " |"
+        for e in recopa["editions"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -157,6 +167,16 @@ Este lote não homologa resultados públicos nem altera pontos. Os casos histór
 - **2016:** Chapecoense campeã por atribuição da CONMEBOL, a pedido do Atlético Nacional. A final não foi disputada: não há placar nem resultado esportivo imputado à outra equipe. [CONMEBOL]({administrative["sources"][0]}).
 
 São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
+
+## Finais da Recopa Sul-Americana
+
+{len(recopa["editions"])}/5 edições no recorte 2021–2025, com {len(recopa["brazilian_results"])} resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF]({recopa["rsssf"]}) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. Em 2023, a RSSSF também documenta o placar da volta e os pênaltis.
+
+| Edição | Rótulo RSSSF | Campeão | Vice | Ida / volta | Agregado | Pênaltis | Fontes primárias |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+{recopa_rows}
+
+O torneio disputado em 2026 não integra este lote, ainda que apareça com rótulo RSSSF 2025. Clubes estrangeiros aparecem só como contexto. O lote não altera resultados homologados, pontos ou ranking.
 
 ## Terceiro e quarto lugares da Série A
 
