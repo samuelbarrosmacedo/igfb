@@ -88,8 +88,9 @@ def verify_packet(root=ROOT):
             "approved_results": 0, "ranking_authorized": False}
 
 
-def verified_supplement_row(year, raw):
-    champion, vice, points, club_id, digest = SUPPLEMENT_ROWS[year]
+def verified_supplement_final_section(year, raw):
+    """Return only the first final Série A table from the pinned archive."""
+    digest = SUPPLEMENT_ROWS[year][-1]
     if sha256(raw).hexdigest() != digest:
         raise ValueError(f"Hash do documento complementar divergente: {year}")
     html = raw.decode("latin-1")
@@ -98,9 +99,15 @@ def verified_supplement_row(year, raw):
         r"Final Table:\s*(.*?)\bRound 1\b", html, re.I | re.S)
     if not section or "Author: RSSSF Brazil" not in html or "proper acknowledgement" not in html:
         raise ValueError(f"Classificação final ou atribuição não identificada: {year}")
+    return section[1]
+
+
+def verified_supplement_row(year, raw):
+    champion, vice, points, club_id, digest = SUPPLEMENT_ROWS[year]
+    section = verified_supplement_final_section(year, raw)
     records = re.findall(
         r"^\s*(\d+)\.([^\n]+?)\s+38\s+\d+\s+\d+\s+\d+\s+\d+-\d+\s+(\d+)",
-        section[1], re.M)
+        section, re.M)
     table = {int(position): (name.strip(), int(score)) for position, name, score in records}
     if (len(records) != 20 or set(table) != set(range(1, 21))
             or table[1][0] != champion or table[2] != (vice, points)):
