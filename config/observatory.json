@@ -548,6 +548,26 @@
       "identity_source_ids": [
         "cbf-serie-a-2022-lista-clubes"
       ]
+    },
+    {
+      "id": "remo",
+      "name": "Remo",
+      "official_name": "Clube do Remo",
+      "abbreviation": null,
+      "state": "PA",
+      "city": "Belém",
+      "colors": [],
+      "crest": {
+        "path": "assets/identities/editorial-remo-9dc1d20b2396.svg",
+        "sha256": "9dc1d20b23966300a6479c640a7715e5382d9bff9413230ea5e4a545c4682a26",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clube_do_Remo.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Clube do Remo; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
+      },
+      "identity_source_ids": [
+        "cbf-serie-a-2026-remo"
+      ]
     }
   ],
   "competitions": [
@@ -1061,6 +1081,13 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021?documento=Tabela+Detalhada",
       "publisher": "CBF",
       "note": "Jogos 101 e 277 identificam Chapecoense (SC).",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "cbf-serie-a-2026-remo",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2026/20022",
+      "publisher": "CBF",
+      "note": "Cadastro Remo-PA na Série A de 2026, identidade editorial sem efeito na pontuação.",
       "checked_on": "2026-12-10"
     }
   ],

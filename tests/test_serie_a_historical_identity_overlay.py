@@ -1,7 +1,7 @@
 import copy
 import unittest
 
-from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_participation_1971_1972 import build_review as first
 from igfb_agent.serie_a_participation_1973_1974 import build_review as second
@@ -60,4 +60,4 @@ class HistoricalIdentityOverlayTest(unittest.TestCase):
         self.assertEqual(before["ranking.json"]["ranking"], [])
         self.assertIs(before["ranking.json"]["publication_authorized"], False)
         self.assertLessEqual({row["club_id_candidate"] for row in result["rows"] if row["club_id_candidate"]}
-                             & {club["id"] for club in before["observatory.json"]["clubs"]}, CATALOG_REGISTERED_FROM_PROPOSAL)
+                             & {club["id"] for club in before["observatory.json"]["clubs"]}, CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW)

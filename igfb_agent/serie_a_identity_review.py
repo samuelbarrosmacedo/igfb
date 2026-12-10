@@ -152,6 +152,10 @@ CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
 })
 
 
+# Clubes admitidos apenas para a consulta editorial não mudam os
+# retratos documentais históricos de identidade ainda não homologada.
+CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"}
+
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
     index = _alias_index(club_ids, CATALOG_ALIASES)

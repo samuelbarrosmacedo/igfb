@@ -3,7 +3,7 @@ from copy import deepcopy
 import json
 import unittest
 
-from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_FROM_PROPOSAL
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from igfb_agent.public_export import build_public_data
 from igfb_agent.serie_a_historical_identity_2001_2002 import ROOT, build_overlay, build_review, participation_review
 
@@ -11,7 +11,7 @@ from igfb_agent.serie_a_historical_identity_2001_2002 import ROOT, build_overlay
 class HistoricalIdentity2001And2002Test(unittest.TestCase):
     def setUp(self):
         self.reports = [participation_review(year) for year in (2001, 2002)]
-        self.catalog = {r["id"] for r in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]} - CATALOG_REGISTERED_FROM_PROPOSAL
+        self.catalog = {r["id"] for r in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]} - CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 
     def test_separate_proposals_and_canonical_rows(self):
         before = deepcopy(self.reports)

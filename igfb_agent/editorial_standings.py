@@ -28,7 +28,7 @@ TABLE_2026 = (
     ("gremio", "Grêmio", 44, -8),
     ("botafogo", "Botafogo", 43, -16),
     ("internacional", "Internacional", 41, -4),
-    (None, "Remo", 32, -25),
+    ("remo", "Remo", 32, -25),
     ("chapecoense", "Chapecoense", 25, -37),
 )
 
