@@ -74,7 +74,14 @@
       "state": null,
       "city": null,
       "colors": [],
-      "crest": null,
+      "crest": {
+        "path": "assets/identities/internacional-5e34936ad930.svg",
+        "sha256": "5e34936ad93020e85ebd974268cc8a8219ec52e1552d329fc1b097ca1fdf837f",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Escudo_do_Sport_Club_Internacional.svg",
+        "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+        "attribution": "Sport Club Internacional; Wikimedia Commons",
+        "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
+      },
       "identity_source_ids": []
     },
     {
