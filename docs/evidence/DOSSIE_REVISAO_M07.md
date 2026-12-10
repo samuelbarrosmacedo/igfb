@@ -19,7 +19,20 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais no acervo e 41 resultados de clubes brasileiros com aceite interno reproduzido (23 campeões e 18 vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
-Conferência documental complementar: 120 ocorrências clube-temporada em seis tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF não altera o aceite de elegibilidade.
+## Fila finita de participação ordinária: 2020–2025
+
+Conferência documental: 120 ocorrências clube-temporada em 6 tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF comprova a presença na edição, não altera o aceite de elegibilidade.
+
+| Temporada | Presenças conferidas | Vínculos no catálogo | Identidades propostas |
+| --- | ---: | ---: | ---: |
+| 2020 | 20 | 18 | 2 |
+| 2021 | 20 | 16 | 4 |
+| 2022 | 20 | 15 | 5 |
+| 2023 | 20 | 17 | 3 |
+| 2024 | 20 | 17 | 3 |
+| 2025 | 20 | 20 | 0 |
+
+103 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. As 17 restantes, referentes a 7 clubes, ficam separadas até formalizar seus vínculos de catálogo. Um vínculo ausente não invalida a evidência da participação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
 ## Contextos que ficam fora da participação ordinária
 

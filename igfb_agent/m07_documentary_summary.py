@@ -10,6 +10,7 @@ from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .serie_a_descent_pilot import build_descent_pilot
+from .serie_a_documentary_crosscheck import summarize_crosschecked_participations
 from .serie_a_historical_identity_2001_2002 import build_review as overlay_01
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
 from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
@@ -232,6 +233,7 @@ def build_summary():
     return {
         "schema_version": 1, "scope": "m07_documentary_only",
         "historical_participations": history, "modern_participation_links": identities["mapped_candidates"],
+        "crosschecked_participations": summarize_crosschecked_participations(),
         "separate_1987_module_context": {name: {"played_clubs": module["played_club_count"],
                                                    "first_stage_matches": module["numeric_fixtures"]}
                                          for name, module in context["modules"].items()},

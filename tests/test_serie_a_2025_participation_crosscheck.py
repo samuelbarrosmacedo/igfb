@@ -2,6 +2,7 @@
 import json
 import unittest
 
+from igfb_agent.serie_a_documentary_crosscheck import summarize_crosschecked_participations
 from igfb_agent.serie_a_identity_review import build_identity_review
 from igfb_agent.serie_a_standings_review import ROOT, CBF_FINAL_URL, build_review
 
@@ -17,6 +18,13 @@ class SerieACrosscheckTest(unittest.TestCase):
         for year, (path, proposed) in cases.items():
             with self.subTest(year=year):
                 self.check_edition(year, path, proposed)
+
+    def test_documentary_queue_separates_catalog_from_proposal(self):
+        summary = summarize_crosschecked_participations()
+        self.assertEqual((summary["occurrences"], summary["catalog_links"], summary["identity_proposals"]),
+                         (120, 103, 17))
+        self.assertEqual(len(summary["proposed_club_ids"]), 7)
+        self.assertIs(summary["ranking_authorized"], False)
 
     def check_edition(self, year, path, proposed):
         suffix = "rsssf-org" if year == 2021 else "cbf"
