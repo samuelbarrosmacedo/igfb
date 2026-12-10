@@ -37,6 +37,17 @@ def render_packet(summary):
     )
     transitions = summary["transitions"]
     copa, lib = summary["copa_do_brasil"], summary["libertadores"]
+    semifinals = summary["copa_do_brasil_semifinals"]
+    if semifinals["approved_results"] != 0 or semifinals["ranking_authorized"] is not False:
+        raise ValueError("Semifinais deste dossiê não têm autorização de pontuação")
+    def score(pair):
+        return f"{pair[0]}–{pair[1]}" if pair is not None else "não"
+    semifinal_rows = "\n".join(
+        f"| {e['year']} | {t['winner']} | {t['eliminated']} | {score(t['first_leg'])} | "
+        f"{score(t['return_leg'])} | {score(t['aggregate'])} | {score(t['penalties'])} | "
+        f"[Tabela CBF]({e['fixture_url']}) · [Resultado CBF]({e['result_url']}) |"
+        for e in semifinals["editions"] for t in e["ties"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -65,6 +76,16 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | {transitions["primary_next_tier_presence"]}/{transitions["observed"]} presenças seguintes com fonte primária; {transitions["primary_rule_verified"]} casos com regulamento original da A, {transitions["rule_corroborated_only_by_next_tier_regulation"]} corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: {missing}. Decidir os casos administrativos e a regra da penalidade separadamente. |
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais no acervo e {lib["accepted_internal_results"]} resultados de clubes brasileiros com aceite interno reproduzido ({lib["accepted_internal_outcomes"]["champion"]} campeões e {lib["accepted_internal_outcomes"]["runner_up"]} vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
+
+## Semifinais da Copa do Brasil
+
+{semifinals["ties_documented"]}/4 chaves documentadas em 2024 e 2025. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
+
+| Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+{semifinal_rows}
+
+As quatro eliminações não duplicam os finalistas nem atribuem pontos. As fontes CBF são citadas, sem espelhar o HTML. Edições anteriores a 2024 não foram avaliadas neste lote.
 
 ## Terceiro e quarto lugares da Série A
 
