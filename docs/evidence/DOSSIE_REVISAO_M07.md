@@ -73,7 +73,14 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 | 2024 | Racing Club | Cruzeiro | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
 | 2025 | Lanús | Atlético Mineiro | 0–0 | jogo único | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
 
-Este lote não homologa resultados públicos, não altera pontos e não cobre as edições anteriores.
+Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo ficam fora da contagem das nove finais recentes.
+
+### Finais excepcionais: 2012 e 2016
+
+- **2012:** São Paulo campeão diante do Tigre. Ida 0–0; a volta foi encerrada com 2–0 no placar, sem segundo tempo. O marcador observado não vira uma partida íntegra. [São Paulo](https://www.saopaulofc.net/ha-seis-anos-tricolor-conquistava-o-inedito-titulo-da-sul-americana/) · [CONMEBOL](https://www.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020-port.pdf#page=21).
+- **2016:** Chapecoense campeã por atribuição da CONMEBOL, a pedido do Atlético Nacional. A final não foi disputada: não há placar nem resultado esportivo imputado à outra equipe. [CONMEBOL](https://www.conmebol.com/wp-content/uploads/2022/01/Suplemento-6-An%CC%83os-Conmebol_Esp.pdf#page=6).
+
+São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 ## Terceiro e quarto lugares da Série A
 

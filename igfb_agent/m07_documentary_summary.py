@@ -12,6 +12,7 @@ from .public_export import build_public_data
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .libertadores_semifinal_documentary import build_semifinal_review as build_libertadores_semifinal_review
 from .sul_americana_finals_documentary import build_documentary_finals as build_sul_americana_finals
+from .sul_americana_exceptional_finals import build_exceptional_finals
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_documentary_crosscheck import summarize_crosschecked_m07
 from .serie_a_historical_identity_2001_2002 import build_review as overlay_01
@@ -265,6 +266,7 @@ def build_summary():
         "libertadores": summarize_libertadores(),
         "libertadores_semifinals": build_libertadores_semifinal_review(),
         "sul_americana_finals": build_sul_americana_finals(),
+        "sul_americana_exceptional_finals": build_exceptional_finals(),
         "public_baseline": {"approved_results": manifest["approved_results"],
                             "datasets": len(manifest["datasets"]),
                             "ranking_authorized": ranking["publication_authorized"],
