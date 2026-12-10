@@ -40,18 +40,22 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-6/6 chaves documentadas de 2023 a 2025. Duas eliminações brasileiras: Internacional e Palmeiras em 2023. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+10/10 chaves documentadas de 2021 a 2025. São 4 eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As seis chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2023 | fluminense | internacional | 2–2 | 2–1 | 4–3 | não | [CONMEBOL 1](https://gol.conmebol.com/libertadores/pt-br/news/o-historico-do-fluminense-nas-semifinais-da-conmebol-libertadores) |
-| 2023 | Boca Juniors (AR) | palmeiras | 0–0 | 1–1 | 1–1 | 4–2 | [CONMEBOL 1](https://gol.conmebol.com/sudamericana/en/news/home-brazil-boca-add-another-chapter-their-legend-brazilian-soil) |
-| 2024 | atletico_mg | River Plate (AR) | 3–0 | 0–0 | 3–0 | não | [CONMEBOL 1](https://gol.conmebol.com/libertadores/es/fixture/view/182) · [CONMEBOL 2](https://gol.conmebol.com/libertadores/es/fixture/view/180) |
-| 2024 | botafogo | Peñarol (UY) | 5–0 | 1–3 | 6–3 | não | [CONMEBOL 1](https://gol.conmebol.com/libertadores/es/fixture/view/181) · [CONMEBOL 2](https://gol.conmebol.com/libertadores/es/fixture/view/179) |
-| 2025 | flamengo | Racing Club (AR) | 1–0 | 0–0 | 1–0 | não | [CONMEBOL 1](https://gol.conmebol.com/libertadores/es/fixture/view/27) · [CONMEBOL 2](https://gol.conmebol.com/libertadores/es/fixture/view/25) |
-| 2025 | palmeiras | LDU Quito (EC) | 0–3 | 4–0 | 4–3 | não | [CONMEBOL 1](https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-x-ldu-quito-um-reencontro-com-sabor-de-revanche) |
+| 2021 | palmeiras | atletico_mg | 0–0 | 1–1 | 1–1 | não | [Fonte 1](https://palmeiras.com.br/noticias/jogo-a-jogo-a-campanha-do-tricampeonato-palestrino/) · [Regra de 2021](https://www.conmebol.com/wp-content/uploads/documents/2021-libertadores-esp.pdf#page=50) |
+| 2021 | flamengo | Barcelona de Guayaquil (EC) | 2–0 | 2–0 | 4–0 | não | [Fonte 1](https://www.flamengo.com.br/noticias/futebol/flamengo-desembarca-em-guyaquil-e-faz-primeiro-trabalho-em-solo-equatoriano) · [Fonte 2](https://gol.conmebol.com/sudamericana/en/news/conmebol-sudamericana-searches-its-top-eight-guide-week-deciders) |
+| 2022 | athletico_pr | palmeiras | 1–0 | 2–2 | 3–2 | não | [Fonte 1](https://www.palmeiras.com.br/noticias/abel-ferreira-analisa-duelo-com-athletico-pr-no-allianz-parque-pela-libertadores/) · [Fonte 2](https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1) |
+| 2022 | flamengo | Vélez Sarsfield (AR) | 4–0 | 2–1 | 6–1 | não | [Fonte 1](https://gol.conmebol.com/libertadores/pt-br/news/flamengo-quer-prolongar-sua-era-de-ouro-na-conmebol-libertadores) |
+| 2023 | fluminense | internacional | 2–2 | 2–1 | 4–3 | não | [Fonte 1](https://gol.conmebol.com/libertadores/pt-br/news/o-historico-do-fluminense-nas-semifinais-da-conmebol-libertadores) |
+| 2023 | Boca Juniors (AR) | palmeiras | 0–0 | 1–1 | 1–1 | 4–2 | [Fonte 1](https://gol.conmebol.com/sudamericana/en/news/home-brazil-boca-add-another-chapter-their-legend-brazilian-soil) |
+| 2024 | atletico_mg | River Plate (AR) | 3–0 | 0–0 | 3–0 | não | [Fonte 1](https://gol.conmebol.com/libertadores/es/fixture/view/182) · [Fonte 2](https://gol.conmebol.com/libertadores/es/fixture/view/180) |
+| 2024 | botafogo | Peñarol (UY) | 5–0 | 1–3 | 6–3 | não | [Fonte 1](https://gol.conmebol.com/libertadores/es/fixture/view/181) · [Fonte 2](https://gol.conmebol.com/libertadores/es/fixture/view/179) |
+| 2025 | flamengo | Racing Club (AR) | 1–0 | 0–0 | 1–0 | não | [Fonte 1](https://gol.conmebol.com/libertadores/es/fixture/view/27) · [Fonte 2](https://gol.conmebol.com/libertadores/es/fixture/view/25) |
+| 2025 | palmeiras | LDU Quito (EC) | 0–3 | 4–0 | 4–3 | não | [Fonte 1](https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-x-ldu-quito-um-reencontro-com-sabor-de-revanche) |
 
-O placar segue a ordem classificado × eliminado. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
+O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
 
 ## Terceiro e quarto lugares da Série A
 

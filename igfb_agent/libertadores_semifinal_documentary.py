@@ -10,10 +10,21 @@ from .libertadores_final_acceptance import load_documentary_accepted_libertadore
 from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
+EARLIER_PATH = "config/libertadores_semifinal_documentary_2021_2022.json"
 YEARS = (2023, 2024, 2025)
+EARLIER_YEARS = (2021, 2022)
+AWAY_RULE_2021 = "https://www.conmebol.com/wp-content/uploads/documents/2021-libertadores-esp.pdf#page=50"
+EARLIER_LINKS = {
+    "https://palmeiras.com.br/noticias/jogo-a-jogo-a-campanha-do-tricampeonato-palestrino/",
+    "https://www.flamengo.com.br/noticias/futebol/flamengo-desembarca-em-guyaquil-e-faz-primeiro-trabalho-em-solo-equatoriano",
+    "https://gol.conmebol.com/sudamericana/en/news/conmebol-sudamericana-searches-its-top-eight-guide-week-deciders",
+    "https://www.palmeiras.com.br/noticias/abel-ferreira-analisa-duelo-com-athletico-pr-no-allianz-parque-pela-libertadores/",
+    "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1",
+}
 SCOPE = "libertadores_semifinal_documentary_only"
 EXTERNAL = {"Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
-            "Racing Club": "AR", "LDU Quito": "EC"}
+            "Racing Club": "AR", "LDU Quito": "EC",
+            "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC"}
 
 
 def _club_key(club, catalog):
@@ -37,13 +48,13 @@ def _conmebol_url(value):
                  or url.path == "/sudamericana/en/news/home-brazil-boca-add-another-chapter-their-legend-brazilian-soil"))
 
 
-def validate_semifinals(ledger, finals, final_review, catalog):
+def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
     if (ledger["schema_version"] != 1 or ledger["scope"] != SCOPE
             or type(ledger["approved_results"]) is not int or ledger["approved_results"] != 0
             or ledger["ranking_authorized"] is not False):
         raise ValueError("Semifinais exigem modo documental sem ranking")
     date.fromisoformat(ledger["checked_on"])
-    if [e["year"] for e in ledger["editions"]] != list(YEARS):
+    if [e["year"] for e in ledger["editions"]] != list(years):
         raise ValueError("Lote de semifinais incompleto ou duplicado")
     rows, external_ties, brazilian_eliminations = [], 0, 0
     for e in ledger["editions"]:
@@ -68,15 +79,25 @@ def validate_semifinals(ledger, finals, final_review, catalog):
             winners.add(w)
             links = tie["source_urls"]
             if (not isinstance(links, list) or not 1 <= len(links) <= 2
-                    or not all(map(_conmebol_url, links)) or len(set(links)) != len(links)
+                    or not all(_conmebol_url(url) or (year in EARLIER_YEARS and isinstance(url, str)
+                                                     and url in EARLIER_LINKS) for url in links) or len(set(links)) != len(links)
                     or sources & set(links)):
-                raise ValueError("Fonte CONMEBOL inválida ou reutilizada entre chaves")
+                raise ValueError("Fonte primária inválida ou reutilizada entre chaves")
             sources.update(links)
             legs, p = (tie["first_leg"], tie["return_leg"]), tie["penalties"]
             if not all(map(_score_pair, legs)):
                 raise ValueError("Placar inválido")
             a, b = map(sum, zip(*legs))
-            if ((p is None and a <= b)
+            rule = tie.get("away_goals_tiebreak")
+            if rule is not None:
+                if (year, w, other) != (2021, ("BR", "palmeiras"), ("BR", "atletico_mg")) or (
+                    not isinstance(rule, dict) or set(rule) != {"rule_url", "winner_home_leg"}
+                    or rule["rule_url"] != AWAY_RULE_2021 or type(rule["winner_home_leg"]) is not int
+                    or rule["winner_home_leg"] != 1 or a != b or p is not None
+                    or legs[1][0] <= legs[0][1]
+                ):
+                    raise ValueError("Gols fora não sustentam o vencedor conforme a regra de 2021")
+            elif ((p is None and a <= b)
                     or (p is not None and (a != b or not _score_pair(p) or p[0] <= p[1]))):
                 raise ValueError("Agregado ou pênaltis não sustentam o vencedor")
             brazilian_eliminations += other[0] == "BR"
@@ -94,7 +115,15 @@ def validate_semifinals(ledger, finals, final_review, catalog):
 def build_semifinal_review(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
-    ledger = json.loads((root / PATH).read_text(encoding="utf-8"))
     final_review = {e["edition_id"]: e["final"] for e in build_final_review(root=root)["editions"]}
-    return validate_semifinals(ledger, load_documentary_accepted_libertadores_finals(root),
-                              final_review, {c["id"] for c in catalog["clubs"]})
+    finals = load_documentary_accepted_libertadores_finals(root)
+    club_ids = {c["id"] for c in catalog["clubs"]}
+    batches = [
+        validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
+                            final_review, club_ids, years=years)
+        for path, years in ((EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
+    ]
+    keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
+    return {"scope": SCOPE, "editions": [e for b in batches for e in b["editions"]],
+            **{key: sum(b[key] for b in batches) for key in keys},
+            "approved_results": 0, "ranking_authorized": False}
