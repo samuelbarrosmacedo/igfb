@@ -153,7 +153,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 204)
+        self.assertEqual(r["proposed_count"], 206)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 3,
@@ -200,13 +200,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:goiania",
                              "historical:sampaio_correa"), 1),
             "historical:uberlandia": 2, "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 4,
-            "historical:comercial_campo_grande": 2, "historical:mixto": 3, "historical:vila_nova_go": 4,
+            "historical:comercial_campo_grande": 2, "historical:mixto": 4, "historical:vila_nova_go": 4,
             "historical:uberaba": 3, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
             "historical:inter_limeira": 2, "historical:londrina": 2,
             "historical:operario_campo_grande": 4, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 2,
             "historical:campinense": 2, "historical:crb": 3, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
             "historical:abc": 2, "historical:confianca": 2,
-            "historical:sobradinho_df": 1, "historical:sergipe": 3, "historical:moto_club": 3,
+            "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 3,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -230,7 +230,12 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             p = lot[(1985, f"historical:{slot}")]
             self.assertEqual(p["source_uf"], uf)
             self.assertTrue(p["identity_fixture_url"].endswith("01086.pdf#page=9"))
+        for slot, uf in (("mixto", "MT"), ("sergipe", "SE")):
+            p = lot[(1985, f"historical:{slot}")]
+            self.assertEqual(p["source_uf"], uf)
+            self.assertTrue(p["identity_fixture_url"].endswith("02145.pdf#page=1"))
         for year, label, field, bad in ((1982, "Treze", "entry_phase", 2),
+                                        (1985, "Sergipe", "source_group", "D"),
                                         (1985, "Villa Nova-MG", "source_group", "C")):
             reports = deepcopy(self.reports)
             edition = next(r for r in reports if r["year"] == year)
