@@ -233,7 +233,7 @@ KEY_YEARS = {
         "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
         "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta"},
-    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
+    1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go", "sergipe"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
 }
 
 
@@ -320,7 +320,10 @@ GUIDE_COORDS_1984 = {
 
 GOIAS_DERBY_1986 = "https://atleticogoianiense.com.br/noticias/atletico-e-goias-no-brasileiro-duelo-de-titas-que-atravessa-a-historia.html"
 JOINVILLE_MATCH_1986 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2022.pdf#page=42"
+SERGIPE_MATCH_1986 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01569.pdf#page=6"
 IDENTITY_COORDS_1986 = {
+    ("CS Sergipe", "Aracaju-SE", None, "SE", "Sergipe"):
+        ("sergipe", "B", "state_roster", SERGIPE_MATCH_1986),
     ("EC Goiás", "Goiânia-GO", None, "GO", "Goiás"):
         ("goias", "B", "source_historical_ranking", GOIAS_DERBY_1986),
     ("Joinville EC", "SC", None, "SC", "Joinville"):

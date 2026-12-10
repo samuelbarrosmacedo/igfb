@@ -153,7 +153,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 195)
+        self.assertEqual(r["proposed_count"], 196)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 3,
@@ -206,7 +206,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:operario_campo_grande": 3, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 1,
             "historical:campinense": 2, "historical:crb": 3, "historical:itabaiana": 2, "historical:sampaio_correa": 2,
             "historical:abc": 2, "historical:confianca": 2,
-            "historical:sergipe": 2, "historical:moto_club": 3,
+            "historical:sergipe": 3, "historical:moto_club": 3,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -216,6 +216,8 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         expected = {"historical:joinville", "historical:goias", "historical:atletico_go"}
         lot = {p["club_id_candidate"]: p for p in r["proposals"] if p["year"] == 1986}
         self.assertTrue(expected <= lot.keys())
+        self.assertEqual(lot["historical:sergipe"]["identity_fixture_url"],
+                         "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01569.pdf#page=6")
         self.assertTrue(lot["historical:joinville"]["identity_fixture_url"].endswith("#page=42"))
         self.assertEqual(lot["historical:goias"]["identity_fixture_url"],
                          lot["historical:atletico_go"]["identity_fixture_url"])
@@ -223,7 +225,8 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
     def test_1986_new_identity_rejects_wrong_group_and_route(self):
         examples = (("Joinville", "source_initial_group", "A"),
                     ("Goiás", "entry_route", "state_roster"),
-                    ("Atlético-GO", "entry_level", "parallel"))
+                    ("Atlético-GO", "entry_level", "parallel"),
+                    ("Sergipe", "entry_route", "parallel_to_main"))
         for team, field, value in examples:
             with self.subTest(team=team):
                 reports = deepcopy(self.reports)
