@@ -8,7 +8,8 @@ from igfb_agent.serie_a_standings_review import ROOT, build_review
 
 class SerieACrosscheckTest(unittest.TestCase):
     def test_official_final_table_matches_rsssf_and_catalog(self):
-        cases = {2022: ("2022", {"america_mg", "goias", "cuiaba", "atletico_go", "avai"}),
+        cases = {2020: ("2020", {"atletico_go", "goias"}),
+                 2022: ("2022", {"america_mg", "goias", "cuiaba", "atletico_go", "avai"}),
                  2023: ("2023", {"cuiaba", "goias", "america_mg"}),
                  2024: ("2024", {"criciuma", "atletico_go", "cuiaba"}),
                  2025: ("2025/1779", set())}
@@ -32,7 +33,11 @@ class SerieACrosscheckTest(unittest.TestCase):
                if row["status"] in {"catalog_candidate", "proposed_identity_candidate"} and row["approved"] is False}
         official = [dict(zip(evidence["columns"], row, strict=True)) for row in evidence["rows"]]
         self.assertEqual([row["position"] for row in official], list(range(1, 21)))
-        self.assertEqual(len({row["source_club"] for row in official}), 20)
+        self.assertTrue(all(row["source_club"] for row in official))
+        if year == 2020:
+            self.assertEqual([(r["position"], r["club_id"]) for r in official if r["source_club"] == "Atlético"],
+                             [(3, "atletico_mg"), (13, "atletico_go")])
+        self.assertEqual(len({row["club_id"] for row in official}), 20)
         self.assertEqual(len(set(ids.values())), 20)
         keys = ("position", "points", "played", "wins", "draws", "losses", "goals_for", "goals_against")
         self.assertEqual([(tuple(r[k] for k in keys), r["club_id"]) for r in official],
