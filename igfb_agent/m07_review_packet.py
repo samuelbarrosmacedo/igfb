@@ -16,6 +16,13 @@ def render_packet(summary):
         f"| {year} | {row['occurrences']} | {row['catalog_links']} | {row['identity_proposals']} |"
         for year, row in sorted(cross["by_year"].items(), key=lambda item: int(item[0]))
     )
+    placements = summary["crosschecked_placements"]
+    if placements["approved_results"] != 0 or placements["ranking_authorized"] is not False:
+        raise ValueError("As colocações deste roteiro são somente documentais")
+    placement_rows = "\n".join(
+        f"| {row['year']} | {row['third_club_id']} | {row['fourth_club_id']} |"
+        for row in placements["editions"]
+    )
     transitions = summary["transitions"]
     copa, lib = summary["copa_do_brasil"], summary["libertadores"]
     contextual = summary["separate_2000_module_context"]
@@ -46,6 +53,16 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | {transitions["primary_next_tier_presence"]}/{transitions["observed"]} presenças seguintes com fonte primária; {transitions["primary_rule_verified"]} casos com regulamento original da A, {transitions["rule_corroborated_only_by_next_tier_regulation"]} corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: {missing}. Decidir os casos administrativos e a regra da penalidade separadamente. |
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais no acervo e {lib["accepted_internal_results"]} resultados de clubes brasileiros com aceite interno reproduzido ({lib["accepted_internal_outcomes"]["champion"]} campeões e {lib["accepted_internal_outcomes"]["runner_up"]} vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
+
+## Terceiro e quarto lugares da Série A
+
+{placements["positions_documented"]}/12 colocações conferidas no lote de 2020 a 2025 pelas mesmas tabelas finais CBF/RSSSF abaixo. Os nomes na tabela são IDs do catálogo. A referência de cada edição fica no [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json); os hashes identificam as fontes usadas no cruzamento, não uma aprovação esportiva.
+
+| Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
+| --- | --- | --- |
+{placement_rows}
+
+Esse denominador cobre só o lote recente; 2003 a 2019 têm 17 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
 ## Fila finita de participação ordinária: 2020–2025
 

@@ -19,6 +19,21 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais no acervo e 41 resultados de clubes brasileiros com aceite interno reproduzido (23 campeões e 18 vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
+## Terceiro e quarto lugares da Série A
+
+12/12 colocações conferidas no lote de 2020 a 2025 pelas mesmas tabelas finais CBF/RSSSF abaixo. Os nomes na tabela são IDs do catálogo. A referência de cada edição fica no [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json); os hashes identificam as fontes usadas no cruzamento, não uma aprovação esportiva.
+
+| Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
+| --- | --- | --- |
+| 2020 | atletico_mg | sao_paulo |
+| 2021 | palmeiras | fortaleza |
+| 2022 | fluminense | corinthians |
+| 2023 | atletico_mg | flamengo |
+| 2024 | flamengo | fortaleza |
+| 2025 | cruzeiro | mirassol |
+
+Esse denominador cobre só o lote recente; 2003 a 2019 têm 17 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
+
 ## Fila finita de participação ordinária: 2020–2025
 
 Conferência documental: 120 ocorrências clube-temporada em 6 tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF comprova a presença na edição, não altera o aceite de elegibilidade.
