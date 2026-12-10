@@ -59,10 +59,14 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-9/9 finais conferidas de 2017 a 2025, com 8 resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
+13 finais conferidas: 2008, 2009, 2010, 2013 e 2017 a 2025. São 12 resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
 | Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2008 | Internacional (PA) | Estudiantes (LP) | 2–1 | 1–0 / 1–1 | não | [Fonte primária](https://internacional.com.br/clube/titulos/campeao-invicto-da-copa-sul-americana) |
+| 2009 | LDU (Quito) | Fluminense | 5–4 | 5–1 / 0–3 | não | [Fonte primária](https://www.fluminense.com.br/noticia/meia-marquinho-recorda-atmosfera-sensacional-no-ultimo-jogo-com-ldu) |
+| 2010 | Independiente | Goiás | 3–3 | 0–2 / 3–1 | 5–3 | [Fonte primária](https://antigo.goiasec.com.br/o-clube/goias-esporte-clube/apresentacao/) |
+| 2013 | Lanús | Ponte Preta | 3–1 | 1–1 / 2–0 | não | [Fonte primária](https://www.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020-port.pdf#page=21) |
 | 2017 | Independiente | Flamengo | 3–2 | 2–1 / 1–1 | não | [Fonte primária](https://cdn.conmebol.com/wp-content/uploads/documents/SUDAMERICANA-2020.pdf#page=22) |
 | 2018 | Athletico Paranaense | Junior (Barranquilla) | 2–2 | 1–1 / 1–1 | 4–3 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/barranquilla-sede-de-la-final-de-la-conmebol-sudamericana-2026) |
 | 2019 | Independiente del Valle | Colón (Santa Fe) | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/libertadores/es/news/independiente-del-valle-avisa-elimino-a-tolima-y-va-por-el-campeon-defensor-en-cuartos) |
@@ -73,7 +77,7 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 | 2024 | Racing Club | Cruzeiro | 3–1 | jogo único | não | [Fonte primária](https://gol.conmebol.com/sudamericana/pt-br/fixture/view/506) |
 | 2025 | Lanús | Atlético Mineiro | 0–0 | jogo único | 5–4 | [Fonte primária](https://gol.conmebol.com/sudamericana/es/news/lanus-campeon-de-la-conmebol-sudamericana) |
 
-Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo ficam fora da contagem das nove finais recentes.
+Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo não entram nessa contagem de partidas completas.
 
 ### Finais excepcionais: 2012 e 2016
 

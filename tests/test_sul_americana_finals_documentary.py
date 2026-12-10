@@ -10,12 +10,12 @@ class SulAmericanaFinalsTest(unittest.TestCase):
         batch = build_documentary_finals()
         self.assertFalse(batch["ranking_authorized"])
         self.assertEqual(batch["approved_results"], 0)
-        self.assertEqual(batch["brazilian_results_documented"], 8)
-        self.assertEqual([e["year"] for e in batch["editions"]], list(range(2017, 2026)))
+        self.assertEqual(batch["brazilian_results_documented"], 12)
+        self.assertEqual([e["year"] for e in batch["editions"]], [2008, 2009, 2010, 2013, *range(2017, 2026)])
         self.assertEqual([c["club_id"] for e in batch["editions"] for c in e["brazilian_results"]],
-                         ["flamengo", "athletico_pr", "athletico_pr", "bragantino", "sao_paulo", "fortaleza", "cruzeiro", "atletico_mg"])
+                         ["internacional", "fluminense", "goias", "ponte_preta", "flamengo", "athletico_pr", "athletico_pr", "bragantino", "sao_paulo", "fortaleza", "cruzeiro", "atletico_mg"])
         self.assertEqual(sum(c["outcome"] == "champion" for e in batch["editions"]
-                             for c in e["brazilian_results"]), 2)
+                             for c in e["brazilian_results"]), 3)
 
     def test_penalties_do_not_replace_match_score(self):
         ed = {e["year"]: e for e in build_documentary_finals()["editions"]}
@@ -31,6 +31,15 @@ class SulAmericanaFinalsTest(unittest.TestCase):
                          ("Athletico Paranaense", (2, 2), (4, 3)))
         self.assertEqual(ed[2019]["brazilian_results"], [])
         self.assertEqual(ed[2020]["brazilian_results"], [])
+
+    def test_early_order_tiebreak_and_internal_identity(self):
+        ed = {e["year"]: e for e in build_documentary_finals()["editions"]}
+        self.assertEqual((ed[2008]["legs"], ed[2008]["score"]), (((1, 0), (1, 1)), (2, 1)))
+        self.assertEqual((ed[2010]["legs"], ed[2010]["score"], ed[2010]["penalties"]),
+                         (((0, 2), (3, 1)), (3, 3), (5, 3)))
+        self.assertEqual(ed[2013]["brazilian_results"],
+                         [{"club_id": "ponte_preta", "outcome": "runner_up",
+                           "identity_scope": "documentary_only"}])
 
     def test_modified_archive_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Hash"):

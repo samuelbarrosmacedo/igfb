@@ -137,13 +137,13 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ## Finais da Copa Sul-Americana
 
-{len(sul["editions"])}/9 finais conferidas de 2017 a 2025, com {sul["brazilian_results_documented"]} resultados de clubes brasileiros. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
+{len(sul["editions"])} finais conferidas: 2008, 2009, 2010, 2013 e 2017 a 2025. São {sul["brazilian_results_documented"]} resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
 
 | Edição | Campeão | Vice | Placar ou agregado | Ida / volta | Pênaltis | Evidência |
 | --- | --- | --- | --- | --- | --- | --- |
 {sul_rows}
 
-Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo ficam fora da contagem das nove finais recentes.
+Este lote não homologa resultados públicos nem altera pontos. Os casos históricos abaixo não entram nessa contagem de partidas completas.
 
 ### Finais excepcionais: 2012 e 2016
 
