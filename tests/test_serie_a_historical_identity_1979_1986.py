@@ -153,7 +153,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 193)
+        self.assertEqual(r["proposed_count"], 195)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 3,
@@ -182,13 +182,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:itumbiara": 1,
             "historical:brasilia_ec": 4,
             "historical:river_pi": 2,
-            "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 7,
+            "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 8, "historical:atletico_go": 2,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
             "historical:nacional_am": 7, "historical:ferroviario_ce": 6, "historical:figueirense": 1,
             "historical:america_mg": 1, "historical:gama": 2, "historical:criciuma": 2, "historical:anapolina": 3,
             **dict.fromkeys(("historical:avai", "historical:chapecoense",
-                             "historical:atletico_go", "historical:dom_bosco",
+                             "historical:dom_bosco",
 
                              "historical:comercial_ribeirao_preto",
                              "historical:caxias", "historical:confianca",
@@ -213,7 +213,26 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                          sum(x["mapped_count"] for x in self.reports))
         self.assertTrue(all(p["club_id"] is None and p["approved"] is False for p in r["proposals"]))
         self.assertIn((1984, "historical:joinville"), {(p["year"], p["club_id_candidate"]) for p in r["proposals"]})
-        self.assertNotIn((1986, "historical:joinville"), {(p["year"], p["club_id_candidate"]) for p in r["proposals"]})
+        expected = {"historical:joinville", "historical:goias", "historical:atletico_go"}
+        lot = {p["club_id_candidate"]: p for p in r["proposals"] if p["year"] == 1986}
+        self.assertTrue(expected <= lot.keys())
+        self.assertTrue(lot["historical:joinville"]["identity_fixture_url"].endswith("#page=42"))
+        self.assertEqual(lot["historical:goias"]["identity_fixture_url"],
+                         lot["historical:atletico_go"]["identity_fixture_url"])
+
+    def test_1986_new_identity_rejects_wrong_group_and_route(self):
+        examples = (("Joinville", "source_initial_group", "A"),
+                    ("Goiás", "entry_route", "state_roster"),
+                    ("Atlético-GO", "entry_level", "parallel"))
+        for team, field, value in examples:
+            with self.subTest(team=team):
+                reports = deepcopy(self.reports)
+                edition = next(r for r in reports if r["year"] == 1986)
+                row = next(r for r in edition["participants"] if r.get("match_name") == team)
+                row[field] = value
+                with self.assertRaisesRegex(ValueError, "ingresso"):
+                    build_overlay(reports, self.archives, self.catalog)
+
 
     def test_rejects_fabricated_coordinates_and_approval(self):
         for field, value in (("source_location", "Recife-RN"), ("approved", True), ("club_id", "sport")):
