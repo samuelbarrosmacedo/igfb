@@ -34,6 +34,8 @@ Conferência documental: 120 ocorrências clube-temporada em 6 tabelas finais ([
 
 120 ocorrências já têm vínculo no catálogo e podem seguir para a checagem dos critérios de elegibilidade vigentes. Os vínculos de catálogo identificam os clubes; não estabelecem elegibilidade esportiva nem alteram a pontuação. Nenhuma linha desta fila altera pontos, trata automaticamente descenso ou autoriza publicação.
 
+O [registro factual versionado](presencas-documentais-serie-a-2020-2025.json) identifica somente os pares edição/clube e os dois documentos confrontados por edição. SHA-256 distingue bytes originais do acervo de transcrições versionadas. Para reproduzir: `python -m igfb_agent.serie_a_documentary_crosscheck`. O registro não inclui elegibilidade decidida, homologação esportiva nem pontuação.
+
 ## Contextos que ficam fora da participação ordinária
 
 - [1987](PILOTO_CONTEXTO_MODULOS_1987.md): Verde, 16 clubes e 64 jogos na fase inicial; Amarelo, 15 e 56. Não equiparar presença modular a participação ordinária.

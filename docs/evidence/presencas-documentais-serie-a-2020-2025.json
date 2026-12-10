@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_documentary_presence_2020_2025",
+  "approved_results": 0,
+  "eligibility_decided": false,
+  "ranking_authorized": false,
+  "total": 120,
+  "editions": [
+    {
+      "edition_id": "brasileirao:2020",
+      "year": 2020,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2020.htm",
+          "sha256": "e04082541c3d8331c8996bfaee18a2b66466e2f26c1dd8294362dcbbe5dbfe2f",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2020"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2020",
+          "sha256": "b33978cecb45b1be743bb59310392bf982a90290ee7d3be2bab009f69f6175d6",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2020-cbf-final.json"
+        }
+      ],
+      "club_ids": [
+        "athletico_pr",
+        "atletico_go",
+        "atletico_mg",
+        "bahia",
+        "botafogo",
+        "bragantino",
+        "ceara",
+        "corinthians",
+        "coritiba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "goias",
+        "gremio",
+        "internacional",
+        "palmeiras",
+        "santos",
+        "sao_paulo",
+        "sport",
+        "vasco"
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2021",
+      "year": 2021,
+      "sources": [
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021",
+          "sha256": "ea8f6e03e54d87a5c02391da4882dd188a5a9acd703741341ce14732aa8d142f",
+          "digest_scope": "normalized_transcription_not_publisher_bytes",
+          "evidence_id": "cbf-a-final-2021"
+        },
+        {
+          "url": "https://www.rsssf.org/tablesb/braz2021.html",
+          "sha256": "57de50841c2624b3b71b88d6f640fe8f49612e7dca1abcddadcbc3c60ed674d3",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2021-rsssf-org-final.json"
+        }
+      ],
+      "club_ids": [
+        "america_mg",
+        "athletico_pr",
+        "atletico_go",
+        "atletico_mg",
+        "bahia",
+        "bragantino",
+        "ceara",
+        "chapecoense",
+        "corinthians",
+        "cuiaba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "gremio",
+        "internacional",
+        "juventude",
+        "palmeiras",
+        "santos",
+        "sao_paulo",
+        "sport"
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2022",
+      "year": 2022,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2022.htm",
+          "sha256": "0bae666f27de4c69f75c132c292f18c6fb3ca1c4221dac1442e28eedfff404d0",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2022"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2022",
+          "sha256": "42715c54884d0692d56e68c845e6bbd88f9801772d91ea185455eda8f2d66709",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2022-cbf-final.json"
+        }
+      ],
+      "club_ids": [
+        "america_mg",
+        "athletico_pr",
+        "atletico_go",
+        "atletico_mg",
+        "avai",
+        "botafogo",
+        "bragantino",
+        "ceara",
+        "corinthians",
+        "coritiba",
+        "cuiaba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "goias",
+        "internacional",
+        "juventude",
+        "palmeiras",
+        "santos",
+        "sao_paulo"
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2023",
+      "year": 2023,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2023.htm",
+          "sha256": "d25d4f21f3a438ae9f07004e4a88a09e1e500667438cafd72cb5e7f99cf31514",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2023"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2023",
+          "sha256": "0da39ffa0532049f733427fd4eb8876e02693ca42a2e3f751c5b141c2a626d20",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2023-cbf-final.json"
+        }
+      ],
+      "club_ids": [
+        "america_mg",
+        "athletico_pr",
+        "atletico_mg",
+        "bahia",
+        "botafogo",
+        "bragantino",
+        "corinthians",
+        "coritiba",
+        "cruzeiro",
+        "cuiaba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "goias",
+        "gremio",
+        "internacional",
+        "palmeiras",
+        "santos",
+        "sao_paulo",
+        "vasco"
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2024",
+      "year": 2024,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2024.htm",
+          "sha256": "f10b7d6c9ac868273dbfe1a49a0844c901417f19eba297893185f02ab04e1b62",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2024"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024",
+          "sha256": "71101eeeeb7cd3d76b51bf953371992d5376623a864aec2fc4f5dcea2c1403d1",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2024-cbf-final.json"
+        }
+      ],
+      "club_ids": [
+        "athletico_pr",
+        "atletico_go",
+        "atletico_mg",
+        "bahia",
+        "botafogo",
+        "bragantino",
+        "corinthians",
+        "criciuma",
+        "cruzeiro",
+        "cuiaba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "gremio",
+        "internacional",
+        "juventude",
+        "palmeiras",
+        "sao_paulo",
+        "vasco",
+        "vitoria"
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2025",
+      "year": 2025,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2025.htm",
+          "sha256": "e6f052bf8db648a42fa5235df1ca5f2f22c75ce19c95234baee4a43d54bf04b0",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2025"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025/1779",
+          "sha256": "93401805c0e4475db72e24c45415f0a23488376f32ae1603b489db5877931462",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2025-cbf-final.json"
+        }
+      ],
+      "club_ids": [
+        "atletico_mg",
+        "bahia",
+        "botafogo",
+        "bragantino",
+        "ceara",
+        "corinthians",
+        "cruzeiro",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "gremio",
+        "internacional",
+        "juventude",
+        "mirassol",
+        "palmeiras",
+        "santos",
+        "sao_paulo",
+        "sport",
+        "vasco",
+        "vitoria"
+      ]
+    }
+  ]
+}
