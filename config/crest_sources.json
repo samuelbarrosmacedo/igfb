@@ -105,6 +105,48 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_%282024%29.svg",
       "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
       "attribution": "Esporte Clube Vitória; Wikimedia Commons"
+    },
+    {
+      "club_id": "america_mg",
+      "file": "América_Futebol_Clube_(Belo_Horizonte,_Minas_Gerais)_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_%28Belo_Horizonte%2C_Minas_Gerais%29_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "América Futebol Clube (Belo Horizonte); Wikimedia Commons"
+    },
+    {
+      "club_id": "atletico_go",
+      "file": "Atlético_Clube_Goianiense_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Clube_Goianiense_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Atlético Clube Goianiense; Wikimedia Commons"
+    },
+    {
+      "club_id": "avai",
+      "file": "Avaí_Futebol_Clube_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ava%C3%AD_Futebol_Clube_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Avaí Futebol Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "cuiaba",
+      "file": "Cuiabá_Esporte_Clube.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_Esporte_Clube.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Cuiabá Esporte Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "goias",
+      "file": "Goiás_Esporte_Clube_logo.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goi%C3%A1s_Esporte_Clube_logo.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Goiás Esporte Clube; Wikimedia Commons"
+    },
+    {
+      "club_id": "criciuma",
+      "file": "EscudonovodoCriciumaEC.svg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EscudonovodoCriciumaEC.svg",
+      "license": "PD-textlogo — classificação Wikimedia Commons; direitos de marca podem subsistir",
+      "attribution": "Criciúma Esporte Clube; Wikimedia Commons"
     }
   ]
 }
