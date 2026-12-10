@@ -4,19 +4,22 @@ from unittest import TestCase
 
 from igfb_agent.candidates import ROOT
 from igfb_agent.copa_do_brasil_final_acceptance import load_documentary_accepted_copa_do_brasil_2021_2025
-from igfb_agent.copa_do_brasil_semifinal_documentary import PATH, build_semifinal_review, validate_semifinals
+from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIER_YEARS, PATH, build_semifinal_review, validate_semifinals
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_four_chaves_without_authorizing_scores(self):
+    def test_closes_ten_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (4, 4))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (10, 10))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("vasco", [3, 2], None), ("corinthians", [1, 0], None),
+            [("fortaleza", [6, 1], None), ("flamengo", [5, 2], None),
+             ("fluminense", [5, 2], None), ("sao_paulo", [4, 1], None),
+             ("gremio", [3, 0], None), ("corinthians", [3, 2], None),
+             ("vasco", [3, 2], None), ("corinthians", [1, 0], None),
              ("cruzeiro", [2, 2], [5, 4]), ("fluminense", [2, 2], [4, 3])],
         )
 
@@ -36,3 +39,13 @@ class SemifinalDocumentaryTest(TestCase):
             tie.update(replace)
             with self.subTest(replace=replace), self.assertRaisesRegex(ValueError, match):
                 validate_semifinals(invalid, finals, clubs)
+
+
+    def test_2023_rejects_one_match_reused_as_both_legs(self):
+        ledger = json.loads((ROOT / EARLIER_PATH).read_text())
+        links = ledger["editions"][-1]["ties"][0]["match_urls"]
+        links[1] = links[0]
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2021_2025()
+        with self.assertRaisesRegex(ValueError, "Fichas"):
+            validate_semifinals(ledger, finals, clubs, years=EARLIER_YEARS)

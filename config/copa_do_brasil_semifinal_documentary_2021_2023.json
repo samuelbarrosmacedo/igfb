@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-10",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2021,
+      "edition_id": "copa_do_brasil:2021",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/masculino/2021/1536?documento=Tabela+Detalhada",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/a/copa-brasil-masculino/campeao-da-copa-intelbras-do-brasil-atletico-mg-completa-ano-magico",
+      "ties": [
+        {
+          "winner": "atletico_mg",
+          "eliminated": "fortaleza",
+          "first_leg": [
+            4,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null
+        },
+        {
+          "winner": "athletico_pr",
+          "eliminated": "flamengo",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "edition_id": "copa_do_brasil:2022",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/copa-do-brasil/masculino/2022/1582?documento=Tabela+Detalhada",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2022/20014/59849/corinthians-x-fluminense/823341",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "fluminense",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "edition_id": "copa_do_brasil:2023",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/copa-brasil-masculino/corinthians-elimina-o-america-mg-nos-penaltis-e",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sao-paulo-conquista-copa-betano-do-brasil-2023",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": "gremio",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2023/gremio-x-flamengo/825840",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2023/flamengo-x-gremio/825842"
+          ]
+        },
+        {
+          "winner": "sao_paulo",
+          "eliminated": "corinthians",
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2023/corinthians-x-sao-paulo/825839?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2023/sao-paulo-x-corinthians/825841?view=escalacao"
+          ]
+        }
+      ]
+    }
+  ]
+}
