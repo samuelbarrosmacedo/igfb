@@ -153,7 +153,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 199)
+        self.assertEqual(r["proposed_count"], 204)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 3,
@@ -169,14 +169,14 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:piaui_ec": 1,
             "historical:tiradentes_pi": 2,
             "historical:galicia": 2,
-            "historical:leonico": 1,
+            "historical:leonico": 2,
             "historical:potiguar_mossoro": 1,
             "historical:novo_hamburgo": 1,
             "historical:brasil_pelotas": 2,
             "historical:caldense": 1,
             "historical:operario_ponta_grossa": 1,
             "historical:sao_paulo_rio_grande": 1,
-            "historical:villa_nova_mg": 1,
+            "historical:villa_nova_mg": 2,
             "historical:tuna_luso": 2,
             "historical:asa": 1,
             "historical:itumbiara": 1,
@@ -199,11 +199,11 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:botafogo_pb",
                              "historical:goiania",
                              "historical:sampaio_correa"), 1),
-            "historical:uberlandia": 2, "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 3,
-            "historical:comercial_campo_grande": 2, "historical:mixto": 3, "historical:vila_nova_go": 3,
+            "historical:uberlandia": 2, "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 4,
+            "historical:comercial_campo_grande": 2, "historical:mixto": 3, "historical:vila_nova_go": 4,
             "historical:uberaba": 3, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
             "historical:inter_limeira": 2, "historical:londrina": 2,
-            "historical:operario_campo_grande": 4, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 1,
+            "historical:operario_campo_grande": 4, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 2,
             "historical:campinense": 2, "historical:crb": 3, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
             "historical:abc": 2, "historical:confianca": 2,
             "historical:sobradinho_df": 1, "historical:sergipe": 3, "historical:moto_club": 3,
@@ -221,6 +221,23 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         self.assertTrue(lot["historical:joinville"]["identity_fixture_url"].endswith("#page=42"))
         self.assertEqual(lot["historical:goias"]["identity_fixture_url"],
                          lot["historical:atletico_go"]["identity_fixture_url"])
+
+    def test_treze_1982_and_vila_nova_homonyms_1985_hold_documentary_coordinates(self):
+        lot = {(p["year"], p["club_id_candidate"]): p for p in build_review()["proposals"]}
+        self.assertTrue(lot[(1982, "historical:treze")]["identity_fixture_url"].endswith("#page=39"))
+        for slot, uf in (("pinheiros_curitiba", "PR"), ("vila_nova_go", "GO"),
+                         ("villa_nova_mg", "MG"), ("leonico", "BA")):
+            p = lot[(1985, f"historical:{slot}")]
+            self.assertEqual(p["source_uf"], uf)
+            self.assertTrue(p["identity_fixture_url"].endswith("01086.pdf#page=9"))
+        for year, label, field, bad in ((1982, "Treze", "entry_phase", 2),
+                                        (1985, "Villa Nova-MG", "source_group", "C")):
+            reports = deepcopy(self.reports)
+            edition = next(r for r in reports if r["year"] == year)
+            row = next(r for r in edition["participants"] if r.get("source_table_name") == label)
+            row[field] = bad
+            with self.assertRaisesRegex(ValueError, "ingresso"):
+                build_overlay(reports, self.archives, self.catalog)
 
     def test_1986_new_identity_rejects_wrong_group_and_route(self):
         examples = (("Joinville", "source_initial_group", "A"),

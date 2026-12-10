@@ -128,3 +128,7 @@ O [jornal da época, p. 6](https://hemeroteca-pdf.bn.gov.br/325538/per325538_198
 ### Três identidades do Grupo A em 1986
 
 O [guia do São Paulo, p. 57](https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2026.pdf#page=57) confirma o empate de 03/09 com o Sobradinho-DF e o jogo de 24/09 com o Sampaio Corrêa-MA. O [guia de 2020, p. 42](https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=42) confirma o confronto de 30/09 contra o Operário-MS no Morenão; não se trata do Operário-MT. A [FFDF](https://www.ffdf.com.br/pt/clubes/view.php?q=331) identifica o Sobradinho Esporte Clube. Os três ingressos permanecem no nível principal e na primeira fase, com a rota literal de cada clube. As duas edições do guia são da mesma instituição e não contam como fontes independentes entre si. Sem aceite esportivo ou alteração de pontos.
+
+### Treze em 1982 e Grupo D em 1985
+
+O [guia institucional do São Paulo, p. 39](https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39) corrobora o Treze-PB no jogo de 16/01/1982 no Pacaembu. A [classificação contemporânea, p. 9](https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01086.pdf#page=9) corrobora Pinheiros de Curitiba, Leônico e os dois clubes homônimos em 1985. O Vila Nova de Goiânia (GO) e o Villa Nova de Nova Lima (MG) são registros distintos desde a origem. O lote conserva o Grupo C de 1982 e o Grupo D de 1985 e as respectivas rotas estaduais, sem aceitar resultado, posição ou pontuação.
