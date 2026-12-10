@@ -8,7 +8,9 @@ from igfb_agent.serie_a_standings_review import ROOT, build_review
 
 class SerieACrosscheckTest(unittest.TestCase):
     def test_official_final_table_matches_rsssf_and_catalog(self):
-        cases = {2024: ("2024", {"criciuma", "atletico_go", "cuiaba"}),
+        cases = {2022: ("2022", {"america_mg", "goias", "cuiaba", "atletico_go", "avai"}),
+                 2023: ("2023", {"cuiaba", "goias", "america_mg"}),
+                 2024: ("2024", {"criciuma", "atletico_go", "cuiaba"}),
                  2025: ("2025/1779", set())}
         for year, (path, proposed) in cases.items():
             with self.subTest(year=year):

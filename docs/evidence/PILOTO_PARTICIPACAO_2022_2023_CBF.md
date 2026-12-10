@@ -1,0 +1,7 @@
+# Série A de 2022 e 2023: conferência da participação documental
+
+Em 2022, a [tabela final da CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2022) concorda com o [acervo independente da RSSSF](https://www.rsssfbrasil.com/tablesae/br2022.htm), arquivado como `rsssf-a-2022`, nas 20 linhas. Na [transcrição](serie-a-2022-cbf-final.json), “Atlético” é o clube goiano: a [lista de participantes da CBF](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2022) explicita a UF, e o Atlético Mineiro aparece separadamente. São 15 vínculos com o catálogo e cinco identidades propostas: América-MG, Goiás, Cuiabá, Atlético-GO e Avaí.
+
+Em 2023, a [tabela final da CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2023) e o [acervo da RSSSF](https://www.rsssfbrasil.com/tablesae/br2023.htm), arquivado como `rsssf-a-2023`, também concordam nas 20 linhas. A [transcrição](serie-a-2023-cbf-final.json) mantém o nome publicado pela CBF, incluindo as grafias com SAF. São 17 vínculos com o catálogo e três identidades propostas: Cuiabá, Goiás e América-MG.
+
+O teste verifica posição, pontos, jogos, vitórias, empates, derrotas, gols e identidade, além de confirmar que as linhas continuam sem aprovação esportiva. Com [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md), são 80 ocorrências clube-temporada cruzadas em quatro edições. Não são 80 clubes distintos. A conferência não muda elegibilidade, pontos do IGFB nem ranking.
