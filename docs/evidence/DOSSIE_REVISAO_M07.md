@@ -97,6 +97,20 @@ Este lote não homologa resultados públicos nem altera pontos. Os casos histór
 
 São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
+## Finais da Recopa Sul-Americana
+
+5/5 edições no recorte 2021–2025, com 6 resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF](https://rsssf.org/sacups/recopa.html) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. Em 2023, a RSSSF também documenta o placar da volta e os pênaltis.
+
+| Edição | Rótulo RSSSF | Campeão | Vice | Ida / volta | Agregado | Pênaltis | Fontes primárias |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2021 | 2020 | Defensa y Justicia | Palmeiras | 1–2 / 2–1 | 3–3 | 4–3 | [Fonte 1](https://www.palmeiras.com.br/noticias/nos-penaltis-palmeiras-e-superado-na-final-da-recopa-pelo-defensa-y-justicia/) · [Fonte 2](https://palmeiras.com.br/noticias/palmeiras-supera-flamengo-em-brasilia-e-conquista-inedita-supercopa-do-brasil/) |
+| 2022 | 2021 | Palmeiras | Athletico Paranaense | 2–2 / 2–0 | 4–2 | não | [Fonte 1](https://www.palmeiras.com.br/noticias/palmeiras-bate-athletico-pr-em-casa-por-2-a-0-e-conquista-inedita-recopa/) · [Fonte 2](https://palmeiras.com.br/noticias/palmeiras-empata-no-fim-com-athletico-em-curitiba-e-decide-titulo-inedito-em-casa/) |
+| 2023 | 2022 | Independiente del Valle | Flamengo | 1–0 / 0–1 | 1–1 | 5–4 | [Fonte 1](https://www.independientedelvalle.com/noticias-novedades/victoria-de-idv-frente-a-flamengo/) · [Fonte 2](https://www.independientedelvalle.com/noticias-novedades/idv-campeon-de-la-recopa-2023/) |
+| 2024 | 2023 | Fluminense | LDU Quito | 0–1 / 2–0 | 2–1 | não | [Fonte 1](https://www.fluminense.com.br/noticia/fluminense-e-superado-na-altitude-e-vai-decidir-a-recopa-no-maracana) · [Fonte 2](https://fluminense.com.br/noticia/fluminense-vence-a-ldu-e-e-campeao-da-recopa-no-maracana) |
+| 2025 | 2024 | Racing Club | Botafogo | 2–0 / 2–0 | 4–0 | não | [Fonte 1](https://www.racingclub.com.ar/palmares/recopa-sudamericana-2025/) · [Fonte 2](https://gol.conmebol.com/sudamericana/es/news/botafogo-quebro-una-racha-historica-de-racing) |
+
+O torneio disputado em 2026 não integra este lote, ainda que apareça com rótulo RSSSF 2025. Clubes estrangeiros aparecem só como contexto. O lote não altera resultados homologados, pontos ou ranking.
+
 ## Terceiro e quarto lugares da Série A
 
 16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
