@@ -2,6 +2,7 @@
 from collections import Counter
 
 from .conmebol_mercosul_documentary import build_conmebol_mercosul
+from .lower_division_descent_pilot import build_pilot
 from .m07_documentary_summary import build_summary
 from .recopa_historical_documentary import build_historical_recopa
 from .scoring import THROUGH_YEAR, WEIGHTS
@@ -18,6 +19,8 @@ def build_matrix():
     transitions = doc["transitions"]
     recopa = build_historical_recopa()
     supercopa = build_supercopa_brasil()["editions"]
+    lower = Counter(r["origin"] for r in build_pilot())
+    descent = "PILOTO_DESCENSOS_B_C_D_2025.md"
     old_cups = build_conmebol_mercosul()["editions"]
     public_champions = len(load_accepted_champions())
     vice = doc["serie_a_runners_up_accepted_internal"]
@@ -40,8 +43,8 @@ def build_matrix():
         "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
         "serie_a_participation": (f"{doc['modern_participation_links']} linhas modernas, {historical['candidates']} históricas ordinárias, {doc['crosschecked_participations']['occurrences']} presenças cruzadas", "Presença factual não prova elegibilidade", f"Resolver {historical['unresolved']} lacunas e testar as {historical['identity_proposals']} propostas de identidade; preservar contextos de 1987 e 2000.", dossier),
         "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", "Documental", f"Resolver {transitions['primary_rule_unverified']} casos sem regra primária da Série A e auditar o recorte anterior a 2003.", dossier),
-        "relegation_b_c": ("Sem lote consolidado no dossiê M07", "Não medido; não significa zero descensos", "Estabelecer o calendário aplicável por ano e cruzar regra, posição e presença na divisão seguinte.", dossier),
-        "relegation_c_d": ("Sem lote consolidado no dossiê M07", "Não medido; não significa zero descensos", "Separar descenso esportivo de fim de vaga por regulamento; usar somente a categoria já cadastrada.", dossier),
+        "relegation_b_c": (f"{lower['B']} de 4 na Série B de 2025", "Piloto documental; sem vínculo canônico", "Expandir por edição somente após cruzar regra, posição final e presença na divisão seguinte.", descent),
+        "relegation_c_d": (f"{lower['C']} de 4 na Série C de 2025", "Piloto documental; sem vínculo canônico", "Verificar a fase definida no regulamento de cada ano e distinguir descenso de fim da vaga.", descent),
     }
     if set(specs) != set(WEIGHTS):
         raise ValueError("Famílias da matriz divergem das famílias de pontuação")
