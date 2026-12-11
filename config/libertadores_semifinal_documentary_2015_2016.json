@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2015,
+      "edition_id": "libertadores:2015",
+      "independent_url": "https://www.rsssf.org/sacups/copa2015.html",
+      "independent_sha256": "3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b",
+      "ties": [
+        {
+          "winner": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Guaraní",
+            "country": "PY"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.afa.com.ar/es/posts/triunfo-monumental",
+            "https://www.youtube.com/watch?v=gcYd0Ul6IME"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Tigres UANL",
+            "country": "MX"
+          },
+          "eliminated": "internacional",
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://ge.globo.com/rs/futebol/libertadores/jogo/15-07-2015/internacional-tigres-uanl/",
+            "https://www.youtube.com/watch?v=8Yh9_JA_zkM"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "edition_id": "libertadores:2016",
+      "independent_url": "https://www.rsssf.org/sacups/copa2016.html",
+      "independent_sha256": "17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc",
+      "ties": [
+        {
+          "winner": {
+            "name": "Atlético Nacional",
+            "country": "CO"
+          },
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/pt-br/news/os-maiores-artilheiros-da-historia-da-conmebol-libertadores"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Independiente del Valle",
+            "country": "EC"
+          },
+          "eliminated": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            3,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.independientedelvalle.com/noticias-novedades/independiente-del-valle-derrota-a-boca-jrs-y-sigue-con-paso-firme/",
+            "https://www.independientedelvalle.com/noticias-novedades/independiente-consigue-victoria-en-la-bombonera/"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,15 +13,15 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (18, 14, 7))
+                          data["brazilian_eliminations_documented"]), (22, 18, 9))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
+            [(2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
-        self.assertEqual(data["editions"][6]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(data["editions"][8]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -100,3 +100,20 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
             mutation(edited)
             with self.assertRaises(ValueError):
                 validate_semifinals(edited, finals, review, clubs, years=OLDER_YEARS)
+
+
+    def test_2015_2016_have_foreign_finalists_and_pin_the_match_reports(self):
+        from igfb_agent.libertadores_2011_2015_final_review import build_review as review_2015
+        from igfb_agent.libertadores_2016_2020_final_review import build_review as review_2016
+        from igfb_agent.libertadores_semifinal_documentary import FIRST_PATH, FIRST_YEARS
+
+        cfg = json.loads((ROOT / FIRST_PATH).read_text())
+        review = {e["edition_id"]: e["final"] for r in (review_2015(), review_2016()) for e in r["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        checked = validate_semifinals(cfg, [], review, clubs, years=FIRST_YEARS)
+        self.assertEqual([t["aggregate"] for e in checked["editions"] for t in e["ties"]],
+                         [[3, 1], [4, 3], [4, 1], [5, 3]])
+        edited = deepcopy(cfg)
+        edited["editions"][0]["ties"][1]["source_urls"].reverse()
+        with self.assertRaisesRegex(ValueError, "Fonte"):
+            validate_semifinals(edited, [], review, clubs, years=FIRST_YEARS)

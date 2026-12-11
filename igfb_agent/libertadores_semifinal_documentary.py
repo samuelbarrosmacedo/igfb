@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 
 from .candidates import ROOT
 from .copa_do_brasil_final_review import _score_pair
+from .libertadores_2011_2015_final_review import build_review as build_early_final_review
 from .libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
 from .libertadores_2016_2020_final_review import build_review as build_prior_final_review
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
@@ -13,12 +14,18 @@ from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
 PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
-PRIOR_YEARS = (2017, 2018, 2019, 2020)
+PRIOR_YEARS = (2015, 2016, 2017, 2018, 2019, 2020)
+FIRST_YEARS = (2015, 2016)
+FIRST_PATH = "config/libertadores_semifinal_documentary_2015_2016.json"
 OLDER_YEARS = (2017, 2018)
 OLDER_PATH = 'config/libertadores_semifinal_documentary_2017_2018.json'
 AWAY_RULE_2018 = 'https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31'
-PRIOR_SHA256 = {2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_SHA256 = {2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
 PRIOR_TIES = {
+    (2015, ('AR', 'River Plate'), ('PY', 'Guaraní')): ([2, 0], [1, 1], ['https://www.afa.com.ar/es/posts/triunfo-monumental', 'https://www.youtube.com/watch?v=gcYd0Ul6IME']),
+    (2015, ('MX', 'Tigres UANL'), ('BR', 'internacional')): ([1, 2], [3, 1], ['https://ge.globo.com/rs/futebol/libertadores/jogo/15-07-2015/internacional-tigres-uanl/', 'https://www.youtube.com/watch?v=8Yh9_JA_zkM']),
+    (2016, ('CO', 'Atlético Nacional'), ('BR', 'sao_paulo')): ([2, 0], [2, 1], ['https://gol.conmebol.com/libertadores/pt-br/news/os-maiores-artilheiros-da-historia-da-conmebol-libertadores']),
+    (2016, ('EC', 'Independiente del Valle'), ('AR', 'Boca Juniors')): ([2, 1], [3, 2], ['https://www.independientedelvalle.com/noticias-novedades/independiente-del-valle-derrota-a-boca-jrs-y-sigue-con-paso-firme/', 'https://www.independientedelvalle.com/noticias-novedades/independiente-consigue-victoria-en-la-bombonera/']),
     (2017, ('AR', 'Lanús'), ('AR', 'River Plate')): ([0, 1], [4, 2], ['https://clublanus.com/derrota-en-el-monumental/', 'https://estadisticas.clublanus.com/partidos/lanus-vs-river-plate-2017-10-31']),
     (2017, ('BR', 'gremio'), ('EC', 'Barcelona de Guayaquil')): ([3, 0], [0, 1], ['https://gremio.net/noticias/detalhes/20903/', 'https://portal.gremio.net/noticias/gremio-registra-maior-publico-de-sua-historia-na-arena-04-09-2026']),
     (2018, ('AR', 'River Plate'), ('BR', 'gremio')): ([0, 1], [2, 1], ['https://gremio.net/noticias/detalhes/21937/gremio-vence-o-river-plate-e-tem-vantagem-para-o-jogo-de-volta', 'https://gremio.net/noticias/detalhes/21952/gremio-acaba-superado-pelo-river-plate--na-arena']),
@@ -40,7 +47,7 @@ EARLIER_LINKS = {
     "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1",
 }
 SCOPE = "libertadores_semifinal_documentary_only"
-EXTERNAL = {"Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
+EXTERNAL = {"Guaraní": "PY", "Tigres UANL": "MX", "Atlético Nacional": "CO", "Independiente del Valle": "EC", "Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
             "Racing Club": "AR", "LDU Quito": "EC",
             "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC"}
 
@@ -152,12 +159,14 @@ def build_semifinal_review(root=ROOT):
     final_review = {e["edition_id"]: e["final"] for e in build_final_review(root=root)["editions"]}
     final_review.update({e["edition_id"]: e["final"] for e in build_prior_final_review(root=root)["editions"]
                          if e["year"] in PRIOR_YEARS})
+    final_review.update({e["edition_id"]: e["final"] for e in build_early_final_review(root=root)["editions"]
+                         if e["year"] == 2015})
     finals = [*load_documentary_accepted_libertadores_finals(root), *load_documentary_accepted_libertadores_2016_2020(root)]
     club_ids = {c["id"] for c in catalog["clubs"]}
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
+        for path, years in ((FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
                             (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
