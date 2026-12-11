@@ -6,6 +6,8 @@ from urllib.parse import urlparse
 
 from .candidates import ROOT
 from .copa_do_brasil_final_review import _score_pair
+from .libertadores_2006_2010_final_acceptance import load_documentary_accepted_libertadores_2006_2010
+from .libertadores_2006_2010_final_review import build_review as build_2006_2010_final_review
 from .libertadores_2011_2015_final_acceptance import load_documentary_accepted_libertadores_2011_2015
 from .libertadores_2011_2015_final_review import build_review as build_early_final_review
 from .libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
@@ -15,7 +17,9 @@ from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
 PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
-PRIOR_YEARS = tuple(range(2011, 2021))
+PRIOR_YEARS = tuple(range(2007, 2021))
+PRE_2011_YEARS = (2007, 2008, 2009, 2010)
+PRE_2011_PATH = "config/libertadores_semifinal_documentary_2007_2010.json"
 HISTORIC_YEARS = (2011, 2012, 2013, 2014)
 HISTORIC_PATH = "config/libertadores_semifinal_documentary_2011_2014.json"
 AWAY_RULE_2011 = 'https://www1.folha.uol.com.br/especial/2011/libertadores/regulamento.shtml'
@@ -25,8 +29,16 @@ FIRST_PATH = "config/libertadores_semifinal_documentary_2015_2016.json"
 OLDER_YEARS = (2017, 2018)
 OLDER_PATH = 'config/libertadores_semifinal_documentary_2017_2018.json'
 AWAY_RULE_2018 = 'https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31'
-PRIOR_SHA256 = {2011: '1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29', 2012: '330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b', 2013: 'f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75', 2014: '763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba', 2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_SHA256 = {2007: '8e0ebce184795258179409594d2b79f98aca80d6000165980049ab0318a61cae', 2008: 'b519d7211a9682f6622d93eb40fe6d472406089a3ae14f48b7400ea25ec38c77', 2009: '987fea9b06a2746e6bd4d3f2f98aa62f6e0c5b4ccb4d3f7854524f8ad343dbaf', 2010: '1b72117aafafa19d4b54877c446799f033f7cc581409abd53cdfff56714e3c5c', 2011: '1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29', 2012: '330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b', 2013: 'f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75', 2014: '763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba', 2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
 PRIOR_TIES = {
+    (2007, ('BR', 'gremio'), ('BR', 'santos')): ([2, 0], [1, 3], ['https://ge.globo.com/ESP/Noticia/Futebol/Campeonatos/0%2C%2CMUL48387-4277%2C00.html', 'https://www.santosfc.com.br/um-historico-cheio-de-decisoes/']),
+    (2007, ('AR', 'Boca Juniors'), ('CO', 'Cúcuta Deportivo')): ([1, 3], [3, 0], ['https://gol.conmebol.com/libertadores/es/news/martin-palermo-conmebol-libertadores-hazanas-boca-juniors-platense']),
+    (2008, ('EC', 'LDU Quito'), ('MX', 'Club América')): ([1, 1], [0, 0], ['https://caracol.com.co/radio/2008/05/28/deportes/1211950740_604043.html', 'https://www.eluniverso.com/2008/06/03/0001/15/9C680A2D81F047DAB40B85091944CFC1.html']),
+    (2008, ('BR', 'fluminense'), ('AR', 'Boca Juniors')): ([2, 2], [3, 1], ['https://www.fluminense.com.br/noticia/em-2008-flu-elimina-boca-juniors-e-avanca-a-final-da-libertadores']),
+    (2009, ('BR', 'cruzeiro'), ('BR', 'gremio')): ([3, 1], [2, 2], ['https://www.uol.com.br/esporte/futebol/campeonatos/libertadores/ultimas-noticias/2009/07/02/ult7249u458.jhtm']),
+    (2009, ('AR', 'Estudiantes de La Plata'), ('UY', 'Nacional de Montevideo')): ([1, 0], [2, 1], ['https://test-prf27k.estudiantesdelaplata.com/doce-anos-de-la-libertadores-del-2009/']),
+    (2010, ('MX', 'Chivas Guadalajara'), ('CL', 'Universidad de Chile')): ([1, 1], [2, 0], ['https://www.chivasdecorazon.com.mx/es/noticias/10089/Guadalajara-1-1-Universidad-de-Chile', 'https://www.chivasdecorazon.com.mx/es/noticias/10171']),
+    (2010, ('BR', 'internacional'), ('BR', 'sao_paulo')): ([1, 0], [1, 2], ['https://www.saopaulofc.net/tricolor-batalha-muito-faz-dois-mas-esta-fora/']),
     (2011, ('BR', 'santos'), ('PY', 'Cerro Porteño')): ([1, 0], [3, 3], ['https://www.santosfc.com.br/a-inesquecivel-conquista-do-tri-da-libertadores/']),
     (2011, ('UY', 'Peñarol'), ('AR', 'Vélez Sarsfield')): ([1, 0], [1, 2], ['https://velez.com.ar/copa/notas/2011/06/03/022255_']),
     (2012, ('BR', 'corinthians'), ('BR', 'santos')): ([1, 0], [1, 1], ['https://www.santosfc.com.br/para-manter-a-tradicao/', 'https://ge.globo.com/jogo/libertadores-2012/20-06-2012/corinthians-santos.html']),
@@ -60,7 +72,9 @@ EARLIER_LINKS = {
     "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1",
 }
 SCOPE = "libertadores_semifinal_documentary_only"
-EXTERNAL = {"Cerro Porteño": "PY", "Universidad de Chile": "CL", "Newell's Old Boys": "AR",
+EXTERNAL = {"Cúcuta Deportivo": "CO", "Club América": "MX", "Estudiantes de La Plata": "AR",
+            "Nacional de Montevideo": "UY", "Chivas Guadalajara": "MX",
+            "Cerro Porteño": "PY", "Universidad de Chile": "CL", "Newell's Old Boys": "AR",
             "Olimpia": "PY", "Independiente Santa Fe": "CO", "San Lorenzo": "AR",
             "Bolívar": "BO", "Nacional": "PY", "Defensor Sporting": "UY",
             "Guaraní": "PY", "Tigres UANL": "MX", "Atlético Nacional": "CO", "Independiente del Valle": "EC", "Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
@@ -102,8 +116,9 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
         year, eid = e["year"], e["edition_id"]
         if eid != f"libertadores:{year}" or len(e["ties"]) != 2:
             raise ValueError("O calendário exige duas chaves por edição")
+        independent_slug = f"{year % 100:02d}" if year < 2010 else str(year)
         if year in PRIOR_YEARS and (
-                (e.get("independent_url"), e.get("independent_sha256")) != (f"https://www.rsssf.org/sacups/copa{year}.html", PRIOR_SHA256[year])):
+                (e.get("independent_url"), e.get("independent_sha256")) != (f"https://www.rsssf.org/sacups/copa{independent_slug}.html", PRIOR_SHA256[year])):
             raise ValueError("Original independente ausente ou trocado")
         final = final_review[eid]
         expected_winners = {
@@ -145,6 +160,10 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             rule = tie.get("away_goals_tiebreak")
             if rule is not None:
                 approved_rules = {
+                    # Archival match reporting pins how the rule was applied; it is not a regulation PDF.
+                    (2007, ("BR", "gremio"), ("BR", "santos")): ('https://ge.globo.com/ESP/Noticia/Futebol/Campeonatos/0%2C%2CMUL48387-4277%2C00.html', 1),
+                    (2008, ("EC", "LDU Quito"), ("MX", "Club América")): ('https://caracol.com.co/radio/2008/05/28/deportes/1211950740_604043.html', 2),
+                    (2010, ("BR", "internacional"), ("BR", "sao_paulo")): ('https://www.saopaulofc.net/tricolor-batalha-muito-faz-dois-mas-esta-fora/', 1),
                     (2011, ("UY", "Peñarol"), ("AR", "Vélez Sarsfield")): (AWAY_RULE_2011, 1),
                     (2021, ("BR", "palmeiras"), ("BR", "atletico_mg")): (AWAY_RULE_2021, 1),
                     (2018, ("AR", "River Plate"), ("BR", "gremio")): (AWAY_RULE_2018, 1),
@@ -178,14 +197,17 @@ def build_semifinal_review(root=ROOT):
                          if e["year"] in PRIOR_YEARS})
     final_review.update({e["edition_id"]: e["final"] for e in build_early_final_review(root=root)["editions"]
                          if 2011 <= e["year"] <= 2015})
+    final_review.update({e["edition_id"]: e["final"] for e in build_2006_2010_final_review(root=root)["editions"]
+                         if e["year"] in PRE_2011_YEARS})
     finals = [*load_documentary_accepted_libertadores_finals(root),
               *load_documentary_accepted_libertadores_2016_2020(root),
-              *load_documentary_accepted_libertadores_2011_2015(root)]
+              *load_documentary_accepted_libertadores_2011_2015(root),
+              *load_documentary_accepted_libertadores_2006_2010(root)]
     club_ids = {c["id"] for c in catalog["clubs"]}
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((HISTORIC_PATH, HISTORIC_YEARS), (FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
+        for path, years in ((PRE_2011_PATH, PRE_2011_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
                             (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
