@@ -1,4 +1,4 @@
-"""Documentary 2019–2025 pilot (2019 B only); no catalog linkage, scoring, or public export."""
+"""Documentary 2019–2025 pilot; no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -186,21 +186,33 @@ ROWS_2020 = {
 
 
 
-# C 2019 is pending separately: a documented relegation need not result in attendance.
+# A documented relegation does not imply participation the following year.
 _EDITION_2019 = {
     "B": dict(destination="C", phase="classificação final", article=5, page=6,
               table=CBF + "tabelas/campeonato-brasileiro/serie-b/2019",
               regulation=_REC_MIRROR + "1328#page=6",
               regulation_sha256="70b9c871b63efb1fcf14fe2cd7ccb672eab4e6bf66937260ad36f43dd20e0860"),
+    "C": dict(destination="D", phase="primeira fase", article=5, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-c/2019/1277?documento=Regulamento",
+              regulation="https://conteudo.cbf.com.br/cdn/201903/20190319165949_951.pdf#page=5",
+              regulation_sha256="9046efb9121900622abbc7ef8c97e403fbf1ed3af007f587d640d19ca9e0047f"),
 }
+_CBF_D_2020 = CBF + "tabelas/campeonato-brasileiro/serie-d/2020/1373?documento=Tabela+Detalhada"
+_WITHDRAWAL_2020 = "https://ge.globo.com/pi/futebol/brasileirao-serie-d/noticia/serie-d-cbf-confirma-desistencia-de-tres-times-escolhe-substitutos-e-agenda-fase-preliminar-confira.ghtml"
 _CBF_C_2020 = CBF + "tabelas/campeonato-brasileiro/serie-c/2020/1372"
 ROWS_2019 = {"B": [
     (17, "Londrina", "PR", 39, _CBF_C_2020),
     (18, "São Bento", "SP", 39, _CBF_C_2020),
     (19, "Criciúma", "SC", 39, _CBF_C_2020),
     (20, "Vila Nova", "GO", 39, _CBF_C_2020),
-]}
-
+],
+    "C": [
+        (("A", 9), "ABC", "RN", 18, _CBF_D_2020),
+        (("A", 10), "Globo", "RN", 16, _CBF_D_2020),
+        (("B", 9), "Luverdense", "MT", 13, None),
+        (("B", 10), "Atlético Acreano", "AC", 11, _CBF_D_2020),
+    ],
+}
 
 
 def build_pilot(year=2025):
@@ -224,17 +236,23 @@ def build_pilot(year=2025):
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
         rows = by_series[origin]
-        grouped = year in (2020, 2021) and origin == "C"
+        grouped = year in (2019, 2020, 2021) and origin == "C"
         ranks = [(g, p) for g in ("A", "B") for p in (9, 10)] if grouped else list(range(17, 21))
         if [r[0] for r in rows] != ranks:
             raise ValueError(f"Série {origin}: posições regulamentares esperadas, sem repetição")
         for rank, club, uf, points, presence in rows:
             group, position = rank if grouped else (None, rank)
             label = (club, uf)
-            if label in seen or not club or len(uf) != 2 or points < 0 or not presence.startswith(CBF):
+            withdrew = (year, origin, group, position, club, uf) == (2019, "C", "B", 9, "Luverdense", "MT")
+            valid_presence = presence is None if withdrew else isinstance(presence, str) and presence.startswith(CBF)
+            if label in seen or not club or len(uf) != 2 or points < 0 or not valid_presence:
                 raise ValueError(f"Registro documental inconsistente: {label!r}")
             seen.add(label)
             evidence = {**rule}
+            if withdrew:
+                evidence.update(destination_status="withdrawn_before_play", replacement_club="Sinop",
+                                replacement_uf="MT", replacement_presence=_CBF_D_2020,
+                                withdrawal_source=_WITHDRAWAL_2020)
             if group is not None:
                 evidence["group"] = group
             if year == 2025:
@@ -274,12 +292,19 @@ def render_pilot(rows):
         "| Origem → destino | Fase | Posição | Clube | Pontos | Regra e tabela de origem | Presença no destino |",
         "| --- | --- | ---: | --- | ---: | --- | --- |",
     ]
+    if year == 2019:
+        lines[2] = f"O descenso é da edição de **{year}**. A participação ou substituição em **{year + 1}** apenas corrobora o destino."
+        lines[6] = lines[6].replace("Presença no destino", "Participação ou exceção no destino")
     for r in rows:
         group = f" ({r['group']})" if "group" in r else ""
+        destination_link = (f"Desistência antes de jogar; [revisão CBF reproduzida pelo ge]({r['withdrawal_source']}); "
+                            f"[Sinop na tabela CBF]({r['replacement_presence']})"
+                            if r.get("destination_status") == "withdrawn_before_play"
+                            else f"[CBF {r['destination_year']}]({r['presence']})")
         lines.append(
             f"| {r['origin']} → {r['destination']} | {r['phase']}{group} | {r['position']} | {r['club']}-{r['uf']} | "
             f"{r['points']} | [REC, art. {r['article']}]({r['regulation']}); [tabela CBF]({r['table']}) | "
-            f"[CBF {r['destination_year']}]({r['presence']}) |"
+            f"{destination_link} |"
         )
     if year == 2021:
         lines += [
@@ -294,10 +319,12 @@ def render_pilot(rows):
     if year == 2019:
         lines += [
             "",
-            "Escopo deste lote: somente Série B. Os quatro clubes terminaram com 39 pontos; a posição segue a tabela oficial (11, 10, 8 e 7 vitórias, respectivamente).",
+            "Na Série B, os quatro clubes terminaram com 39 pontos; a posição segue a tabela oficial (11, 10, 8 e 7 vitórias, respectivamente).",
             "[RSSSF: tabela de 2019](https://rsssf.github.io/tables/braz2019.html#sb) coincide com a ordem e os 39 pontos dos quatro clubes. SHA-256 da página confrontada: `ce4e22dcef0b6f01604e647f4fd361528b53035e81cf7ab18b4366cf2fa8a9b5`.",
             "O art. 5 consta na página 6 do fac-símile do REC da CBF. SHA-256: `" + _EDITION_2019["B"]["regulation_sha256"] + "`.",
-            "Série C de 2019 fica fora deste lote. A investigação deve distinguir o descenso da presença efetiva ou da substituição de vaga na Série D de 2020, sem inferir rebaixamento por ausência.",
+            "Na Série C, o art. 5 p. 5 do REC original da CBF define as posições 9 e 10 de cada grupo. SHA-256: `" + _EDITION_2019["C"]["regulation_sha256"] + "`.",
+            "[Conferência independente das quatro posições e pontos](https://ge.globo.com/pi/futebol/brasileirao-serie-c/noticia/serie-c-tem-numero-magico-para-escapar-do-rebaixamento-saiba-qual-conta-afasta-risco-de-queda.ghtml).",
+            "Oito descensos de 2019 no lote, quatro na Série C. ABC, Globo e Atlético Acreano jogaram a Série D de 2020. Luverdense caiu esportivamente e desistiu antes de jogar; Sinop entrou na vaga, não é um quinto rebaixado. A substituição é sustentada pela revisão noticiada e pela tabela de 2020; não se afirma leitura direta do REC de 2020.",
         ]
     if year == 2020:
         lines += [

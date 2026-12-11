@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["28 de 28 na Série B de 2019–2025", "24 de 24 na Série C de 2020–2025"])
+                         ["28 de 28 na Série B de 2019–2025", "28 de 28 na Série C de 2019–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -119,12 +119,21 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
             build_pilot(2020)
 
 
-    def test_2019_b_only_preserves_official_order_in_a_four_way_tie(self):
+    def test_2019_preserves_four_way_tie_and_separates_withdrawal(self):
         rows = build_pilot(2019)
         self.assertEqual({(r["origin"], r["event_year"], r["destination_year"]) for r in rows},
-                         {("B", 2019, 2020)})
-        self.assertEqual([(r["position"], r["club"], r["uf"], r["points"]) for r in rows],
+                         {("B", 2019, 2020), ("C", 2019, 2020)})
+        self.assertEqual([(r["position"], r["club"], r["uf"], r["points"]) for r in rows if r["origin"] == "B"],
                          [(17, "Londrina", "PR", 39), (18, "São Bento", "SP", 39),
                           (19, "Criciúma", "SC", 39), (20, "Vila Nova", "GO", 39)])
+        c = [r for r in rows if r["origin"] == "C"]
+        self.assertEqual([(r["group"], r["position"], r["club"], r["points"]) for r in c],
+                         [("A", 9, "ABC", 18), ("A", 10, "Globo", 16),
+                          ("B", 9, "Luverdense", 13), ("B", 10, "Atlético Acreano", 11)])
+        self.assertEqual(sum(r["presence"] is not None for r in c), 3)
+        self.assertEqual((c[2]["presence"], c[2]["destination_status"], c[2]["replacement_club"]),
+                         (None, "withdrawn_before_play", "Sinop"))
+        self.assertNotIn("Sinop", {r["club"] for r in rows})
+        self.assertTrue(c[2]["withdrawal_source"].startswith("https://ge.globo.com/"))
         expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2019.md"
         self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
