@@ -8,15 +8,40 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_fifty_six_chaves_without_authorizing_scores(self):
+    def test_1995_and_1996_ties_require_documented_away_goals(self):
+        from igfb_agent.copa_do_brasil_1989_1992_1997_final_acceptance import load_documentary_accepted_copa_do_brasil_1989_1992_1997
+        from igfb_agent.copa_do_brasil_semifinal_documentary import FOUNDING_PATH, FOUNDING_YEARS
+
+        data = json.loads((ROOT / FOUNDING_PATH).read_text(encoding="utf-8"))
+        finals = load_documentary_accepted_copa_do_brasil_1989_1992_1997()
+        catalog = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        validate_semifinals(data, finals, catalog, years=FOUNDING_YEARS)
+        for year_index in (0, 1):
+            for change in ("missing_source", "home_first", "invented_penalties"):
+                with self.subTest(year=FOUNDING_YEARS[year_index], change=change):
+                    bad = deepcopy(data)
+                    e = bad["editions"][year_index]
+                    if change == "missing_source":
+                        e.pop("tiebreak_evidence_url")
+                    elif change == "home_first":
+                        e["ties"][0]["winner_home_first"] = True
+                    else:
+                        e["ties"][0]["penalties"] = [5, 4]
+                    with self.assertRaises(ValueError):
+                        validate_semifinals(bad, finals, catalog, years=FOUNDING_YEARS)
+
+    def test_closes_sixty_two_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (56, 56))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (62, 62))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("santos", [3, 3], None), ("vasco", [2, 0], None),
+            [("flamengo", [2, 2], None), ("vasco", [6, 0], None),
+             ("flamengo", [1, 1], None), ("gremio", [4, 3], None),
+             ("corinthians", [3, 2], None), ("palmeiras", [3, 0], None),
+             ("santos", [3, 3], None), ("vasco", [2, 0], None),
              ("palmeiras", [2, 2], [4, 2]), ("internacional", [4, 0], None),
              ("santos", [4, 2], None), ("atletico_mg", [6, 3], None),
              ("coritiba", [4, 1], None), ("ponte_preta_campinas_2001", [5, 0], None),
