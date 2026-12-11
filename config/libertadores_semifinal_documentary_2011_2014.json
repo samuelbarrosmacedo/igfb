@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2011,
+      "edition_id": "libertadores:2011",
+      "independent_url": "https://www.rsssf.org/sacups/copa2011.html",
+      "independent_sha256": "1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29",
+      "ties": [
+        {
+          "winner": "santos",
+          "eliminated": {
+            "name": "Cerro Porteño",
+            "country": "PY"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            3,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.santosfc.com.br/a-inesquecivel-conquista-do-tri-da-libertadores/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Peñarol",
+            "country": "UY"
+          },
+          "eliminated": {
+            "name": "Vélez Sarsfield",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://velez.com.ar/copa/notas/2011/06/03/022255_"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://www1.folha.uol.com.br/especial/2011/libertadores/regulamento.shtml",
+            "winner_home_leg": 1
+          }
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "edition_id": "libertadores:2012",
+      "independent_url": "https://www.rsssf.org/sacups/copa2012.html",
+      "independent_sha256": "330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "santos",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.santosfc.com.br/para-manter-a-tradicao/",
+            "https://ge.globo.com/jogo/libertadores-2012/20-06-2012/corinthians-santos.html"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Universidad de Chile",
+            "country": "CL"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.cooperativa.cl/noticias/deportes/futbol/copa-libertadores/u-de-chile-empato-con-boca-juniors-y-se-despidio-de-su-sueno-en-la-copa/2012-06-21/221632.html",
+            "https://gol.conmebol.com/sudamericana/es/news/boca-juniors-vs-ohiggins-por-los-playoffs-de-los-octavos-de-final-de-la-conmebol-sudamericana"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "edition_id": "libertadores:2013",
+      "independent_url": "https://www.rsssf.org/sacups/copa2013.html",
+      "independent_sha256": "f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75",
+      "ties": [
+        {
+          "winner": "atletico_mg",
+          "eliminated": {
+            "name": "Newell's Old Boys",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            2
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": [
+            3,
+            2
+          ],
+          "source_urls": [
+            "https://atletico.com.br/titulo/copa-libertadores-2013/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "eliminated": {
+            "name": "Independiente Santa Fe",
+            "country": "CO"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.abc.com.py/deportes/futbol/olimpia-finalista-de-la-copa-libertadores-593813.html",
+            "https://www.clubolimpia.com.py/historia"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "edition_id": "libertadores:2014",
+      "independent_url": "https://www.rsssf.org/sacups/copa2014.html",
+      "independent_sha256": "763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba",
+      "ties": [
+        {
+          "winner": {
+            "name": "San Lorenzo",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Bolívar",
+            "country": "BO"
+          },
+          "first_leg": [
+            5,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://sanlorenzo.com.ar/futbol-profesional/noticias/1406159190_el-partido-sonado",
+            "https://contenidos1.sanlorenzo.com.ar/futbol-profesional/noticias/1406773832_finalistas-de-la-copa-libertadores"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Nacional",
+            "country": "PY"
+          },
+          "eliminated": {
+            "name": "Defensor Sporting",
+            "country": "UY"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.clubnacional.com.py/historia"
+          ]
+        }
+      ]
+    }
+  ]
+}

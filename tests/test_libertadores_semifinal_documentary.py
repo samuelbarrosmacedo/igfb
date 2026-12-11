@@ -13,15 +13,20 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (22, 18, 9))
+                          data["brazilian_eliminations_documented"]), (30, 25, 10))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
+            [(2011, []), (2012, ["santos"]), (2013, []), (2014, []), (2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
-        self.assertEqual(data["editions"][8]["ties"][1]["penalties"], [4, 2])
+        historic = {e["year"]: e["ties"] for e in data["editions"]}
+        self.assertEqual(historic[2011][1]["aggregate"], [2, 2])
+        self.assertEqual(historic[2011][1]["away_goals_tiebreak"]["winner_home_leg"], 1)
+        self.assertEqual(historic[2013][0]["penalties"], [3, 2])
+        self.assertEqual(historic[2014][1]["winner"], {"name": "Nacional", "country": "PY"})
+        self.assertEqual(data["editions"][12]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -117,3 +122,23 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
         edited["editions"][0]["ties"][1]["source_urls"].reverse()
         with self.assertRaisesRegex(ValueError, "Fonte"):
             validate_semifinals(edited, [], review, clubs, years=FIRST_YEARS)
+
+
+    def test_historic_penalties_sources_and_countries_must_reconcile(self):
+        from igfb_agent.libertadores_2011_2015_final_acceptance import load_documentary_accepted_libertadores_2011_2015
+        from igfb_agent.libertadores_2011_2015_final_review import build_review as historic_review
+        from igfb_agent.libertadores_semifinal_documentary import HISTORIC_PATH, HISTORIC_YEARS
+
+        cfg = json.loads((ROOT / HISTORIC_PATH).read_text())
+        finals = load_documentary_accepted_libertadores_2011_2015()
+        review = {e["edition_id"]: e["final"] for e in historic_review()["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        for edit in (
+            lambda d: d["editions"][0]["ties"][1]["away_goals_tiebreak"].update(winner_home_leg=2),
+            lambda d: d["editions"][2]["ties"][0].update(penalties=[4, 3]),
+            lambda d: d["editions"][3]["ties"][1]["winner"].update(country="UY"),
+        ):
+            changed = deepcopy(cfg)
+            edit(changed)
+            with self.assertRaises(ValueError):
+                validate_semifinals(changed, finals, review, clubs, years=HISTORIC_YEARS)
