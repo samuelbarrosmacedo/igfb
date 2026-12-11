@@ -1,4 +1,4 @@
-"""Documentary 2024–2025 pilot; no catalog linkage, scoring, or public export."""
+"""Documentary 2023–2025 pilot; no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -58,6 +58,45 @@ ROWS_2024 = {
 }
 
 
+_CBF_C_2024 = CBF + "tabelas/campeonato-brasileiro/serie-c/2024/1783"
+_CBF_D_2024 = CBF + "tabelas/campeonato-brasileiro/serie-d/2024/1785"
+EDITION_2023 = {
+    "B": dict(destination="C", phase="classificação final", article=5, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-b/2023",
+              regulation="https://conteudo.cbf.com.br/cdn/202302/20230215213731_66.pdf#page=5",
+              regulation_sha256="51d38fc205638906365202661c6aff943eed3bd4b1f225aa3608e5a080e5c3f3"),
+    "C": dict(destination="D", phase="primeira fase", article=6, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-c/2023/1673",
+              regulation="https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/202303/20230303171001_906.pdf#page=5",
+              regulation_sha256="4383264e47d4fc59048fbcab1e4e8958e4d455204cdf1eae2c3ecf75328bbafa"),
+}
+ROWS_2023 = {
+    "B": [
+        (17, "Sampaio Corrêa", "MA", 39, _CBF_C_2024),
+        (18, "Tombense", "MG", 37, _CBF_C_2024),
+        (19, "Londrina", "PR", 31, _CBF_C_2024),
+        (20, "ABC", "RN", 28, _CBF_C_2024),
+    ],
+    "C": [
+        (17, "Manaus", "AM", 20, _CBF_D_2024),
+        (18, "América", "RN", 19, _CBF_D_2024),
+        (19, "Altos", "PI", 13, _CBF_D_2024),
+        (20, "Pouso Alegre", "MG", 12, _CBF_D_2024),
+    ],
+}
+# These are source-specific registration numbers, never IGFB IDs.
+_CBF_2023_REGISTRATIONS = {
+    ("B", 17): ("20056", "20056"), ("B", 18): ("34027", "34027"),
+    ("B", 19): ("20069", "62726"), ("B", 20): ("20042", "20042"),
+    ("C", 17): ("52844", "52844"), ("C", 18): ("20030", "62025"),
+    ("C", 19): ("53914", "53914"), ("C", 20): ("34519", "34519"),
+}
+_2023_SAF_TRANSITIONS = {
+    ("B", 19): "https://www.londrinaesporteclube.com.br/materiais/transparencia/Auditoria-Demonstracoes%20Financeiras%202024.pdf#page=16",
+    ("C", 18): "https://fnf.org.br/america-comunica-transferencia-do-controle-acionario-da-saf-para-hi-pe",
+}
+
+
 def build_pilot(year=2025):
     results = []
     seen = set()
@@ -65,6 +104,8 @@ def build_pilot(year=2025):
         rules, by_series = EDITION, ROWS
     elif year == 2024:
         rules, by_series = EDITION_2024, ROWS_2024
+    elif year == 2023:
+        rules, by_series = EDITION_2023, ROWS_2023
     else:
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
@@ -79,6 +120,14 @@ def build_pilot(year=2025):
             evidence = {**rule}
             if year == 2025:
                 evidence["regulation"] = REC.format(origin, rule["page"])
+            if year == 2023:
+                key = (origin, position)
+                source_id, destination_id = _CBF_2023_REGISTRATIONS[key]
+                transition = _2023_SAF_TRANSITIONS.get(key)
+                if not source_id.isdecimal() or not destination_id.isdecimal() or bool(transition) != (source_id != destination_id):
+                    raise ValueError(f"Transição registral sem evidência ou inconsistente: {key!r}")
+                evidence.update(source_registration=source_id, destination_registration=destination_id,
+                                sporting_continuity=transition)
             results.append(dict(origin=origin, event_year=year, destination_year=year + 1,
                                 position=position, club=club, uf=uf, points=points,
                                 presence=presence, **evidence))
@@ -118,7 +167,21 @@ def render_pilot(rows):
             + ") e [Série C](" + CBF + "noticias/detalhes/competicoes-campeonato-brasileiro-serie-c/"
             + "confira-como-ficaram-os-grupos-da-segunda-fase-da-serie-c).",
         ]
-    command = "python -m igfb_agent.lower_division_descent_pilot" + (" --year 2024" if year == 2024 else "")
+    if year == 2023:
+        lines += [
+            "",
+            "[RSSSF, tabela final B e primeira fase C](https://rsssf.github.io/tables/braz2023.html#sb): a trilha independente coincide nos oito clubes, posições e pontos.",
+            "Os PDFs da CBF foram conferidos na página 5. SHA-256 B: `" + EDITION_2023["B"]["regulation_sha256"]
+            + "`; C: `" + EDITION_2023["C"]["regulation_sha256"] + "`.",
+            "",
+            "| Clube | Cadastro CBF 2023 → 2024 | Continuidade esportiva |",
+            "| --- | --- | --- |",
+        ]
+        for r in rows:
+            note = ("[prova institucional da transição SAF](" + r["sporting_continuity"] + "); sem equiparar pessoas jurídicas"
+                    if r["sporting_continuity"] else "mesmo número de cadastro")
+            lines.append(f"| {r['club']}-{r['uf']} | `{r['source_registration']}` → `{r['destination_registration']}` | {note} |")
+    command = "python -m igfb_agent.lower_division_descent_pilot" + (f" --year {year}" if year != 2025 else "")
     lines += [
         "",
         "Regulamento, tabela e presença são evidências distintas da mesma instituição, não confirmações independentes.",
@@ -134,5 +197,5 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=(2024, 2025), default=2025)
+    parser.add_argument("--year", type=int, choices=(2023, 2024, 2025), default=2025)
     print(render_pilot(build_pilot(parser.parse_args().year)), end="")
