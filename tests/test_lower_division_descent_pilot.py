@@ -36,4 +36,23 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["4 de 4 na Série B de 2025", "4 de 4 na Série C de 2025"])
+                         ["8 de 8 na Série B de 2024–2025", "8 de 8 na Série C de 2024–2025"])
+
+    def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
+        rows = build_pilot(2024)
+        self.assertEqual(len(rows), 8)
+        self.assertEqual({(r["event_year"], r["destination_year"]) for r in rows}, {(2024, 2025)})
+        self.assertEqual([(r["position"], r["club"], r["points"]) for r in rows],
+                         [(17, "Ponte Preta", 38), (18, "Ituano", 37), (19, "Brusque", 36), (20, "Guarani", 33),
+                          (17, "Sampaio Corrêa", 19), (18, "Aparecidense", 16), (19, "Ferroviário", 15), (20, "São José", 11)])
+        self.assertEqual(rows[-1]["uf"], "RS")
+        self.assertTrue(rows[0]["regulation"].endswith("1497#page=6"))
+        self.assertTrue(rows[-1]["regulation"].endswith("1498#page=5"))
+        report = render_pilot(rows)
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2024.md"
+        self.assertEqual(report, expected.read_text(encoding="utf-8"))
+        self.assertIn("não se afirma identidade entre versões", report)
+        with self.assertRaises(ValueError):
+            build_pilot(2023)
+        with self.assertRaises(ValueError):
+            render_pilot(rows + build_pilot(2025))
