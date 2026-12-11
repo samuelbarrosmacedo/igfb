@@ -1,0 +1,27 @@
+import unittest
+from pathlib import Path
+
+from igfb_agent.m07_closure_matrix import build_matrix, render_matrix
+from igfb_agent.scoring import WEIGHTS
+
+
+class M07ClosureMatrixTests(unittest.TestCase):
+    def test_matches_current_weights_without_enabling_ranking(self):
+        report = build_matrix()
+        self.assertFalse(report["ranking_authorized"])
+        self.assertEqual(report["scope"], "m07_readiness_only")
+        rows = {r["id"]: r for r in report["families"]}
+        self.assertEqual(len(rows), len(report["families"]))
+        self.assertEqual({k: set(r["outcomes"]) for k,r in rows.items()},
+                         {k: set(outcomes) for k,outcomes in WEIGHTS.items()})
+        self.assertIn("54 vices com aceite interno", rows["brasileirao"]["state"])
+        self.assertIn("8 edições no recorte", rows["supercopa"]["coverage"])
+        self.assertIn("Não medido", rows["relegation_b_c"]["state"])
+
+    def test_versioned_matrix_and_sources(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        report = build_matrix()
+        expected = (root / "MATRIZ_FECHAMENTO_M07.md").read_text(encoding="utf-8")
+        self.assertEqual(render_matrix(report), expected)
+        for row in report["families"]:
+            self.assertTrue((root / row["source"]).is_file())

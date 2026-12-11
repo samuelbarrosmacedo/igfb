@@ -1,0 +1,76 @@
+"""Local M07 readiness inventory, never a scoring or decision input."""
+from collections import Counter
+
+from .conmebol_mercosul_documentary import build_conmebol_mercosul
+from .m07_documentary_summary import build_summary
+from .recopa_historical_documentary import build_historical_recopa
+from .scoring import THROUGH_YEAR, WEIGHTS
+from .serie_a_acceptance import load_accepted_champions
+from .supercopa_brasil_documentary import build_supercopa_brasil
+from .world_champion_review import build_review as world_review
+
+
+def build_matrix():
+    doc = build_summary()
+    w = world_review()
+    wc = Counter(r["competition"] for r in w["candidates"])
+    historical = doc["historical_participations"]
+    transitions = doc["transitions"]
+    recopa = build_historical_recopa()
+    supercopa = build_supercopa_brasil()["editions"]
+    old_cups = build_conmebol_mercosul()["editions"]
+    public_champions = len(load_accepted_champions())
+    vice = doc["serie_a_runners_up_accepted_internal"]
+    if public_champions != doc["public_baseline"]["approved_results"]:
+        raise ValueError("A matriz não concorda com a linha de base pública")
+    dossier = "DOSSIE_REVISAO_M07.md"
+    world = "FILA_TITULOS_MUNDIAIS.md"
+    # Coverage is descriptive and can mix units, never a completion denominator.
+    specs = {
+        "world_classic": (f"{w['editions_checked_by_series']['classic_intercontinental']} edições pesquisadas, {wc['world_classic']} candidatos brasileiros", "Candidatos", "Vincular cada candidato a evidência verificável da edição; separar o Mundial FIFA de 2000.", world),
+        "world_fifa_annual": (f"{w['editions_checked_by_series']['fifa_club_world_cup_annual']} edições pesquisadas, {wc['world_fifa_annual']} candidatos brasileiros", "Candidatos", "Reproduzir prova dos títulos de 2000, 2005, 2006 e 2012; não inferir regra da Intercontinental moderna.", world),
+        "world_expanded": ("Mundial 2025 pesquisado, sem campeão brasileiro", "Contexto documentado; não é lacuna de campeão brasileiro", "Verificar a distinção de formato e preservar 2025 fora da Intercontinental moderna.", world),
+        "libertadores": (f"{doc['libertadores']['finals_documented']} finais 1971–2025 e {doc['libertadores_semifinals']['ties_documented']} chaves recentes", f"{doc['libertadores']['accepted_internal_results']} resultados brasileiros de finais com aceite interno", "Fechar o denominador histórico de semifinais por formato; chaves estrangeiras não são resultados brasileiros.", dossier),
+        "brasileirao": (f"{public_champions} campeões, {vice} vices e {doc['crosschecked_placements']['positions_documented']+doc['crosschecked_placements_2018_2019']['positions_documented']} terceiros/quartos recentes", f"{public_champions} campeões no recorte público; {vice} vices com aceite interno", "Ampliar terceiros/quartos em tabelas completas. Tratar 1987 e 2000 sem importar regras de outros anos.", dossier),
+        "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves recentes", f"{doc['copa_do_brasil']['validated_internal_results']} resultados de finais validados internamente", f"Resolver IDs canônicos de {doc['copa_do_brasil']['finals_with_internal_identity']} finais e fechar a cobertura histórica de semifinais.", dossier),
+        "sul_americana": (f"{len(doc['sul_americana_finals']['editions'])} finais ordinárias e {len(doc['sul_americana_exceptional_finals']['editions'])} edições excepcionais", "Documental", "Reconciliar registros de 2012 e 2016 sem inventar jogo ou atribuição; verificar elegibilidade dos demais.", dossier),
+        "conmebol_mercosul": (f"{len(old_cups)} finais, {sum(e['brazilian_results'] for e in old_cups)} resultados brasileiros", "Documental", "Reconciliar clube e edição na chave do catálogo; preservar as duas copas nos anos sobrepostos.", dossier),
+        "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", "Documental", "Resolver rótulos de edição e manter a edição sem jogo sem vice; não duplicar partidas compartilhadas.", dossier),
+        "supercopa": (f"{sum(e['year']<=THROUGH_YEAR for e in supercopa)} edições no recorte; 2026 só consulta", "Documental", "Validar o identificador da copa doméstica e os jogos compartilhados de 1990, separados da competição continental.", dossier),
+        "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
+        "serie_a_participation": (f"{doc['modern_participation_links']} linhas modernas, {historical['candidates']} históricas ordinárias, {doc['crosschecked_participations']['occurrences']} presenças cruzadas", "Presença factual não prova elegibilidade", f"Resolver {historical['unresolved']} lacunas e testar as {historical['identity_proposals']} propostas de identidade; preservar contextos de 1987 e 2000.", dossier),
+        "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", "Documental", f"Resolver {transitions['primary_rule_unverified']} casos sem regra primária da Série A e auditar o recorte anterior a 2003.", dossier),
+        "relegation_b_c": ("Sem lote consolidado no dossiê M07", "Não medido; não significa zero descensos", "Estabelecer o calendário aplicável por ano e cruzar regra, posição e presença na divisão seguinte.", dossier),
+        "relegation_c_d": ("Sem lote consolidado no dossiê M07", "Não medido; não significa zero descensos", "Separar descenso esportivo de fim de vaga por regulamento; usar somente a categoria já cadastrada.", dossier),
+    }
+    if set(specs) != set(WEIGHTS):
+        raise ValueError("Famílias da matriz divergem das famílias de pontuação")
+    return dict(scope="m07_readiness_only", ranking_authorized=False,
+                families=[dict(id=k, outcomes=tuple(WEIGHTS[k]), coverage=v[0], state=v[1],
+                               next_check=v[2], source=v[3]) for k,v in specs.items()])
+
+
+def render_matrix(report):
+    rows = "\n".join(
+        f"| `{r['id']}` | {', '.join(r['outcomes'])} | {r['coverage']} | "
+        f"{r['state']} | {r['next_check']} [Base]({r['source']}) |"
+        for r in report["families"]
+    )
+    n = len(report["families"])
+    m = sum(len(x["outcomes"]) for x in report["families"])
+    return f"""# IGFB | Matriz de fechamento M07
+
+Inventário reproduzível de **{n} famílias e {m} tipos de resultado** já previstos no motor. Não mede percentual de conclusão, não cria pesos e não alimenta a publicação. O recorte de pontuação termina em {THROUGH_YEAR}; consulta editorial pode ter anos posteriores.
+
+| Família | Tipos de resultado | Evidência disponível | Estado do dado | Próxima verificação |
+| --- | --- | --- | --- | --- |
+{rows}
+
+**Trilha para fechar:** reaproveitar os lotes com aceite interno, sem nova aprovação manual por registro, sempre que vínculo edição/clube/resultado, fontes e validações permitirem. Fechar as lacunas de formato, identidades e cobertura sem promover candidatos por inferência. Os 54 campeões da Série A na publicação não incluem os 54 vices aceitos internamente. Em 1987, reconhecimento oficial e convenção IGFB continuam em camadas distintas. Cobertura documental, aceite e autorização do ranking são etapas independentes. M07 e M08 continuam abertos.
+
+Reprodução: `python -m igfb_agent.m07_closure_matrix`.
+"""
+
+
+if __name__ == "__main__":
+    print(render_matrix(build_matrix()), end="")
