@@ -13,13 +13,14 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (38, 30, 13))
+                          data["brazilian_eliminations_documented"]), (46, 38, 14))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2007, ["santos"]), (2008, []), (2009, ["gremio"]), (2010, ["sao_paulo"]),
+            [(2003, []), (2004, ["sao_paulo"]), (2005, []), (2006, []),
+             (2007, ["santos"]), (2008, []), (2009, ["gremio"]), (2010, ["sao_paulo"]),
              (2011, []), (2012, ["santos"]), (2013, []), (2014, []), (2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
         historic = {e["year"]: e["ties"] for e in data["editions"]}
@@ -27,7 +28,7 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
         self.assertEqual(historic[2011][1]["away_goals_tiebreak"]["winner_home_leg"], 1)
         self.assertEqual(historic[2013][0]["penalties"], [3, 2])
         self.assertEqual(historic[2014][1]["winner"], {"name": "Nacional", "country": "PY"})
-        self.assertEqual(data["editions"][16]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(data["editions"][20]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -168,3 +169,29 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
             edit(edited)
             with self.assertRaises(ValueError):
                 validate_semifinals(edited, finals, review, clubs, years=PRE_2011_YEARS)
+
+
+    def test_2003_2006_pin_shootout_and_colombian_identity(self):
+        from igfb_agent.libertadores_2001_2005_final_acceptance import load_documentary_accepted_libertadores_2001_2005
+        from igfb_agent.libertadores_2001_2005_final_review import build_review as review_2001
+        from igfb_agent.libertadores_2006_2010_final_acceptance import load_documentary_accepted_libertadores_2006_2010
+        from igfb_agent.libertadores_2006_2010_final_review import build_review as review_2006
+        from igfb_agent.libertadores_semifinal_documentary import PRE_2007_PATH, PRE_2007_YEARS
+
+        cfg = json.loads((ROOT / PRE_2007_PATH).read_text())
+        finals = (*load_documentary_accepted_libertadores_2001_2005(), *load_documentary_accepted_libertadores_2006_2010())
+        review = {e["edition_id"]: e["final"] for r in (review_2001(), review_2006()) for e in r["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        data = validate_semifinals(cfg, finals, review, clubs, years=PRE_2007_YEARS)
+        tie = data["editions"][1]["ties"][1]
+        self.assertEqual((tie["aggregate"], tie["penalties"]), ([2, 2], [5, 4]))
+        for edit in (
+            lambda d: d["editions"][0]["ties"][1].update(eliminated={"name": "Club América", "country": "MX"}),
+            lambda d: d["editions"][1]["ties"][1].update(penalties=None),
+            lambda d: d["editions"][1]["ties"][1].update(penalties=[4, 3]),
+            lambda d: d["editions"][3]["ties"][1].update(source_urls=["https://example.com/1"]),
+        ):
+            row = deepcopy(cfg)
+            edit(row)
+            with self.assertRaises(ValueError):
+                validate_semifinals(row, finals, review, clubs, years=PRE_2007_YEARS)
