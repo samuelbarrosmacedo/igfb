@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlparse
 
 from .candidates import ROOT
+from .copa_do_brasil_1998_2000_final_acceptance import load_documentary_accepted_copa_do_brasil_1998_2000
 from .copa_do_brasil_2001_2003_2006_final_acceptance import load_documentary_accepted_copa_do_brasil_2001_2003_2006
 from .copa_do_brasil_historical_result_overlay import load_overlay as load_historical_finals
 from .copa_do_brasil_2008_2010_final_acceptance import load_documentary_accepted_copa_do_brasil_2008_2010
@@ -20,6 +21,12 @@ HISTORIC_PATH = "config/copa_do_brasil_semifinal_documentary_2018_2020.json"
 LEGACY_PATH = "config/copa_do_brasil_semifinal_documentary_2016_2017.json"
 EARLY_HISTORICAL_PATH = "config/copa_do_brasil_semifinal_documentary_2005_2007.json"
 OLDER_HISTORICAL_PATH = "config/copa_do_brasil_semifinal_documentary_2002_2004.json"
+CLASSIC_HISTORICAL_PATH = "config/copa_do_brasil_semifinal_documentary_1998_2001.json"
+CLASSIC_HISTORICAL_YEARS = (1998, 1999, 2000, 2001)
+CLASSIC_RESULTS = {1998: 'https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-de-1998', 1999: 'https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-d/juventude-completa-112-anos-de-fundacao', 2000: 'https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil', 2001: 'https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001'}
+CLASSIC_SCORE_SOURCES = {(1998, 'palmeiras', 'santos'): ('https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-de-1998', 'https://palmeiras.com.br/noticias/palmeiras-e-santos-voltam-a-se-enfrentar-na-copa-do-brasil-apos-17-anos/'), (1998, 'cruzeiro', 'vasco'): ('https://www1.uol.com.br/esporte/futebol/copadobrasil98.htm', 'https://netvasco.com.br/historia/jogos/Jogos1998.html'), (1999, 'botafogo', 'palmeiras'): ('https://palmeiras.com.br/noticias/confira-o-retrospecto-do-palmeiras-na-historia-da-copa-do-brasil/', 'https://www.palmeiras.com.br/jogo/?idjogo=1541'), (1999, 'juventude', 'internacional'): ('https://www.juventude.com.br/linha-do-tempo', 'https://www.juventude.com.br/blog/juventude-celebra-21-anos-da-conquista-da-copa-do-brasil'), (2000, 'cruzeiro', 'santos'): ('https://ge.globo.com/futebol/times/cruzeiro/noticia/duelos-pela-copa-do-brasil-embalam-cruzeiro-antes-de-jogo-contra-o-santos.ghtml', 'https://ge.globo.com/ESP/Noticia/Arquivo/0,,AA1132632-4404,00.html'), (2000, 'sao_paulo', 'atletico_mg'): ('https://www.spfcpedia.com.br/ebooks/site/guia-historico-da-copa-do-brasil-2024.pdf#page=28', 'https://www.spfcpedia.com.br/ebooks/site/guia-historico-da-copa-do-brasil-2017.pdf#page=7'), (2001, 'gremio', 'coritiba'): ('https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001', 'https://ge.globo.com/google/amp/pr/futebol/times/coritiba/noticia/2024/03/19/coritiba-nunca-virou-um-confronto-mata-mata-apos-perder-na-ida-por-dois-gols-de-diferenca.ghtml'), (2001, 'corinthians', 'ponte_preta_campinas_2001'): ('https://www1.folha.uol.com.br/fsp/esporte/fk0406200103.htm', 'https://www1.folha.uol.com.br/fsp/esporte/fk0706200115.htm')}
+ARCHIVAL_1998_APPLICATION = "https://palmeiras.com.br/noticias/palmeiras-e-santos-voltam-a-se-enfrentar-na-copa-do-brasil-apos-17-anos/"
+PONTE_2001 = {'id': 'ponte_preta_campinas_2001', 'name': 'Associação Atlética Ponte Preta', 'locality': 'Campinas', 'uf': 'SP', 'scope': 'participant_2001_only_not_catalog', 'source_url': 'https://pontepreta.com.br/27-de-janeiro-nessa-data-teve-hattrick-de-washington-sobre-o-corinthians-em-2001/'}
 OLDER_HISTORICAL_YEARS = (2002, 2003, 2004)
 EARLY_HISTORICAL_YEARS = (2005, 2006, 2007)
 HISTORICAL_AGGREGATE_YEARS = (*OLDER_HISTORICAL_YEARS, *EARLY_HISTORICAL_YEARS)
@@ -79,11 +86,11 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
         if (edition["edition_id"] != eid or len(set(links)) != 2
                 or not all(map(_is_cbf_url, links)) or len(edition["ties"]) != 2):
             raise ValueError("Vínculo das duas chaves, edição ou fontes CBF inválido")
-        if year in (*HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS, *LEGACY_YEARS, *HISTORIC_YEARS) and edition.get("independent_url") != f"https://rsssfbrasil.com/tablesae/cbr{year}.htm":
+        if year in (*CLASSIC_HISTORICAL_YEARS, *HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS, *LEGACY_YEARS, *HISTORIC_YEARS) and edition.get("independent_url") != f"https://rsssfbrasil.com/tablesae/cbr{year}.htm":
             raise ValueError("Confirmação independente ausente ou de outra edição")
         if year in LEGACY_YEARS and edition.get("regulation_url") != LEGACY_REGULATIONS[year]:
             raise ValueError("Regulamento da edição histórica ausente ou trocado")
-        if year in (*HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS) and not re.fullmatch(r"[0-9a-f]{64}", edition.get("independent_sha256", "")):
+        if year in (*CLASSIC_HISTORICAL_YEARS, *HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS) and not re.fullmatch(r"[0-9a-f]{64}", edition.get("independent_sha256", "")):
             raise ValueError("Hash da confirmação independente ausente ou inválido")
         rules = {2007: (ARCHIVAL_2007_RULE, ARCHIVAL_2007_APPLICATION),
                  2009: (ARCHIVAL_2009_RULE, ARCHIVAL_2009_APPLICATION)}
@@ -96,13 +103,19 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
         if year == 2010 and (edition.get("phase_confirmation_url"), edition.get("phase_participants_url")) != (
                 ARCHIVAL_2010_PHASE_SOURCE, ARCHIVAL_2010_PARTICIPANTS_SOURCE):
             raise ValueError("Fontes históricas da fase de 2010 ausentes ou trocadas")
+        if year in CLASSIC_HISTORICAL_YEARS and (
+                edition.get("phase_participants_url") != EARLY_HISTORICAL_PHASE
+                or edition["result_url"] != CLASSIC_RESULTS[year]):
+            raise ValueError("Fontes institucionais de 1998–2001 ausentes ou trocadas")
+        if year == 1998 and edition.get("tiebreak_evidence_url") != ARCHIVAL_1998_APPLICATION:
+            raise ValueError("Aplicação do gol visitante de 1998 ausente ou trocada")
         if year in HISTORICAL_AGGREGATE_YEARS and (
                 edition.get("phase_participants_url") != EARLY_HISTORICAL_PHASE
                 or edition["result_url"] != EARLY_HISTORICAL_RESULTS[year]):
             raise ValueError("Fontes institucionais do lote histórico ausentes ou trocadas")
-        isolated = {2004: QUINZE_2004, 2006: IPATINGA_2006}.get(year)
+        isolated = {2001: PONTE_2001, 2004: QUINZE_2004, 2006: IPATINGA_2006}.get(year)
         if edition.get("isolated_identity") != isolated:
-            raise ValueError("Identidade documental isolada de Ipatinga ou 15 de Novembro ausente ou promovida")
+            raise ValueError("Identidade documental isolada de Ponte Preta, Ipatinga ou 15 de Novembro ausente ou promovida")
         finalists = [f.club for f in finals if f.edition_id == eid and f.approved is True
                     and f.competition == "copa_do_brasil" and f.outcome in ("champion", "runner_up")]
         historical = [f["catalog_club_id"] or f["historical_identity_id"]
@@ -116,7 +129,7 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
         match_links = set()
         primary_links = set()
         for tie in edition["ties"]:
-            if year in (*HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS, *LEGACY_YEARS) and type(tie.get("winner_home_first")) is not bool:
+            if year in (*CLASSIC_HISTORICAL_YEARS, *HISTORICAL_AGGREGATE_YEARS, 2008, 2009, 2010, *ARCHIVAL_YEARS, *PRE_LEGACY_YEARS, *LEGACY_YEARS) and type(tie.get("winner_home_first")) is not bool:
                 raise ValueError("Mando de ida não documentado")
             if year in LEGACY_YEARS:
                 primary = tie.get("primary_urls", [])
@@ -132,8 +145,13 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
             documented_club_return = year == 2009 and (tie["winner"], tie["eliminated"]) == ("internacional", "coritiba")
             if tie.get("return_club_archive_url") != (ARCHIVAL_2009_CLUB_RETURN if documented_club_return else None):
                 raise ValueError("Fonte oficial do clube para a volta inválida")
+            key = (year, tie["winner"], tie["eliminated"])
+            classic_sources = CLASSIC_SCORE_SOURCES.get(key)
             archival_urls = tie.get("archival_result_urls", [])
-            if (not isinstance(archival_urls, list)
+            if year in CLASSIC_HISTORICAL_YEARS and (not isinstance(archival_urls, list)
+                    or tuple(archival_urls) != classic_sources):
+                raise ValueError("Fontes de placar de 1998–2001 ausentes ou incoerentes")
+            if year not in CLASSIC_HISTORICAL_YEARS and (not isinstance(archival_urls, list)
                     or tuple(archival_urls) != (ARCHIVAL_2002_EVIDENCE.get((tie["winner"], tie["eliminated"])) if year == 2002 else ())):
                 raise ValueError("Provas de placar de 2002 ausentes ou incoerentes")
             scorecards = tie.get("match_urls", [])
@@ -161,8 +179,10 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
             if year == 2008 and (penalties is None or
                     (tie.get("phase_url"), tie.get("penalty_evidence_url")) != ARCHIVAL_2008_EVIDENCE.get((w, e))):
                 raise ValueError("Evidência de fase e pênaltis de 2008 ausente ou trocada")
+            if year in CLASSIC_HISTORICAL_YEARS and penalties != ([4, 2] if key == (1999, "botafogo", "palmeiras") else None):
+                raise ValueError("Pênaltis de 1998–2001 não correspondem à evidência da chave")
             decision = tie.get("decision")
-            if (year, w, e) in ((2007, "figueirense", "botafogo"), (2009, "corinthians", "vasco")):
+            if (year, w, e) in ((1998, "palmeiras", "santos"), (2007, "figueirense", "botafogo"), (2009, "corinthians", "vasco")):
                 away_w, away_e = ((legs[1][0], legs[0][1]) if tie["winner_home_first"]
                                   else (legs[0][0], legs[1][1]))
                 valid = (decision == "away_goals" and penalties is None and goals_w == goals_e
@@ -173,7 +193,7 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS, historical_fina
                 valid = goals_w > goals_e
             else:
                 valid = goals_w == goals_e and _score_pair(penalties) and penalties[0] > penalties[1]
-                if year in (2008, 2015, *LEGACY_YEARS):
+                if year in (1999, 2008, 2015, *LEGACY_YEARS):
                     # All ties in this batch used different grounds, so away goals apply.
                     away_w, away_e = ((legs[1][0], legs[0][1]) if tie["winner_home_first"]
                                       else (legs[0][0], legs[1][1]))
@@ -193,7 +213,8 @@ def build_semifinal_review(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     clubs = {row["id"] for row in catalog["clubs"]}
-    finals = [*load_documentary_accepted_copa_do_brasil_2001_2003_2006(root),
+    finals = [*load_documentary_accepted_copa_do_brasil_1998_2000(root),
+              *load_documentary_accepted_copa_do_brasil_2001_2003_2006(root),
               *load_documentary_accepted_copa_do_brasil_2008_2010(root),
               *load_documentary_accepted_copa_do_brasil_2011_2015(root),
               *load_documentary_accepted_copa_do_brasil_2016_2020(root),
@@ -201,7 +222,7 @@ def build_semifinal_review(root=ROOT):
     historical_finals = load_historical_finals(root)
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals, clubs, years=years, historical_finals=historical_finals)
-        for path, years in ((OLDER_HISTORICAL_PATH, OLDER_HISTORICAL_YEARS), (EARLY_HISTORICAL_PATH, EARLY_HISTORICAL_YEARS), (ARCHIVAL_2008_PATH, (2008,)), (ARCHIVAL_2009_PATH, (2009,)), (ARCHIVAL_2010_PATH, (2010,)), (ARCHIVAL_PATH, ARCHIVAL_YEARS), (PRE_LEGACY_PATH, PRE_LEGACY_YEARS), (LEGACY_PATH, LEGACY_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
+        for path, years in ((CLASSIC_HISTORICAL_PATH, CLASSIC_HISTORICAL_YEARS), (OLDER_HISTORICAL_PATH, OLDER_HISTORICAL_YEARS), (EARLY_HISTORICAL_PATH, EARLY_HISTORICAL_YEARS), (ARCHIVAL_2008_PATH, (2008,)), (ARCHIVAL_2009_PATH, (2009,)), (ARCHIVAL_2010_PATH, (2010,)), (ARCHIVAL_PATH, ARCHIVAL_YEARS), (PRE_LEGACY_PATH, PRE_LEGACY_YEARS), (LEGACY_PATH, LEGACY_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     return {"scope": SCOPE, "editions": [e for b in batches for e in b["editions"]],
             "ties_documented": sum(b["ties_documented"] for b in batches),

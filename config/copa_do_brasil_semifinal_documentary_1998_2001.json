@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1998,
+      "edition_id": "copa_do_brasil:1998",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-de-1998",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr1998.htm",
+      "independent_sha256": "6efdd136c98e6dea3a16d4e76f00ae78795aafe4d642ddd4e4aa63648016b440",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": "santos",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-o-campeao-da-copa-do-brasil-de-1998",
+            "https://palmeiras.com.br/noticias/palmeiras-e-santos-voltam-a-se-enfrentar-na-copa-do-brasil-apos-17-anos/"
+          ],
+          "decision": "away_goals"
+        },
+        {
+          "winner": "cruzeiro",
+          "eliminated": "vasco",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www1.uol.com.br/esporte/futebol/copadobrasil98.htm",
+            "https://netvasco.com.br/historia/jogos/Jogos1998.html"
+          ]
+        }
+      ],
+      "tiebreak_evidence_url": "https://palmeiras.com.br/noticias/palmeiras-e-santos-voltam-a-se-enfrentar-na-copa-do-brasil-apos-17-anos/"
+    },
+    {
+      "year": 1999,
+      "edition_id": "copa_do_brasil:1999",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-d/juventude-completa-112-anos-de-fundacao",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr1999.htm",
+      "independent_sha256": "3335698f29c5090d539fed5fcf720babea23e3f3124698fbdfe301d37758f5c1",
+      "ties": [
+        {
+          "winner": "botafogo",
+          "eliminated": "palmeiras",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": [
+            4,
+            2
+          ],
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://palmeiras.com.br/noticias/confira-o-retrospecto-do-palmeiras-na-historia-da-copa-do-brasil/",
+            "https://www.palmeiras.com.br/jogo/?idjogo=1541"
+          ]
+        },
+        {
+          "winner": "juventude",
+          "eliminated": "internacional",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            4,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.juventude.com.br/linha-do-tempo",
+            "https://www.juventude.com.br/blog/juventude-celebra-21-anos-da-conquista-da-copa-do-brasil"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "edition_id": "copa_do_brasil:2000",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2000.htm",
+      "independent_sha256": "026f3aeff54bb47dbda496fa6b0af860338611fa160283e2505c9da24c13f7e7",
+      "ties": [
+        {
+          "winner": "cruzeiro",
+          "eliminated": "santos",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://ge.globo.com/futebol/times/cruzeiro/noticia/duelos-pela-copa-do-brasil-embalam-cruzeiro-antes-de-jogo-contra-o-santos.ghtml",
+            "https://ge.globo.com/ESP/Noticia/Arquivo/0,,AA1132632-4404,00.html"
+          ]
+        },
+        {
+          "winner": "sao_paulo",
+          "eliminated": "atletico_mg",
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            3,
+            3
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.spfcpedia.com.br/ebooks/site/guia-historico-da-copa-do-brasil-2024.pdf#page=28",
+            "https://www.spfcpedia.com.br/ebooks/site/guia-historico-da-copa-do-brasil-2017.pdf#page=7"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "edition_id": "copa_do_brasil:2001",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2001.htm",
+      "independent_sha256": "7be769e21925ed9b68b45d55e7ae358886f92469d62a19a29667ef6b50b14a52",
+      "ties": [
+        {
+          "winner": "gremio",
+          "eliminated": "coritiba",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-2001",
+            "https://ge.globo.com/google/amp/pr/futebol/times/coritiba/noticia/2024/03/19/coritiba-nunca-virou-um-confronto-mata-mata-apos-perder-na-ida-por-dois-gols-de-diferenca.ghtml"
+          ]
+        },
+        {
+          "winner": "corinthians",
+          "eliminated": "ponte_preta_campinas_2001",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www1.folha.uol.com.br/fsp/esporte/fk0406200103.htm",
+            "https://www1.folha.uol.com.br/fsp/esporte/fk0706200115.htm"
+          ]
+        }
+      ],
+      "isolated_identity": {
+        "id": "ponte_preta_campinas_2001",
+        "name": "Associação Atlética Ponte Preta",
+        "locality": "Campinas",
+        "uf": "SP",
+        "scope": "participant_2001_only_not_catalog",
+        "source_url": "https://pontepreta.com.br/27-de-janeiro-nessa-data-teve-hattrick-de-washington-sobre-o-corinthians-em-2001/"
+      }
+    }
+  ]
+}
