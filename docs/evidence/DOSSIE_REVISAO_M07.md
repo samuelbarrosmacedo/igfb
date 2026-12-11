@@ -104,10 +104,14 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-10/10 chaves documentadas de 2021 a 2025. São 4 eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As dez chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+14/14 chaves documentadas de 2019 a 2025. São 5 eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As chaves reconciliam com os finalistas já documentados. Em 2019, River–Boca é contexto integralmente estrangeiro; em 2020, as semifinais foram jogadas em janeiro de 2021, sem mudar o ano da edição. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2019 | flamengo | gremio | 1–1 | 5–0 | 6–1 | não | [Fonte 1](https://www.gremio.net/futebol/ficha/3703) · [Fonte 2](https://gremio.net/futebol/ficha/3704) · [RSSSF](https://www.rsssf.org/sacups/copa2019.html) |
+| 2019 | River Plate (AR) | Boca Juniors (AR) | 2–0 | 0–1 | 2–1 | não | [Fonte 1](https://www.cariverplate.com.ar/docs/socios/memoria-2019-2020-anexo.pdf#page=25) · [RSSSF](https://www.rsssf.org/sacups/copa2019.html) |
+| 2020 | palmeiras | River Plate (AR) | 3–0 | 0–2 | 3–2 | não | [Fonte 1](https://www.palmeiras.com.br/libertadores-2020/) · [RSSSF](https://www.rsssf.org/sacups/copa2020.html) |
+| 2020 | santos | Boca Juniors (AR) | 0–0 | 3–0 | 3–0 | não | [Fonte 1](https://www.youtube.com/watch?v=bysTTgHVBbc) · [Fonte 2](https://www.youtube.com/watch?v=CfiS92UpaGQ) · [RSSSF](https://www.rsssf.org/sacups/copa2020.html) |
 | 2021 | palmeiras | atletico_mg | 0–0 | 1–1 | 1–1 | não | [Fonte 1](https://palmeiras.com.br/noticias/jogo-a-jogo-a-campanha-do-tricampeonato-palestrino/) · [Regra de 2021](https://www.conmebol.com/wp-content/uploads/documents/2021-libertadores-esp.pdf#page=50) |
 | 2021 | flamengo | Barcelona de Guayaquil (EC) | 2–0 | 2–0 | 4–0 | não | [Fonte 1](https://www.flamengo.com.br/noticias/futebol/flamengo-desembarca-em-guyaquil-e-faz-primeiro-trabalho-em-solo-equatoriano) · [Fonte 2](https://gol.conmebol.com/sudamericana/en/news/conmebol-sudamericana-searches-its-top-eight-guide-week-deciders) |
 | 2022 | athletico_pr | palmeiras | 1–0 | 2–2 | 3–2 | não | [Fonte 1](https://www.palmeiras.com.br/noticias/abel-ferreira-analisa-duelo-com-athletico-pr-no-allianz-parque-pela-libertadores/) · [Fonte 2](https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1) |

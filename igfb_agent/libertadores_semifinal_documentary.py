@@ -6,10 +6,21 @@ from urllib.parse import urlparse
 
 from .candidates import ROOT
 from .copa_do_brasil_final_review import _score_pair
+from .libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
+from .libertadores_2016_2020_final_review import build_review as build_prior_final_review
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
+PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
+PRIOR_YEARS = (2019, 2020)
+PRIOR_SHA256 = {2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_TIES = {
+    (2019, ('BR', 'flamengo'), ('BR', 'gremio')): ([1, 1], [5, 0], ['https://www.gremio.net/futebol/ficha/3703', 'https://gremio.net/futebol/ficha/3704']),
+    (2019, ('AR', 'River Plate'), ('AR', 'Boca Juniors')): ([2, 0], [0, 1], ['https://www.cariverplate.com.ar/docs/socios/memoria-2019-2020-anexo.pdf#page=25']),
+    (2020, ('BR', 'palmeiras'), ('AR', 'River Plate')): ([3, 0], [0, 2], ['https://www.palmeiras.com.br/libertadores-2020/']),
+    (2020, ('BR', 'santos'), ('AR', 'Boca Juniors')): ([0, 0], [3, 0], ['https://www.youtube.com/watch?v=bysTTgHVBbc', 'https://www.youtube.com/watch?v=CfiS92UpaGQ']),
+}
 EARLIER_PATH = "config/libertadores_semifinal_documentary_2021_2022.json"
 YEARS = (2023, 2024, 2025)
 EARLIER_YEARS = (2021, 2022)
@@ -61,15 +72,24 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
         year, eid = e["year"], e["edition_id"]
         if eid != f"libertadores:{year}" or len(e["ties"]) != 2:
             raise ValueError("O calendário exige duas chaves por edição")
+        if year in PRIOR_YEARS and (
+                (e.get("independent_url"), e.get("independent_sha256")) != (f"https://www.rsssf.org/sacups/copa{year}.html", PRIOR_SHA256[year])):
+            raise ValueError("Original independente ausente ou trocado")
         final = final_review[eid]
         expected_winners = {
             _club_key(r.club, catalog) for r in finals
             if r.edition_id == eid and r.competition == "libertadores" and r.approved is True
             and r.outcome in ("champion", "runner_up")
         }
-        external_finalist = final.get("external_runner_up")
-        if external_finalist is not None:
-            expected_winners.add(_club_key(external_finalist, catalog))
+        if year in PRIOR_YEARS:
+            for field in ("champion", "runner_up"):
+                external_finalist = final[field]
+                if external_finalist["country"] != "BR":
+                    expected_winners.add(_club_key(external_finalist, catalog))
+        else:
+            external_finalist = final.get("external_runner_up")
+            if external_finalist is not None:
+                expected_winners.add(_club_key(external_finalist, catalog))
         seen, winners, sources, ties = set(), set(), set(), []
         for tie in e["ties"]:
             w, other = (_club_key(tie[k], catalog) for k in ("winner", "eliminated"))
@@ -78,9 +98,13 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             seen.update((w, other))
             winners.add(w)
             links = tie["source_urls"]
+            prior = PRIOR_TIES.get((year, w, other))
+            if year in PRIOR_YEARS and (prior is None or prior !=
+                    (tie["first_leg"], tie["return_leg"], links) or tie["penalties"] is not None):
+                raise ValueError("Fonte, placar ou desempate não corresponde ao lote de 2019–2020")
             if (not isinstance(links, list) or not 1 <= len(links) <= 2
                     or not all(_conmebol_url(url) or (year in EARLIER_YEARS and isinstance(url, str)
-                                                     and url in EARLIER_LINKS) for url in links) or len(set(links)) != len(links)
+                                                     and url in EARLIER_LINKS) or (prior is not None and url in prior[2]) for url in links) or len(set(links)) != len(links)
                     or sources & set(links)):
                 raise ValueError("Fonte primária inválida ou reutilizada entre chaves")
             sources.update(links)
@@ -116,12 +140,14 @@ def build_semifinal_review(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     final_review = {e["edition_id"]: e["final"] for e in build_final_review(root=root)["editions"]}
-    finals = load_documentary_accepted_libertadores_finals(root)
+    final_review.update({e["edition_id"]: e["final"] for e in build_prior_final_review(root=root)["editions"]
+                         if e["year"] in PRIOR_YEARS})
+    finals = [*load_documentary_accepted_libertadores_finals(root), *load_documentary_accepted_libertadores_2016_2020(root)]
     club_ids = {c["id"] for c in catalog["clubs"]}
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
+        for path, years in ((PRIOR_PATH, PRIOR_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
     return {"scope": SCOPE, "editions": [e for b in batches for e in b["editions"]],

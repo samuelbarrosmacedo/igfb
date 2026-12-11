@@ -13,15 +13,15 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (10, 7, 4))
+                          data["brazilian_eliminations_documented"]), (14, 10, 5))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2021, ["atletico_mg"]), (2022, ["palmeiras"]),
+            [(2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
-        self.assertEqual(data["editions"][2]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(data["editions"][4]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -58,3 +58,23 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
                 edited["editions"][1]["ties"][0]["away_goals_tiebreak"] = rule
             with self.subTest(change=change), self.assertRaisesRegex(ValueError, "Gols fora"):
                 validate_semifinals(edited, finals, review, clubs, years=EARLIER_YEARS)
+
+    def test_prior_sources_and_edition_are_pinned(self):
+        from igfb_agent.libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
+        from igfb_agent.libertadores_2016_2020_final_review import build_review as prior_review
+        from igfb_agent.libertadores_semifinal_documentary import PRIOR_PATH, PRIOR_YEARS
+
+        cfg = json.loads((ROOT / PRIOR_PATH).read_text())
+        finals = load_documentary_accepted_libertadores_2016_2020()
+        review = {e["edition_id"]: e["final"] for e in prior_review()["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        for mutate in (
+            lambda d: d["editions"][0].update(independent_sha256="0" * 64),
+            lambda d: d["editions"][1].update(edition_id="libertadores:2021"),
+            lambda d: d["editions"][1]["ties"][1].update(return_leg=[4, 0]),
+            lambda d: d["editions"][0]["ties"][0].update(source_urls=["https://www.youtube.com/watch?v=CfiS92UpaGQ"]),
+        ):
+            changed = deepcopy(cfg)
+            mutate(changed)
+            with self.subTest(change=mutate.__code__.co_firstlineno), self.assertRaises(ValueError):
+                validate_semifinals(changed, finals, review, clubs, years=PRIOR_YEARS)

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2019,
+      "edition_id": "libertadores:2019",
+      "independent_url": "https://www.rsssf.org/sacups/copa2019.html",
+      "independent_sha256": "30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": "gremio",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            5,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.gremio.net/futebol/ficha/3703",
+            "https://gremio.net/futebol/ficha/3704"
+          ]
+        },
+        {
+          "winner": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.cariverplate.com.ar/docs/socios/memoria-2019-2020-anexo.pdf#page=25"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "edition_id": "libertadores:2020",
+      "independent_url": "https://www.rsssf.org/sacups/copa2020.html",
+      "independent_sha256": "bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            0,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.palmeiras.com.br/libertadores-2020/"
+          ]
+        },
+        {
+          "winner": "santos",
+          "eliminated": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=bysTTgHVBbc",
+            "https://www.youtube.com/watch?v=CfiS92UpaGQ"
+          ]
+        }
+      ]
+    }
+  ]
+}
