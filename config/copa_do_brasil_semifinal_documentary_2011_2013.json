@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2011,
+      "edition_id": "copa_do_brasil:2011",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/ceara-x-coritiba/771442?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/avai-x-vasco-da-gama/771445?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2011.htm",
+      "independent_sha256": "c33f86ca4d7e934587983442e7ae9318e073df020da873ae3c9bfe29eaee374f",
+      "ties": [
+        {
+          "winner": "coritiba",
+          "eliminated": "ceara",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/ceara-x-coritiba/771442?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/coritiba-x-ceara/771443?view=documentos"
+          ]
+        },
+        {
+          "winner": "vasco",
+          "eliminated": "avai",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/vasco-da-gama-x-avai/771444?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2011/avai-x-vasco-da-gama/771445?view=documentos"
+          ]
+        }
+      ],
+      "phase_confirmation_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/vasco-campeao-da-copa-do-brasil-2011"
+    },
+    {
+      "year": 2012,
+      "edition_id": "copa_do_brasil:2012",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/gremio-x-palmeiras/771568?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/coritiba-x-sao-paulo/771571?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2012.htm",
+      "independent_sha256": "7e50503a1c079663d078117dc4e70ea2072ed19677f69f7e435d26840cb4afc3",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": "gremio",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/gremio-x-palmeiras/771568?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/palmeiras-x-gremio/771569?view=documentos"
+          ]
+        },
+        {
+          "winner": "coritiba",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/sao-paulo-x-coritiba/771570?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2012/coritiba-x-sao-paulo/771571?view=documentos"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "edition_id": "copa_do_brasil:2013",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/athletico-paranaense-x-gremio/801806?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/flamengo-x-goias/801809?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2013.htm",
+      "independent_sha256": "fa88301b8d0805ac599191c1dd2b129ab6277ca9e0d01a9d207683651cddf889",
+      "ties": [
+        {
+          "winner": "athletico_pr",
+          "eliminated": "gremio",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/athletico-paranaense-x-gremio/801806?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/gremio-x-athletico-paranaense/801808?view=documentos"
+          ]
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": "goias",
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/goias-x-flamengo/801807?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2013/flamengo-x-goias/801809?view=documentos"
+          ]
+        }
+      ]
+    }
+  ]
+}
