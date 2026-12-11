@@ -2,7 +2,7 @@
 import json
 
 
-from .serie_a_identity_review import resolve_rows
+from .serie_a_identity_review import COPA_FINAL_CATALOG_ONLY, resolve_rows
 from .serie_a_standings_review import ROOT, build_review
 
 CBF_2026 = "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?doc=Tabela+Detalhada"
@@ -48,7 +48,7 @@ def build_standings():
             assert ref["source_club"] == row["source_club"] and ref["approved"] is False
             cid = ref["club_id_candidate"]
             # Do not turn a proposed identity into a catalog link.
-            cid = cid if cid in clubs else None
+            cid = cid if cid in clubs and cid not in COPA_FINAL_CATALOG_ONLY else None
             name = clubs[cid] if cid else row["source_club"]
             items.append([i, name, cid, row["points"], row["played"], row["goals_for"] - row["goals_against"]])
         assert [r[0] for r in items] == list(range(1, len(items) + 1))

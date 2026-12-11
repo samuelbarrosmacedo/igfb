@@ -659,6 +659,58 @@
       "identity_source_ids": [
         "cbf-tombense-consulta"
       ]
+    },
+    {
+      "id": "brasiliense",
+      "name": "Brasiliense",
+      "official_name": "Brasiliense Futebol Clube",
+      "abbreviation": null,
+      "state": "DF",
+      "city": "Brasília",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "copa-final-brasiliense-identidade"
+      ]
+    },
+    {
+      "id": "santo_andre",
+      "name": "Santo André",
+      "official_name": "Esporte Clube Santo André",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Santo André",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "copa-final-santo-andre-identidade"
+      ]
+    },
+    {
+      "id": "paulista_jundiai",
+      "name": "Paulista de Jundiaí",
+      "official_name": "Paulista Futebol Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Jundiaí",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "copa-final-paulista-jundiai-identidade"
+      ]
+    },
+    {
+      "id": "figueirense",
+      "name": "Figueirense",
+      "official_name": "Figueirense Futebol Clube",
+      "abbreviation": null,
+      "state": "SC",
+      "city": "Florianópolis",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "copa-final-figueirense-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -1228,6 +1280,34 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/34027",
       "publisher": "CBF",
       "note": "Ficha CBF: Tombense, MG, Série D 2026. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "copa-final-brasiliense-identidade",
+      "url": "https://www.ffdf.com.br/pt/clubes/view.php?q=447",
+      "publisher": "FFDF",
+      "note": "Ficha da Federação do DF; Taguatinga foi sede da volta da final de 2002. Cadastro editorial, sem pontos.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "copa-final-santo-andre-identidade",
+      "url": "https://web.santoandre.sp.gov.br/portal/noticias/0/3/17932/ec-santo-andre-comemora-20-anos-do-titulo-da-copa-do-brasil-com-homenagens",
+      "publisher": "Prefeitura de Santo André",
+      "note": "Identifica o clube e a conquista de 2004 contra o Flamengo. Cadastro editorial, sem pontos.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "copa-final-paulista-jundiai-identidade",
+      "url": "https://jundiai.sp.gov.br/noticias/2014/05/16/paulista-faz-105-anos-e-ganha-homenagem-da-tve/",
+      "publisher": "Prefeitura de Jundiaí",
+      "note": "Identifica o clube de Jundiaí e a final de 2005 contra o Fluminense. Cadastro editorial, sem pontos.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "copa-final-figueirense-identidade",
+      "url": "https://figueirense.com.br/institucional/historia/",
+      "publisher": "Figueirense Futebol Clube",
+      "note": "História do clube da capital catarinense. A continuidade esportiva não implica identidade jurídica com uma SAF. Cadastro editorial, sem pontos.",
       "checked_on": "2026-12-11"
     }
   ],
