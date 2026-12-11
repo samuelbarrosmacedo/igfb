@@ -8,15 +8,18 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_forty_two_chaves_without_authorizing_scores(self):
+    def test_closes_forty_eight_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (42, 42))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (48, 48))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("ceara", [6, 3], None), ("cruzeiro", [5, 4], None),
+            [("sao_paulo", [3, 2], None), ("atletico_mg", [5, 1], None),
+             ("sport", [1, 0], None), ("goias", [5, 3], None),
+             ("quinze_novembro_campo_bom_2004", [6, 5], None), ("vitoria", [3, 0], None),
+             ("ceara", [6, 3], None), ("cruzeiro", [5, 4], None),
              ("ipatinga_mg_2006", [3, 2], None), ("fluminense", [2, 1], None),
              ("brasiliense", [5, 3], None), ("botafogo", [3, 3], None),
              ("botafogo", [3, 3], [5, 4]), ("vasco", [2, 2], [5, 4]),
@@ -169,3 +172,21 @@ class SemifinalDocumentaryTest(TestCase):
                 validate_semifinals(copy, finals, clubs, years=EARLY_HISTORICAL_YEARS, historical_finals=load_overlay())
         with self.assertRaisesRegex(ValueError, "sem vínculo documental"):
             validate_semifinals(ledger, finals, clubs, years=EARLY_HISTORICAL_YEARS)
+
+    def test_older_historical_requires_archives_and_protects_isolated_identity(self):
+        from igfb_agent.copa_do_brasil_2001_2003_2006_final_acceptance import load_documentary_accepted_copa_do_brasil_2001_2003_2006
+        from igfb_agent.copa_do_brasil_historical_result_overlay import load_overlay
+        from igfb_agent.copa_do_brasil_semifinal_documentary import OLDER_HISTORICAL_PATH, OLDER_HISTORICAL_YEARS
+        ledger = json.loads((ROOT / OLDER_HISTORICAL_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2001_2003_2006()
+        for mutation, error in (
+            (lambda d: d["editions"][0]["ties"][0].pop("archival_result_urls"), "placar de 2002"),
+            (lambda d: d["editions"][0]["ties"][1]["archival_result_urls"].reverse(), "placar de 2002"),
+            (lambda d: d["editions"][2]["isolated_identity"].update(locality="Piracicaba"), "15 de Novembro"),
+            (lambda d: d["editions"][1]["ties"][1].update(eliminated="quinze_novembro_campo_bom_2004"), "sem catálogo"),
+        ):
+            copy = deepcopy(ledger)
+            mutation(copy)
+            with self.assertRaisesRegex(ValueError, error):
+                validate_semifinals(copy, finals, clubs, years=OLDER_HISTORICAL_YEARS, historical_finals=load_overlay())
