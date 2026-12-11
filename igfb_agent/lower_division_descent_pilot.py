@@ -1,4 +1,4 @@
-"""Documentary 2023–2025 pilot; no catalog linkage, scoring, or public export."""
+"""Documentary 2022–2025 pilot; no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -97,6 +97,39 @@ _2023_SAF_TRANSITIONS = {
 }
 
 
+_CBF_C_2023 = CBF + "tabelas/campeonato-brasileiro/serie-c/2023/1673"
+_CBF_D_2023 = CBF + "tabelas/campeonato-brasileiro/serie-d/2023/1674"
+_REC_2022 = "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/202202/"
+EDITION_2022 = {
+    "B": dict(destination="C", phase="classificação final", article=5, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-b/2022",
+              regulation=_REC_2022 + "20220211103838_651.pdf#page=5",
+              regulation_sha256="e8e13eec82b2c46a49a166bb23d19b04a4fbc88080eff9b256338403d79962d3"),
+    "C": dict(destination="D", phase="primeira fase", article=6, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-c/2022/1566",
+              regulation=_REC_2022 + "20220210190227_421.pdf#page=5",
+              regulation_sha256="ab07d9b73a133622a4f0328c9348c8fc0edf3daf7c927214bc3e09f2d481c1e1"),
+}
+ROWS_2022 = {
+    "B": [
+        (17, "CSA", "AL", 42, _CBF_C_2023),
+        (18, "Brusque", "SC", 34, _CBF_C_2023),
+        (19, "Operário Ferroviário", "PR", 34, _CBF_C_2023),
+        (20, "Náutico", "PE", 30, _CBF_C_2023),
+    ],
+    "C": [
+        (17, "Atlético Cearense", "CE", 19, _CBF_D_2023),
+        (18, "Brasil de Pelotas", "RS", 17, _CBF_D_2023),
+        (19, "Ferroviário", "CE", 16, _CBF_D_2023),
+        (20, "Campinense", "PB", 16, _CBF_D_2023),
+    ],
+}
+_CBF_2022_REGISTRATIONS = {
+    ("B", 17): "20045", ("B", 18): "20233", ("B", 19): "20106", ("B", 20): "20023",
+    ("C", 17): "35316", ("C", 18): "20090", ("C", 19): "20091", ("C", 20): "20060",
+}
+
+
 def build_pilot(year=2025):
     results = []
     seen = set()
@@ -106,6 +139,8 @@ def build_pilot(year=2025):
         rules, by_series = EDITION_2024, ROWS_2024
     elif year == 2023:
         rules, by_series = EDITION_2023, ROWS_2023
+    elif year == 2022:
+        rules, by_series = EDITION_2022, ROWS_2022
     else:
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
@@ -128,6 +163,12 @@ def build_pilot(year=2025):
                     raise ValueError(f"Transição registral sem evidência ou inconsistente: {key!r}")
                 evidence.update(source_registration=source_id, destination_registration=destination_id,
                                 sporting_continuity=transition)
+            if year == 2022:
+                registration = _CBF_2022_REGISTRATIONS[(origin, position)]
+                if not registration.isdecimal():
+                    raise ValueError(f"Cadastro CBF inconsistente: {label!r}")
+                evidence.update(source_registration=registration, destination_registration=registration,
+                                sporting_continuity=None)
             results.append(dict(origin=origin, event_year=year, destination_year=year + 1,
                                 position=position, club=club, uf=uf, points=points,
                                 presence=presence, **evidence))
@@ -167,6 +208,23 @@ def render_pilot(rows):
             + ") e [Série C](" + CBF + "noticias/detalhes/competicoes-campeonato-brasileiro-serie-c/"
             + "confira-como-ficaram-os-grupos-da-segunda-fase-da-serie-c).",
         ]
+    if year == 2022:
+        lines += [
+            "",
+            "[RSSSF: tabela final B e primeira fase C](https://rsssf.github.io/tables/braz2022.html#sb) coincide com a CBF nos oito clubes, posições e pontos.",
+            "Os RECs da CBF foram conferidos na página 5. SHA-256 B: `" + EDITION_2022["B"]["regulation_sha256"]
+            + "`; C: `" + EDITION_2022["C"]["regulation_sha256"] + "`.",
+            "",
+            "| Clube | Cadastro CBF nas duas edições |",
+            "| --- | --- |",
+        ]
+        for r in rows:
+            lines.append(f"| {r['club']}-{r['uf']} | `{r['source_registration']}` |")
+        lines += [
+            "",
+            "Operário Ferroviário-PR (20106), Ferroviário-CE (20091) e Ferroviária-SP são clubes distintos.",
+            "Brusque e Operário empatam em 34; Ferroviário e Campinense, em 16. A posição vem do registro da CBF.",
+        ]
     if year == 2023:
         lines += [
             "",
@@ -197,5 +255,5 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=(2023, 2024, 2025), default=2025)
+    parser.add_argument("--year", type=int, choices=(2022, 2023, 2024, 2025), default=2025)
     print(render_pilot(build_pilot(parser.parse_args().year)), end="")

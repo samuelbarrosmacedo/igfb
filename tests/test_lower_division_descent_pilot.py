@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["12 de 12 na Série B de 2023–2025", "12 de 12 na Série C de 2023–2025"])
+                         ["16 de 16 na Série B de 2022–2025", "16 de 16 na Série C de 2022–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -53,7 +53,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual(report, expected.read_text(encoding="utf-8"))
         self.assertIn("não se afirma identidade entre versões", report)
         with self.assertRaises(ValueError):
-            build_pilot(2022)
+            build_pilot(2021)
         with self.assertRaises(ValueError):
             render_pilot(rows + build_pilot(2025))
 
@@ -71,4 +71,18 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual([(r["article"], r["page"]) for r in (rows[0], rows[4])], [(5, 5), (6, 5)])
         self.assertTrue(all(len(r["regulation_sha256"]) == 64 for r in rows))
         expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2023.md"
+        self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
+
+    def test_2022_source_registrations_and_tie_order(self):
+        rows = build_pilot(2022)
+        self.assertEqual({(r["event_year"], r["destination_year"]) for r in rows}, {(2022, 2023)})
+        self.assertEqual([(r["position"], r["club"], r["uf"], r["points"], r["source_registration"]) for r in rows],
+                         [(17, "CSA", "AL", 42, "20045"), (18, "Brusque", "SC", 34, "20233"),
+                          (19, "Operário Ferroviário", "PR", 34, "20106"), (20, "Náutico", "PE", 30, "20023"),
+                          (17, "Atlético Cearense", "CE", 19, "35316"), (18, "Brasil de Pelotas", "RS", 17, "20090"),
+                          (19, "Ferroviário", "CE", 16, "20091"), (20, "Campinense", "PB", 16, "20060")])
+        self.assertTrue(all(r["source_registration"] == r["destination_registration"]
+                            and r["sporting_continuity"] is None for r in rows))
+        self.assertEqual([(r["article"], r["page"]) for r in (rows[0], rows[4])], [(5, 5), (6, 5)])
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2022.md"
         self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
