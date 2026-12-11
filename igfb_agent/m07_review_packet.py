@@ -1,5 +1,6 @@
 """Render the read-only M07 review packet from the documentary summary."""
 from .m07_documentary_summary import build_summary
+from .recopa_historical_documentary import build_historical_recopa
 
 
 def render_packet(summary):
@@ -100,6 +101,14 @@ def render_packet(summary):
         + " · ".join(f"[Fonte {i}]({url})" for i, url in enumerate(e["sources"], 1)) + " |"
         for e in recopa["editions"]
     )
+    historic_recopa = build_historical_recopa()
+    historic_rows = "\n".join(
+        f"| {e['afa_label']} | {e['rsssf_label']} | {e['played_year']} | "
+        f"{e['champion']} | {e['runner_up']} | "
+        f"{' / '.join(score(x) for x in e['legs'])} | {score(e['penalties'])} | [Fonte]({e['source']}) |"
+        for e in historic_recopa["played_editions"]
+    )
+    recopa_award = historic_recopa["awarded_edition"]
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -177,6 +186,18 @@ São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 {recopa_rows}
 
 O torneio disputado em 2026 não integra este lote, ainda que apareça com rótulo RSSSF 2025. Clubes estrangeiros aparecem só como contexto. O lote não altera resultados homologados, pontos ou ranking.
+
+### Primeiro ciclo da Recopa
+
+{len(historic_recopa["played_editions"])} finais disputadas e uma edição sem jogo. O ano da [AFA]({historic_recopa["afa"]}), o rótulo de ciclo da [RSSSF]({historic_recopa["rsssf"]}) e o ano em que os jogos ocorreram são campos separados. Esta tabela é documental e não escolhe um ano para a pontuação.
+
+| Edição na AFA | Ciclo na RSSSF | Ano de jogo | Campeão | Vice | Jogos (campeão × vice) | Pênaltis | Fonte primária |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+{historic_rows}
+
+- **Olimpia:** edição {recopa_award["afa_label"]} na AFA e ciclo {recopa_award["rsssf_label"]} na RSSSF. O título decorreu da conquista dos dois torneios classificatórios; sem final, placar ou vice.
+- **São Paulo × Cruzeiro:** um jogo de 1993 também valeu pelo Brasileirão, segundo o São Paulo. Não são duas partidas físicas. O placar continua separado da disputa por pênaltis.
+- **Cruzeiro × River:** a edição rotulada 1998 na AFA e 1997 na RSSSF foi disputada em 1999; a RSSSF registra os jogos também na Mercosul. Não registrar outro título por essa diferença. O hiato é tratado na convenção de cada fonte, sem inventar edições sem jogo.
 
 ## Terceiro e quarto lugares da Série A
 

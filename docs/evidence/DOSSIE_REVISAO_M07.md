@@ -129,6 +129,26 @@ São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 O torneio disputado em 2026 não integra este lote, ainda que apareça com rótulo RSSSF 2025. Clubes estrangeiros aparecem só como contexto. O lote não altera resultados homologados, pontos ou ranking.
 
+### Primeiro ciclo da Recopa
+
+9 finais disputadas e uma edição sem jogo. O ano da [AFA](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez), o rótulo de ciclo da [RSSSF](https://rsssf.org/sacups/recopa.html) e o ano em que os jogos ocorreram são campos separados. Esta tabela é documental e não escolhe um ano para a pontuação.
+
+| Edição na AFA | Ciclo na RSSSF | Ano de jogo | Campeão | Vice | Jogos (campeão × vice) | Pênaltis | Fonte primária |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1989 | 1988 | 1989 | Nacional | Racing Club | 1–0 / 0–0 | não | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1990 | 1989 | 1990 | Boca Juniors | Atlético Nacional | 1–0 | não | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1992 | 1991 | 1992 | Colo Colo | Cruzeiro | 0–0 | 5–4 | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1993 | 1992 | 1993 | São Paulo | Cruzeiro | 0–0 / 0–0 | 4–2 | [Fonte](https://www.saopaulofc.net/campeao-da-recopa-sul-americana-de-1993/) |
+| 1994 | 1993 | 1994 | São Paulo | Botafogo | 3–1 | não | [Fonte](https://www.saopaulofc.net/campeao-da-recopa-sul-americana-de-1994/) |
+| 1995 | 1994 | 1995 | Independiente | Vélez Sarsfield | 1–0 | não | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1996 | 1995 | 1996 | Grêmio | Independiente | 4–1 | não | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1997 | 1996 | 1997 | Vélez Sarsfield | River Plate | 1–1 | 4–2 | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+| 1998 | 1997 | 1999 | Cruzeiro | River Plate | 2–0 / 3–0 | não | [Fonte](https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez) |
+
+- **Olimpia:** edição 1991 na AFA e ciclo 1990 na RSSSF. O título decorreu da conquista dos dois torneios classificatórios; sem final, placar ou vice.
+- **São Paulo × Cruzeiro:** um jogo de 1993 também valeu pelo Brasileirão, segundo o São Paulo. Não são duas partidas físicas. O placar continua separado da disputa por pênaltis.
+- **Cruzeiro × River:** a edição rotulada 1998 na AFA e 1997 na RSSSF foi disputada em 1999; a RSSSF registra os jogos também na Mercosul. Não registrar outro título por essa diferença. O hiato é tratado na convenção de cada fonte, sem inventar edições sem jogo.
+
 ## Terceiro e quarto lugares da Série A
 
 16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
