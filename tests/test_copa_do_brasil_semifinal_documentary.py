@@ -8,15 +8,18 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_ten_chaves_without_authorizing_scores(self):
+    def test_closes_sixteen_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (10, 10))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (16, 16))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("fortaleza", [6, 1], None), ("flamengo", [5, 2], None),
+            [("flamengo", [2, 1], None), ("palmeiras", [2, 1], None),
+             ("cruzeiro", [4, 0], None), ("gremio", [2, 2], [5, 4]),
+             ("sao_paulo", [1, 0], None), ("america_mg", [3, 1], None),
+             ("fortaleza", [6, 1], None), ("flamengo", [5, 2], None),
              ("fluminense", [5, 2], None), ("sao_paulo", [4, 1], None),
              ("gremio", [3, 0], None), ("corinthians", [3, 2], None),
              ("vasco", [3, 2], None), ("corinthians", [1, 0], None),
@@ -44,7 +47,7 @@ class SemifinalDocumentaryTest(TestCase):
     def test_2023_rejects_one_match_reused_as_both_legs(self):
         ledger = json.loads((ROOT / EARLIER_PATH).read_text())
         links = ledger["editions"][-1]["ties"][0]["match_urls"]
-        links[1] = links[0]
+        links[1] = links[0] + ("&" if "?" in links[0] else "?") + "view=escalacao"
         clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
         finals = load_documentary_accepted_copa_do_brasil_2021_2025()
         with self.assertRaisesRegex(ValueError, "Fichas"):

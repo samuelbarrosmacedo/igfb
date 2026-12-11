@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2018,
+      "edition_id": "copa_do_brasil:2018",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/flamengo-x-corinthians/811785",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/cruzeiro-esporte-clube-x-palmeiras/811788",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2018.htm",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "flamengo",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/flamengo-x-corinthians/811785",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2018/corinthians-x-flamengo/811787"
+          ]
+        },
+        {
+          "winner": "cruzeiro",
+          "eliminated": "palmeiras",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/palmeiras-x-cruzeiro-esporte-clube/811786",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2018/cruzeiro-esporte-clube-x-palmeiras/811788"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "edition_id": "copa_do_brasil:2019",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2019/510110/cruzeiro-esporte-clube-x-internacional/814306?view=escalacao",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2019/athletico-paranaense-x-gremio/814308?view=escala-de-arbitros",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2019.htm",
+      "ties": [
+        {
+          "winner": "internacional",
+          "eliminated": "cruzeiro",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2019/510110/cruzeiro-esporte-clube-x-internacional/814306?view=escalacao",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2019/internacional-x-cruzeiro-esporte-clube/814309"
+          ]
+        },
+        {
+          "winner": "athletico_pr",
+          "eliminated": "gremio",
+          "first_leg": [
+            0,
+            2
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2019/gremio-x-athletico-paranaense/814307?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2019/athletico-paranaense-x-gremio/814308?view=escala-de-arbitros"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "edition_id": "copa_do_brasil:2020",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/gremio-x-sao-paulo/816926",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/america-x-palmeiras/816929",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2020.htm",
+      "ties": [
+        {
+          "winner": "gremio",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/gremio-x-sao-paulo/816926",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/sao-paulo-x-gremio/816928"
+          ]
+        },
+        {
+          "winner": "palmeiras",
+          "eliminated": "america_mg",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/palmeiras-x-america/816927",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/america-x-palmeiras/816929"
+          ]
+        }
+      ]
+    }
+  ]
+}
