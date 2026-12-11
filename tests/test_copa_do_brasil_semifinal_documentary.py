@@ -8,15 +8,16 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_thirty_four_chaves_without_authorizing_scores(self):
+    def test_closes_thirty_six_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (34, 34))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (36, 36))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("vasco", [1, 1], None), ("coritiba", [3, 2], None),
+            [("botafogo", [3, 3], [5, 4]), ("vasco", [2, 2], [5, 4]),
+             ("vasco", [1, 1], None), ("coritiba", [3, 2], None),
              ("atletico_go", [4, 1], None), ("gremio", [6, 5], None),
              ("ceara", [1, 0], None), ("avai", [3, 1], None),
              ("gremio", [3, 1], None), ("sao_paulo", [2, 1], None),
@@ -126,3 +127,21 @@ class SemifinalDocumentaryTest(TestCase):
             mutation(copy["editions"][0])
             with self.assertRaisesRegex(ValueError, error):
                 validate_semifinals(copy, finals, clubs, years=(2009,))
+
+
+    def test_2008_requires_penalty_evidence_and_equal_away_goals(self):
+        from igfb_agent.copa_do_brasil_2008_2010_final_acceptance import load_documentary_accepted_copa_do_brasil_2008_2010
+        from igfb_agent.copa_do_brasil_semifinal_documentary import ARCHIVAL_2008_PATH
+        ledger = json.loads((ROOT / ARCHIVAL_2008_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2008_2010()
+        for changes, error in (
+            ({"penalty_evidence_url": None}, "pênaltis de 2008"),
+            ({"penalties": None}, "pênaltis de 2008"),
+            ({"penalties": [4, 5]}, "não demonstram"),
+            ({"first_leg": [0, 1]}, "não demonstram"),
+        ):
+            copy = deepcopy(ledger)
+            copy["editions"][0]["ties"][0].update(changes)
+            with self.assertRaisesRegex(ValueError, error):
+                validate_semifinals(copy, finals, clubs, years=(2008,))

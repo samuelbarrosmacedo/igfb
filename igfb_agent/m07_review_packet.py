@@ -63,6 +63,12 @@ def render_packet(summary):
         if edition.get("independent_url"):
             ida, volta = tie["match_urls"]
             links = f"[CBF: ida]({ida}) · [CBF: volta]({volta}) · [RSSSF Brasil]({edition['independent_url']})"
+            if edition["year"] == 2008:
+                if tie["phase_url"] == tie["penalty_evidence_url"]:
+                    links += f" · [CBF: fase e pênaltis]({tie['phase_url']})"
+                else:
+                    links += (f" · [Clube: fase]({tie['phase_url']})"
+                              f" · [Registro contemporâneo: pênaltis]({tie['penalty_evidence_url']})")
             if tie.get("penalties") is not None and edition.get("tiebreak_evidence_url"):
                 links += f" · [Contexto do desempate]({edition['tiebreak_evidence_url']})"
             if edition.get("phase_confirmation_url"):
@@ -182,7 +188,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 
 ## Semifinais da Copa do Brasil
 
-{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. Em 2009, o Corinthians avançou pelo gol visitante após 1–1 no agregado; o Internacional avançou por 3–2 no agregado. A ficha de volta do Coritiba é do arquivo oficial do clube. As oito chaves de 2010 a 2013 foram decididas no agregado. As fichas de 2010 não rotulam a fase; o retrospecto da CBF, seu levantamento de semifinalistas e o arquivo independente suprem essa lacuna. A ficha Avaí–Vasco não exibe a fase; o retrospecto oficial da CBF confirma a semifinal. No Palmeiras–Fluminense de 2015, cada time marcou um gol fora; a volta foi 2–1 e a disputa de pênaltis, 4–1. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
+{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. Em 2008, Corinthians e Sport avançaram por 5–4 nos pênaltis, com gols visitantes iguais em cada chave. Na ida Botafogo–Corinthians, a ficha CBF e a imprensa contemporânea registram 20/05, enquanto o RSSSF indica 21/05; os placares e o desfecho coincidem. Em 2009, o Corinthians avançou pelo gol visitante após 1–1 no agregado; o Internacional avançou por 3–2 no agregado. A ficha de volta do Coritiba é do arquivo oficial do clube. As oito chaves de 2010 a 2013 foram decididas no agregado. As fichas de 2010 não rotulam a fase; o retrospecto da CBF, seu levantamento de semifinalistas e o arquivo independente suprem essa lacuna. A ficha Avaí–Vasco não exibe a fase; o retrospecto oficial da CBF confirma a semifinal. No Palmeiras–Fluminense de 2015, cada time marcou um gol fora; a volta foi 2–1 e a disputa de pênaltis, 4–1. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
