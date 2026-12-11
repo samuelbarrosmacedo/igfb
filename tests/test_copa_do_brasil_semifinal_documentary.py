@@ -8,15 +8,16 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_thirty_two_chaves_without_authorizing_scores(self):
+    def test_closes_thirty_four_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (32, 32))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (34, 34))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("atletico_go", [4, 1], None), ("gremio", [6, 5], None),
+            [("vasco", [1, 1], None), ("coritiba", [3, 2], None),
+             ("atletico_go", [4, 1], None), ("gremio", [6, 5], None),
              ("ceara", [1, 0], None), ("avai", [3, 1], None),
              ("gremio", [3, 1], None), ("sao_paulo", [2, 1], None),
              ("gremio", [1, 0], None), ("goias", [4, 2], None),
@@ -106,3 +107,22 @@ class SemifinalDocumentaryTest(TestCase):
         del ledger["editions"][0]["phase_participants_url"]
         with self.assertRaisesRegex(ValueError, "fase de 2010"):
             validate_semifinals(ledger, finals, clubs, years=(2010,))
+
+
+    def test_2009_requires_away_goal_and_official_return_evidence(self):
+        from igfb_agent.copa_do_brasil_2008_2010_final_acceptance import load_documentary_accepted_copa_do_brasil_2008_2010
+        from igfb_agent.copa_do_brasil_semifinal_documentary import ARCHIVAL_2009_PATH
+        ledger = json.loads((ROOT / ARCHIVAL_2009_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2008_2010()
+        for mutation, error in (
+            (lambda e: e.pop("regulation_reproduction_url"), "desempate de 2009"),
+            (lambda e: e["ties"][1].pop("return_club_archive_url"), "Fonte oficial do clube"),
+            (lambda e: e["ties"][0].update(winner_home_first=True), "não demonstram"),
+            (lambda e: e["ties"][0].update(penalties=[5,4]), "não demonstram"),
+            (lambda e: e["ties"][0].update(decision="aggregate"), "não demonstram"),
+        ):
+            copy = deepcopy(ledger)
+            mutation(copy["editions"][0])
+            with self.assertRaisesRegex(ValueError, error):
+                validate_semifinals(copy, finals, clubs, years=(2009,))

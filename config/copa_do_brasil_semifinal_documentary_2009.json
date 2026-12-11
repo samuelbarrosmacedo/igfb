@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2009,
+      "edition_id": "copa_do_brasil:2009",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2009/internacional-x-coritiba/771191",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-2009",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2009.htm",
+      "independent_sha256": "84e11c544d1a10214e209bc635dd9590a32f37f1047a6104fcd41d16f259f0f3",
+      "regulation_reproduction_url": "https://www1.folha.uol.com.br/folha/especial/2009/copadobrasil/regulamento.shtml",
+      "tiebreak_evidence_url": "https://www.gazetadopovo.com.br/esportes/em-sao-paulo-blsl65uodstho3rufdpuvvhvy/",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "vasco",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2009/vasco-x-corinthians/771190",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2009/corinthians-x-vasco/771194"
+          ],
+          "decision": "away_goals"
+        },
+        {
+          "winner": "internacional",
+          "eliminated": "coritiba",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2009/internacional-x-coritiba/771191"
+          ],
+          "return_club_archive_url": "https://archive.coritiba.com.br/arq/sanfonas/lt/content/2001.html"
+        }
+      ]
+    }
+  ]
+}
