@@ -3,7 +3,29 @@
 RSSSF = "https://rsssf.org/sacups/recopa.html"
 # Edition, RSSSF cycle, champion, runner-up, Brazilian ids in that order,
 # first and second legs oriented champion × runner-up, penalties, sources.
+AFA = "https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez"
+BOCA = "https://www.bocajuniors.com.ar/copas/copa-recopa-sudamericana"
+
 ROWS = (
+    (2003, 2002, "Olimpia", "San Lorenzo", (None, None), (2, 0), None, None, (AFA,)),
+    (2004, 2003, "Cienciano", "Boca Juniors", (None, None), (1, 1), None, (4, 2), (AFA,)),
+    (2005, 2004, "Boca Juniors", "Once Caldas", (None, None), (3, 1), (1, 2), None, (AFA, BOCA)),
+    (2006, 2005, "Boca Juniors", "São Paulo", (None, "sao_paulo"), (2, 1), (2, 2), None, (AFA, BOCA)),
+    (2007, 2006, "Internacional", "Pachuca", ("internacional", None), (1, 2), (4, 0), None,
+     (AFA, "https://internacional.com.br/clube/titulos/campeao-da-recopa-sul-americana")),
+    (2008, 2007, "Boca Juniors", "Arsenal", (None, None), (3, 1), (2, 2), None, (AFA, BOCA)),
+    (2009, 2008, "LDU Quito", "Internacional", (None, "internacional"), (1, 0), (3, 0), None, (AFA,)),
+    (2010, 2009, "LDU Quito", "Estudiantes de La Plata", (None, None), (2, 1), (0, 0), None, (AFA,)),
+    (2011, 2010, "Internacional", "Independiente", ("internacional", None), (1, 2), (3, 1), None,
+     (AFA, "https://internacional.com.br/clube/titulos/bicampeao-da-recopa-sul-americana")),
+    (2012, 2011, "Santos", "Universidad de Chile", ("santos", None), (0, 0), (2, 0), None,
+     (AFA, "https://www.santosfc.com.br/memoria-em-2012-santos-fc-conquistava-a-recopa-sulamericana/")),
+    (2013, 2012, "Corinthians", "São Paulo", ("corinthians", "sao_paulo"), (2, 1), (2, 0), None,
+     ("https://www.saopaulofc.net/sao-paulo-e-derrotado-mas-segue-vivo-na-recopa/",
+      "https://www.saopaulofc.net/no-pacaembu-sao-paulo-e-derrotado-na-recopa-2013/")),
+    (2014, 2013, "Atlético Mineiro", "Lanús", ("atletico_mg", None), (1, 0), (4, 3), None,
+     (AFA, "https://atletico.com.br/titulo/recopa-sul-americana-2014/")),
+    (2015, 2014, "River Plate", "San Lorenzo", (None, None), (1, 0), (1, 0), None, (AFA,)),
     (2016, 2015, "River Plate", "Independiente Santa Fe", (None, None), (0, 0), (2, 1), None,
      ("https://www.afa.com.ar/es/posts/a-diez-anos-de-una-nueva-conquista-internacional",)),
     (2017, 2016, "Atlético Nacional", "Chapecoense", (None, "chapecoense"), (1, 2), (4, 1), None,
@@ -38,7 +60,7 @@ ROWS = (
 def build_recopa_finals():
     editions, results = [], []
     for year, cycle, winner, runner, ids, first, last, pens, sources in ROWS:
-        aggregate = tuple(map(sum, zip(first, last)))
+        aggregate = first if last is None else tuple(map(sum, zip(first, last)))
         if (winner == runner
             or (pens is None and aggregate[0] <= aggregate[1])
             or (pens is not None and (aggregate[0] != aggregate[1] or pens[0] <= pens[1]))):
@@ -48,10 +70,7 @@ def build_recopa_finals():
                              penalties=pens, sources=sources))
         results += [dict(year=year, club_id=club, placing=placing)
                     for club, placing in zip(ids, ("champion", "runner_up")) if club]
-    if [(e["year"], e["rsssf_label"]) for e in editions] != [
-        (2016, 2015), (2017, 2016), (2018, 2017), (2019, 2018), (2020, 2019),
-        (2021, 2020), (2022, 2021), (2023, 2022), (2024, 2023), (2025, 2024)
-    ]:
-        raise ValueError("Mapeamento das dez edições documentais da Recopa alterado")
+    if [(e["year"], e["rsssf_label"]) for e in editions] != list(zip(range(2003, 2026), range(2002, 2025))):
+        raise ValueError("Mapeamento das 23 edições modernas da Recopa alterado")
     return dict(scope="documentary_only", approved_results=0, ranking_authorized=False,
                 rsssf=RSSSF, editions=editions, brazilian_results=results)

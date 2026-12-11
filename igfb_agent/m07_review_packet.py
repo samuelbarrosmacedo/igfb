@@ -95,7 +95,7 @@ def render_packet(summary):
         raise ValueError("A Recopa deste dossiê tem escopo somente documental")
     recopa_rows = "\n".join(
         f"| {e['year']} | {e['rsssf_label']} | {e['champion']} | {e['runner_up']} | "
-        f"{score(e['first_leg'])} / {score(e['return_leg'])} | {score(e['aggregate'])} | "
+        f"{score(e['first_leg'])}{' / ' + score(e['return_leg']) if e['return_leg'] is not None else ' (jogo único)'} | {score(e['aggregate'])} | "
         f"{score(e['penalties'])} | "
         + " · ".join(f"[Fonte {i}]({url})" for i, url in enumerate(e["sources"], 1)) + " |"
         for e in recopa["editions"]
@@ -170,7 +170,7 @@ São registros documentais. Não mudam elegibilidade, pontuação ou ranking.
 
 ## Finais da Recopa Sul-Americana
 
-{len(recopa["editions"])}/10 edições no recorte 2016–2025, com {len(recopa["brazilian_results"])} resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF]({recopa["rsssf"]}) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. A RSSSF complementa os placares das fontes primárias. A final de 2016 não teve clube brasileiro. A Chapecoense foi vice da Recopa em 2017, disputada em campo, distinta da Sul-Americana de 2016.
+{len(recopa["editions"])}/23 edições no recorte moderno 2003–2025, com {len(recopa["brazilian_results"])} resultados brasileiros internos. A edição segue a denominação dos clubes ou da CONMEBOL. A [RSSSF]({recopa["rsssf"]}) usa o ciclo de classificação como rótulo neste recorte. Isso não constitui uma regra para os anos antigos. Os placares seguem a ordem campeão × vice, com pênaltis fora do agregado. A RSSSF complementa os placares das fontes primárias. Algumas finais não tiveram clube brasileiro. Em 2003 e 2004 houve jogo único; o empate de 2004 foi decidido por pênaltis. Em 2013, as notícias do São Paulo confirmam que o vice foi o São Paulo FC do Brasil, apesar do país incorreto no histórico da AFA. A Chapecoense foi vice da Recopa em 2017, disputada em campo, distinta da Sul-Americana de 2016.
 
 | Edição | Rótulo RSSSF | Campeão | Vice | Ida / volta | Agregado | Pênaltis | Fontes primárias |
 | --- | --- | --- | --- | --- | --- | --- | --- |
