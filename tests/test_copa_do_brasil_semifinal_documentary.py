@@ -30,15 +30,46 @@ class SemifinalDocumentaryTest(TestCase):
                     with self.assertRaises(ValueError):
                         validate_semifinals(bad, finals, catalog, years=FOUNDING_YEARS)
 
-    def test_closes_sixty_two_chaves_without_authorizing_scores(self):
+    def test_inaugural_batches_preserve_penalties_and_isolated_clubs(self):
+        from igfb_agent.copa_do_brasil_1989_1992_1997_final_acceptance import load_documentary_accepted_copa_do_brasil_1989_1992_1997
+        from igfb_agent.copa_do_brasil_historical_result_overlay import load_overlay
+        from igfb_agent.copa_do_brasil_semifinal_documentary import INAUGURAL_PATH, INAUGURAL_YEARS
+
+        ledger = json.loads((ROOT / INAUGURAL_PATH).read_text(encoding="utf-8"))
+        finals = load_documentary_accepted_copa_do_brasil_1989_1992_1997()
+        catalog = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        overlay = load_overlay()
+        variants = (
+            lambda d: d["editions"][0]["ties"][0].pop("decision"),
+            lambda d: d["editions"][1]["ties"][0].update(penalties=[4, 1]),
+            lambda d: d["editions"][1].pop("isolated_identity"),
+            lambda d: d["editions"][4]["ties"][1].update(winner_home_first=True),
+            lambda d: d["editions"][5]["isolated_identity"].update(id="linhares_fc"),
+        )
+        for mutate in variants:
+            with self.subTest(variant=mutate.__code__.co_firstlineno):
+                bad = deepcopy(ledger)
+                mutate(bad)
+                with self.assertRaises(ValueError):
+                    validate_semifinals(bad, finals, catalog, years=INAUGURAL_YEARS, historical_finals=overlay)
+        with self.assertRaisesRegex(ValueError, "Finalistas"):
+            validate_semifinals(ledger, finals, catalog, years=INAUGURAL_YEARS)
+
+    def test_closes_seventy_four_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (62, 62))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (74, 74))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("flamengo", [2, 2], None), ("vasco", [6, 0], None),
+            [("goias", [2, 2], None), ("flamengo", [8, 3], None),
+             ("criciuma", [1, 1], [3, 1]), ("nautico_capibaribe_recife_1990", [5, 2], None),
+             ("remo", [3, 0], None), ("coritiba", [2, 1], None),
+             ("sport", [3, 2], None), ("palmeiras", [4, 1], None),
+             ("vasco", [4, 2], None), ("flamengo", [4, 4], None),
+             ("vasco", [2, 1], None), ("linhares_esporte_clube_es_1994", [1, 0], None),
+             ("flamengo", [2, 2], None), ("vasco", [6, 0], None),
              ("flamengo", [1, 1], None), ("gremio", [4, 3], None),
              ("corinthians", [3, 2], None), ("palmeiras", [3, 0], None),
              ("santos", [3, 3], None), ("vasco", [2, 0], None),
