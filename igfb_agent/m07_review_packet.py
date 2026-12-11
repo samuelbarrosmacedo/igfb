@@ -52,7 +52,10 @@ def render_packet(summary):
                     f"[RSSSF Brasil]({edition['independent_url']}) · [Regulamento CBF]({edition['regulation_url']})")
         if edition.get("independent_url"):
             ida, volta = tie["match_urls"]
-            return f"[CBF: ida]({ida}) · [CBF: volta]({volta}) · [RSSSF Brasil]({edition['independent_url']})"
+            links = f"[CBF: ida]({ida}) · [CBF: volta]({volta}) · [RSSSF Brasil]({edition['independent_url']})"
+            if tie.get("penalties") is not None and edition.get("tiebreak_evidence_url"):
+                links += f" · [Contexto do desempate]({edition['tiebreak_evidence_url']})"
+            return links
         main = [f"[CBF: fase]({edition['fixture_url']})", f"[CBF: resultado]({edition['result_url']})"]
         return " · ".join(main + [
             f"[{label}]({url})" for label, url in zip(("Ida", "Volta"), tie.get("match_urls", []))
@@ -165,7 +168,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 
 ## Semifinais da Copa do Brasil
 
-{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
+{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. No Palmeiras–Fluminense de 2015, cada time marcou um gol fora; a volta foi 2–1 e a disputa de pênaltis, 4–1. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -8,15 +8,17 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_twenty_chaves_without_authorizing_scores(self):
+    def test_closes_twenty_four_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (20, 20))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (24, 24))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("internacional", [4, 3], None), ("cruzeiro", [2, 0], None),
+            [("santos", [4, 3], None), ("flamengo", [4, 3], None),
+             ("sao_paulo", [6, 2], None), ("fluminense", [3, 3], [4, 1]),
+             ("internacional", [4, 3], None), ("cruzeiro", [2, 0], None),
              ("botafogo", [1, 0], None), ("gremio", [1, 1], [3, 2]),
              ("flamengo", [2, 1], None), ("palmeiras", [2, 1], None),
              ("cruzeiro", [4, 0], None), ("gremio", [2, 2], [5, 4]),
@@ -66,3 +68,17 @@ class SemifinalDocumentaryTest(TestCase):
             tie.update(change)
             with self.subTest(change=change), self.assertRaisesRegex(ValueError, diagnostic):
                 validate_semifinals(candidate, finals, clubs, years=LEGACY_YEARS)
+
+    def test_2015_penalties_reject_away_goal_winner_and_tiebreak_source_swap(self):
+        from igfb_agent.copa_do_brasil_2011_2015_final_acceptance import load_documentary_accepted_copa_do_brasil_2011_2015
+        from igfb_agent.copa_do_brasil_semifinal_documentary import PRE_LEGACY_PATH, PRE_LEGACY_YEARS
+        ledger = json.loads((ROOT / PRE_LEGACY_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2011_2015()
+        alternative = deepcopy(ledger)
+        alternative["editions"][1]["ties"][1]["return_leg"] = [3, 2]
+        with self.assertRaisesRegex(ValueError, "pênaltis"):
+            validate_semifinals(alternative, finals, clubs, years=PRE_LEGACY_YEARS)
+        ledger["editions"][1]["tiebreak_evidence_url"] = ledger["editions"][1]["fixture_url"]
+        with self.assertRaisesRegex(ValueError, "desempate"):
+            validate_semifinals(ledger, finals, clubs, years=PRE_LEGACY_YEARS)

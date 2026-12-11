@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2014,
+      "edition_id": "copa_do_brasil:2014",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/cruzeiro-esporte-clube-x-santos-fc/803677?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/atletico-mineiro-x-flamengo/803680?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2014.htm",
+      "independent_sha256": "bd4ef4dedacb8afb3040728aec7b0b49b9ef935d82a0a7bebd0f26ba62bdef77",
+      "ties": [
+        {
+          "winner": "cruzeiro",
+          "eliminated": "santos",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            3,
+            3
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/cruzeiro-esporte-clube-x-santos-fc/803677?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/santos-fc-x-cruzeiro-esporte-clube/803679?view=documentos"
+          ]
+        },
+        {
+          "winner": "atletico_mg",
+          "eliminated": "flamengo",
+          "first_leg": [
+            0,
+            2
+          ],
+          "return_leg": [
+            4,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/flamengo-x-atletico-mineiro/803678?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2014/atletico-mineiro-x-flamengo/803680?view=documentos"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "edition_id": "copa_do_brasil:2015",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/sao-paulo-x-santos-fc/805450?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/palmeiras-x-fluminense/805453?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2015.htm",
+      "independent_sha256": "c847a11dbdb351bdad797603a6d43112d02825b2b92240f7f16b3f0034ce31f4",
+      "ties": [
+        {
+          "winner": "santos",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/sao-paulo-x-santos-fc/805450?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/santos-fc-x-sao-paulo/805452?view=documentos"
+          ]
+        },
+        {
+          "winner": "palmeiras",
+          "eliminated": "fluminense",
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": [
+            4,
+            1
+          ],
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/fluminense-x-palmeiras/805451?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2015/palmeiras-x-fluminense/805453?view=documentos"
+          ]
+        }
+      ],
+      "tiebreak_evidence_url": "https://www.palmeiras.com.br/noticias/palmeiras-sofre-reves-para-fluminense-mas-gol-fora-de-casa-deixa-decisao-aberta/"
+    }
+  ]
+}
