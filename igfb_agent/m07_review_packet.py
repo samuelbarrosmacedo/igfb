@@ -46,6 +46,9 @@ def render_packet(summary):
     def score(pair):
         return f"{pair[0]}–{pair[1]}" if pair is not None else "não"
     def semifinal_sources(edition, tie):
+        if edition.get("independent_url"):
+            ida, volta = tie["match_urls"]
+            return f"[CBF: ida]({ida}) · [CBF: volta]({volta}) · [RSSSF Brasil]({edition['independent_url']})"
         main = [f"[CBF: fase]({edition['fixture_url']})", f"[CBF: resultado]({edition['result_url']})"]
         return " · ".join(main + [
             f"[{label}]({url})" for label, url in zip(("Ida", "Volta"), tie.get("match_urls", []))
@@ -153,12 +156,12 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | Vices da Série A | {summary["serie_a_runners_up_reviewed"]} [resultados conferidos](FILA_VICES_SERIE_A.md), dos quais {summary["serie_a_runners_up_accepted_internal"]} com aceite documental interno reproduzido. | 1987 segue separado. A cobertura interna não altera a base pública, a pontuação ou o ranking. |
 | Participação ordinária | {summary["modern_participation_links"]} vínculos modernos e {history["candidates"]} ocorrências históricas: {history["canonical_links"]} vínculos existentes, {history["identity_proposals"]} propostas, {history["unresolved"]} em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | {transitions["primary_next_tier_presence"]}/{transitions["observed"]} presenças seguintes com fonte primária; {transitions["primary_rule_verified"]} casos com regulamento original da A, {transitions["rule_corroborated_only_by_next_tier_regulation"]} corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: {missing}. Decidir os casos administrativos e a regra da penalidade separadamente. |
-| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais com uma identidade histórica interna cada. | Manter as identidades históricas fora do catálogo público até a etapa de integração. Nenhuma pontuação ou publicação de ranking autorizada. |
+| [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | {copa["validated_internal_finals"]} finais e {copa["validated_internal_results"]} resultados validados internamente (1989–2025). São {copa["finals_with_catalog_ids"]} finais com IDs de catálogo para ambos os clubes e {copa["finals_with_internal_identity"]} finais do lote separado com [vínculos editoriais verificados](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md). | Os vínculos não promovem resultado ao ranking. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | {lib["finals_documented"]} finais no acervo e {lib["accepted_internal_results"]} resultados de clubes brasileiros com aceite interno reproduzido ({lib["accepted_internal_outcomes"]["champion"]} campeões e {lib["accepted_internal_outcomes"]["runner_up"]} vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
 
 ## Semifinais da Copa do Brasil
 
-{semifinals["ties_documented"]}/10 chaves documentadas de 2021 a 2025. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
+{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
