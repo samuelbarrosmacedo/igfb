@@ -57,6 +57,8 @@ def render_packet(summary):
                 links += f" · [Contexto do desempate]({edition['tiebreak_evidence_url']})"
             if edition.get("phase_confirmation_url"):
                 links += f" · [Confirmação da fase pela CBF]({edition['phase_confirmation_url']})"
+            if edition.get("phase_participants_url"):
+                links += f" · [Semifinalistas na CBF]({edition['phase_participants_url']})"
             return links
         main = [f"[CBF: fase]({edition['fixture_url']})", f"[CBF: resultado]({edition['result_url']})"]
         return " · ".join(main + [
@@ -170,7 +172,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 
 ## Semifinais da Copa do Brasil
 
-{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. As seis chaves de 2011 a 2013 foram decididas no agregado. A ficha Avaí–Vasco não exibe a fase; o retrospecto oficial da CBF confirma a semifinal. No Palmeiras–Fluminense de 2015, cada time marcou um gol fora; a volta foi 2–1 e a disputa de pênaltis, 4–1. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
+{semifinals["ties_documented"]}/{2 * len(semifinals["editions"])} chaves documentadas de {semifinals["editions"][0]["year"]} a {semifinals["editions"][-1]["year"]}. Cada placar é orientado **classificado × eliminado**, independentemente do mando. Pênaltis não entram no agregado. A lista de classificados confere com as finais já validadas. As oito chaves de 2010 a 2013 foram decididas no agregado. As fichas de 2010 não rotulam a fase; o retrospecto da CBF, seu levantamento de semifinalistas e o arquivo independente suprem essa lacuna. A ficha Avaí–Vasco não exibe a fase; o retrospecto oficial da CBF confirma a semifinal. No Palmeiras–Fluminense de 2015, cada time marcou um gol fora; a volta foi 2–1 e a disputa de pênaltis, 4–1. Em 2016 e 2017, os regulamentos previam gols fora antes dos pênaltis, com exceções; nenhuma destas quatro chaves foi decidida por esse critério. Na volta do Cruzeiro–Grêmio de 2017, a súmula registra 1–0 e 3–2 nos pênaltis, separadamente.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |

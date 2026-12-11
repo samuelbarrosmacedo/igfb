@@ -8,15 +8,16 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_thirty_chaves_without_authorizing_scores(self):
+    def test_closes_thirty_two_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (30, 30))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (32, 32))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("ceara", [1, 0], None), ("avai", [3, 1], None),
+            [("atletico_go", [4, 1], None), ("gremio", [6, 5], None),
+             ("ceara", [1, 0], None), ("avai", [3, 1], None),
              ("gremio", [3, 1], None), ("sao_paulo", [2, 1], None),
              ("gremio", [1, 0], None), ("goias", [4, 2], None),
              ("santos", [4, 3], None), ("flamengo", [4, 3], None),
@@ -95,3 +96,13 @@ class SemifinalDocumentaryTest(TestCase):
         del ledger["editions"][0]["phase_confirmation_url"]
         with self.assertRaisesRegex(ValueError, "fase de 2011"):
             validate_semifinals(ledger, finals, clubs, years=ARCHIVAL_YEARS)
+
+    def test_2010_needs_both_phase_sources_when_match_cards_lack_phase(self):
+        from igfb_agent.copa_do_brasil_2008_2010_final_acceptance import load_documentary_accepted_copa_do_brasil_2008_2010
+        from igfb_agent.copa_do_brasil_semifinal_documentary import ARCHIVAL_2010_PATH
+        ledger = json.loads((ROOT / ARCHIVAL_2010_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2008_2010()
+        del ledger["editions"][0]["phase_participants_url"]
+        with self.assertRaisesRegex(ValueError, "fase de 2010"):
+            validate_semifinals(ledger, finals, clubs, years=(2010,))
