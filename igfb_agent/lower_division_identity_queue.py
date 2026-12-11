@@ -31,6 +31,15 @@ PROFILE = {
     ("Tombense", "MG"): ("d", 2026, "34027"),
     ("Sampaio Corrêa", "MA"): ("d", 2025, "20056"),
 }
+EDITORIAL_IDS = {
+    ("Ituano", "SP"): "ituano",
+    ("Brusque", "SC"): "brusque",
+    ("Aparecidense", "GO"): "aparecidense",
+    ("São José", "RS"): "sao_jose_rs",
+    ("Amazonas SAF", "AM"): "amazonas_saf",
+    ("Retrô", "PE"): "retro_pe",
+    ("Tombense", "MG"): "tombense",
+}
 SAMPAIO_MA = "https://www.sampaiocorreafc.com.br/transparencia/"
 SAMPAIO_RJ = "https://servicos.fferj.com.br/ClubesLigas/ViewTeam?alias=171"
 SAMPAIO_SAF = ("https://www.sampaiocorreafc.com.br/wp-content/uploads/2022/06/"
@@ -78,6 +87,12 @@ def build_queue():
         else:
             status = "sem vínculo localizado"
         sources = [_evidence(evidence, club_id, r["uf"])[0] for club_id in options]
+        editorial_id = EDITORIAL_IDS.get(key)
+        if editorial_id:
+            card = registered.get(editorial_id)
+            if card is None or card.get("state") != r["uf"] or not card.get("identity_source_ids"):
+                raise ValueError(f"Ficha editorial incompatível: {key!r}")
+            status = "ficha editorial nova"
         disambiguation = None
         profile = PROFILE.get(key)
         if profile:
@@ -95,7 +110,7 @@ def build_queue():
             sources.extend([SAMPAIO_MA, SAMPAIO_RJ, SAMPAIO_SAF])
         rows.append(dict(year=r["event_year"], club=r["club"], uf=r["uf"], status=status,
                          options=options, sources=tuple(dict.fromkeys(sources or [r["presence"]])),
-                         note=disambiguation, cbf_id=profile[2] if profile else None,
+                         note=disambiguation, cbf_id=profile[2] if profile else None, editorial_id=editorial_id,
                          documented_aliases=options if key == ("Sampaio Corrêa", "MA") else ()))
     if len({r["cbf_id"] for r in rows if r["cbf_id"]}) != len(PROFILE):
         raise ValueError("Referências das fichas CBF ausentes ou duplicadas")
@@ -109,18 +124,18 @@ def render_queue(rows):
     lines = [
         "# IGFB | Identidades no piloto de rebaixamentos de 2024–2025",
         "",
-        f"{len(rows)} registros: {counts['ID no catálogo']} com ID no catálogo, "
+        f"{len(rows)} registros: {counts['ID no catálogo']} com ID anterior no catálogo, "
         f"{counts['proposta interna']} propostas internas, {counts['colisão interna']} colisão e "
-        f"{counts['sem vínculo localizado']} sem vínculo localizado no acervo pesquisado.",
-        "A fila não cria IDs públicos, não homologa rebaixamentos nem altera pontuação.",
-        "As sete lacunas de cadastro agora têm ficha direta na CBF. Chave de fonte não é ID canônico do IGFB.",
+        f"{counts['ficha editorial nova']} novas fichas de consulta.",
+        "O catálogo de consulta não homologa rebaixamentos nem altera pontuação.",
+        "As sete fichas novas citam a CBF. A chave de fonte não foi reutilizada como ID do IGFB.",
         "A equivalência documental das duas chaves maranhenses não altera os registros históricos nem o catálogo.",
         "",
         "| Ano | Clube | Situação | Chaves existentes | Ficha CBF | Evidência | Observação |",
         "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for r in rows:
-        options = ", ".join(f"`{i}`" for i in r["options"]) or "—"
+        options = ", ".join(f"`{i}`" for i in r["options"]) or (f"`{r['editorial_id']}`" if r["editorial_id"] else "—")
         sources = ", ".join(f"[Fonte {i}]({url})" for i, url in enumerate(r["sources"], 1))
         cbf_id = r["cbf_id"] or "—"
         lines.append(f"| {r['year']} | {r['club']}-{r['uf']} | {r['status']} | {options} | {cbf_id} | {sources} | {r['note'] or '—'} |")
