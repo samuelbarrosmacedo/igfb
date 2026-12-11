@@ -19,8 +19,22 @@ EXPECTED = {
     ("Ferroviária", "SP"): ("historical:ferroviaria_araraquara",),
     ("Sampaio Corrêa", "MA"): ("sampaio_correa", "sampaio_correa_ma"),
 }
-SAO_JOSE_RS = ("https://www.cbf.com.br/futebol-brasileiro/times/"
-               "campeonato-brasileiro/serie-d/2025/20319?tab=historico-de-partidas")
+CBF_PROFILE = "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/"
+# CBF profile coordinates, not IGFB IDs; the year is the destination edition.
+PROFILE = {
+    ("Ituano", "SP"): ("c", 2025, "20281"),
+    ("Brusque", "SC"): ("c", 2025, "63843"),
+    ("Aparecidense", "GO"): ("d", 2025, "21889"),
+    ("São José", "RS"): ("d", 2025, "20319"),
+    ("Amazonas SAF", "AM"): ("c", 2026, "64052"),
+    ("Retrô", "PE"): ("d", 2026, "55531"),
+    ("Tombense", "MG"): ("d", 2026, "34027"),
+    ("Sampaio Corrêa", "MA"): ("d", 2025, "20056"),
+}
+SAMPAIO_MA = "https://www.sampaiocorreafc.com.br/transparencia/"
+SAMPAIO_RJ = "https://servicos.fferj.com.br/ClubesLigas/ViewTeam?alias=171"
+SAMPAIO_SAF = ("https://www.sampaiocorreafc.com.br/wp-content/uploads/2022/06/"
+               "Estatuto-Social-SAF-SAMPAIO-CORREA.pdf#page=1")
 
 
 def _historical_rows():
@@ -65,14 +79,26 @@ def build_queue():
             status = "sem vínculo localizado"
         sources = [_evidence(evidence, club_id, r["uf"])[0] for club_id in options]
         disambiguation = None
+        profile = PROFILE.get(key)
+        if profile:
+            division, year, cbf_id = profile
+            if (division, year) != (r["destination"].lower(), r["destination_year"]):
+                raise ValueError(f"Ficha CBF não aponta para a divisão de destino: {key!r}")
+            sources.append(CBF_PROFILE + f"serie-{division}/{year}/{cbf_id}")
         if key == ("São José", "RS"):
             disambiguation = "Porto Alegre-RS; não vincular ao São José dos Campos-SP"
-            sources.extend([SAO_JOSE_RS, _evidence(evidence, "historical:sao_jose_sp", "SP")[0]])
-        elif len(options) > 1:
-            disambiguation = "São Luís-MA nos dois registros; não escolher nem fundir automaticamente"
+            sources.append(_evidence(evidence, "historical:sao_jose_sp", "SP")[0])
+        elif key == ("Sampaio Corrêa", "MA"):
+            disambiguation = ("As duas chaves apontam para o clube de São Luís-MA. Preservar os IDs antigos: "
+                              "a equivalência é documental, não uma fusão; o clube de Saquarema-RJ é outro. "
+                              "A SAF tem pessoa jurídica distinta.")
+            sources.extend([SAMPAIO_MA, SAMPAIO_RJ, SAMPAIO_SAF])
         rows.append(dict(year=r["event_year"], club=r["club"], uf=r["uf"], status=status,
                          options=options, sources=tuple(dict.fromkeys(sources or [r["presence"]])),
-                         note=disambiguation))
+                         note=disambiguation, cbf_id=profile[2] if profile else None,
+                         documented_aliases=options if key == ("Sampaio Corrêa", "MA") else ()))
+    if len({r["cbf_id"] for r in rows if r["cbf_id"]}) != len(PROFILE):
+        raise ValueError("Referências das fichas CBF ausentes ou duplicadas")
     if not EXPECTED.keys() <= seen:
         raise ValueError("Proposta histórica fora do lote")
     return rows
@@ -87,15 +113,17 @@ def render_queue(rows):
         f"{counts['proposta interna']} propostas internas, {counts['colisão interna']} colisão e "
         f"{counts['sem vínculo localizado']} sem vínculo localizado no acervo pesquisado.",
         "A fila não cria IDs públicos, não homologa rebaixamentos nem altera pontuação.",
-        "Uma fonte de presença sem vínculo indica o próximo ponto de partida, não identidade canônica.",
+        "As sete lacunas de cadastro agora têm ficha direta na CBF. Chave de fonte não é ID canônico do IGFB.",
+        "A equivalência documental das duas chaves maranhenses não altera os registros históricos nem o catálogo.",
         "",
-        "| Ano | Clube | Situação | Chaves existentes | Evidência | Observação |",
-        "| --- | --- | --- | --- | --- | --- |",
+        "| Ano | Clube | Situação | Chaves existentes | Ficha CBF | Evidência | Observação |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for r in rows:
         options = ", ".join(f"`{i}`" for i in r["options"]) or "—"
         sources = ", ".join(f"[Fonte {i}]({url})" for i, url in enumerate(r["sources"], 1))
-        lines.append(f"| {r['year']} | {r['club']}-{r['uf']} | {r['status']} | {options} | {sources} | {r['note'] or '—'} |")
+        cbf_id = r["cbf_id"] or "—"
+        lines.append(f"| {r['year']} | {r['club']}-{r['uf']} | {r['status']} | {options} | {cbf_id} | {sources} | {r['note'] or '—'} |")
     return "\n".join(lines + ["", "Reprodução: `python -m igfb_agent.lower_division_identity_queue`.", ""])
 
 
