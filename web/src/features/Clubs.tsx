@@ -71,8 +71,8 @@ export function Clubs({ data }: { data: PublicData }) {
             <h2>{club.name}</h2>
             <p>
               {club.lead_count} {club.lead_count === 1 ? "pista" : "pistas"} ·{" "}
-              {club.source_ids.length}{" "}
-              {club.source_ids.length === 1 ? "fonte" : "fontes"}
+              {new Set([...club.source_ids, ...club.identity_source_ids]).size}{" "}
+              {new Set([...club.source_ids, ...club.identity_source_ids]).size === 1 ? "fonte" : "fontes"}
             </p>
             <div className="club-tile-bottom">
               Explorar o dossiê <span>+</span>
@@ -118,7 +118,9 @@ export function ClubProfile({ data }: { data: PublicData }) {
         <PageHeading
           eyebrow="DOSSIÊ DOCUMENTAL"
           title={club.name}
-          description="Uma trajetória em pesquisa. As pistas abaixo ainda precisam de homologação."
+          description={club.lead_count
+            ? "Uma trajetória em pesquisa. As pistas abaixo ainda precisam de homologação."
+            : "Ficha de consulta. O cadastro do clube não confirma campanhas nem gera pontos."}
         />
       </div>
       <div className="profile-meta">

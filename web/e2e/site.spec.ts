@@ -221,3 +221,16 @@ test("Final do Catarinense mostra os dois clubes e a fonte da federação", asyn
   await expect(results.getByText("Chapecoense", { exact: true })).toBeVisible();
   await expect(page.locator('a[href^="https://fcf.com.br/barra-fc-e-o-campeao"]')).toHaveCount(1);
 });
+
+test("ficha editorial de São José-RS mostra fonte sem sugerir pontuação", async ({ page }) => {
+  await page.goto("./#/clubes");
+  await page.getByRole("textbox", { name: "Buscar clube" }).fill("sao jose");
+  const card = page.getByRole("link", { name: /São José-RS/ });
+  await expect(card).toContainText("1 fonte");
+  await card.click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("São José-RS");
+  await expect(page.getByText("Porto Alegre · RS", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "CBF", exact: true }))
+    .toHaveAttribute("href", /serie-d\/2025\/20319$/);
+  await expect(page.getByText("Dados ainda não homologados", { exact: true })).toBeVisible();
+});

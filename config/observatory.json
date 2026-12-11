@@ -568,6 +568,97 @@
       "identity_source_ids": [
         "cbf-serie-a-2026-remo"
       ]
+    },
+    {
+      "id": "ituano",
+      "name": "Ituano",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-ituano-consulta"
+      ]
+    },
+    {
+      "id": "brusque",
+      "name": "Brusque",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SC",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-brusque-consulta"
+      ]
+    },
+    {
+      "id": "aparecidense",
+      "name": "Aparecidense",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "GO",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-aparecidense-consulta"
+      ]
+    },
+    {
+      "id": "sao_jose_rs",
+      "name": "São José-RS",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Porto Alegre",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-sao-jose-rs-consulta"
+      ]
+    },
+    {
+      "id": "amazonas_saf",
+      "name": "Amazonas SAF",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "AM",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-amazonas-saf-consulta"
+      ]
+    },
+    {
+      "id": "retro_pe",
+      "name": "Retrô",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "PE",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-retro-pe-consulta"
+      ]
+    },
+    {
+      "id": "tombense",
+      "name": "Tombense",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "MG",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-tombense-consulta"
+      ]
     }
   ],
   "competitions": [
@@ -1089,6 +1180,55 @@
       "publisher": "CBF",
       "note": "Cadastro Remo-PA na Série A de 2026, identidade editorial sem efeito na pontuação.",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "cbf-ituano-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/20281",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Ituano, SP, Série C 2025. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-brusque-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/63843",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Brusque, SC, Série C 2025. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-aparecidense-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2025/21889",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Aparecidense, GO, Série D 2025. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-sao-jose-rs-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2025/20319",
+      "publisher": "CBF",
+      "note": "Ficha CBF: São José, RS, Série D 2025. Cadastro editorial; não homologa campanha ou pontuação. Clube de Porto Alegre, não São José dos Campos-SP.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-amazonas-saf-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/64052",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Amazonas SAF, AM, Série C 2026. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-retro-pe-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/55531",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Retrô, PE, Série D 2026. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-tombense-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/34027",
+      "publisher": "CBF",
+      "note": "Ficha CBF: Tombense, MG, Série D 2026. Cadastro editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-11"
     }
   ],
   "records": [
