@@ -1,5 +1,6 @@
 """Render the read-only M07 review packet from the documentary summary."""
 from .m07_documentary_summary import build_summary
+from .supercopa_brasil_documentary import build_supercopa_brasil
 from .recopa_historical_documentary import build_historical_recopa
 
 
@@ -109,6 +110,13 @@ def render_packet(summary):
         for e in historic_recopa["played_editions"]
     )
     recopa_award = historic_recopa["awarded_edition"]
+    supercopa = build_supercopa_brasil()
+    supercopa_rows = "\n".join(
+        f"| {e['year']} | {e['champion']} | {e['runner_up']} | "
+        f"{' / '.join(score(x) for x in e['legs'])} | {score(e['penalties'])} | [Fonte primária]({e['source']})"
+        + (f" · [RSSSF]({e['corroboration']})" if e['corroboration'] else "") + " |"
+        for e in supercopa["editions"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -198,6 +206,14 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 - **Olimpia:** edição {recopa_award["afa_label"]} na AFA e ciclo {recopa_award["rsssf_label"]} na RSSSF. O título decorreu da conquista dos dois torneios classificatórios; sem final, placar ou vice.
 - **São Paulo × Cruzeiro:** um jogo de 1993 também valeu pelo Brasileirão, segundo o São Paulo. Não são duas partidas físicas. O placar continua separado da disputa por pênaltis.
 - **Cruzeiro × River:** a edição rotulada 1998 na AFA e 1997 na RSSSF foi disputada em 1999; a RSSSF registra os jogos também na Mercosul. Não registrar outro título por essa diferença. O hiato é tratado na convenção de cada fonte, sem inventar edições sem jogo.
+
+## Finais da Supercopa do Brasil masculina
+
+{len(supercopa["editions"])}/9 edições documentadas até 2026 (1990, 1991 e 2020–2026). A [CBF]({supercopa["history"]}) registra a mudança de nome para Supercopa Rei em 2024. Não é a Recopa nem a Supercopa continental. Em 1990, os dois jogos também valeram pela fase de grupos da Libertadores: são dois jogos compartilhados, não quatro partidas distintas nem uma final continental. Placar em ordem campeão × vice; pênaltis separados. Escopo documental, sem inclusão no ranking.
+
+| Edição | Campeão | Vice | Jogos | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- |
+{supercopa_rows}
 
 ## Terceiro e quarto lugares da Série A
 
