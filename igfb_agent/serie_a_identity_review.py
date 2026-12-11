@@ -154,10 +154,14 @@ CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
 
 # Clubes admitidos apenas para a consulta editorial não mudam os
 # retratos documentais históricos de identidade ainda não homologada.
-CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"}
+COPA_FINAL_CATALOG_ONLY = frozenset({"brasiliense", "santo_andre", "paulista_jundiai", "figueirense"})
+CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY
 
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
+    # These four are published for Copa consultation, not an identity
+    # decision on any particular Série A occurrence.
+    club_ids = set(club_ids) - COPA_FINAL_CATALOG_ONLY
     index = _alias_index(club_ids, CATALOG_ALIASES)
     proposals = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
     proposal_ids = set(proposals)
@@ -240,7 +244,7 @@ def build_identity_review(root=ROOT):
         "rows": rows, "total_rows": len(rows),
         "status_counts": dict(Counter(r["status"] for r in rows)),
         "distinct_catalog_candidates": len({r["club_id_candidate"] for r in rows if r["status"] == "catalog_candidate"}),
-        "proposed_catalog_clubs": tuple(c for c in PROPOSED_CATALOG_CLUBS if c["id"] not in registered),
+        "proposed_catalog_clubs": tuple(c for c in PROPOSED_CATALOG_CLUBS if c["id"] not in catalog_ids),
         "catalog_registered_from_proposals": sorted(registered),
         "proposed_identity_sources": PROPOSED_IDENTITY_SOURCES,
         "mapped_candidates": sum(r["club_id_candidate"] is not None for r in rows),

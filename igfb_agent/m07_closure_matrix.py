@@ -1,6 +1,7 @@
 """Local M07 readiness inventory, never a scoring or decision input."""
 from collections import Counter
 
+from .copa_do_brasil_catalog_crosswalk import build_crosswalk
 from .conmebol_mercosul_documentary import build_conmebol_mercosul
 from .lower_division_descent_pilot import build_pilot
 from .m07_documentary_summary import build_summary
@@ -25,6 +26,7 @@ def build_matrix():
     old_cups = build_conmebol_mercosul()["editions"]
     public_champions = len(load_accepted_champions())
     vice = doc["serie_a_runners_up_accepted_internal"]
+    copa_ids = len(build_crosswalk())
     if public_champions != doc["public_baseline"]["approved_results"]:
         raise ValueError("A matriz não concorda com a linha de base pública")
     dossier = "DOSSIE_REVISAO_M07.md"
@@ -36,7 +38,7 @@ def build_matrix():
         "world_expanded": ("Mundial 2025 pesquisado, sem campeão brasileiro", "Contexto documentado; não é lacuna de campeão brasileiro", "Verificar a distinção de formato e preservar 2025 fora da Intercontinental moderna.", world),
         "libertadores": (f"{doc['libertadores']['finals_documented']} finais 1971–2025 e {doc['libertadores_semifinals']['ties_documented']} chaves recentes", f"{doc['libertadores']['accepted_internal_results']} resultados brasileiros de finais com aceite interno", "Fechar o denominador histórico de semifinais por formato; chaves estrangeiras não são resultados brasileiros.", dossier),
         "brasileirao": (f"{public_champions} campeões, {vice} vices e {doc['crosschecked_placements']['positions_documented']+doc['crosschecked_placements_2018_2019']['positions_documented']} terceiros/quartos recentes", f"{public_champions} campeões no recorte público; {vice} vices com aceite interno", "Ampliar terceiros/quartos em tabelas completas. Tratar 1987 e 2000 sem importar regras de outros anos.", dossier),
-        "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves recentes", f"{doc['copa_do_brasil']['validated_internal_results']} resultados de finais validados internamente", f"Resolver IDs canônicos de {doc['copa_do_brasil']['finals_with_internal_identity']} finais e fechar a cobertura histórica de semifinais.", dossier),
+        "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves recentes", f"{doc['copa_do_brasil']['validated_internal_results']} resultados de finais validados internamente", f"IDs editoriais ligados nas {copa_ids} finais isoladas; fechar a cobertura histórica de semifinais sem lançar pontos.", dossier),
         "sul_americana": (f"{len(doc['sul_americana_finals']['editions'])} finais ordinárias e {len(doc['sul_americana_exceptional_finals']['editions'])} edições excepcionais", "Documental", "Reconciliar registros de 2012 e 2016 sem inventar jogo ou atribuição; verificar elegibilidade dos demais.", dossier),
         "conmebol_mercosul": (f"{len(old_cups)} finais, {sum(e['brazilian_results'] for e in old_cups)} resultados brasileiros", "Documental", "Reconciliar clube e edição na chave do catálogo; preservar as duas copas nos anos sobrepostos.", dossier),
         "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", "Documental", "Resolver rótulos de edição e manter a edição sem jogo sem vice; não duplicar partidas compartilhadas.", dossier),
