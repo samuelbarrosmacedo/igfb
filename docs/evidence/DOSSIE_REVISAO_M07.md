@@ -165,6 +165,25 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 | 2025 | Flamengo | Botafogo | 3–1 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/jogosdehoje-supercopa/a/flamengo-e-tricampeao-da-supercopa-rei) |
 | 2026 | Corinthians | Flamengo | 2–0 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa-do-brasil/profissional/corinthians-vence-flamengo-e-conquista-supercopa-rei-superbet-2026) |
 
+## Finais da Copa CONMEBOL e da Copa Mercosul
+
+12/12 edições (oito CONMEBOL, quatro Mercosul), com 14 resultados brasileiros documentados. Os torneios têm identificadores distintos, inclusive em 1998 e 1999, e não se confundem com Merconorte, Recopa ou Sul-Americana. Placar em ordem campeão × vice. As edições 1998 e 2000 da Mercosul tiveram terceiro jogo decisivo; a edição 2001 terminou em janeiro de 2002. Pênaltis fora do placar. A RSSSF complementa as fontes primárias por edição, com atribuição a Karel Stokkermans. Escopo documental, sem mudança no ranking.
+
+| Copa | Edição | Ano da decisão | Campeão | Vice | Jogos | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CONMEBOL | 1992 | 1992 | Atlético-MG | Olimpia | 2–0 / 0–1 | não | [Fonte 1](https://atletico.com.br/titulo/copa-conmebol-1992/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1993 | 1993 | Botafogo | Peñarol | 1–1 / 2–2 | 3–1 | [Fonte 1](https://www.botafogo.com.br/noticias/conquista-que-inspira) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1994 | 1994 | São Paulo | Peñarol | 6–1 / 0–3 | não | [Fonte 1](https://www.saopaulofc.net/campeao-da-copa-conmebol-de-1994/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1995 | 1995 | Rosario Central | Atlético-MG | 0–4 / 4–0 | 4–3 | [Fonte 1](https://rosariocentral.com/noticia/central-recibira-a-atletico-mineiro/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1996 | 1996 | Lanús | Independiente Santa Fe | 2–0 / 0–1 | não | [Fonte 1](https://estadisticas.clublanus.com/torneos/copa-conmebol-1996) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1997 | 1997 | Atlético-MG | Lanús | 4–1 / 1–1 | não | [Fonte 1](https://atletico.com.br/titulo/copa-conmebol-1997/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1998 | 1998 | Santos | Rosario Central | 1–0 / 0–0 | não | [Fonte 1](https://www.santosfc.com.br/115108-2/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| CONMEBOL | 1999 | 1999 | Talleres de Córdoba | CSA | 2–4 / 3–0 | não | [Fonte 1](https://www.clubtalleres.com.ar/a-23-anos-de-talleres-campeon-de-la-copa-conmebol-99/) · [RSSSF](https://www.rsssf.org/sacups/conmebol.html) |
+| Mercosul | 1998 | 1998 | Palmeiras | Cruzeiro | 1–2 / 3–1 / 1–0 | não | [Fonte 1](https://www.palmeiras.com.br/principais_titulos/mercosul/) · [RSSSF](https://www.rsssf.org/sacups/mercosur.html) |
+| Mercosul | 1999 | 1999 | Flamengo | Palmeiras | 4–3 / 3–3 | não | [Fonte 1](https://www.flamengo.com.br/es/clube/titulos) · [Fonte 2](https://www.palmeiras.com.br/linha-do-tempo/1991-2000-era-parmalat-e-campeao-do-seculo/) · [RSSSF](https://www.rsssf.org/sacups/mercosur.html) |
+| Mercosul | 2000 | 2000 | Vasco da Gama | Palmeiras | 2–0 / 0–1 / 4–3 | não | [Fonte 1](https://vasco.com.br/vasco/ha-23-anos-vasco-aplicava-a-virada-do-seculo-e-se-sagrava-campeao-da-mercosul/) · [RSSSF](https://www.rsssf.org/sacups/mercosur.html) |
+| Mercosul | 2001 | 2002 | San Lorenzo | Flamengo | 0–0 / 1–1 | 4–3 | [Fonte 1](https://sanlorenzo.com.ar/futbol-profesional/titulos/mercosur-2001) · [RSSSF](https://www.rsssf.org/sacups/mercosur.html) |
+
 ## Terceiro e quarto lugares da Série A
 
 16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
