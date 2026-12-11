@@ -13,9 +13,16 @@ from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
 PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
-PRIOR_YEARS = (2019, 2020)
-PRIOR_SHA256 = {2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_YEARS = (2017, 2018, 2019, 2020)
+OLDER_YEARS = (2017, 2018)
+OLDER_PATH = 'config/libertadores_semifinal_documentary_2017_2018.json'
+AWAY_RULE_2018 = 'https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31'
+PRIOR_SHA256 = {2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
 PRIOR_TIES = {
+    (2017, ('AR', 'Lanús'), ('AR', 'River Plate')): ([0, 1], [4, 2], ['https://clublanus.com/derrota-en-el-monumental/', 'https://estadisticas.clublanus.com/partidos/lanus-vs-river-plate-2017-10-31']),
+    (2017, ('BR', 'gremio'), ('EC', 'Barcelona de Guayaquil')): ([3, 0], [0, 1], ['https://gremio.net/noticias/detalhes/20903/', 'https://portal.gremio.net/noticias/gremio-registra-maior-publico-de-sua-historia-na-arena-04-09-2026']),
+    (2018, ('AR', 'River Plate'), ('BR', 'gremio')): ([0, 1], [2, 1], ['https://gremio.net/noticias/detalhes/21937/gremio-vence-o-river-plate-e-tem-vantagem-para-o-jogo-de-volta', 'https://gremio.net/noticias/detalhes/21952/gremio-acaba-superado-pelo-river-plate--na-arena']),
+    (2018, ('AR', 'Boca Juniors'), ('BR', 'palmeiras')): ([2, 0], [2, 2], ['https://gol.conmebol.com/sudamericana/pt-br/news/como-se-estivesse-em-casa-boca-amplia-sua-lenda-em-solo-brasileiro']),
     (2019, ('BR', 'flamengo'), ('BR', 'gremio')): ([1, 1], [5, 0], ['https://www.gremio.net/futebol/ficha/3703', 'https://gremio.net/futebol/ficha/3704']),
     (2019, ('AR', 'River Plate'), ('AR', 'Boca Juniors')): ([2, 0], [0, 1], ['https://www.cariverplate.com.ar/docs/socios/memoria-2019-2020-anexo.pdf#page=25']),
     (2020, ('BR', 'palmeiras'), ('AR', 'River Plate')): ([3, 0], [0, 2], ['https://www.palmeiras.com.br/libertadores-2020/']),
@@ -33,7 +40,7 @@ EARLIER_LINKS = {
     "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1",
 }
 SCOPE = "libertadores_semifinal_documentary_only"
-EXTERNAL = {"Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
+EXTERNAL = {"Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
             "Racing Club": "AR", "LDU Quito": "EC",
             "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC"}
 
@@ -101,7 +108,7 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             prior = PRIOR_TIES.get((year, w, other))
             if year in PRIOR_YEARS and (prior is None or prior !=
                     (tie["first_leg"], tie["return_leg"], links) or tie["penalties"] is not None):
-                raise ValueError("Fonte, placar ou desempate não corresponde ao lote de 2019–2020")
+                raise ValueError("Fonte, placar ou desempate não corresponde ao lote histórico")
             if (not isinstance(links, list) or not 1 <= len(links) <= 2
                     or not all(_conmebol_url(url) or (year in EARLIER_YEARS and isinstance(url, str)
                                                      and url in EARLIER_LINKS) or (prior is not None and url in prior[2]) for url in links) or len(set(links)) != len(links)
@@ -114,13 +121,16 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             a, b = map(sum, zip(*legs))
             rule = tie.get("away_goals_tiebreak")
             if rule is not None:
-                if (year, w, other) != (2021, ("BR", "palmeiras"), ("BR", "atletico_mg")) or (
-                    not isinstance(rule, dict) or set(rule) != {"rule_url", "winner_home_leg"}
-                    or rule["rule_url"] != AWAY_RULE_2021 or type(rule["winner_home_leg"]) is not int
-                    or rule["winner_home_leg"] != 1 or a != b or p is not None
-                    or legs[1][0] <= legs[0][1]
-                ):
-                    raise ValueError("Gols fora não sustentam o vencedor conforme a regra de 2021")
+                approved_rules = {
+                    (2021, ("BR", "palmeiras"), ("BR", "atletico_mg")): (AWAY_RULE_2021, 1),
+                    (2018, ("AR", "River Plate"), ("BR", "gremio")): (AWAY_RULE_2018, 1),
+                }
+                if (not isinstance(rule, dict) or set(rule) != {"rule_url", "winner_home_leg"}
+                        or type(rule["winner_home_leg"]) is not int
+                        or approved_rules.get((year, w, other)) != (rule["rule_url"], rule["winner_home_leg"])
+                        or a != b or p is not None
+                        or legs[2 - rule["winner_home_leg"]][0] <= legs[rule["winner_home_leg"] - 1][1]):
+                    raise ValueError("Gols fora não sustentam o vencedor conforme a regra da edição")
             elif ((p is None and a <= b)
                     or (p is not None and (a != b or not _score_pair(p) or p[0] <= p[1]))):
                 raise ValueError("Agregado ou pênaltis não sustentam o vencedor")
@@ -147,7 +157,8 @@ def build_semifinal_review(root=ROOT):
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((PRIOR_PATH, PRIOR_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
+        for path, years in ((OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
+                            (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
     return {"scope": SCOPE, "editions": [e for b in batches for e in b["editions"]],

@@ -13,15 +13,15 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (14, 10, 5))
+                          data["brazilian_eliminations_documented"]), (18, 14, 7))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
+            [(2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
-        self.assertEqual(data["editions"][4]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(data["editions"][6]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -62,7 +62,7 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_prior_sources_and_edition_are_pinned(self):
         from igfb_agent.libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
         from igfb_agent.libertadores_2016_2020_final_review import build_review as prior_review
-        from igfb_agent.libertadores_semifinal_documentary import PRIOR_PATH, PRIOR_YEARS
+        from igfb_agent.libertadores_semifinal_documentary import PRIOR_PATH
 
         cfg = json.loads((ROOT / PRIOR_PATH).read_text())
         finals = load_documentary_accepted_libertadores_2016_2020()
@@ -77,4 +77,26 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
             changed = deepcopy(cfg)
             mutate(changed)
             with self.subTest(change=mutate.__code__.co_firstlineno), self.assertRaises(ValueError):
-                validate_semifinals(changed, finals, review, clubs, years=PRIOR_YEARS)
+                validate_semifinals(changed, finals, review, clubs, years=(2019, 2020))
+
+
+    def test_2018_away_goal_rule_and_2017_identity(self):
+        from igfb_agent.libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
+        from igfb_agent.libertadores_2016_2020_final_review import build_review as prior_review
+        from igfb_agent.libertadores_semifinal_documentary import OLDER_PATH, OLDER_YEARS
+
+        cfg = json.loads((ROOT / OLDER_PATH).read_text())
+        finals = load_documentary_accepted_libertadores_2016_2020()
+        review = {e["edition_id"]: e["final"] for e in prior_review()["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        checked = validate_semifinals(cfg, finals, review, clubs, years=OLDER_YEARS)
+        self.assertEqual(checked["editions"][1]["ties"][0]["aggregate"], [2, 2])
+        for mutation in (
+            lambda d: d["editions"][1]["ties"][0]["away_goals_tiebreak"].update(winner_home_leg=2),
+            lambda d: d["editions"][1]["ties"][0].pop("away_goals_tiebreak"),
+            lambda d: d["editions"][0]["ties"][0]["winner"].update(country="BR"),
+        ):
+            edited = deepcopy(cfg)
+            mutation(edited)
+            with self.assertRaises(ValueError):
+                validate_semifinals(edited, finals, review, clubs, years=OLDER_YEARS)
