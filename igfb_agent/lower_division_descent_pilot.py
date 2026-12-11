@@ -1,4 +1,4 @@
-"""Documentary 2021–2025 pilot; no catalog linkage, scoring, or public export."""
+"""Documentary 2020–2025 pilot; no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -158,6 +158,34 @@ ROWS_2021 = {
 }
 
 
+_CBF_C_2021 = CBF + "tabelas/campeonato-brasileiro/serie-c/2021/1453"
+_EDITION_2020 = {
+    "B": dict(destination="C", phase="classificação final", article=5, page=6,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-b/2020",
+              regulation=_REC_MIRROR + "1361#page=6",
+              regulation_sha256="c4fb231bbc351522e308356463adff0f88ad27986e470531ee104006a6df2b1b"),
+    "C": dict(destination="D", phase="primeira fase", article=6, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-c/2020/1372",
+              regulation=_REC_MIRROR + "1362#page=5",
+              regulation_sha256="1960383725ddffe9b1d11e376320e35b9943282edd5566441dc7812e290dc5fb"),
+}
+ROWS_2020 = {
+    "B": [
+        (17, "Figueirense", "SC", 39, _CBF_C_2021),
+        (18, "Paraná", "PR", 37, _CBF_C_2021),
+        (19, "Botafogo", "SP", 34, _CBF_C_2021),
+        (20, "Oeste", "SP", 29, _CBF_C_2021),
+    ],
+    "C": [
+        (("A", 9), "Treze", "PB", 19, CBF + "jogos/undefined/treze-x-sousa/818858"),
+        (("A", 10), "Imperatriz", "MA", 1, CBF + "times/campeonato-brasileiro/serie-d/2021/20029?tab=historico-de-partidas"),
+        (("B", 9), "São Bento", "SP", 17, CBF + "jogos/campeonato-brasileiro/serie-d/2021/306499/inter-de-limeira-x-sao-bento/819117?view=escala-de-arbitros"),
+        (("B", 10), "Boa Esporte", "MG", 15, CBF + "jogos/campeonato-brasileiro/serie-d/2021/boa-x-caldense/819024"),
+    ],
+}
+
+
+
 def build_pilot(year=2025):
     results = []
     seen = set()
@@ -171,11 +199,13 @@ def build_pilot(year=2025):
         rules, by_series = EDITION_2022, ROWS_2022
     elif year == 2021:
         rules, by_series = _EDITION_2021, ROWS_2021
+    elif year == 2020:
+        rules, by_series = _EDITION_2020, ROWS_2020
     else:
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
         rows = by_series[origin]
-        grouped = year == 2021 and origin == "C"
+        grouped = year in (2020, 2021) and origin == "C"
         ranks = [(g, p) for g in ("A", "B") for p in (9, 10)] if grouped else list(range(17, 21))
         if [r[0] for r in rows] != ranks:
             raise ValueError(f"Série {origin}: posições regulamentares esperadas, sem repetição")
@@ -242,6 +272,15 @@ def render_pilot(rows):
             "O portal atual exibe Osasco Sporting na ficha 822076, mas a [súmula contemporânea da CBF](https://conteudo.cbf.com.br/sumulas/2022/54291se.pdf) registra Oeste-SP na Série D de 2022. SHA-256: `98bf316b1d68859fe52e685b8c43e8f424307d3f3ffd18111a2b18636bebc876`. A [FPF](https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32821) confirma os rótulos em épocas distintas.",
             "Os rótulos identificam os clubes para este dossiê; nenhum vínculo de cadastro CBF ou equivalência de pessoa jurídica foi inferido.",
         ]
+    if year == 2020:
+        lines += [
+            "",
+            "Na Série C, o REC prevê os dois últimos de cada grupo na primeira fase. Não se usam posições gerais de 17 a 20.",
+            "[RSSSF: tabelas de 2020](https://rsssf.github.io/tables/braz2020.html#sb) coincide nos oito clubes, posições e pontos; as demais colunas não integram este lote. SHA-256 da página confrontada: `de3c3e8a919f10cacc946790bb513d721c4fe688d4d900f51993269a84941cd4`.",
+            "Os RECs são fac-símiles da CBF: art. 5 p. 6 (B) e art. 6 p. 5 (C). SHA-256 B: `" + _EDITION_2020["B"]["regulation_sha256"]
+            + "`; C: `" + _EDITION_2020["C"]["regulation_sha256"] + "`.",
+            "Para Imperatriz, o histórico do Moto Club na CBF inclui o jogo 101 da Série D de 2021. Para Botafogo-SP, a CBF distingue o clube na artilharia e no Grupo B da Série C de 2021 do homônimo no Grupo A.",
+        ]
     if year == 2024:
         lines += [
             "",
@@ -301,5 +340,5 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=(2021, 2022, 2023, 2024, 2025), default=2025)
+    parser.add_argument("--year", type=int, choices=(2020, 2021, 2022, 2023, 2024, 2025), default=2025)
     print(render_pilot(build_pilot(parser.parse_args().year)), end="")
