@@ -1,4 +1,5 @@
 """Render the read-only M07 review packet from the documentary summary."""
+from .conmebol_mercosul_documentary import CONMEBOL, build_conmebol_mercosul
 from .m07_documentary_summary import build_summary
 from .supercopa_brasil_documentary import build_supercopa_brasil
 from .recopa_historical_documentary import build_historical_recopa
@@ -117,6 +118,15 @@ def render_packet(summary):
         + (f" · [RSSSF]({e['corroboration']})" if e['corroboration'] else "") + " |"
         for e in supercopa["editions"]
     )
+    old_cups = build_conmebol_mercosul()
+    old_cup_rows = "\n".join(
+        f"| {'CONMEBOL' if e['cup'] == CONMEBOL else 'Mercosul'} | {e['year']} | "
+        f"{e['decided_year']} | {e['champion']} | {e['runner_up']} | "
+        f"{' / '.join(score(x) for x in e['legs'])} | {score(e['penalties'])} | "
+        + " · ".join(f"[Fonte {i}]({url})" for i, url in enumerate(e["primary"], 1))
+        + f" · [RSSSF]({e['archive']}) |"
+        for e in old_cups["editions"]
+    )
     contextual = summary["separate_2000_module_context"]
     verde, amarelo = (summary["separate_1987_module_context"][k] for k in ("verde", "amarelo"))
     priority = sorted(history["by_year"].items(), key=lambda kv: (-kv[1]["unresolved"], int(kv[0])))[:5]
@@ -214,6 +224,14 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 | Edição | Campeão | Vice | Jogos | Pênaltis | Evidência |
 | --- | --- | --- | --- | --- | --- |
 {supercopa_rows}
+
+## Finais da Copa CONMEBOL e da Copa Mercosul
+
+{len(old_cups["editions"])}/12 edições (oito CONMEBOL, quatro Mercosul), com {sum(e["brazilian_results"] for e in old_cups["editions"])} resultados brasileiros documentados. Os torneios têm identificadores distintos, inclusive em 1998 e 1999, e não se confundem com Merconorte, Recopa ou Sul-Americana. Placar em ordem campeão × vice. As edições 1998 e 2000 da Mercosul tiveram terceiro jogo decisivo; a edição 2001 terminou em janeiro de 2002. Pênaltis fora do placar. A RSSSF complementa as fontes primárias por edição, com atribuição a Karel Stokkermans. Escopo documental, sem mudança no ranking.
+
+| Copa | Edição | Ano da decisão | Campeão | Vice | Jogos | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+{old_cup_rows}
 
 ## Terceiro e quarto lugares da Série A
 
