@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 
 from .candidates import ROOT
 from .copa_do_brasil_final_review import _score_pair
+from .libertadores_2011_2015_final_acceptance import load_documentary_accepted_libertadores_2011_2015
 from .libertadores_2011_2015_final_review import build_review as build_early_final_review
 from .libertadores_2016_2020_final_acceptance import load_documentary_accepted_libertadores_2016_2020
 from .libertadores_2016_2020_final_review import build_review as build_prior_final_review
@@ -14,14 +15,26 @@ from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
 PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
-PRIOR_YEARS = (2015, 2016, 2017, 2018, 2019, 2020)
+PRIOR_YEARS = tuple(range(2011, 2021))
+HISTORIC_YEARS = (2011, 2012, 2013, 2014)
+HISTORIC_PATH = "config/libertadores_semifinal_documentary_2011_2014.json"
+AWAY_RULE_2011 = 'https://www1.folha.uol.com.br/especial/2011/libertadores/regulamento.shtml'
+HISTORIC_PENALTIES = {(2013, ("BR", "atletico_mg"), ("AR", "Newell's Old Boys")): [3, 2]}
 FIRST_YEARS = (2015, 2016)
 FIRST_PATH = "config/libertadores_semifinal_documentary_2015_2016.json"
 OLDER_YEARS = (2017, 2018)
 OLDER_PATH = 'config/libertadores_semifinal_documentary_2017_2018.json'
 AWAY_RULE_2018 = 'https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31'
-PRIOR_SHA256 = {2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_SHA256 = {2011: '1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29', 2012: '330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b', 2013: 'f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75', 2014: '763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba', 2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
 PRIOR_TIES = {
+    (2011, ('BR', 'santos'), ('PY', 'Cerro Porteño')): ([1, 0], [3, 3], ['https://www.santosfc.com.br/a-inesquecivel-conquista-do-tri-da-libertadores/']),
+    (2011, ('UY', 'Peñarol'), ('AR', 'Vélez Sarsfield')): ([1, 0], [1, 2], ['https://velez.com.ar/copa/notas/2011/06/03/022255_']),
+    (2012, ('BR', 'corinthians'), ('BR', 'santos')): ([1, 0], [1, 1], ['https://www.santosfc.com.br/para-manter-a-tradicao/', 'https://ge.globo.com/jogo/libertadores-2012/20-06-2012/corinthians-santos.html']),
+    (2012, ('AR', 'Boca Juniors'), ('CL', 'Universidad de Chile')): ([2, 0], [0, 0], ['https://www.cooperativa.cl/noticias/deportes/futbol/copa-libertadores/u-de-chile-empato-con-boca-juniors-y-se-despidio-de-su-sueno-en-la-copa/2012-06-21/221632.html', 'https://gol.conmebol.com/sudamericana/es/news/boca-juniors-vs-ohiggins-por-los-playoffs-de-los-octavos-de-final-de-la-conmebol-sudamericana']),
+    (2013, ('BR', 'atletico_mg'), ('AR', "Newell's Old Boys")): ([0, 2], [2, 0], ['https://atletico.com.br/titulo/copa-libertadores-2013/']),
+    (2013, ('PY', 'Olimpia'), ('CO', 'Independiente Santa Fe')): ([2, 0], [0, 1], ['https://www.abc.com.py/deportes/futbol/olimpia-finalista-de-la-copa-libertadores-593813.html', 'https://www.clubolimpia.com.py/historia']),
+    (2014, ('AR', 'San Lorenzo'), ('BO', 'Bolívar')): ([5, 0], [0, 1], ['https://sanlorenzo.com.ar/futbol-profesional/noticias/1406159190_el-partido-sonado', 'https://contenidos1.sanlorenzo.com.ar/futbol-profesional/noticias/1406773832_finalistas-de-la-copa-libertadores']),
+    (2014, ('PY', 'Nacional'), ('UY', 'Defensor Sporting')): ([2, 0], [0, 1], ['https://www.clubnacional.com.py/historia']),
     (2015, ('AR', 'River Plate'), ('PY', 'Guaraní')): ([2, 0], [1, 1], ['https://www.afa.com.ar/es/posts/triunfo-monumental', 'https://www.youtube.com/watch?v=gcYd0Ul6IME']),
     (2015, ('MX', 'Tigres UANL'), ('BR', 'internacional')): ([1, 2], [3, 1], ['https://ge.globo.com/rs/futebol/libertadores/jogo/15-07-2015/internacional-tigres-uanl/', 'https://www.youtube.com/watch?v=8Yh9_JA_zkM']),
     (2016, ('CO', 'Atlético Nacional'), ('BR', 'sao_paulo')): ([2, 0], [2, 1], ['https://gol.conmebol.com/libertadores/pt-br/news/os-maiores-artilheiros-da-historia-da-conmebol-libertadores']),
@@ -47,7 +60,10 @@ EARLIER_LINKS = {
     "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1",
 }
 SCOPE = "libertadores_semifinal_documentary_only"
-EXTERNAL = {"Guaraní": "PY", "Tigres UANL": "MX", "Atlético Nacional": "CO", "Independiente del Valle": "EC", "Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
+EXTERNAL = {"Cerro Porteño": "PY", "Universidad de Chile": "CL", "Newell's Old Boys": "AR",
+            "Olimpia": "PY", "Independiente Santa Fe": "CO", "San Lorenzo": "AR",
+            "Bolívar": "BO", "Nacional": "PY", "Defensor Sporting": "UY",
+            "Guaraní": "PY", "Tigres UANL": "MX", "Atlético Nacional": "CO", "Independiente del Valle": "EC", "Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
             "Racing Club": "AR", "LDU Quito": "EC",
             "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC"}
 
@@ -114,7 +130,7 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             links = tie["source_urls"]
             prior = PRIOR_TIES.get((year, w, other))
             if year in PRIOR_YEARS and (prior is None or prior !=
-                    (tie["first_leg"], tie["return_leg"], links) or tie["penalties"] is not None):
+                    (tie["first_leg"], tie["return_leg"], links) or tie["penalties"] != HISTORIC_PENALTIES.get((year, w, other))):
                 raise ValueError("Fonte, placar ou desempate não corresponde ao lote histórico")
             if (not isinstance(links, list) or not 1 <= len(links) <= 2
                     or not all(_conmebol_url(url) or (year in EARLIER_YEARS and isinstance(url, str)
@@ -129,6 +145,7 @@ def validate_semifinals(ledger, finals, final_review, catalog, *, years=YEARS):
             rule = tie.get("away_goals_tiebreak")
             if rule is not None:
                 approved_rules = {
+                    (2011, ("UY", "Peñarol"), ("AR", "Vélez Sarsfield")): (AWAY_RULE_2011, 1),
                     (2021, ("BR", "palmeiras"), ("BR", "atletico_mg")): (AWAY_RULE_2021, 1),
                     (2018, ("AR", "River Plate"), ("BR", "gremio")): (AWAY_RULE_2018, 1),
                 }
@@ -160,13 +177,15 @@ def build_semifinal_review(root=ROOT):
     final_review.update({e["edition_id"]: e["final"] for e in build_prior_final_review(root=root)["editions"]
                          if e["year"] in PRIOR_YEARS})
     final_review.update({e["edition_id"]: e["final"] for e in build_early_final_review(root=root)["editions"]
-                         if e["year"] == 2015})
-    finals = [*load_documentary_accepted_libertadores_finals(root), *load_documentary_accepted_libertadores_2016_2020(root)]
+                         if 2011 <= e["year"] <= 2015})
+    finals = [*load_documentary_accepted_libertadores_finals(root),
+              *load_documentary_accepted_libertadores_2016_2020(root),
+              *load_documentary_accepted_libertadores_2011_2015(root)]
     club_ids = {c["id"] for c in catalog["clubs"]}
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
+        for path, years in ((HISTORIC_PATH, HISTORIC_YEARS), (FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
                             (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")
