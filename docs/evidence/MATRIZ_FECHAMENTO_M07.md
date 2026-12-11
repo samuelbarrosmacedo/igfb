@@ -4,8 +4,8 @@ Inventário reproduzível de **15 famílias e 27 tipos de resultado** já previs
 
 | Família | Tipos de resultado | Evidência disponível | Estado do dado | Próxima verificação |
 | --- | --- | --- | --- | --- |
-| `world_classic` | champion | 32 edições pesquisadas, 4 candidatos brasileiros | Candidatos | Vincular cada candidato a evidência verificável da edição; separar o Mundial FIFA de 2000. [Base](FILA_TITULOS_MUNDIAIS.md) |
-| `world_fifa_annual` | champion | 20 edições pesquisadas, 4 candidatos brasileiros | Candidatos | Reproduzir prova dos títulos de 2000, 2005, 2006 e 2012; não inferir regra da Intercontinental moderna. [Base](FILA_TITULOS_MUNDIAIS.md) |
+| `world_classic` | champion | 32 edições pesquisadas, 4 títulos brasileiros conferidos | Aceite documental interno | Manter o Mundial FIFA de 2000 separado; não há pontos aplicados. [Base](FILA_TITULOS_MUNDIAIS.md) |
+| `world_fifa_annual` | champion | 20 edições pesquisadas, 4 títulos brasileiros conferidos | Aceite documental interno | Não inferir regra para a Intercontinental moderna nem liberar pontuação. [Base](FILA_TITULOS_MUNDIAIS.md) |
 | `world_expanded` | champion | Mundial 2025 pesquisado, sem campeão brasileiro | Contexto documentado; não é lacuna de campeão brasileiro | Verificar a distinção de formato e preservar 2025 fora da Intercontinental moderna. [Base](FILA_TITULOS_MUNDIAIS.md) |
 | `libertadores` | champion, runner_up, semifinal | 55 finais 1971–2025 e 10 chaves recentes | 41 resultados brasileiros de finais com aceite interno | Fechar o denominador histórico de semifinais por formato; chaves estrangeiras não são resultados brasileiros. [Base](DOSSIE_REVISAO_M07.md) |
 | `brasileirao` | champion, runner_up, third, fourth | 54 campeões, 54 vices e 16 terceiros/quartos recentes | 54 campeões no recorte público; 54 vices com aceite interno | Ampliar terceiros/quartos em tabelas completas. Tratar 1987 e 2000 sem importar regras de outros anos. [Base](DOSSIE_REVISAO_M07.md) |

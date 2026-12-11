@@ -8,13 +8,14 @@ from .recopa_historical_documentary import build_historical_recopa
 from .scoring import THROUGH_YEAR, WEIGHTS
 from .serie_a_acceptance import load_accepted_champions
 from .supercopa_brasil_documentary import build_supercopa_brasil
+from .world_champion_acceptance import load_accepted_world_titles
 from .world_champion_review import build_review as world_review
 
 
 def build_matrix():
     doc = build_summary()
     w = world_review()
-    wc = Counter(r["competition"] for r in w["candidates"])
+    wc = Counter(r["competition"] for r in load_accepted_world_titles())
     historical = doc["historical_participations"]
     transitions = doc["transitions"]
     recopa = build_historical_recopa()
@@ -30,8 +31,8 @@ def build_matrix():
     world = "FILA_TITULOS_MUNDIAIS.md"
     # Coverage is descriptive and can mix units, never a completion denominator.
     specs = {
-        "world_classic": (f"{w['editions_checked_by_series']['classic_intercontinental']} edições pesquisadas, {wc['world_classic']} candidatos brasileiros", "Candidatos", "Vincular cada candidato a evidência verificável da edição; separar o Mundial FIFA de 2000.", world),
-        "world_fifa_annual": (f"{w['editions_checked_by_series']['fifa_club_world_cup_annual']} edições pesquisadas, {wc['world_fifa_annual']} candidatos brasileiros", "Candidatos", "Reproduzir prova dos títulos de 2000, 2005, 2006 e 2012; não inferir regra da Intercontinental moderna.", world),
+        "world_classic": (f"{w['editions_checked_by_series']['classic_intercontinental']} edições pesquisadas, {wc['world_classic']} títulos brasileiros conferidos", "Aceite documental interno", "Manter o Mundial FIFA de 2000 separado; não há pontos aplicados.", world),
+        "world_fifa_annual": (f"{w['editions_checked_by_series']['fifa_club_world_cup_annual']} edições pesquisadas, {wc['world_fifa_annual']} títulos brasileiros conferidos", "Aceite documental interno", "Não inferir regra para a Intercontinental moderna nem liberar pontuação.", world),
         "world_expanded": ("Mundial 2025 pesquisado, sem campeão brasileiro", "Contexto documentado; não é lacuna de campeão brasileiro", "Verificar a distinção de formato e preservar 2025 fora da Intercontinental moderna.", world),
         "libertadores": (f"{doc['libertadores']['finals_documented']} finais 1971–2025 e {doc['libertadores_semifinals']['ties_documented']} chaves recentes", f"{doc['libertadores']['accepted_internal_results']} resultados brasileiros de finais com aceite interno", "Fechar o denominador histórico de semifinais por formato; chaves estrangeiras não são resultados brasileiros.", dossier),
         "brasileirao": (f"{public_champions} campeões, {vice} vices e {doc['crosschecked_placements']['positions_documented']+doc['crosschecked_placements_2018_2019']['positions_documented']} terceiros/quartos recentes", f"{public_champions} campeões no recorte público; {vice} vices com aceite interno", "Ampliar terceiros/quartos em tabelas completas. Tratar 1987 e 2000 sem importar regras de outros anos.", dossier),
