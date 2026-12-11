@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2016,
+      "edition_id": "copa_do_brasil:2016",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2016/internacional-x-atletico-mineiro/808021",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/e-penta-gremio-conquista-a-copa-do-brasil-2016",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2016.htm",
+      "regulation_url": "https://futebolcearense.com.br/2010/downloads/arquivos/arquivo_4458.pdf",
+      "ties": [
+        {
+          "winner": "atletico_mg",
+          "eliminated": "internacional",
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "primary_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2016/internacional-x-atletico-mineiro/808021",
+            "https://atletico.com.br/galo-e-finalista-da-copa-do-brasil/"
+          ],
+          "winner_home_first": false
+        },
+        {
+          "winner": "gremio",
+          "eliminated": "cruzeiro",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "primary_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2016/cruzeiro-esporte-clube-x-gremio/808022?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/e-penta-gremio-conquista-a-copa-do-brasil-2016"
+          ],
+          "winner_home_first": false
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "edition_id": "copa_do_brasil:2017",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2017/gremio-x-cruzeiro-esporte-clube/809719?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/sub-20/2017/flamengo-x-botafogo-de-futebol-e-regatas/809720?view=escalacao",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2017.htm",
+      "regulation_url": "https://www.srgoool.com.br/downloads.php?id_anexo=1226",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": "botafogo",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "primary_urls": [
+            "https://www.flamengo.com.br/noticias/futebol/rene-exalta-desempenho-rubro-negro-merecia-a-vitoria",
+            "https://www.flamengo.com.br/noticias/futebol/rueda-se-encanta-com-festa-da-nacao-e-fantastico-extraordinario"
+          ],
+          "winner_home_first": false
+        },
+        {
+          "winner": "cruzeiro",
+          "eliminated": "gremio",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": [
+            3,
+            2
+          ],
+          "primary_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2017/gremio-x-cruzeiro-esporte-clube/809719?view=documentos",
+            "https://conteudo.cbf.com.br/sumulas/2017/424118se.pdf"
+          ],
+          "winner_home_first": false
+        }
+      ]
+    }
+  ]
+}
