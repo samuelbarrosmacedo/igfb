@@ -141,6 +141,98 @@ def render_queue(rows):
         lines.append(f"| {r['year']} | {r['club']}-{r['uf']} | {r['status']} | {options} | {cbf_id} | {sources} | {r['note'] or '—'} |")
     return "\n".join(lines + ["", "Reprodução: `python -m igfb_agent.lower_division_identity_queue`.", ""])
 
+_CBF_TABLE = "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/"
+_DESTINATION_TABLES = {
+    (2024, "C"): _CBF_TABLE + "serie-c/2025/1899",
+    (2024, "D"): _CBF_TABLE + "serie-d/2025/1900",
+    (2025, "C"): _CBF_TABLE + "serie-c/2026/2013",
+    (2025, "D"): _CBF_TABLE + "serie-d/2026/2040",
+}
+_BRUSQUE_SAF = ("https://fcf.com.br/resolucao-de-diretoria-no-27-2025-dispoe-sobre-a-concessao-de-filiacao-"
+                "e-sucessao-dos-direitos-futebolisticos-das-organizacoes-esportivas-que-menciona-e-da-outras-providencias/")
+_LATEST_CBF_CODES = {
+    (2024, "B"): (("20037", "20037"), ("20281", "20281"), ("20233", "63843"), ("20024", "20024")),
+    (2024, "C"): (("20056", "20056"), ("21889", "21889"), ("20091", "20091"), ("20319", "20319")),
+    (2025, "B"): (("20038", "20038"), ("64052", "64052"), ("20065", "20065"), ("20017", "20017")),
+    (2025, "C"): (("20045", "20045"), ("20042", "20042"), ("55531", "55531"), ("34027", "34027")),
+}
+
+
+def build_registry_audit():
+    """Link origin and destination CBF numbers, not legal or IGFB identities."""
+    rows = []
+    owners = {}
+    prior_destination = {}
+    events = set()
+    for year in range(2022, 2026):
+        for r in build_pilot(year):
+            name = (r["club"], r["uf"])
+            origin = r["origin"]
+            event = (year, origin, name)
+            if event in events:
+                raise ValueError(f"Descenso duplicado: {event!r}")
+            events.add(event)
+            if year < 2024:
+                start, end = r["source_registration"], r["destination_registration"]
+                reference, destination_table = r["sporting_continuity"], r["presence"]
+            else:
+                start, end = _LATEST_CBF_CODES[year, origin][r["position"] - 17]
+                reference = _BRUSQUE_SAF if (year, origin, r["position"]) == (2024, "B", 19) else None
+                destination_table = _DESTINATION_TABLES[year, r["destination"]]
+            if not all(code.isdecimal() for code in (start, end)) or bool(reference) != (start != end):
+                raise ValueError(f"Transição de cadastro sem evidência ou inconsistente: {event!r}")
+            for code in (start, end):
+                if owners.setdefault(code, name) != name:
+                    raise ValueError(f"Código CBF reutilizado para clubes distintos: {code}")
+            previous = prior_destination.get(name)
+            if previous is not None and previous != start:
+                raise ValueError(f"Cadastros de edições diferentes não reconciliados: {name!r}")
+            prior_destination[name] = end
+            rows.append(dict(year=year, origin=origin, destination=r["destination"], club=r["club"], uf=r["uf"],
+                             start=start, end=end, origin_table=r["table"], destination_table=destination_table,
+                             reference=reference))
+    coverage = Counter((r["year"], r["origin"]) for r in rows)
+    if coverage != {(y, series): 4 for y in range(2022, 2026) for series in ("B", "C")}:
+        raise ValueError("O recorte deve ter quatro descensos por série e edição")
+    return rows
+
+
+def render_registry_audit(rows):
+    stable = sum(r["start"] == r["end"] for r in rows)
+    clubs = len({(r["club"], r["uf"]) for r in rows})
+    lines = [
+        "# IGFB | Cadastros CBF nos descensos de 2022 a 2025",
+        "",
+        f"**{len(rows)} descensos, {clubs} clubes:** {stable} preservam o número de cadastro da CBF, "
+        f"{len(rows)-stable} têm troca documentada. Cada edição soma quatro B→C e quatro C→D.",
+        "São registros da competição e da continuidade esportiva, não fusões de pessoas jurídicas, "
+        "IDs canônicos do IGFB nem novas aprovações para pontuação. O número CBF não é CNPJ.",
+        "Quando um clube volta a cair em outro ano, a nova ocorrência é preservada: seis clubes aparecem duas vezes.",
+        "",
+        "| Edição | Divisões | Clube | Cadastro CBF antes → depois | Fontes da competição | Troca de cadastro |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for r in rows:
+        ref = f"[Fonte institucional]({r['reference']})" if r["reference"] else "Não"
+        lines.append(f"| {r['year']} | {r['origin']}→{r['destination']} | {r['club']}-{r['uf']} | "
+                     f"`{r['start']}` → `{r['end']}` | [Origem]({r['origin_table']}); "
+                     f"[Destino]({r['destination_table']}) | {ref} |")
+    lines += [
+        "",
+        "Ferroviário-CE, Ferroviária-SP e Operário Ferroviário-PR são distintos. Sampaio Corrêa-MA não é o "
+        "Sampaio de Saquarema-RJ nem o Grêmio Sampaio-RR. O São José-RS não é o São José dos Campos-SP.",
+        "Reprodução: `python -m igfb_agent.lower_division_identity_queue --registry-audit`.",
+        "",
+    ]
+    return "\n".join(lines)
+
 
 if __name__ == "__main__":
-    print(render_queue(build_queue()), end="")
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--registry-audit", action="store_true")
+    if parser.parse_args().registry_audit:
+        print(render_registry_audit(build_registry_audit()), end="")
+    else:
+        print(render_queue(build_queue()), end="")

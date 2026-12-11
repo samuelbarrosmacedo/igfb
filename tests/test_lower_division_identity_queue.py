@@ -1,8 +1,11 @@
 from collections import Counter
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
-from igfb_agent.lower_division_identity_queue import build_queue, render_queue
+from igfb_agent.lower_division_identity_queue import (
+    _LATEST_CBF_CODES, build_queue, build_registry_audit, render_queue, render_registry_audit,
+)
 
 
 class LowerDivisionIdentityQueueTest(unittest.TestCase):
@@ -51,3 +54,28 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
         self.assertEqual(data["manifest.json"]["approved_results"], 54)
         self.assertEqual(data["ranking.json"]["ranking"], [])
         self.assertFalse(data["ranking.json"]["publication_authorized"])
+
+    def test_consolidated_registry_has_32_events_without_canonical_merge(self):
+        rows = build_registry_audit()
+        names = Counter((r["club"], r["uf"]) for r in rows)
+        self.assertEqual(Counter(names.values()), {1: 20, 2: 6})
+        self.assertEqual(len(rows), 32)
+        self.assertEqual([(r["year"], r["club"], r["start"], r["end"])
+                          for r in rows if r["reference"]],
+                         [(2023, "Londrina", "20069", "62726"), (2023, "América", "20030", "62025"),
+                          (2024, "Brusque", "20233", "63843")])
+        self.assertEqual(len({r["start"] for r in rows if r["club"] in
+                              {"Operário Ferroviário", "Ferroviária", "Ferroviário"}}), 3)
+        self.assertFalse(any("club_id" in r or not r["destination_table"] for r in rows))
+        root = Path(__file__).resolve().parents[1]
+        report = root / "docs/evidence/CADASTROS_DESCENSOS_B_C_D_2022_2025.md"
+        self.assertEqual(render_registry_audit(rows), report.read_text(encoding="utf-8"))
+
+    def test_registry_fails_closed_for_unknown_transition_and_collision(self):
+        first, *rest = _LATEST_CBF_CODES[2025, "B"]
+        with patch.dict(_LATEST_CBF_CODES, {(2025, "B"): ((first[0], "90000"), *rest)}):
+            with self.assertRaisesRegex(ValueError, "sem evidência"):
+                build_registry_audit()
+        with patch.dict(_LATEST_CBF_CODES, {(2025, "B"): (("20091", "20091"), *rest)}):
+            with self.assertRaisesRegex(ValueError, "clubes distintos"):
+                build_registry_audit()
