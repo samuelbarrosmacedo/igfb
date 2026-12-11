@@ -4,19 +4,21 @@ from unittest import TestCase
 
 from igfb_agent.candidates import ROOT
 from igfb_agent.copa_do_brasil_final_acceptance import load_documentary_accepted_copa_do_brasil_2021_2025
-from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIER_YEARS, PATH, build_semifinal_review, validate_semifinals
+from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIER_YEARS, LEGACY_PATH, LEGACY_YEARS, PATH, build_semifinal_review, validate_semifinals
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_sixteen_chaves_without_authorizing_scores(self):
+    def test_closes_twenty_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (16, 16))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (20, 20))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("flamengo", [2, 1], None), ("palmeiras", [2, 1], None),
+            [("internacional", [4, 3], None), ("cruzeiro", [2, 0], None),
+             ("botafogo", [1, 0], None), ("gremio", [1, 1], [3, 2]),
+             ("flamengo", [2, 1], None), ("palmeiras", [2, 1], None),
              ("cruzeiro", [4, 0], None), ("gremio", [2, 2], [5, 4]),
              ("sao_paulo", [1, 0], None), ("america_mg", [3, 1], None),
              ("fortaleza", [6, 1], None), ("flamengo", [5, 2], None),
@@ -52,3 +54,15 @@ class SemifinalDocumentaryTest(TestCase):
         finals = load_documentary_accepted_copa_do_brasil_2021_2025()
         with self.assertRaisesRegex(ValueError, "Fichas"):
             validate_semifinals(ledger, finals, clubs, years=EARLIER_YEARS)
+
+    def test_legacy_rejects_duplicate_primary_and_inconsistent_away_goals(self):
+        from igfb_agent.copa_do_brasil_2016_2020_final_acceptance import load_documentary_accepted_copa_do_brasil_2016_2020
+        ledger = json.loads((ROOT / LEGACY_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2016_2020()
+        for change, diagnostic in (({"first_leg": [1, 2], "return_leg": [3, 2]}, "pênaltis"), ({"primary_urls": ledger["editions"][1]["ties"][0]["primary_urls"]}, "primárias")):
+            candidate = deepcopy(ledger)
+            tie = candidate["editions"][1]["ties"][1]
+            tie.update(change)
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, diagnostic):
+                validate_semifinals(candidate, finals, clubs, years=LEGACY_YEARS)
