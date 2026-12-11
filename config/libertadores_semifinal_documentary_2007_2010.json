@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2007,
+      "edition_id": "libertadores:2007",
+      "independent_url": "https://www.rsssf.org/sacups/copa07.html",
+      "independent_sha256": "8e0ebce184795258179409594d2b79f98aca80d6000165980049ab0318a61cae",
+      "ties": [
+        {
+          "winner": "gremio",
+          "eliminated": "santos",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://ge.globo.com/ESP/Noticia/Futebol/Campeonatos/0%2C%2CMUL48387-4277%2C00.html",
+            "https://www.santosfc.com.br/um-historico-cheio-de-decisoes/"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://ge.globo.com/ESP/Noticia/Futebol/Campeonatos/0%2C%2CMUL48387-4277%2C00.html",
+            "winner_home_leg": 1
+          }
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Cúcuta Deportivo",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            3
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/libertadores/es/news/martin-palermo-conmebol-libertadores-hazanas-boca-juniors-platense"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "edition_id": "libertadores:2008",
+      "independent_url": "https://www.rsssf.org/sacups/copa08.html",
+      "independent_sha256": "b519d7211a9682f6622d93eb40fe6d472406089a3ae14f48b7400ea25ec38c77",
+      "ties": [
+        {
+          "winner": {
+            "name": "LDU Quito",
+            "country": "EC"
+          },
+          "eliminated": {
+            "name": "Club América",
+            "country": "MX"
+          },
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://caracol.com.co/radio/2008/05/28/deportes/1211950740_604043.html",
+            "https://www.eluniverso.com/2008/06/03/0001/15/9C680A2D81F047DAB40B85091944CFC1.html"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://caracol.com.co/radio/2008/05/28/deportes/1211950740_604043.html",
+            "winner_home_leg": 2
+          }
+        },
+        {
+          "winner": "fluminense",
+          "eliminated": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.fluminense.com.br/noticia/em-2008-flu-elimina-boca-juniors-e-avanca-a-final-da-libertadores"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "edition_id": "libertadores:2009",
+      "independent_url": "https://www.rsssf.org/sacups/copa09.html",
+      "independent_sha256": "987fea9b06a2746e6bd4d3f2f98aa62f6e0c5b4ccb4d3f7854524f8ad343dbaf",
+      "ties": [
+        {
+          "winner": "cruzeiro",
+          "eliminated": "gremio",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.uol.com.br/esporte/futebol/campeonatos/libertadores/ultimas-noticias/2009/07/02/ult7249u458.jhtm"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Estudiantes de La Plata",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Nacional de Montevideo",
+            "country": "UY"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://test-prf27k.estudiantesdelaplata.com/doce-anos-de-la-libertadores-del-2009/"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "edition_id": "libertadores:2010",
+      "independent_url": "https://www.rsssf.org/sacups/copa2010.html",
+      "independent_sha256": "1b72117aafafa19d4b54877c446799f033f7cc581409abd53cdfff56714e3c5c",
+      "ties": [
+        {
+          "winner": {
+            "name": "Chivas Guadalajara",
+            "country": "MX"
+          },
+          "eliminated": {
+            "name": "Universidad de Chile",
+            "country": "CL"
+          },
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.chivasdecorazon.com.mx/es/noticias/10089/Guadalajara-1-1-Universidad-de-Chile",
+            "https://www.chivasdecorazon.com.mx/es/noticias/10171"
+          ]
+        },
+        {
+          "winner": "internacional",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/tricolor-batalha-muito-faz-dois-mas-esta-fora/"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://www.saopaulofc.net/tricolor-batalha-muito-faz-dois-mas-esta-fora/",
+            "winner_home_leg": 1
+          }
+        }
+      ]
+    }
+  ]
+}
