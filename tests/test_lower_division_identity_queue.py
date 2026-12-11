@@ -19,6 +19,11 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
         self.assertIn("não vincular", by_name["São José"]["note"])
         self.assertNotEqual(by_name["Ferroviária"]["options"], by_name["Ferroviário"]["options"])
         self.assertTrue(all(r["sources"] for r in rows))
+        self.assertTrue(all(r["cbf_id"] for r in rows if r["status"] == "sem vínculo localizado"))
+        self.assertEqual(by_name["Sampaio Corrêa"]["documented_aliases"],
+                         ("sampaio_correa", "sampaio_correa_ma"))
+        self.assertNotEqual(by_name["Sampaio Corrêa"]["cbf_id"], by_name["São José"]["cbf_id"])
+        self.assertFalse(any(r["documented_aliases"] for r in rows if r["club"] != "Sampaio Corrêa"))
         self.assertEqual(len({(r["year"], r["club"], r["uf"]) for r in rows}), 16)
 
     def test_versioned_queue(self):
