@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2017,
+      "edition_id": "libertadores:2017",
+      "independent_url": "https://www.rsssf.org/sacups/copa2017.html",
+      "independent_sha256": "90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61",
+      "ties": [
+        {
+          "winner": {
+            "name": "Lanús",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            4,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://clublanus.com/derrota-en-el-monumental/",
+            "https://estadisticas.clublanus.com/partidos/lanus-vs-river-plate-2017-10-31"
+          ]
+        },
+        {
+          "winner": "gremio",
+          "eliminated": {
+            "name": "Barcelona de Guayaquil",
+            "country": "EC"
+          },
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gremio.net/noticias/detalhes/20903/",
+            "https://portal.gremio.net/noticias/gremio-registra-maior-publico-de-sua-historia-na-arena-04-09-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "edition_id": "libertadores:2018",
+      "independent_url": "https://www.rsssf.org/sacups/copa2018.html",
+      "independent_sha256": "456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7",
+      "ties": [
+        {
+          "winner": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "eliminated": "gremio",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gremio.net/noticias/detalhes/21937/gremio-vence-o-river-plate-e-tem-vantagem-para-o-jogo-de-volta",
+            "https://gremio.net/noticias/detalhes/21952/gremio-acaba-superado-pelo-river-plate--na-arena"
+          ],
+          "away_goals_tiebreak": {
+            "rule_url": "https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31",
+            "winner_home_leg": 1
+          }
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": "palmeiras",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gol.conmebol.com/sudamericana/pt-br/news/como-se-estivesse-em-casa-boca-amplia-sua-lenda-em-solo-brasileiro"
+          ]
+        }
+      ]
+    }
+  ]
+}

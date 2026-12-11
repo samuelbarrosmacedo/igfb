@@ -223,7 +223,7 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-{lib_semis["ties_documented"]}/14 chaves documentadas de 2019 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As chaves reconciliam com os finalistas já documentados. Em 2019, River–Boca é contexto integralmente estrangeiro; em 2020, as semifinais foram jogadas em janeiro de 2021, sem mudar o ano da edição. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+{lib_semis["ties_documented"]}/18 chaves documentadas de 2017 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As chaves reconciliam com os finalistas já documentados. Em 2017, Lanús–River é contexto integralmente estrangeiro. Em 2018, River eliminou o Grêmio por gols fora no agregado de 2–2, conforme o art. 29 do regulamento da edição, sem confundir o critério esportivo com eventuais decisões disciplinares. Em 2019, River–Boca é contexto integralmente estrangeiro; em 2020, as semifinais foram jogadas em janeiro de 2021, sem mudar o ano da edição. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
