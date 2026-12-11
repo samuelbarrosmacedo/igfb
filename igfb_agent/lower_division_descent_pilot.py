@@ -1,4 +1,4 @@
-"""Documentary 2020–2025 pilot; no catalog linkage, scoring, or public export."""
+"""Documentary 2019–2025 pilot (2019 B only); no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -186,6 +186,23 @@ ROWS_2020 = {
 
 
 
+# C 2019 is pending separately: a documented relegation need not result in attendance.
+_EDITION_2019 = {
+    "B": dict(destination="C", phase="classificação final", article=5, page=6,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-b/2019",
+              regulation=_REC_MIRROR + "1328#page=6",
+              regulation_sha256="70b9c871b63efb1fcf14fe2cd7ccb672eab4e6bf66937260ad36f43dd20e0860"),
+}
+_CBF_C_2020 = CBF + "tabelas/campeonato-brasileiro/serie-c/2020/1372"
+ROWS_2019 = {"B": [
+    (17, "Londrina", "PR", 39, _CBF_C_2020),
+    (18, "São Bento", "SP", 39, _CBF_C_2020),
+    (19, "Criciúma", "SC", 39, _CBF_C_2020),
+    (20, "Vila Nova", "GO", 39, _CBF_C_2020),
+]}
+
+
+
 def build_pilot(year=2025):
     results = []
     seen = set()
@@ -201,6 +218,8 @@ def build_pilot(year=2025):
         rules, by_series = _EDITION_2021, ROWS_2021
     elif year == 2020:
         rules, by_series = _EDITION_2020, ROWS_2020
+    elif year == 2019:
+        rules, by_series = _EDITION_2019, ROWS_2019
     else:
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
@@ -272,6 +291,14 @@ def render_pilot(rows):
             "O portal atual exibe Osasco Sporting na ficha 822076, mas a [súmula contemporânea da CBF](https://conteudo.cbf.com.br/sumulas/2022/54291se.pdf) registra Oeste-SP na Série D de 2022. SHA-256: `98bf316b1d68859fe52e685b8c43e8f424307d3f3ffd18111a2b18636bebc876`. A [FPF](https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32821) confirma os rótulos em épocas distintas.",
             "Os rótulos identificam os clubes para este dossiê; nenhum vínculo de cadastro CBF ou equivalência de pessoa jurídica foi inferido.",
         ]
+    if year == 2019:
+        lines += [
+            "",
+            "Escopo deste lote: somente Série B. Os quatro clubes terminaram com 39 pontos; a posição segue a tabela oficial (11, 10, 8 e 7 vitórias, respectivamente).",
+            "[RSSSF: tabela de 2019](https://rsssf.github.io/tables/braz2019.html#sb) coincide com a ordem e os 39 pontos dos quatro clubes. SHA-256 da página confrontada: `ce4e22dcef0b6f01604e647f4fd361528b53035e81cf7ab18b4366cf2fa8a9b5`.",
+            "O art. 5 consta na página 6 do fac-símile do REC da CBF. SHA-256: `" + _EDITION_2019["B"]["regulation_sha256"] + "`.",
+            "Série C de 2019 fica fora deste lote. A investigação deve distinguir o descenso da presença efetiva ou da substituição de vaga na Série D de 2020, sem inferir rebaixamento por ausência.",
+        ]
     if year == 2020:
         lines += [
             "",
@@ -340,5 +367,5 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=(2020, 2021, 2022, 2023, 2024, 2025), default=2025)
+    parser.add_argument("--year", type=int, choices=(2019, 2020, 2021, 2022, 2023, 2024, 2025), default=2025)
     print(render_pilot(build_pilot(parser.parse_args().year)), end="")

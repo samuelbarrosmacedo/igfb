@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["24 de 24 na Série B de 2020–2025", "24 de 24 na Série C de 2020–2025"])
+                         ["28 de 28 na Série B de 2019–2025", "24 de 24 na Série C de 2020–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -53,7 +53,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual(report, expected.read_text(encoding="utf-8"))
         self.assertIn("não se afirma identidade entre versões", report)
         with self.assertRaises(ValueError):
-            build_pilot(2019)
+            build_pilot(2018)
         with self.assertRaises(ValueError):
             render_pilot(rows + build_pilot(2025))
 
@@ -117,3 +117,14 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         wrong = [(i, *row[1:]) for i, row in enumerate(ROWS_2020["C"], 17)]
         with patch.dict(ROWS_2020, {"C": wrong}), self.assertRaisesRegex(ValueError, "regulamentares"):
             build_pilot(2020)
+
+
+    def test_2019_b_only_preserves_official_order_in_a_four_way_tie(self):
+        rows = build_pilot(2019)
+        self.assertEqual({(r["origin"], r["event_year"], r["destination_year"]) for r in rows},
+                         {("B", 2019, 2020)})
+        self.assertEqual([(r["position"], r["club"], r["uf"], r["points"]) for r in rows],
+                         [(17, "Londrina", "PR", 39), (18, "São Bento", "SP", 39),
+                          (19, "Criciúma", "SC", 39), (20, "Vila Nova", "GO", 39)])
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2019.md"
+        self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
