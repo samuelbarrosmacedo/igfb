@@ -4,6 +4,19 @@ RSSSF = "https://rsssf.org/sacups/recopa.html"
 # Edition, RSSSF cycle, champion, runner-up, Brazilian ids in that order,
 # first and second legs oriented champion × runner-up, penalties, sources.
 ROWS = (
+    (2016, 2015, "River Plate", "Independiente Santa Fe", (None, None), (0, 0), (2, 1), None,
+     ("https://www.afa.com.ar/es/posts/a-diez-anos-de-una-nueva-conquista-internacional",)),
+    (2017, 2016, "Atlético Nacional", "Chapecoense", (None, "chapecoense"), (1, 2), (4, 1), None,
+     ("https://atlnacional.com.co/septima-corona-internacional/",)),
+    (2018, 2017, "Grêmio", "Independiente", ("gremio", None), (1, 1), (0, 0), (5, 4),
+     ("https://www.gremio.net/noticias/detalhes/21220",
+      "https://www.afa.com.ar/11984/posts/independiente-perdio-ante-gremio")),
+    (2019, 2018, "River Plate", "Athletico Paranaense", (None, "athletico_pr"), (0, 1), (3, 0), None,
+     ("https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez",)),
+    (2020, 2019, "Flamengo", "Independiente del Valle", ("flamengo", None), (2, 2), (3, 0), None,
+     ("https://images.flamengo.com.br/public/arquivos/transparencia/112/1620491851038.pdf#page=3",
+      "https://www.independientedelvalle.com/noticias-novedades/idv-salvo-el-empate-ante-flamengo/",
+      "https://www.afa.com.ar/s/posts/historial-de-la-recopa-sudamericana-que-racing-club-obtuvo-por-primera-vez")),
     (2021, 2020, "Defensa y Justicia", "Palmeiras", (None, "palmeiras"), (1, 2), (2, 1), (4, 3),
      ("https://www.palmeiras.com.br/noticias/nos-penaltis-palmeiras-e-superado-na-final-da-recopa-pelo-defensa-y-justicia/",
       "https://palmeiras.com.br/noticias/palmeiras-supera-flamengo-em-brasilia-e-conquista-inedita-supercopa-do-brasil/")),
@@ -26,7 +39,7 @@ def build_recopa_finals():
     editions, results = [], []
     for year, cycle, winner, runner, ids, first, last, pens, sources in ROWS:
         aggregate = tuple(map(sum, zip(first, last)))
-        if (winner == runner or not any(ids)
+        if (winner == runner
             or (pens is None and aggregate[0] <= aggregate[1])
             or (pens is not None and (aggregate[0] != aggregate[1] or pens[0] <= pens[1]))):
             raise ValueError(f"Resultado incompatível com o campeão da Recopa {year}")
@@ -36,8 +49,9 @@ def build_recopa_finals():
         results += [dict(year=year, club_id=club, placing=placing)
                     for club, placing in zip(ids, ("champion", "runner_up")) if club]
     if [(e["year"], e["rsssf_label"]) for e in editions] != [
+        (2016, 2015), (2017, 2016), (2018, 2017), (2019, 2018), (2020, 2019),
         (2021, 2020), (2022, 2021), (2023, 2022), (2024, 2023), (2025, 2024)
     ]:
-        raise ValueError("Mapeamento das cinco edições documentais da Recopa alterado")
+        raise ValueError("Mapeamento das dez edições documentais da Recopa alterado")
     return dict(scope="documentary_only", approved_results=0, ranking_authorized=False,
                 rsssf=RSSSF, editions=editions, brazilian_results=results)
