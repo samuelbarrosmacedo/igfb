@@ -114,8 +114,10 @@ def render_packet(summary):
         raise ValueError("Semifinais da Libertadores têm escopo somente documental")
     def label(club):
         return club if isinstance(club, str) else f"{club['name']} ({club['country']})"
-    def lib_sources(tie):
+    def lib_sources(edition, tie):
         links = [f"[Fonte {i}]({url})" for i, url in enumerate(tie["source_urls"], 1)]
+        if edition.get("independent_url"):
+            links.append(f"[RSSSF]({edition['independent_url']})")
         rule = tie.get("away_goals_tiebreak")
         if rule:
             links.append(f"[Regra de 2021]({rule['rule_url']})")
@@ -123,7 +125,7 @@ def render_packet(summary):
     lib_semifinal_rows = "\n".join(
         f"| {e['year']} | {label(t['winner'])} | {label(t['eliminated'])} | "
         f"{score(t['first_leg'])} | {score(t['return_leg'])} | {score(t['aggregate'])} | "
-        f"{score(t['penalties'])} | {lib_sources(t)} |"
+        f"{score(t['penalties'])} | {lib_sources(e, t)} |"
         for e in lib_semis["editions"] for t in e["ties"]
     )
     sul = summary["sul_americana_finals"]
@@ -221,7 +223,7 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 ## Semifinais da Libertadores
 
-{lib_semis["ties_documented"]}/10 chaves documentadas de 2021 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As dez chaves reconciliam com os finalistas já documentados. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
+{lib_semis["ties_documented"]}/14 chaves documentadas de 2019 a 2025. São {lib_semis["brazilian_eliminations_documented"]} eliminações brasileiras. Em 2024 e 2025, os quatro clubes eliminados eram estrangeiros. As chaves reconciliam com os finalistas já documentados. Em 2019, River–Boca é contexto integralmente estrangeiro; em 2020, as semifinais foram jogadas em janeiro de 2021, sem mudar o ano da edição. Clubes estrangeiros são contexto e não recebem ID nem resultado no IGFB.
 
 | Edição | Classificado | Eliminado | Ida | Volta | Agregado | Pênaltis | Fontes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
