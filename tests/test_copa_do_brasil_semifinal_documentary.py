@@ -8,15 +8,18 @@ from igfb_agent.copa_do_brasil_semifinal_documentary import EARLIER_PATH, EARLIE
 
 
 class SemifinalDocumentaryTest(TestCase):
-    def test_closes_twenty_four_chaves_without_authorizing_scores(self):
+    def test_closes_thirty_chaves_without_authorizing_scores(self):
         data = build_semifinal_review()
-        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (24, 24))
+        self.assertEqual((data["ties_documented"], data["eliminations_documented"]), (30, 30))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(t["eliminated"], t["aggregate"], t["penalties"])
              for e in data["editions"] for t in e["ties"]],
-            [("santos", [4, 3], None), ("flamengo", [4, 3], None),
+            [("ceara", [1, 0], None), ("avai", [3, 1], None),
+             ("gremio", [3, 1], None), ("sao_paulo", [2, 1], None),
+             ("gremio", [1, 0], None), ("goias", [4, 2], None),
+             ("santos", [4, 3], None), ("flamengo", [4, 3], None),
              ("sao_paulo", [6, 2], None), ("fluminense", [3, 3], [4, 1]),
              ("internacional", [4, 3], None), ("cruzeiro", [2, 0], None),
              ("botafogo", [1, 0], None), ("gremio", [1, 1], [3, 2]),
@@ -82,3 +85,13 @@ class SemifinalDocumentaryTest(TestCase):
         ledger["editions"][1]["tiebreak_evidence_url"] = ledger["editions"][1]["fixture_url"]
         with self.assertRaisesRegex(ValueError, "desempate"):
             validate_semifinals(ledger, finals, clubs, years=PRE_LEGACY_YEARS)
+
+    def test_2011_archive_requires_phase_confirmation(self):
+        from igfb_agent.copa_do_brasil_2011_2015_final_acceptance import load_documentary_accepted_copa_do_brasil_2011_2015
+        from igfb_agent.copa_do_brasil_semifinal_documentary import ARCHIVAL_PATH, ARCHIVAL_YEARS
+        ledger = json.loads((ROOT / ARCHIVAL_PATH).read_text())
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        finals = load_documentary_accepted_copa_do_brasil_2011_2015()
+        del ledger["editions"][0]["phase_confirmation_url"]
+        with self.assertRaisesRegex(ValueError, "fase de 2011"):
+            validate_semifinals(ledger, finals, clubs, years=ARCHIVAL_YEARS)
