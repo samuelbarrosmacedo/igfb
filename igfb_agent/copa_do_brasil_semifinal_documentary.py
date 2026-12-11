@@ -2,9 +2,11 @@
 from datetime import date
 import json
 from pathlib import Path
+import re
 from urllib.parse import urlparse
 
 from .candidates import ROOT
+from .copa_do_brasil_2011_2015_final_acceptance import load_documentary_accepted_copa_do_brasil_2011_2015
 from .copa_do_brasil_2016_2020_final_acceptance import load_documentary_accepted_copa_do_brasil_2016_2020
 from .copa_do_brasil_final_acceptance import load_documentary_accepted_copa_do_brasil_2021_2025
 from .copa_do_brasil_final_review import _is_cbf_url, _score_pair
@@ -13,6 +15,9 @@ PATH = "config/copa_do_brasil_semifinal_documentary_2024_2025.json"
 EARLIER_PATH = "config/copa_do_brasil_semifinal_documentary_2021_2023.json"
 HISTORIC_PATH = "config/copa_do_brasil_semifinal_documentary_2018_2020.json"
 LEGACY_PATH = "config/copa_do_brasil_semifinal_documentary_2016_2017.json"
+PRE_LEGACY_PATH = "config/copa_do_brasil_semifinal_documentary_2014_2015.json"
+PRE_LEGACY_YEARS = (2014, 2015)
+PRE_LEGACY_TIEBREAK = "https://www.palmeiras.com.br/noticias/palmeiras-sofre-reves-para-fluminense-mas-gol-fora-de-casa-deixa-decisao-aberta/"
 LEGACY_YEARS = (2016, 2017)
 LEGACY_REGULATIONS = {
     2016: "https://futebolcearense.com.br/2010/downloads/arquivos/arquivo_4458.pdf",
@@ -20,7 +25,7 @@ LEGACY_REGULATIONS = {
 }
 LEGACY_PRIMARY_HOSTS = {"www.cbf.com.br", "conteudo.cbf.com.br", "atletico.com.br", "www.flamengo.com.br"}
 HISTORIC_YEARS = (2018, 2019, 2020)
-MATCHCARD_YEARS = {*HISTORIC_YEARS, 2023}
+MATCHCARD_YEARS = {*PRE_LEGACY_YEARS, *HISTORIC_YEARS, 2023}
 YEARS = (2024, 2025)
 EARLIER_YEARS = (2021, 2022, 2023)
 SCOPE = "copa_do_brasil_semifinal_documentary_only"
@@ -42,19 +47,23 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS):
         if (edition["edition_id"] != eid or len(set(links)) != 2
                 or not all(map(_is_cbf_url, links)) or len(edition["ties"]) != 2):
             raise ValueError("Vínculo das duas chaves, edição ou fontes CBF inválido")
-        if year in (*LEGACY_YEARS, *HISTORIC_YEARS) and edition.get("independent_url") != f"https://rsssfbrasil.com/tablesae/cbr{year}.htm":
+        if year in (*PRE_LEGACY_YEARS, *LEGACY_YEARS, *HISTORIC_YEARS) and edition.get("independent_url") != f"https://rsssfbrasil.com/tablesae/cbr{year}.htm":
             raise ValueError("Confirmação independente ausente ou de outra edição")
         if year in LEGACY_YEARS and edition.get("regulation_url") != LEGACY_REGULATIONS[year]:
             raise ValueError("Regulamento da edição histórica ausente ou trocado")
+        if year in PRE_LEGACY_YEARS and not re.fullmatch(r"[0-9a-f]{64}", edition.get("independent_sha256", "")):
+            raise ValueError("Hash da confirmação independente ausente ou inválido")
+        if year == 2015 and edition.get("tiebreak_evidence_url") != PRE_LEGACY_TIEBREAK:
+            raise ValueError("Fonte de desempate de 2015 ausente ou trocada")
         finalists = [f.club for f in finals if f.edition_id == eid and f.approved is True
                     and f.competition == "copa_do_brasil" and f.outcome in ("champion", "runner_up")]
         seen, winners, eliminations = set(), set(), []
         match_links = set()
         primary_links = set()
         for tie in edition["ties"]:
+            if year in (*PRE_LEGACY_YEARS, *LEGACY_YEARS) and type(tie.get("winner_home_first")) is not bool:
+                raise ValueError("Mando de ida não documentado")
             if year in LEGACY_YEARS:
-                if type(tie.get("winner_home_first")) is not bool:
-                    raise ValueError("Mando de ida não documentado")
                 primary = tie.get("primary_urls", [])
                 if (not isinstance(primary, list) or len(primary) != 2
                         or not all(isinstance(u, str) for u in primary)):
@@ -88,7 +97,7 @@ def validate_semifinals(ledger, finals, catalog, *, years=YEARS):
                 valid = goals_w > goals_e
             else:
                 valid = goals_w == goals_e and _score_pair(penalties) and penalties[0] > penalties[1]
-                if year in LEGACY_YEARS:
+                if year in (2015, *LEGACY_YEARS):
                     # All ties in this batch used different grounds, so away goals apply.
                     away_w, away_e = ((legs[1][0], legs[0][1]) if tie["winner_home_first"]
                                       else (legs[0][0], legs[1][1]))
@@ -108,11 +117,12 @@ def build_semifinal_review(root=ROOT):
     root = Path(root)
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     clubs = {row["id"] for row in catalog["clubs"]}
-    finals = [*load_documentary_accepted_copa_do_brasil_2016_2020(root),
+    finals = [*load_documentary_accepted_copa_do_brasil_2011_2015(root),
+              *load_documentary_accepted_copa_do_brasil_2016_2020(root),
               *load_documentary_accepted_copa_do_brasil_2021_2025(root)]
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals, clubs, years=years)
-        for path, years in ((LEGACY_PATH, LEGACY_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
+        for path, years in ((PRE_LEGACY_PATH, PRE_LEGACY_YEARS), (LEGACY_PATH, LEGACY_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     return {"scope": SCOPE, "editions": [e for b in batches for e in b["editions"]],
             "ties_documented": sum(b["ties_documented"] for b in batches),
