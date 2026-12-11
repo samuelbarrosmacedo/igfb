@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2008,
+      "edition_id": "copa_do_brasil:2008",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2008/botafogo-x-corinthians/771064",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sport-o-campeao-da-copa-do-brasil-2008",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2008.htm",
+      "independent_sha256": "039b57b79193a3380b001daec14883843337617d459bd90915d75a18f875f75d",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "botafogo",
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2008/botafogo-x-corinthians/771064",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2008/corinthians-x-botafogo/771066"
+          ],
+          "phase_url": "https://botafogo.com.br/noticias/eu-vivi-botafogo-1-x-0-palmeiras",
+          "penalty_evidence_url": "https://www1.folha.uol.com.br/folha/especial/2008/copadobrasil/calendario-maio.shtml"
+        },
+        {
+          "winner": "sport",
+          "eliminated": "vasco",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            0,
+            2
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2008/sport-x-vasco/771065",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2008/vasco-x-sport/771067"
+          ],
+          "phase_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sport-o-campeao-da-copa-do-brasil-2008",
+          "penalty_evidence_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/sport-o-campeao-da-copa-do-brasil-2008"
+        }
+      ]
+    }
+  ]
+}
