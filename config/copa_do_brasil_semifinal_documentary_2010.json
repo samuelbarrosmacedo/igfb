@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2010,
+      "edition_id": "copa_do_brasil:2010",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/atletico-x-vitoria/771316?view=documentos",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/santos-fc-x-gremio/771317?view=documentos",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2010.htm",
+      "independent_sha256": "d778e1138060eb6eeec3f568771e89c50a0e9686a38f7d6a92b6bbe0cc420e45",
+      "phase_confirmation_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/santos-o-campeao-da-copa-do-brasil-2010",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "ties": [
+        {
+          "winner": "vitoria",
+          "eliminated": "atletico_go",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            4,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/atletico-x-vitoria/771316?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/vitoria-x-atletico/771318?view=documentos"
+          ]
+        },
+        {
+          "winner": "santos",
+          "eliminated": "gremio",
+          "first_leg": [
+            3,
+            4
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/gremio-x-santos-fc/771319?view=documentos",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2010/santos-fc-x-gremio/771317?view=documentos"
+          ]
+        }
+      ]
+    }
+  ]
+}
