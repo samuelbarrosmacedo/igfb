@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from igfb_agent.lower_division_descent_pilot import ROWS, ROWS_2021, build_pilot, render_pilot
+from igfb_agent.lower_division_descent_pilot import ROWS, ROWS_2020, ROWS_2021, build_pilot, render_pilot
 from igfb_agent.m07_closure_matrix import build_matrix
 
 
@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["20 de 20 na Série B de 2021–2025", "20 de 20 na Série C de 2021–2025"])
+                         ["24 de 24 na Série B de 2020–2025", "24 de 24 na Série C de 2020–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -53,7 +53,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual(report, expected.read_text(encoding="utf-8"))
         self.assertIn("não se afirma identidade entre versões", report)
         with self.assertRaises(ValueError):
-            build_pilot(2020)
+            build_pilot(2019)
         with self.assertRaises(ValueError):
             render_pilot(rows + build_pilot(2025))
 
@@ -101,3 +101,19 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         wrong = [(i, *row[1:]) for i, row in enumerate(ROWS_2021["C"], 17)]
         with patch.dict(ROWS_2021, {"C": wrong}), self.assertRaisesRegex(ValueError, "regulamentares"):
             build_pilot(2021)
+
+
+    def test_2020_uses_group_positions_and_splits_homonyms(self):
+        rows = build_pilot(2020)
+        self.assertEqual({(r["event_year"], r["destination_year"]) for r in rows}, {(2020, 2021)})
+        self.assertEqual([(r.get("group"), r["position"], r["club"], r["uf"], r["points"]) for r in rows],
+                         [(None, 17, "Figueirense", "SC", 39), (None, 18, "Paraná", "PR", 37),
+                          (None, 19, "Botafogo", "SP", 34), (None, 20, "Oeste", "SP", 29),
+                          ("A", 9, "Treze", "PB", 19), ("A", 10, "Imperatriz", "MA", 1),
+                          ("B", 9, "São Bento", "SP", 17), ("B", 10, "Boa Esporte", "MG", 15)])
+        self.assertEqual([r["page"] for r in rows], [6] * 4 + [5] * 4)
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2020.md"
+        self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
+        wrong = [(i, *row[1:]) for i, row in enumerate(ROWS_2020["C"], 17)]
+        with patch.dict(ROWS_2020, {"C": wrong}), self.assertRaisesRegex(ValueError, "regulamentares"):
+            build_pilot(2020)
