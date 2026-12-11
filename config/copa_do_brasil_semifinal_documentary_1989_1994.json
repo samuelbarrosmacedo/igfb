@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1989,
+      "edition_id": "copa_do_brasil:1989",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-primeiro-campeao-da-copa-do-brasil",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1989.htm",
+      "independent_sha256": "9b3a5a141f75b55cda7a63f3b4c82bbb40e0431966de815a06044e0613c93a27",
+      "ties": [
+        {
+          "winner": "sport",
+          "eliminated": "goias",
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1989/08/DIARIO_DA_MANHA_1989_08_20.pdf#page=13",
+            "https://ge.globo.com/pe/futebol/times/sport/noticia/2024/05/21/sport-se-classificou-em-menos-de-12percent-das-vezes-em-que-perdeu-jogo-de-ida-na-copa-do-brasil-relembre.ghtml"
+          ],
+          "decision": "away_goals"
+        },
+        {
+          "winner": "gremio",
+          "eliminated": "flamengo",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            6,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-primeiro-campeao-da-copa-do-brasil",
+            "https://gremio.net/noticias/detalhes/26575/primeiro-jogo-da-semifinal-da-copa-do-brasil-contra-o-flamengo-sera-na-arena"
+          ]
+        }
+      ],
+      "tiebreak_evidence_url": "https://ge.globo.com/pe/futebol/times/sport/noticia/2024/05/21/sport-se-classificou-em-menos-de-12percent-das-vezes-em-que-perdeu-jogo-de-ida-na-copa-do-brasil-relembre.ghtml"
+    },
+    {
+      "year": 1990,
+      "edition_id": "copa_do_brasil:1990",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-1990",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1990.htm",
+      "independent_sha256": "26fe47e65642a2323be47f6026d98aee6881a9ba3edcae9e0b8998b6d03c4668",
+      "ties": [
+        {
+          "winner": "goias",
+          "eliminated": "criciuma",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": [
+            3,
+            1
+          ],
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1990/11/DIARIO_DA_MANHA_1990_11_08.pdf#page=10",
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/criciuma-o-campeao-da-copa-do-brasil-de-1991"
+          ]
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": "nautico_capibaribe_recife_1990",
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-1990"
+          ]
+        }
+      ],
+      "tiebreak_evidence_url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1990/11/DIARIO_DA_MANHA_1990_11_08.pdf#page=10",
+      "isolated_identity": {
+        "id": "nautico_capibaribe_recife_1990",
+        "name": "Clube Náutico Capibaribe",
+        "locality": "Recife",
+        "uf": "PE",
+        "scope": "participant_1990_only_not_catalog",
+        "source_url": "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      }
+    },
+    {
+      "year": 1991,
+      "edition_id": "copa_do_brasil:1991",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/criciuma-o-campeao-da-copa-do-brasil-de-1991",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1991.htm",
+      "independent_sha256": "be5c02230269c82a067a1910b87428c2c0c8e6eead9e9ba145a4e662beaf12a9",
+      "ties": [
+        {
+          "winner": "criciuma",
+          "eliminated": "remo",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/criciuma-o-campeao-da-copa-do-brasil-de-1991"
+          ]
+        },
+        {
+          "winner": "gremio",
+          "eliminated": "coritiba",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://ge.globo.com/rs/futebol/times/gremio/noticia/veja-o-retrospecto-do-gremio-em-semifinais-de-copa-do-brasil-e-em-mata-matas-contra-o-sao-paulo.ghtml",
+            "https://www.gremiopedia.com/wiki/Categoria%3AS%C3%BAmulas_Copa_do_Brasil_1991"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "edition_id": "copa_do_brasil:1992",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/internacional-o-campeao-da-copa-do-brasil-1992",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1992.htm",
+      "independent_sha256": "4af075cab4f67e1f753077d136d9ace986d74a11b3afe717bca91f70c9dee477",
+      "ties": [
+        {
+          "winner": "fluminense",
+          "eliminated": "sport",
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://ge.globo.com/futebol/times/fluminense/noticia/2022/08/18/fluminense-chega-a-sua-sexta-semifinal-de-copa-do-brasil-na-historia.ghtml"
+          ]
+        },
+        {
+          "winner": "internacional",
+          "eliminated": "palmeiras",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/internacional-o-campeao-da-copa-do-brasil-1992"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "edition_id": "copa_do_brasil:1993",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/cruzeiro-o-campeao-da-copa-do-brasil-de-1993",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1993.htm",
+      "independent_sha256": "176ca09789d5c9b66b6717f3c8b793c72631e2330fa636e0e138f21019a364f4",
+      "ties": [
+        {
+          "winner": "cruzeiro",
+          "eliminated": "vasco",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/cruzeiro-o-campeao-da-copa-do-brasil-de-1993"
+          ]
+        },
+        {
+          "winner": "gremio",
+          "eliminated": "flamengo",
+          "first_leg": [
+            3,
+            4
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://gremio.net/noticias/detalhes/26575/primeiro-jogo-da-semifinal-da-copa-do-brasil-contra-o-flamengo-sera-na-arena",
+            "https://www.flashscore.com.br/noticias/futebol-copa-do-brasil-flamengo-x-gremio-semifinalistas-da-copa-do-brasil-tem-retrospecto-de-equilibrio/CAN1jVGF/"
+          ],
+          "decision": "away_goals"
+        }
+      ],
+      "tiebreak_evidence_url": "https://www.flashscore.com.br/noticias/futebol-copa-do-brasil-flamengo-x-gremio-semifinalistas-da-copa-do-brasil-tem-retrospecto-de-equilibrio/CAN1jVGF/"
+    },
+    {
+      "year": 1994,
+      "edition_id": "copa_do_brasil:1994",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-1994",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://www.rsssfbrasil.com/tablesae/cbr1994.htm",
+      "independent_sha256": "aa8fed5cf236d077ad82dc9ebf36a6d5bf46fd9e165d22cb18d2c392f7c1b199",
+      "ties": [
+        {
+          "winner": "gremio",
+          "eliminated": "vasco",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-o-campeao-da-copa-do-brasil-1994"
+          ]
+        },
+        {
+          "winner": "ceara",
+          "eliminated": "linhares_esporte_clube_es_1994",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://ge.globo.com/es/futebol/copa-do-brasil/noticia/2024/10/02/veja-como-foi-a-campanha-do-linhares-ec-na-copa-do-brasil-1994.ghtml"
+          ]
+        }
+      ],
+      "isolated_identity": {
+        "id": "linhares_esporte_clube_es_1994",
+        "name": "Linhares Esporte Clube",
+        "locality": "Linhares",
+        "uf": "ES",
+        "scope": "participant_1994_only_not_catalog",
+        "source_url": "https://www.futebolcapixaba.com/arquivo/historia-6/"
+      }
+    }
+  ]
+}
