@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2005,
+      "edition_id": "copa_do_brasil:2005",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2005/fluminense-x-ceara/770686",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-iguala-flamengo-como-o-clube-com-mais-finais-de-copa-do-brasil",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2005.htm",
+      "independent_sha256": "bb85dfead0594b27bffdcd64f0f50c5c8978e1dbcb0ef3d4cba8044416cd43f4",
+      "ties": [
+        {
+          "winner": "fluminense",
+          "eliminated": "ceara",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            4,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2005/fluminense-x-ceara/770686",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2005/ceara-x-fluminense/770688"
+          ]
+        },
+        {
+          "winner": "paulista_jundiai",
+          "eliminated": "cruzeiro",
+          "first_leg": [
+            3,
+            1
+          ],
+          "return_leg": [
+            2,
+            3
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2005/paulista-x-cruzeiro/770687",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2005/cruzeiro-x-paulista/770689"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "edition_id": "copa_do_brasil:2006",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2006/ipatinga-x-flamengo/770812",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-2006",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2006.htm",
+      "independent_sha256": "cc12357493ad380cdb1ba57c8d1436596d01208aeba9cae33c3cd7516c0f29a1",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": "ipatinga_mg_2006",
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2006/ipatinga-x-flamengo/770812",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2006/flamengo-x-ipatinga/770815"
+          ]
+        },
+        {
+          "winner": "vasco",
+          "eliminated": "fluminense",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2006/fluminense-x-vasco/770813",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2006/vasco-x-fluminense/770814"
+          ]
+        }
+      ],
+      "isolated_identity": {
+        "id": "ipatinga_mg_2006",
+        "name": "Ipatinga Futebol Clube",
+        "locality": "Ipatinga",
+        "uf": "MG",
+        "scope": "participant_2006_only_not_saf_equivalence",
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-2006"
+      }
+    },
+    {
+      "year": 2007,
+      "edition_id": "copa_do_brasil:2007",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2007/fluminense-x-brasiliense/770938",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/fluminense-campeao-da-copa-do-brasil-2007",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2007.htm",
+      "independent_sha256": "f3df7aba010ae95763f4e678b5f026957f6156e0189f3ba095c74928d344a2de",
+      "ties": [
+        {
+          "winner": "fluminense",
+          "eliminated": "brasiliense",
+          "first_leg": [
+            4,
+            2
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2007/fluminense-x-brasiliense/770938",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2007/brasiliense-x-fluminense/770940"
+          ]
+        },
+        {
+          "winner": "figueirense",
+          "eliminated": "botafogo",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            3
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2007/figueirense-x-botafogo/770939",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2007/botafogo-x-figueirense/770941"
+          ],
+          "decision": "away_goals"
+        }
+      ],
+      "regulation_reproduction_url": "https://www1.folha.uol.com.br/folha/especial/2007/copadobrasil/regulamento.shtml",
+      "tiebreak_evidence_url": "https://www.uol.com.br/esporte/futebol/ultimas/2007/05/23/ult59u121435.jhtm"
+    }
+  ]
+}
