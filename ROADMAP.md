@@ -29,7 +29,7 @@ Atualizado em 2026-12-08 (aceite documental autônomo de 54 vices da Série A). 
 | Estimativa histórica de conclusão | **38% (não auditada)** | Valor legado, **não utilizar como progresso real** |
 | Progresso global auditado | **indisponível** | Não há denominador nem pesos aprovados para todos os pilares |
 
-Recalcule os lotes do M07 com `python -m igfb_agent.m07_documentary_summary`. O resumo é local, cruza lotes já integrados e não alimenta a publicação. Para a cobertura de pistas, use `python -m igfb_agent.project_audit` e `python -m igfb_agent.research_backlog`. Nunca aumentar o percentual só porque houve commits. O campo `measured_progress` mede apenas a cobertura de pistas.
+A [matriz de fechamento M07](docs/evidence/MATRIZ_FECHAMENTO_M07.md) separa cobertura, aceite e próxima verificação das 15 famílias existentes, sem mudar pontuação. Recalcule os lotes do M07 com `python -m igfb_agent.m07_documentary_summary`. O resumo é local, cruza lotes já integrados e não alimenta a publicação. Para a cobertura de pistas, use `python -m igfb_agent.project_audit` e `python -m igfb_agent.research_backlog`. Nunca aumentar o percentual só porque houve commits. O campo `measured_progress` mede apenas a cobertura de pistas.
 
 ## Metas verificáveis
 
