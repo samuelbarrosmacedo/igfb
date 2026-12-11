@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["8 de 8 na Série B de 2024–2025", "8 de 8 na Série C de 2024–2025"])
+                         ["12 de 12 na Série B de 2023–2025", "12 de 12 na Série C de 2023–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -53,6 +53,22 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual(report, expected.read_text(encoding="utf-8"))
         self.assertIn("não se afirma identidade entre versões", report)
         with self.assertRaises(ValueError):
-            build_pilot(2023)
+            build_pilot(2022)
         with self.assertRaises(ValueError):
             render_pilot(rows + build_pilot(2025))
+
+    def test_2023_results_and_separate_saf_registrations(self):
+        rows = build_pilot(2023)
+        self.assertEqual({(r["event_year"], r["destination_year"]) for r in rows}, {(2023, 2024)})
+        self.assertEqual([(r["club"], r["uf"], r["position"], r["points"]) for r in rows],
+                         [("Sampaio Corrêa", "MA", 17, 39), ("Tombense", "MG", 18, 37),
+                          ("Londrina", "PR", 19, 31), ("ABC", "RN", 20, 28),
+                          ("Manaus", "AM", 17, 20), ("América", "RN", 18, 19),
+                          ("Altos", "PI", 19, 13), ("Pouso Alegre", "MG", 20, 12)])
+        self.assertEqual([(r["source_registration"], r["destination_registration"])
+                          for r in rows if r["sporting_continuity"]],
+                         [("20069", "62726"), ("20030", "62025")])
+        self.assertEqual([(r["article"], r["page"]) for r in (rows[0], rows[4])], [(5, 5), (6, 5)])
+        self.assertTrue(all(len(r["regulation_sha256"]) == 64 for r in rows))
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2023.md"
+        self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
