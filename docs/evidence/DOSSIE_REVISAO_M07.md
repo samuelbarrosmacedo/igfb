@@ -149,6 +149,22 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 - **São Paulo × Cruzeiro:** um jogo de 1993 também valeu pelo Brasileirão, segundo o São Paulo. Não são duas partidas físicas. O placar continua separado da disputa por pênaltis.
 - **Cruzeiro × River:** a edição rotulada 1998 na AFA e 1997 na RSSSF foi disputada em 1999; a RSSSF registra os jogos também na Mercosul. Não registrar outro título por essa diferença. O hiato é tratado na convenção de cada fonte, sem inventar edições sem jogo.
 
+## Finais da Supercopa do Brasil masculina
+
+9/9 edições documentadas até 2026 (1990, 1991 e 2020–2026). A [CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa/a/cbf-inicia-venda-de-ingressos-da-supercopa-rei) registra a mudança de nome para Supercopa Rei em 2024. Não é a Recopa nem a Supercopa continental. Em 1990, os dois jogos também valeram pela fase de grupos da Libertadores: são dois jogos compartilhados, não quatro partidas distintas nem uma final continental. Placar em ordem campeão × vice; pênaltis separados. Escopo documental, sem inclusão no ranking.
+
+| Edição | Campeão | Vice | Jogos | Pênaltis | Evidência |
+| --- | --- | --- | --- | --- | --- |
+| 1990 | Grêmio | Vasco da Gama | 2–0 / 0–0 | não | [Fonte primária](https://www.gremio.net/noticias/detalhes/23325/ha-30-anos--gremio-se-tornou-o-primeiro-supercampeao-brasileiro-da-historia) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 1991 | Corinthians | Flamengo | 1–0 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa-do-brasil/profissional/corinthians-vence-flamengo-e-conquista-supercopa-rei-superbet-2026) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2020 | Flamengo | Athletico-PR | 3–0 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa-masculino/a/2020-1026-4-1) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2021 | Flamengo | Palmeiras | 2–2 | 6–5 | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/masculino/2021/flamengo-x-palmeiras/817252) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2022 | Atlético-MG | Flamengo | 2–2 | 8–7 | [Fonte primária](https://atletico.com.br/titulo/supercopa-do-brasil-2022/) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2023 | Palmeiras | Flamengo | 4–3 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/jogos/supercopa-do-brasil/masculino/2023/palmeiras-x-flamengo/823603) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2024 | São Paulo | Palmeiras | 0–0 | 4–2 | [Fonte primária](https://www.saopaulofc.net/campeao-da-supercopa-rei-de-2024/) · [RSSSF](https://rsssfbrasil.com/tablesae/brsccamp.htm) |
+| 2025 | Flamengo | Botafogo | 3–1 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/jogosdehoje-supercopa/a/flamengo-e-tricampeao-da-supercopa-rei) |
+| 2026 | Corinthians | Flamengo | 2–0 | não | [Fonte primária](https://www.cbf.com.br/futebol-brasileiro/noticias/supercopa-do-brasil/profissional/corinthians-vence-flamengo-e-conquista-supercopa-rei-superbet-2026) |
+
 ## Terceiro e quarto lugares da Série A
 
 16/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
