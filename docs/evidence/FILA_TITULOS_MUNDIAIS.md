@@ -37,3 +37,20 @@ Fontes consultadas:
 - FIFA: https://www.fifa.com/en/articles/chelsea-paris-saint-germain-highlights-match-report
 
 Reprodução: `python -m igfb_agent.world_champion_review`. O ledger mantém candidatos e contexto externo separados, com validação de escopo, identidades, categorias e estado. O resultado não é exportado para o site e não gera pontuação. Próximo aceite: obter evidências arquiváveis conforme condições de uso e aprovação explícita do lote.
+
+## Aceite documental interno — 11/12/2026
+
+Os oito candidatos do recorte passaram no confronto de duas proveniências: uma institucional (FIFA, CONMEBOL ou o clube) e uma histórica independente (RSSSF). São quatro da Intercontinental clássica e quatro do Mundial FIFA anual, todos com edição e clube vinculados aos IDs existentes. A pesquisa original acima permanece congelada como trilha. O aceite não alimenta o ranking nem altera elegibilidade, pesos ou publicação.
+
+| Edição | Clube campeão | Adversário | Placar na partida | Pênaltis |
+| --- | --- | --- | --- | --- |
+| Intercontinental 1981 | Flamengo | Liverpool | 3–0 | — |
+| Intercontinental 1983 | Grêmio | Hamburger SV | 2–1 após prorrogação | — |
+| Intercontinental 1992 | São Paulo | Barcelona | 2–1 | — |
+| Intercontinental 1993 | São Paulo | Milan | 3–2 | — |
+| Mundial FIFA 2000 | Corinthians | Vasco da Gama | 0–0 | 4–3 |
+| Mundial FIFA 2005 | São Paulo | Liverpool | 1–0 | — |
+| Mundial FIFA 2006 | Internacional | Barcelona | 1–0 | — |
+| Mundial FIFA 2012 | Corinthians | Chelsea | 1–0 | — |
+
+O módulo `igfb_agent.world_champion_acceptance` registra os nove URLs, os identificadores, os fatos que foram confrontados e os SHA-256 das páginas consultadas, sem redistribuir o HTML. A trilha offline confere cobertura e IDs: `python -m igfb_agent.world_champion_acceptance`. Com cópias das fontes nomeadas pelas chaves de `SOURCES`, `--source-dir` também confere hashes e evidências nas duas versões dos registros; uma página dinâmica que mudou exige nova conferência, não atualização cega de hash. Não se atribuiu campeão brasileiro ao Mundial expandido de 2025 ou à Intercontinental moderna de 2024–2025. A final de 2000 do Corinthians não substitui o título do Boca na Intercontinental clássica.
