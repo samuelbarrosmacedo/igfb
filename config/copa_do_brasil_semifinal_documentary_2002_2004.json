@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "scope": "copa_do_brasil_semifinal_documentary_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2002,
+      "edition_id": "copa_do_brasil:2002",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-de-2002",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2002.htm",
+      "independent_sha256": "d3e00e6da945618fdc3f1749f81b4da097d7c6b418da58c106fcbffdaadd0ac1",
+      "ties": [
+        {
+          "winner": "corinthians",
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/corinthians-o-campeao-da-copa-do-brasil-de-2002",
+            "https://www1.folha.uol.com.br/folha/especial/2002/copadobrasil/chave.shtml"
+          ]
+        },
+        {
+          "winner": "brasiliense",
+          "eliminated": "atletico_mg",
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [],
+          "archival_result_urls": [
+            "https://www1.folha.uol.com.br/folha/especial/2002/copadobrasil/chave.shtml",
+            "https://jornaisdesergipe.ufs.br/bitstream/123456789/41486/1/Gazeta%20de%20Sergipe%202002.04.26.pdf#page=14"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "edition_id": "copa_do_brasil:2003",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2003/sport-x-flamengo/770410",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/titulos-e-participacoes-a-historia-do-cruzeiro-na-copa-do-brasil",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2003.htm",
+      "independent_sha256": "c3a4084779c095545eaa5f314a5169e811135d62b9ef12565f92efc0a35d19b7",
+      "ties": [
+        {
+          "winner": "flamengo",
+          "eliminated": "sport",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2003/sport-x-flamengo/770410",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2003/flamengo-x-sport/770411"
+          ]
+        },
+        {
+          "winner": "cruzeiro",
+          "eliminated": "goias",
+          "first_leg": [
+            3,
+            2
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2003/goias-x-cruzeiro/770409",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2003/cruzeiro-x-goias/770412"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "edition_id": "copa_do_brasil:2004",
+      "fixture_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2004/santo-andre-x-15-de-novembro/770560",
+      "result_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-iguala-flamengo-como-o-clube-com-mais-finais-de-copa-do-brasil",
+      "phase_participants_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-iguala-recorde-do-flamengo-de-semifinais-de-copa-do-brasil",
+      "independent_url": "https://rsssfbrasil.com/tablesae/cbr2004.htm",
+      "independent_sha256": "defe9042ce98117ca9887f1558c2b92ce0cd6737d3af13b730b488a2f1c6426e",
+      "ties": [
+        {
+          "winner": "santo_andre",
+          "eliminated": "quinze_novembro_campo_bom_2004",
+          "first_leg": [
+            3,
+            4
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "winner_home_first": true,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2004/santo-andre-x-15-de-novembro/770560",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2004/15-de-novembro-x-santo-andre/770563"
+          ]
+        },
+        {
+          "winner": "flamengo",
+          "eliminated": "vitoria",
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "winner_home_first": false,
+          "match_urls": [
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2004/vitoria-x-flamengo/770562",
+            "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/profissional/2004/flamengo-x-vitoria/770561"
+          ]
+        }
+      ],
+      "isolated_identity": {
+        "id": "quinze_novembro_campo_bom_2004",
+        "name": "Clube 15 de Novembro",
+        "locality": "Campo Bom",
+        "uf": "RS",
+        "scope": "participant_2004_only_not_catalog",
+        "source_url": "https://www.campobom.rs.gov.br/turismo/"
+      }
+    }
+  ]
+}
