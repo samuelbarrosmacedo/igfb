@@ -1,4 +1,4 @@
-"""Documentary 2022–2025 pilot; no catalog linkage, scoring, or public export."""
+"""Documentary 2021–2025 pilot; no catalog linkage, scoring, or public export."""
 CBF = "https://www.cbf.com.br/futebol-brasileiro/"
 REC = ("https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/"
        "REC%20-%20Brasileiro%20S%C3%A9rie%20{}%202025.pdf#page={}")
@@ -130,6 +130,34 @@ _CBF_2022_REGISTRATIONS = {
 }
 
 
+_CBF_C_2022 = CBF + "tabelas/campeonato-brasileiro/serie-c/2022/1566?documento=Ouvidoria"
+_EDITION_2021 = {
+    "B": dict(destination="C", phase="classificação final", article=5, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-b/2021",
+              regulation=_REC_MIRROR + "1394#page=5",
+              regulation_sha256="3ef90b581c51bec4b406342979b72cd6b960d4d16909df1fe76ff81ed7a42fd7"),
+    "C": dict(destination="D", phase="primeira fase", article=6, page=5,
+              table=CBF + "tabelas/campeonato-brasileiro/serie-c/2021/1453",
+              regulation=_REC_MIRROR + "1393#page=5",
+              regulation_sha256="390cdfc86f005190fbff2f72e73d0db88fb40f4b1322de0ec7e0712fbdcc3acc"),
+}
+# 2021 C has two regional groups. The positions are group ranks, not an overall 17–20.
+ROWS_2021 = {
+    "B": [
+        (17, "Remo", "PA", 43, _CBF_C_2022),
+        (18, "Vitória", "BA", 40, _CBF_C_2022),
+        (19, "Confiança", "SE", 37, _CBF_C_2022),
+        (20, "Brasil de Pelotas", "RS", 23, _CBF_C_2022),
+    ],
+    "C": [
+        (("A", 9), "Jacuipense", "BA", 18, CBF + "jogos/campeonato-brasileiro/serie-d/2022/384126/sergipe-x-jacuipense/822418?view=escalacao"),
+        (("A", 10), "Santa Cruz", "PE", 12, CBF + "jogos/campeonato-brasileiro/serie-d/2022/340808/santa-cruz-x-asa/822032?view=escalacao"),
+        (("B", 9), "Paraná", "PR", 16, CBF + "jogos/campeonato-brasileiro/serie-d/2022/524563/parana-x-fc-cascavel/823139"),
+        (("B", 10), "Oeste", "SP", 7, CBF + "jogos/undefined/oeste-x-leao-do-vale-cianorte/822076?view=documentos"),
+    ],
+}
+
+
 def build_pilot(year=2025):
     results = []
     seen = set()
@@ -141,18 +169,25 @@ def build_pilot(year=2025):
         rules, by_series = EDITION_2023, ROWS_2023
     elif year == 2022:
         rules, by_series = EDITION_2022, ROWS_2022
+    elif year == 2021:
+        rules, by_series = _EDITION_2021, ROWS_2021
     else:
         raise ValueError(f"Edição sem evidência consolidada: {year}")
     for origin, rule in rules.items():
         rows = by_series[origin]
-        if [r[0] for r in rows] != list(range(17, 21)):
-            raise ValueError(f"Série {origin}: posições 17–20 esperadas, sem repetição")
-        for position, club, uf, points, presence in rows:
+        grouped = year == 2021 and origin == "C"
+        ranks = [(g, p) for g in ("A", "B") for p in (9, 10)] if grouped else list(range(17, 21))
+        if [r[0] for r in rows] != ranks:
+            raise ValueError(f"Série {origin}: posições regulamentares esperadas, sem repetição")
+        for rank, club, uf, points, presence in rows:
+            group, position = rank if grouped else (None, rank)
             label = (club, uf)
             if label in seen or not club or len(uf) != 2 or points < 0 or not presence.startswith(CBF):
                 raise ValueError(f"Registro documental inconsistente: {label!r}")
             seen.add(label)
             evidence = {**rule}
+            if group is not None:
+                evidence["group"] = group
             if year == 2025:
                 evidence["regulation"] = REC.format(origin, rule["page"])
             if year == 2023:
@@ -191,11 +226,22 @@ def render_pilot(rows):
         "| --- | --- | ---: | --- | ---: | --- | --- |",
     ]
     for r in rows:
+        group = f" ({r['group']})" if "group" in r else ""
         lines.append(
-            f"| {r['origin']} → {r['destination']} | {r['phase']} | {r['position']} | {r['club']}-{r['uf']} | "
+            f"| {r['origin']} → {r['destination']} | {r['phase']}{group} | {r['position']} | {r['club']}-{r['uf']} | "
             f"{r['points']} | [REC, art. {r['article']}]({r['regulation']}); [tabela CBF]({r['table']}) | "
             f"[CBF {r['destination_year']}]({r['presence']}) |"
         )
+    if year == 2021:
+        lines += [
+            "",
+            "Na Série C, as posições 9 e 10 foram conferidas nos grupos A e B separadamente. Não são posições gerais de 17 a 20.",
+            "[RSSSF: tabelas de 2021](https://rsssf.github.io/tables/braz2021.html#sb) corrobora clubes, posições e pontos das oito quedas.",
+            "Os RECs são fac-símiles da CBF; artigos 5 e 6 na página 5. SHA-256 B: `" + _EDITION_2021["B"]["regulation_sha256"]
+            + "`; C: `" + _EDITION_2021["C"]["regulation_sha256"] + "`.",
+            "O portal atual exibe Osasco Sporting na ficha 822076, mas a [súmula contemporânea da CBF](https://conteudo.cbf.com.br/sumulas/2022/54291se.pdf) registra Oeste-SP na Série D de 2022. SHA-256: `98bf316b1d68859fe52e685b8c43e8f424307d3f3ffd18111a2b18636bebc876`. A [FPF](https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32821) confirma os rótulos em épocas distintas.",
+            "Os rótulos identificam os clubes para este dossiê; nenhum vínculo de cadastro CBF ou equivalência de pessoa jurídica foi inferido.",
+        ]
     if year == 2024:
         lines += [
             "",
@@ -255,5 +301,5 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=(2022, 2023, 2024, 2025), default=2025)
+    parser.add_argument("--year", type=int, choices=(2021, 2022, 2023, 2024, 2025), default=2025)
     print(render_pilot(build_pilot(parser.parse_args().year)), end="")

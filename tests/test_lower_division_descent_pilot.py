@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from igfb_agent.lower_division_descent_pilot import ROWS, build_pilot, render_pilot
+from igfb_agent.lower_division_descent_pilot import ROWS, ROWS_2021, build_pilot, render_pilot
 from igfb_agent.m07_closure_matrix import build_matrix
 
 
@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["16 de 16 na Série B de 2022–2025", "16 de 16 na Série C de 2022–2025"])
+                         ["20 de 20 na Série B de 2021–2025", "20 de 20 na Série C de 2021–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
@@ -53,7 +53,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual(report, expected.read_text(encoding="utf-8"))
         self.assertIn("não se afirma identidade entre versões", report)
         with self.assertRaises(ValueError):
-            build_pilot(2021)
+            build_pilot(2020)
         with self.assertRaises(ValueError):
             render_pilot(rows + build_pilot(2025))
 
@@ -86,3 +86,18 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertEqual([(r["article"], r["page"]) for r in (rows[0], rows[4])], [(5, 5), (6, 5)])
         expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2022.md"
         self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
+
+    def test_2021_first_phase_is_grouped_and_not_a_general_table(self):
+        rows = build_pilot(2021)
+        self.assertEqual({(r["event_year"], r["destination_year"]) for r in rows}, {(2021, 2022)})
+        self.assertEqual([(r.get("group"), r["position"], r["club"], r["points"]) for r in rows],
+                         [(None, 17, "Remo", 43), (None, 18, "Vitória", 40),
+                          (None, 19, "Confiança", 37), (None, 20, "Brasil de Pelotas", 23),
+                          ("A", 9, "Jacuipense", 18), ("A", 10, "Santa Cruz", 12),
+                          ("B", 9, "Paraná", 16), ("B", 10, "Oeste", 7)])
+        self.assertTrue(all(len(r["regulation_sha256"]) == 64 and "source_registration" not in r for r in rows))
+        expected = Path(__file__).resolve().parents[1] / "docs/evidence/PILOTO_DESCENSOS_B_C_D_2021.md"
+        self.assertEqual(render_pilot(rows), expected.read_text(encoding="utf-8"))
+        wrong = [(i, *row[1:]) for i, row in enumerate(ROWS_2021["C"], 17)]
+        with patch.dict(ROWS_2021, {"C": wrong}), self.assertRaisesRegex(ValueError, "regulamentares"):
+            build_pilot(2021)
