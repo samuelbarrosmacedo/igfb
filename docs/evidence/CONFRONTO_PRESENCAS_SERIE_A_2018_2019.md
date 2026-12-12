@@ -1,0 +1,22 @@
+# Série A 2018–2019: presença confirmada, divergências separadas
+
+Auditoria sobre o [commit-base](https://github.com/samuelbarrosmacedo/igfb/commit/9fcdc88342b4c572462c8046b757e709fe12f0c3). Cruzamento por clube e edição, não por posição. **Não inclui estes registros no lote de 120 presenças canônicas de 2020–2025, não homologa elegibilidade e não altera pontos, pesos ou ranking.**
+
+## Presença por clube
+
+| Edição | Clubes em comum entre as fontes | Já no catálogo | Proposta pendente no catálogo |
+| --- | ---: | ---: | --- |
+| 2018 | 20/20 | 19 | [Paraná Clube, Curitiba](https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/parana-clube-celebra-35-anos-de-historia), não Athletico-PR |
+| 2019 | 20/20 | 19 | [CSA, Alagoas, ficha CBF da edição](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2019/20045), não confundir com outro clube de sigla semelhante |
+
+Cada clube aparece uma vez por edição e com 38 jogos nas tabelas finais verificadas. As fontes são a tabela final CBF de [2018](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018) e o [RSSSF Brasil de 2018](https://www.rsssfbrasil.com/tablesae/br2018.htm), além da tabela final CBF de [2019](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019) e o [RSSSF de 2019 em rsssf.org](https://www.rsssf.org/tablesb/braz2019.html). O original RSSSF Brasil de 2019 arquivado no projeto é parcial; não foi usado como segunda tabela final.
+
+## Divergências preservadas
+
+- **2018:** 18 linhas sem diferença nos oito campos posição, pontos, jogos, vitórias, empates, derrotas, gols pró e contra. A CBF lista Sport 18º/39 e América-MG 17º/40; o arquivo lista Sport 17º/42 e América-MG 18º/40. A diferença não muda o grupo dos quatro últimos e não é prova do desfecho de recurso disciplinar. Ver [piloto de descenso](PILOTO_DESCENSO_2018_2019.md).
+- **2019:** a transcrição oficial vigente no repositório bate em **20/20 linhas** com a tabela atualmente publicada pela CBF, nos oito campos examinados. A tabela final do RSSSF imprime posição diferente para Internacional (8 → 7 na CBF), Corinthians (7 → 8), Vasco (13 → 12) e Atlético-MG (12 → 13). Também imprime 39 gols sofridos do Internacional e 45 gols marcados do Atlético-MG, contra 38 e 44 no quadro final publicado pela CBF. Esses números e posições não são substitutos da classificação oficial.
+- **2019, conferência das partidas:** extraí as 380 referências distintas da [Tabela Detalhada da CBF, em espelho, páginas 15–25](https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2019.pdf#page=15), e as 380 partidas do RSSSF. Confronto por par ordenado mandante–visitante: 379 placares coincidentes e um divergente. O PDF mostra Bahia 3–1 Fluminense na referência 059; tanto o RSSSF como a [ficha oficial da CBF](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2019/20006/20012/20086/20003/20002/esporte-clube-bahia-x-fluminense/812936?view=documentos) mostram 3–2, assim como o [relato contemporâneo do Fluminense](https://www.fluminense.com.br/noticia/com-jogador-a-menos-fluminense-perde-para-o-bahia). A diagramação da referência 352 também exigiu leitura localizada; a [ficha oficial](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2019/166276/atletico-mineiro-x-corinthians/813229) confirma Atlético-MG 2–1 Corinthians. O recálculo do RSSSF concorda com a tabela final CBF em jogos, vitórias, empates, derrotas e pontos de todos os 20 clubes; sobram os dois totais de gols citados. Mesmo os dois confrontos diretos entre Atlético-MG e Internacional concordam (1–3 e 2–1). Não atribuir os dois desvios de gols ao erro Bahia–Fluminense.
+
+Hashes observados: original RSSSF Brasil 2018 `95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329`; RSSSF.org 2019 `e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751`; PDF CBF de 2019 no espelho `f568f959612f097143b177b43cebd4c1124bf7774af1586239618f3d74e7a4e2`. A transcrição normalizada CBF 2019 no repositório tem hash próprio `dbe1a1d85ce7a7976234bd0ff9f3bc1527264280178a6c8a424f509762aa9a71`; não é o hash do HTML da CBF.
+
+**Próximo passo:** reconciliar as fichas de Paraná e CSA no catálogo antes de integrar as 40 presenças ao registro factual. Preservar as divergências como registros separados e não usá-las para pontuação.
