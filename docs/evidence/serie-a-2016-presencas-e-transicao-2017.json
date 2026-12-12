@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presence_2016_and_transition_2017",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2016": {
+      "publisher": "CBF",
+      "hosting": "third_party_mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=16",
+      "annex_page": 16,
+      "sha256": "01c8e93ee979dbfb4eb513c6178d106aed2d26bf713ddd40e2c387b22f487c2d"
+    },
+    "a2017": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf",
+      "annex_page": 15,
+      "rule_page": 10,
+      "sha256": "a9a1a210390c871375e86a36ed07edbc3c16086b6c266bc9bbad200e27210fc1",
+      "file_scope": "observed_publisher_pdf_bytes"
+    },
+    "b2017": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf",
+      "annex_page": 13,
+      "rule_page": 8,
+      "sha256": "5399dbfde540393f86621b61bdeafee1ac73ac579bf45c7c793941d321e3356e",
+      "file_scope": "observed_publisher_pdf_bytes"
+    },
+    "fgf_b2016": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=18263",
+      "observed_html_sha256": "a348164ce3e65efba9ef25cf570320b376e117385084a57a6ef7fc7d6113c95e"
+    },
+    "rsssf_b2016": {
+      "publisher": "RSSSF",
+      "url": "https://www.rsssf.org/tablesb/braz2016.html",
+      "observed_html_sha256": "6972d5e8dfd30532d22166df9cd44cbf6e20590097e6543d708f763ecbb29dbf"
+    },
+    "cbf_round_38": {
+      "publisher": "CBF",
+      "url": "https://web.archive.org/web/20161221162839id_/http://www.cbf.com.br/noticias/campeonato-brasileiro-serie-a/botafogo-e-atletico-pr-conquistam-vaga-no-g-6",
+      "archived_html_sha256": "8be270449f13c4af3085917045cc84451f7cc7031101d95974d5c5e03b9c0c2c"
+    },
+    "atletico_round_38": {
+      "publisher": "Clube Atlético Mineiro",
+      "url": "https://atletico.com.br/atletico-termina-brasileiro-em-4o-lugar-com-artilheiro-e-2o-melhor-ataque/"
+    }
+  },
+  "2016_serie_a_presence": {
+    "edition_id": "brasileirao:2016",
+    "evidence_id": "rsssf-a-2016",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2016.htm",
+    "sha256": "f16bdd0a7cd1e2c8746f71fa5076843aadc1107735a186c8ee1b90c4f8b36f08",
+    "club_editions": [
+      {
+        "club_id": "america_mg",
+        "source_label": "América",
+        "uf": "MG",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético",
+        "uf": "MG",
+        "prior_division": "A",
+        "played_in_archived_table": 37
+      },
+      {
+        "club_id": "athletico_pr",
+        "source_label": "Atlético",
+        "uf": "PR",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "source_label": "Botafogo",
+        "uf": "RJ",
+        "prior_division": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "chapecoense",
+        "source_label": "Chapecoense",
+        "uf": "SC",
+        "prior_division": "A",
+        "played_in_archived_table": 37
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional",
+        "uf": "RS",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "source_label": "Palmeiras",
+        "uf": "SP",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ponte_preta",
+        "source_label": "Ponte Preta",
+        "uf": "SP",
+        "prior_division": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santa_cruz",
+        "source_label": "Santa Cruz",
+        "uf": "PE",
+        "prior_division": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "source_label": "Sport Recife",
+        "uf": "PE",
+        "prior_division": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "source_label": "Vitória",
+        "uf": "BA",
+        "prior_division": "B",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "b2016_promoted": [
+    {
+      "club_id": "atletico_go",
+      "position": 1,
+      "points": 76,
+      "played": 38
+    },
+    {
+      "club_id": "avai",
+      "position": 2,
+      "points": 66,
+      "played": 38
+    },
+    {
+      "club_id": "vasco",
+      "position": 3,
+      "points": 65,
+      "played": 38
+    },
+    {
+      "club_id": "bahia",
+      "position": 4,
+      "points": 63,
+      "played": 38
+    }
+  ],
+  "b2017_from_a2016": {
+    "annex_a_ids": [
+      "america_mg",
+      "figueirense",
+      "internacional",
+      "santa_cruz"
+    ]
+  },
+  "round_38_exception": {
+    "club_ids": [
+      "atletico_mg",
+      "chapecoense"
+    ],
+    "played_on_field": false,
+    "administrative_double_walkover_reported_by_cbf": true,
+    "on_field_score": null
+  },
+  "identity_scope": {
+    "documentary_edition_only": [
+      "figueirense",
+      "santa_cruz"
+    ],
+    "resolver_policy_changed": false
+  },
+  "santa_cruz_points": {
+    "archived_table": 31,
+    "later_stjd_points_reported_by_press": 28,
+    "primary_decision_verified": false
+  }
+}
