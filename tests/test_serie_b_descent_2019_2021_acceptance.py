@@ -15,7 +15,7 @@ class SerieB2019To2021DescentTests(unittest.TestCase):
         self.assertEqual({(r.year,r.club) for r in rows},{(y,c[0]) for y,cs in CLUBS.items() for c in cs.values()})
         data=build_public_data(current_year=2026)
         cat={x["id"]:x for x in data["clubs.json"]["clubs"]}
-        self.assertEqual(len(cat),83)
+        self.assertEqual(len(cat),85)
         self.assertEqual((cat["botafogo_sp"]["state"],cat["botafogo_sp"]["city"]),("SP","Ribeirão Preto"))
         self.assertIsNone(cat["oeste_sp"]["city"])
         self.assertEqual(data["manifest.json"]["approved_results"],54)
