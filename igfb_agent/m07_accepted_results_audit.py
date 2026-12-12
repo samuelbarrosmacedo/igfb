@@ -13,13 +13,14 @@ from .m07_documentary_summary import CUP_RANGES
 from .public_export import build_public_data
 from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
+from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_modern_placement_acceptance import load_accepted_modern_placements
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .supercopa_brasil_acceptance import load_accepted_supercopa_brasil
 from .world_champion_registry_acceptance import load_canonical_world_titles
 
-PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil", "sul_americana": "sul_americana", "recopa": "recopa", "supercopa": "supercopa",
+PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil", "sul_americana": "sul_americana", "recopa": "recopa", "supercopa": "supercopa", "relegation_a_b": "relegation_a_b",
             "world_classic": "intercontinental", "world_fifa_annual": "mundial_fifa"}
 OUTCOMES = {"champion", "runner_up"}
 MODERN_PLACEMENTS = {"third", "fourth"}
@@ -40,13 +41,20 @@ def _recognized_edition(row):
     return row.competition in PREFIXES and row.edition_id == f"{PREFIXES[row.competition]}:{row.year}"
 
 
+def _recognized_outcome(row):
+    if row.competition == "relegation_a_b":
+        return row.year in {2024, 2025} and row.outcome == "relegated"
+    return row.outcome in OUTCOMES or (
+        row.competition == "brasileirao" and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS
+    )
+
+
 def audit_batch(published, internal, catalogue):
     published, internal = tuple(published), tuple(internal)
     all_rows = published + internal
     for row in all_rows:
         if (row.approved is not True or not _recognized_edition(row)
-                or (row.outcome not in OUTCOMES and not (row.competition == "brasileirao"
-                    and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS))
+                or not _recognized_outcome(row)
                 or (row.competition.startswith("world_") and row.outcome != "champion") or not 1971 <= row.year <= 2025
                 or row.club not in catalogue or not row.evidence_id
                 or (row.competition == "brasileirao" and row.year == 1987)):
@@ -57,13 +65,22 @@ def audit_batch(published, internal, catalogue):
         raise ValueError("Campeões da Série A não entram pela trilha interna")
     if len({_key(r) for r in all_rows}) != len(all_rows):
         raise ValueError("Resultado repetido entre lotes, inclusive com evidência diferente")
-    if len({(r.edition_id, r.outcome) for r in all_rows}) != len(all_rows):
+    one_club_outcomes = [r for r in all_rows if r.outcome != "relegated"]
+    if len({(r.edition_id, r.outcome) for r in one_club_outcomes}) != len(one_club_outcomes):
         raise ValueError("Mais de um clube para a mesma colocação da edição")
     if len({(r.edition_id, r.club) for r in all_rows}) != len(all_rows):
         raise ValueError("Mesmo clube em colocações incompatíveis na edição")
     champion_editions = {r.edition_id for r in published}
     if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
         raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
+    descents = Counter(r.year for r in internal if r.competition == "relegation_a_b")
+    if any(count != 4 or f"brasileirao:{year}" not in champion_editions for year, count in descents.items()):
+        raise ValueError("Descenso exige quatro clubes distintos da mesma edição da Série A")
+    # Os IDs das edições são distintos, mas o clube não pode ocupar o G4 e cair
+    # na mesma edição deste lote de 20 clubes.
+    top = {(r.year, r.club) for r in all_rows if r.competition == "brasileirao"}
+    if any((r.year, r.club) in top for r in internal if r.competition == "relegation_a_b"):
+        raise ValueError("Clube não pode estar entre os quatro primeiros e cair na mesma edição")
     positions = {}
     for r in internal:
         if r.competition == "brasileirao":
@@ -113,6 +130,8 @@ def build_audit():
     internal.extend(continental)
     placements = tuple(load_accepted_modern_placements(root))
     internal.extend(placements)
+    descents = tuple(load_accepted_recent_descents(root))
+    internal.extend(descents)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -131,6 +150,7 @@ def build_audit():
             "supercopa_documentary_rows_replayed": len(supercopa),
             "conmebol_mercosul_documentary_rows_replayed": len(continental),
             "serie_a_modern_placement_rows_replayed": len(placements),
+            "recent_a_b_descent_rows_replayed": len(descents),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 

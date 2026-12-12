@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 292,
-            "unique_canonical_rows": 346,
-            "unique_edition_ids": 186,
-            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25,
+            "internal_approved": 300,
+            "unique_canonical_rows": 354,
+            "unique_edition_ids": 188,
+            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 8,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -22,6 +22,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "supercopa_documentary_rows_replayed": 16,
             "conmebol_mercosul_documentary_rows_replayed": 14,
             "serie_a_modern_placement_rows_replayed": 46,
+            "recent_a_b_descent_rows_replayed": 8,
             "new_public_approvals": 0,
             "ranking_authorized": False,
         })
@@ -69,3 +70,16 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             audit_batch([first], [vice, third], catalogue)
         with self.assertRaisesRegex(ValueError, "fora do aceite"):
             audit_batch([first], [replace(third, year=2002, edition_id="brasileirao:2002")], catalogue)
+
+    def test_recent_a_b_batch_needs_four_clubs_and_no_top4_conflict(self):
+        title = Result("champion", 2025, "brasileirao", "champion", "ev", True, "brasileirao:2025")
+        downs = [Result(c, 2025, "relegation_a_b", "relegated", "ev", True, "relegation_a_b:2025")
+                 for c in ("a", "b", "c", "d")]
+        known = {"champion", "a", "b", "c", "d"}
+        self.assertEqual(audit_batch([title], downs, known)["internal_approved"], 4)
+        with self.assertRaisesRegex(ValueError, "quatro clubes"):
+            audit_batch([title], downs[:3], known)
+        with self.assertRaisesRegex(ValueError, "repetido"):
+            audit_batch([title], downs[:3] + [downs[0]], known)
+        with self.assertRaisesRegex(ValueError, "primeiros e cair"):
+            audit_batch([title], downs[:3] + [replace(downs[3], club="champion")], known)

@@ -1,0 +1,11 @@
+# Série A → Série B | Descensos de 2024 e 2025
+
+Oito transições confirmadas na base interna do IGFB. Cada caso exige: posição na tabela final da Série A, regra da edição e presença nominal na Série B seguinte. O aceite não estima sanções, não contabiliza pontos e não muda a classificação pública.
+
+- **2024:** Athletico-PR, Criciúma, Atlético-GO e Cuiabá constam da [classificação final da Série A](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024) e disputaram a [Série B de 2025](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2025). [REC 2024 da CBF em espelho, p. 7, art. 8º](https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2024.pdf#page=7).
+- **2025:** Ceará, Fortaleza, Juventude e Sport constam da [classificação final da Série A](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025) e disputaram a [fase de grupo único da Série B de 2026](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026/2009). A [CBF confirma os quatro descensos nominalmente](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/ceara-fortaleza-juventude-e-sport-como-estao-na-serie-b-os-quatro-times-que-cairam-da-serie-a-em-2025). O [REC 2025 da CBF em espelho, p. 7, art. 8º](https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2025.pdf#page=7) confirma a mesma regra, com destino em 2026. O endereço do PDF que constava do piloto devolveu 404 nesta conferência.
+- O [recibo](serie-a-descensos-2024-2025-recibos.json) registra dados estruturais e hashes de capturas, não os HTML/PDF integrais de terceiros. As posições da Série A também são reproduzidas dos originais licenciados RSSSF que já estão no ZIP versionado. Uma publicação atual da CBF não é uma captura contemporânea do encerramento.
+
+A separação por ano e por divisão é preservada. Os quatro clubes da mesma edição podem ter o mesmo tipo de evento, mas o mesmo clube não pode aparecer duas vezes. Os 82 outros casos modernos não são promovidos neste lote; 2013 e o REC de origem de 2007 mantêm suas ressalvas.
+
+Reprodução: `python -m unittest tests.test_serie_a_descent_acceptance tests.test_m07_accepted_results_audit`.
