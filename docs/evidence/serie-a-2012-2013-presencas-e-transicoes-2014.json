@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presences_2012_2013_and_transitions_2012_2014",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2013": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201308/1939216081.pdf",
+      "annex_page": 9,
+      "sha256": "ca7319c75be03e2312fb960acab5dbf93350a70e114a999df7b7cfce42eda2e6"
+    },
+    "a2014": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201403/48489904.pdf",
+      "annex_page": 9,
+      "sha256": "546800247c7865727e92f48093721e3643dbe9072ef1315faf1e26f00f0fe0ed"
+    },
+    "fgf_b2013": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=14718",
+      "observed_html_sha256": "5b44875892fe0ec184b9137ec2834b0c44dcef08b0e1ca7a09cf48d9066aedbc"
+    },
+    "fgf_b2012": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=13107",
+      "observed_html_sha256": "2fb1f8246206b199fe4b61f5040e23aff0d9c561afcc28f07999da35be256af2"
+    },
+    "fgf_a2012": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=13226",
+      "observed_html_sha256": "7942d8d3dcd3b19db1c86d4378e194b7098ee8a1e7ef8b1a503c8abea2aa520e"
+    },
+    "rsssf_b2013": {
+      "publisher": "RSSSF Brasil",
+      "url": "https://www.rsssfbrasil.com/tablesae/br2013l2.htm",
+      "observed_html_sha256": "d1f409638199701b548d6db1652b6ac7f855535880b774683c698455075aeb3a"
+    },
+    "rsssf_b2012": {
+      "publisher": "RSSSF Brasil",
+      "url": "https://rsssfbrasil.com/tablesae/br2012l2.htm",
+      "observed_html_sha256": "e22e88fda0d393859f39df5f6ef658517c5f443807decd671ef8812286d689e6"
+    },
+    "a2012": {
+      "publisher": "CBF",
+      "hosting": "archived_third_party_mirror",
+      "url": "https://web.archive.org/web/20250421164231id_/https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf",
+      "annex_page": 10,
+      "sha256": "86ab27f6c1dbf8e9f3d3ee71d0ccc4546aded096ca0c05a91979ef6f8ceb3e1e"
+    }
+  },
+  "2013_serie_a_presence": {
+    "edition_id": "brasileirao:2013",
+    "evidence_id": "rsssf-a-2013",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2013.htm",
+    "sha256": "d7631d3a9ab62bd27d96772e8d56f35875a372cfe1b51be7f1ab646548d1a9de",
+    "club_editions": [
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético Mineiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "source_label": "Atlético Paranaense",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "bahia",
+        "source_label": "Bahia",
+        "uf": "BA",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "source_label": "Botafogo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "criciuma",
+        "source_label": "Criciúma",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "source_label": "Goiás",
+        "uf": "GO",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "nautico",
+        "source_label": "Náutico",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ponte_preta",
+        "source_label": "Ponte Preta",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "portuguesa",
+        "source_label": "Portuguesa",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "source_label": "Vasco da Gama",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "source_label": "Vitória",
+        "uf": "BA",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "b2012_to_a2013": [
+    {
+      "club_id": "goias",
+      "position_in_observed_table": 1,
+      "points_in_observed_table": 78,
+      "played": 38
+    },
+    {
+      "club_id": "criciuma",
+      "position_in_observed_table": 2,
+      "points_in_observed_table": 73,
+      "played": 38
+    },
+    {
+      "club_id": "athletico_pr",
+      "position_in_observed_table": 3,
+      "points_in_observed_table": 71,
+      "played": 38
+    },
+    {
+      "club_id": "vitoria",
+      "position_in_observed_table": 4,
+      "points_in_observed_table": 71,
+      "played": 38
+    }
+  ],
+  "b2013_to_a2014": [
+    {
+      "club_id": "palmeiras",
+      "position_in_observed_table": 1,
+      "points_in_observed_table": 79,
+      "played": 38
+    },
+    {
+      "club_id": "chapecoense",
+      "position_in_observed_table": 2,
+      "points_in_observed_table": 72,
+      "played": 38
+    },
+    {
+      "club_id": "sport",
+      "position_in_observed_table": 3,
+      "points_in_observed_table": 63,
+      "played": 38
+    },
+    {
+      "club_id": "figueirense",
+      "position_in_observed_table": 4,
+      "points_in_observed_table": 60,
+      "played": 38
+    }
+  ],
+  "a2012_to_b2013": [
+    {
+      "club_id": "sport",
+      "classification": "division_observed_documentary"
+    },
+    {
+      "club_id": "palmeiras",
+      "classification": "division_observed_documentary"
+    },
+    {
+      "club_id": "atletico_go",
+      "classification": "division_observed_documentary"
+    },
+    {
+      "club_id": "figueirense",
+      "classification": "division_observed_documentary"
+    }
+  ],
+  "a2013_to_b2014": [
+    {
+      "club_id": "portuguesa",
+      "classification": "division_observed_administrative_review"
+    },
+    {
+      "club_id": "vasco",
+      "classification": "division_observed_documentary"
+    },
+    {
+      "club_id": "ponte_preta",
+      "classification": "division_observed_documentary"
+    },
+    {
+      "club_id": "nautico",
+      "classification": "division_observed_documentary"
+    }
+  ],
+  "identity_scope": {
+    "documentary_edition_only": [
+      "nautico"
+    ],
+    "resolver_policy_changed": false,
+    "documentary_only_2012": [
+      "figueirense",
+      "nautico"
+    ]
+  },
+  "administrative_scope": {
+    "dossier": "REVISAO_ADMINISTRATIVA_SERIE_A_2013.md",
+    "club_affected_for_transition": "portuguesa",
+    "fluminense_observed_in_a2014": true,
+    "counterfactual_standings": null,
+    "scoring_relegation": null
+  },
+  "2012_serie_a_presence": {
+    "edition_id": "brasileirao:2012",
+    "evidence_id": "rsssf-a-2012",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2012.htm",
+    "sha256": "8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e",
+    "club_editions": [
+      {
+        "club_id": "bahia",
+        "source_label": "Bahia",
+        "uf": "BA",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_go",
+        "source_label": "Atlético Goianiense",
+        "uf": "GO",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético Mineiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "nautico",
+        "source_label": "Náutico",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "source_label": "Sport",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "source_label": "Botafogo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "source_label": "Vasco da Gama",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "source_label": "Palmeiras",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ponte_preta",
+        "source_label": "Ponte Preta",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "portuguesa",
+        "source_label": "Portuguesa",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      }
+    ]
+  }
+}
