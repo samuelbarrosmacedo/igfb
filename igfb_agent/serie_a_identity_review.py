@@ -148,7 +148,7 @@ def _alias_index(club_ids, groups):
 
 
 CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
-    "america_mg", "atletico_go", "avai", "chapecoense", "criciuma", "csa", "cuiaba", "goias", "parana",
+    "america_mg", "atletico_go", "avai", "chapecoense", "criciuma", "csa", "cuiaba", "goias", "parana", "ponte_preta",
 })
 
 

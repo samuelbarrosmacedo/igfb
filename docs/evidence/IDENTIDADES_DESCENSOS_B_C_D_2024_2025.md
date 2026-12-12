@@ -1,13 +1,13 @@
 # IGFB | Identidades no piloto de rebaixamentos de 2024–2025
 
-16 registros: 2 com ID anterior no catálogo, 6 propostas internas, 1 colisão e 7 novas fichas de consulta.
+16 registros: 3 com ID anterior no catálogo, 5 propostas internas, 1 colisão e 7 novas fichas de consulta.
 O catálogo de consulta não homologa rebaixamentos nem altera pontuação.
 As sete fichas novas citam a CBF. A chave de fonte não foi reutilizada como ID do IGFB.
 A equivalência documental das duas chaves maranhenses não altera os registros históricos nem o catálogo.
 
 | Ano | Clube | Situação | Chaves existentes | Ficha CBF | Evidência | Observação |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024 | Ponte Preta-SP | proposta interna | `ponte_preta` | — | [Fonte 1](https://www.rsssfbrasil.com/tablesae/br1976.htm) | — |
+| 2024 | Ponte Preta-SP | ID no catálogo | `ponte_preta` | — | [Fonte 1](https://www.rsssfbrasil.com/tablesae/br1976.htm) | — |
 | 2024 | Ituano-SP | ficha editorial nova | `ituano` | 20281 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/20281) | — |
 | 2024 | Brusque-SC | ficha editorial nova | `brusque` | 63843 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2025/63843) | — |
 | 2024 | Guarani-SP | ID no catálogo | `guarani` | — | [Fonte 1](https://www.rsssfbrasil.com/tablesae/br1973.htm) | — |

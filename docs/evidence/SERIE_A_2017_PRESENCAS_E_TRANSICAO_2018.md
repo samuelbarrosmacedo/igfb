@@ -1,0 +1,14 @@
+# Série A de 2017: 20 presenças e transições verificadas para 2018
+
+## Série A de 2017
+
+Os 20 inscritos no [Anexo A do REC da CBF, p. 15](https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf#page=15) são os mesmos 20 clubes da [classificação final arquivada pelo RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2017.htm), todos com 38 jogos nessa tabela. O cruzamento é por identidade esportiva, rótulo e UF, não pela posição. O anexo distingue os três clubes que aparecem como “Atlético”: GO, MG e PR.
+
+A ficha editorial da Associação Atlética Ponte Preta, de Campinas-SP, tem [identidade confirmada pela CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/sub-17/ponte-preta-completa-125-anos). Salva sem escudo e sem atribuir resultado. Com isso, nove vínculos já identificados em tabelas modernas passam a abrir ficha; em 2017, os 20 clubes passam a ter perfil no catálogo. O conjunto de 180 presenças documentadas de 2017–2025 permanece dividido em registros com suas próprias fontes. Não se afirma ter recuperado a classificação final oficial CBF de 2017.
+
+## Entre as Séries A e B
+
+- **Quatro acessos observados.** O [art. 13 do REC da Série A de 2017, p. 10](https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf#page=10) e o [art. 11 do REC da B de 2017, p. 8](https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf#page=8) tratam do acesso dos quatro primeiros. A tabela do [RSSSF Brasil — Gerson Rodrigues Magalhães](https://www.rsssfbrasil.com/tablesae/br2017l2.htm) traz América-MG (73 pontos), Internacional (71), Ceará (67) e Paraná (64), em ordem. São exatamente os quatro marcados com origem B no [Anexo A da Série A de 2018, p. 14](https://conteudo.cbf.com.br/cdn/201802/20180215120825_0.pdf#page=14), todos presentes nas tabelas auditadas de 2018. Essa confirmação substitui a falta do cruzamento anterior na nota de 2018 do [registro de elencos](ELENCOS_REGULAMENTARES_SERIE_A_2018_2025.md); não reescreve o espelho usado ali.
+- **Quatro descensos observados.** O mesmo art. 13 indica os quatro últimos da A. Coritiba, Avaí, Ponte Preta e Atlético-GO saem das posições 17–20 da classificação de 2017, constam como oriundos da A no [Anexo A da Série B de 2018, p. 13](https://conteudo.cbf.com.br/cdn/201802/20180215121132_0.pdf#page=13), e estão nas fichas de jogos oficiais reunidas no [piloto de descenso](PILOTO_DESCENSO_2016_2017.md). Não inferimos a colocação final de cada um na B.
+
+O [registro de conferência](serie-a-2017-presencas-e-transicao-2018.json) guarda os IDs, os rótulos observados, as páginas e hashes. Os PDFs do servidor CBF de 2017 e 2018 substituem as cópias espelhadas **somente** na referência normativa do piloto de descenso: art. 13 p. 10 em 2017 e art. 7º p. 7 em 2018. Não são republicados aqui. Nenhuma diferença de posição ou pontuação foi introduzida; elegibilidade para o índice, resultados homologados, pesos e autorização do ranking não mudam.

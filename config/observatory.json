@@ -771,6 +771,19 @@
       "identity_source_ids": [
         "cbf-csa-2019"
       ]
+    },
+    {
+      "id": "ponte_preta",
+      "name": "Ponte Preta",
+      "official_name": "Associação Atlética Ponte Preta",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Campinas",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-ponte-preta-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -1417,6 +1430,13 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20249",
       "publisher": "CBF",
       "note": "Ficha CBF confirma a UF do clube. A competição da ficha não acrescenta campanha, pontos ou elegibilidade ao IGFB.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-ponte-preta-identidade",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/sub-17/ponte-preta-completa-125-anos",
+      "publisher": "CBF",
+      "note": "Identifica Associação Atlética Ponte Preta, de Campinas-SP. Consulta editorial; não homologa campanha ou pontuação.",
       "checked_on": "2026-12-12"
     }
   ],

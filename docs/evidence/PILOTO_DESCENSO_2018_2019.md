@@ -2,7 +2,7 @@
 
 ## 2018: duas classificações observadas, mesmo conjunto
 
-O [REC CBF de 2018, em espelho](https://www.srgoool.com.br/downloads.php?id_anexo=1282), art. **7º**, prevê que os quatro últimos descem à Série B de 2019. O art. 8º trata de condição de jogo. A coluna CBF representa os números hoje publicados na [tabela da competição](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018?doc=Tabela+Detalhada). A coluna RSSSF preserva os números e a ordem do arquivo de pesquisa, sem reescrever a fonte. O vínculo é feito pelo mesmo ID candidato, não pela igualdade de posições entre as fontes.
+O [REC de 2018 no servidor da CBF](https://conteudo.cbf.com.br/cdn/201802/20180215120825_0.pdf#page=7), art. **7º**, prevê que os quatro últimos descem à Série B de 2019. O art. 8º trata de condição de jogo. A coluna CBF representa os números hoje publicados na [tabela da competição](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018?doc=Tabela+Detalhada). A coluna RSSSF preserva os números e a ordem do arquivo de pesquisa, sem reescrever a fonte. O vínculo é feito pelo mesmo ID candidato, não pela igualdade de posições entre as fontes.
 
 | Clube | Posição / pontos no arquivo | Posição / pontos publicados pela CBF | Presença nominal na B 2019 |
 |---|---:|---:|---|
