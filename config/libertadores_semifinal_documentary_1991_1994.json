@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1991,
+      "edition_id": "libertadores:1991",
+      "independent_url": "https://www.rsssf.org/sacups/copa91.html",
+      "independent_sha256": "d4ed667797444939a4f8e7e59e4c0f537cba407d219730f482edda3ae8d7c0d7",
+      "ties": [
+        {
+          "winner": {
+            "name": "Colo-Colo",
+            "country": "CL"
+          },
+          "eliminated": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://memoriacolocolina.cl/wp-content/uploads/2021/05/la-epoca-cc-campeon.pdf#page=9"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "eliminated": {
+            "name": "Atlético Nacional",
+            "country": "CO"
+          },
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://biblioarchivo.bogota.gov.co/opac-tmpl/IMG_CINEP1/DJ0301-1991-1S-1.pdf#page=71"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "edition_id": "libertadores:1992",
+      "independent_url": "https://www.rsssf.org/sacups/copa92.html",
+      "independent_sha256": "025d81e00e322376fd29ca2caa632f0cbb11cdca626bbf3d3d6b633d69e6b518",
+      "ties": [
+        {
+          "winner": "sao_paulo",
+          "eliminated": {
+            "name": "Barcelona SC",
+            "country": "EC"
+          },
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            0,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/campeao-da-conmebol-libertadores-de-1992/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Newell’s Old Boys",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "América de Cali",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            1
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": [
+            11,
+            10
+          ],
+          "source_urls": [
+            "https://digital.la84.org/digital/api/collection/p17103coll31/id/22176/download#page=1",
+            "https://www.saopaulofc.net/a-primeira-copa-libertadores-do-tricolor/"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "edition_id": "libertadores:1993",
+      "independent_url": "https://www.rsssf.org/sacups/copa93.html",
+      "independent_sha256": "1803bdda500c726aa435d030af1a97781fc86ec6e534b2564d17cab60f9ad651",
+      "ties": [
+        {
+          "winner": "sao_paulo",
+          "eliminated": {
+            "name": "Cerro Porteño",
+            "country": "PY"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/campeao-da-conmebol-libertadores-de-1993/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Universidad Católica",
+            "country": "CL"
+          },
+          "eliminated": {
+            "name": "América de Cali",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://cruzados.cl/news/detail/america-de-cali-vuelve-a-la-copa-luego-de-once-anos/"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "edition_id": "libertadores:1994",
+      "independent_url": "https://www.rsssf.org/sacups/copa94.html",
+      "independent_sha256": "8a7fb07c04f465124eb2550c9c51c1eca7d76697c4a4adc90bbd0ce6c0a40f46",
+      "ties": [
+        {
+          "winner": "sao_paulo",
+          "eliminated": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": [
+            4,
+            3
+          ],
+          "source_urls": [
+            "https://www.saopaulofc.net/enciclopedia-clube-lista-de-jogos/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Vélez Sarsfield",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Junior de Barranquilla",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            2
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "source_urls": [
+            "https://velez.com.ar/junta-historica/notas/2019/08/29/145923_campeon-de-america-25-anos-de-gloria",
+            "https://velez.com.ar/futbol/notas/2017/10/08/205104_definiciones-desde-el-punto-de-penal"
+          ]
+        }
+      ]
+    }
+  ]
+}
