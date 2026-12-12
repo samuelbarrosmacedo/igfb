@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presence_2015_and_transition_2016",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2015": {
+      "publisher": "CBF",
+      "hosting": "third_party_mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=16",
+      "sha256": "66df391952e6f3067735048d8ce1d6219a6dc52c4aad7c493e47196f38e5d6ab",
+      "annex_page": 16
+    },
+    "b2016": {
+      "publisher": "CBF",
+      "hosting": "third_party_mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1188#page=13",
+      "sha256": "bdeaa90868dd56b09a73c4115aa51f7a4acdd90e1fea97c0e3c7905ec922d1b6",
+      "annex_page": 13
+    },
+    "transitions": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015",
+      "observed_html_sha256": "91de63a980dcd229447140c76dcfb0bb7b5986a97348df9a5344a83d043f383b"
+    },
+    "b2015_rsssf": {
+      "publisher": "RSSSF",
+      "url": "https://www.rsssf.org/tablesb/braz2015.html",
+      "observed_html_sha256": "fe2a374df3dab72ccae973b089b66670990adc20a69cfcd3b5ad296f1bc82383"
+    },
+    "b2015_cbf_mirror": {
+      "publisher": "SóEsporte, reprodução atribuída à CBF",
+      "url": "https://soesporte.com.br/resultado-oficial-do-brasileiro-serie-b-2015/",
+      "observed_html_sha256": "082b474ae3985a806797d4e2394598312594712045f3afc42c61f82371a6cd1a"
+    }
+  },
+  "2015_serie_a_presence": {
+    "edition_id": "brasileirao:2015",
+    "evidence_id": "rsssf-a-2015",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2015.htm",
+    "sha256": "9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5",
+    "club_editions": [
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "source_label": "Atlético",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "avai",
+        "source_label": "Avaí",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "chapecoense",
+        "source_label": "Chapecoense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "source_label": "Goiás",
+        "uf": "GO",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "joinville",
+        "source_label": "Joinville",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "source_label": "Palmeiras",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ponte_preta",
+        "source_label": "Ponte Preta",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "source_label": "Sport Recife",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "source_label": "Vasco da Gama",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "b2015_promoted": [
+    {
+      "club_id": "botafogo",
+      "position": 1,
+      "points": 72,
+      "played": 38
+    },
+    {
+      "club_id": "santa_cruz",
+      "position": 2,
+      "points": 67,
+      "played": 38
+    },
+    {
+      "club_id": "vitoria",
+      "position": 3,
+      "points": 66,
+      "played": 38
+    },
+    {
+      "club_id": "america_mg",
+      "position": 4,
+      "points": 65,
+      "played": 38
+    }
+  ],
+  "a2015_to_b2016": [
+    {
+      "club_id": "avai",
+      "position": 17,
+      "points_in_archive": 42
+    },
+    {
+      "club_id": "vasco",
+      "position": 18,
+      "points_in_archive": 41
+    },
+    {
+      "club_id": "goias",
+      "position": 19,
+      "points_in_archive": 38
+    },
+    {
+      "club_id": "joinville",
+      "position": 20,
+      "points_in_archive": 31
+    }
+  ],
+  "identity_scope": {
+    "documentary_edition_only": [
+      "figueirense",
+      "joinville"
+    ],
+    "resolver_policy_changed": false
+  },
+  "a2016_annex_provenance_disagreements": [
+    {
+      "club_id": "america_mg",
+      "printed": "A",
+      "observed": "B"
+    },
+    {
+      "club_id": "ponte_preta",
+      "printed": "B",
+      "observed": "A"
+    }
+  ]
+}
