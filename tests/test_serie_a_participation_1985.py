@@ -11,7 +11,7 @@ class Participation1985Test(unittest.TestCase):
         report = build_review()
         rows = {r["match_name"]: r for r in report["participants"]}
         self.assertEqual(len(rows), 44)
-        self.assertEqual(report["mapped_count"], 18)
+        self.assertEqual(report["mapped_count"], 19)
         self.assertEqual(report["entry_route_counts"],
                          {"source_historical_ranking": 20, "prior_taca_cbf": 2, "state_roster": 22})
         self.assertEqual({name: r["source_group"] for name, r in rows.items()
@@ -26,6 +26,9 @@ class Participation1985Test(unittest.TestCase):
         self.assertIsNone(rows["Flamengo-PI"]["club_id"])
         self.assertEqual(rows["Botafogo-RJ"]["club_id"], "botafogo")
         self.assertIsNone(rows["Botafogo-PB"]["club_id"])
+        self.assertEqual((rows["Bangu"]["club_id"], rows["Bangu"]["source_group"],
+                          rows["Bangu"]["entry_route"]), ("bangu", "D", "state_roster"))
+        self.assertIs(rows["Bangu"]["approved"], False)
         self.assertNotEqual(rows["Vila Nova-GO"]["source_uf"], rows["Villa Nova-MG"]["source_uf"])
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)

@@ -263,6 +263,13 @@ def review_lines(lines, catalog_ids):
     rows = [{**roster[name], "match_name": name, "source_group": key, "source_table_name": literal,
              "status": "candidate_requires_review", "approved": False}
             for key, (table, _) in groups.items() for name, literal in table.items()]
+    bangu = next((row for row in rows if row["match_name"] == "Bangu"), None)
+    coords = ("source_name", "source_location", "source_uf", "source_group", "source_table_name", "entry_route", "club_id")
+    if bangu is None or tuple(bangu.get(k) for k in coords) != (
+        "Bangu AC", "Rio de Janeiro-RJ", "RJ", "D", "Bangu", "state_roster", None
+    ):
+        raise ValueError("Coordenada de identidade do Bangu em 1985 divergente")
+    bangu.update(club_id="bangu", identity_evidence_url="https://www.fferj.com.br/Noticias/View/21454")
     ids = [r["club_id"] for r in rows if r["club_id"] is not None]
     if len(rows) != len(members) or len(set(ids)) != len(ids) or not set(ids) <= catalog_ids:
         raise ValueError("ID canônico ou clube repetido/inválido")

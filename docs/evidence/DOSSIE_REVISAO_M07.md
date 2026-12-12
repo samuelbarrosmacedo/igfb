@@ -14,7 +14,7 @@ dados homologados. Brasileiro a partir de 1971; torneios anteriores ficam fora d
 | --- | --- | --- |
 | Campeões da Série A | [Lote homologado](REVISAO_CAMPEOES_SERIE_A.md), sem estender a aprovação ao restante. | 1987 é tratado à parte: convenção metodológica Flamengo não equivale à atribuição oficial/legal a Sport. |
 | Vices da Série A | 54 [resultados conferidos](FILA_VICES_SERIE_A.md), dos quais 54 com aceite documental interno reproduzido. | 1987 segue separado. A cobertura interna não altera a base pública, a pontuação ou o ranking. |
-| Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 577 vínculos existentes, 485 propostas, 35 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
+| Participação ordinária | 470 vínculos modernos e 1097 ocorrências históricas: 579 vínculos existentes, 503 propostas, 15 em aberto. | Validar identidades e elegibilidade; não converter vínculos nem propostas em participações homologadas. |
 | [Descensos Série A → B](PILOTO_DESCENSO_2006_2007.md) | 90/90 presenças seguintes com fonte primária; 86 casos com regulamento original da A, 4 corroborados somente pelo regulamento da B seguinte. | Regulamento original da A ainda pendente: 2007. Decidir os casos administrativos e a regra da penalidade separadamente. |
 | [Copa do Brasil](FILA_FINAIS_COPA_DO_BRASIL.md) | 37 finais e 74 resultados validados internamente (1989–2025). São 31 finais com IDs de catálogo para ambos os clubes e 6 finais do lote separado com [vínculos editoriais verificados](COPA_DO_BRASIL_FINAIS_HISTORICAS_IDENTIDADES_PENDENTES.md). | Os vínculos não promovem resultado ao ranking. Nenhuma pontuação ou publicação de ranking autorizada. |
 | [Libertadores](LIBERTADORES_FINAIS_1971_1980.md) | 55 finais no acervo e 41 resultados de clubes brasileiros com aceite interno reproduzido (23 campeões e 18 vices). | O total de finais no acervo não equivale ao total de clubes brasileiros. Sem publicação, pontos ou mudança de ranking. |
@@ -416,7 +416,7 @@ Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: 
 
 O denominador cobre as 23 edições de 2003 a 2025. O recorte de 1971 a 2002 fica fora deste lote, com formatos e situações administrativas a examinar por edição. As auditorias de [1994 a 1996](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1994_1996.md), [1997 a 1999](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1997_1999.md) e [2000 a 2002](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_2000_2002.md) distinguem fase alcançada, classificação para a Libertadores e ordem final da edição. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
-Cinco propostas históricas de 1980 estão na [conferência dos grupos A e B](IDENTIDADES_SERIE_A_1980_GRUPOS_A_B.md); outras cinco de 1982 foram cruzadas nos [grupos G e H](IDENTIDADES_SERIE_A_1982_GRUPOS_G_H.md). As 54 ocorrências únicas de 1976 têm identidade existente ou proposta, após cruzar as [agendas e partidas documentadas](VINCULOS_HISTORICOS_1975_1976.md#fechamento-das-identidades-de-1976) com a imprensa contemporânea. As 48 ocorrências de 1986 foram conferidas no [dossiê de ingressos](IDENTIDADES_SERIE_A_1986_INGRESSOS.md), separando os quatro clubes que avançaram do paralelo. Nenhum vínculo altera elegibilidade.
+As 44 ocorrências de 1980 têm vínculo ou proposta após o [fechamento da Taça de Ouro](PILOTO_PARTICIPACOES_SERIE_A_1980.md#fechamento-de-identidade); outras cinco de 1982 foram cruzadas nos [grupos G e H](IDENTIDADES_SERIE_A_1982_GRUPOS_G_H.md). As 54 ocorrências únicas de 1976 têm identidade existente ou proposta, após cruzar as [agendas e partidas documentadas](VINCULOS_HISTORICOS_1975_1976.md#fechamento-das-identidades-de-1976) com a imprensa contemporânea. As 48 ocorrências de 1986 foram conferidas no [dossiê de ingressos](IDENTIDADES_SERIE_A_1986_INGRESSOS.md), separando os quatro clubes que avançaram do paralelo. A [revisão de 1985](PILOTO_PARTICIPACOES_SERIE_A_1985.md#fechamento-de-identidade) também identificou as 44 ocorrências e preservou a rota do Uberlândia pela Taça CBF. Nenhum vínculo altera elegibilidade.
 
 ## Fila finita de participação ordinária: 2020–2025
 
@@ -447,11 +447,11 @@ tem efeito sobre pontuação. Vincular só com prova de identidade da época; ma
 
 | Temporada | Ocorrências | Vínculos | Propostas | Em aberto |
 | --- | ---: | ---: | ---: | ---: |
-| 1980 | 44 | 19 | 15 | 10 |
-| 1985 | 44 | 18 | 16 | 10 |
 | 1982 | 44 | 17 | 18 | 9 |
 | 1995 | 24 | 19 | 0 | 5 |
 | 1993 | 32 | 22 | 9 | 1 |
+| 1971 | 20 | 17 | 3 | 0 |
+| 1972 | 26 | 17 | 9 | 0 |
 
 ## Regra de aceite
 
