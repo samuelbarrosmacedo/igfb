@@ -220,6 +220,13 @@ test("Final do Catarinense mostra os dois clubes e a fonte da federação", asyn
   await expect(results.getByText("Barra FC", { exact: true })).toBeVisible();
   await expect(results.getByText("Chapecoense", { exact: true })).toBeVisible();
   await expect(page.locator('a[href^="https://fcf.com.br/barra-fc-e-o-campeao"]')).toHaveCount(1);
+  await page.getByRole("combobox", { name: "Temporada" }).selectOption("catarinense:2025");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Catarinense · 2025");
+  await expect(results.getByRole("link", { name: "Avaí", exact: true })).toBeVisible();
+  await expect(results.getByRole("link", { name: "Chapecoense", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
+    .toHaveAttribute("href", "https://fcf.com.br/avai-e-o-campeao-do-catarinense-fort-atacadista-2025/");
+
 });
 
 test("ficha editorial de São José-RS mostra fonte sem sugerir pontuação", async ({ page }) => {
