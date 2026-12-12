@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_regulatory_roster_2018_2025",
+  "total_club_editions": 160,
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "origin_conflicts": [
+    {
+      "year": 2023,
+      "clubs": [
+        "botafogo",
+        "goias"
+      ],
+      "printed_prior_division": "B",
+      "corroborated_prior_division": "A",
+      "source_urls": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2022",
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2022"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "year": 2018,
+      "edition_id": "brasileirao:2018",
+      "regulation": {
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1282#page=14",
+        "observed_pdf_sha256": "4944836649ff28c3e4643ad36c6f54657aa691482ff6d748eaa688d15e3874a2",
+        "annex_page": 14,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "america_mg",
+          "source_label": "América",
+          "uf": "MG",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Atlético",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "chapecoense",
+          "source_label": "Chapecoense",
+          "uf": "SC",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cruzeiro",
+          "source_label": "Cruzeiro",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "parana",
+          "source_label": "Paraná",
+          "uf": "PR",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sport",
+          "source_label": "Sport",
+          "uf": "PE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco da Gama",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vitoria",
+          "source_label": "Vitória",
+          "uf": "BA",
+          "prior_division": "A"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "edition_id": "brasileirao:2019",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2019.pdf#page=14",
+        "observed_pdf_sha256": "f568f959612f097143b177b43cebd4c1124bf7774af1586239618f3d74e7a4e2",
+        "annex_page": 14,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athletico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "avai",
+          "source_label": "Avaí",
+          "uf": "SC",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "chapecoense",
+          "source_label": "Chapecoense",
+          "uf": "SC",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cruzeiro",
+          "source_label": "Cruzeiro",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "csa",
+          "source_label": "CSA",
+          "uf": "AL",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "goias",
+          "source_label": "Goiás",
+          "uf": "GO",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco da Gama",
+          "uf": "RJ",
+          "prior_division": "A"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "edition_id": "brasileirao:2020",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2020.pdf#page=16",
+        "observed_pdf_sha256": "03ae1eed73bdc08a52615db5dfcd2d3ceb0628fee9f0eb6f4f042600dcd82833",
+        "annex_page": 16,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athelico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_go",
+          "source_label": "Atlético",
+          "uf": "GO",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Bragantino",
+          "uf": "SP",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "coritiba",
+          "source_label": "Coritiba",
+          "uf": "PR",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "goias",
+          "source_label": "Goiás",
+          "uf": "GO",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sport",
+          "source_label": "Sport",
+          "uf": "PE",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco da Gama",
+          "uf": "RJ",
+          "prior_division": "A"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "edition_id": "brasileirao:2021",
+      "regulation": {
+        "url": "https://www.gremiopedia.com/images/e/e0/Regulamento_do_Campeonato_Brasileiro_de_Futebol_de_2021.pdf#page=14",
+        "observed_pdf_sha256": "05167af51650c152d4339c179b7810016736f947de10558faf7f11cd22ce113f",
+        "annex_page": 14,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "america_mg",
+          "source_label": "América",
+          "uf": "MG",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athletico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_go",
+          "source_label": "Atlético-GO",
+          "uf": "GO",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético-MG",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Red Bull Bragantino",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "chapecoense",
+          "source_label": "Chapecoense",
+          "uf": "SC",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cuiaba",
+          "source_label": "Cuiabá",
+          "uf": "MT",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "juventude",
+          "source_label": "Juventude",
+          "uf": "RS",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sport",
+          "source_label": "Sport",
+          "uf": "PE",
+          "prior_division": "A"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "edition_id": "brasileirao:2022",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2022.pdf#page=13",
+        "observed_pdf_sha256": "3cc3d8388ba69bea86be1bf61b06c163a4f7c8343cd0c6893f1cd07420877a44",
+        "annex_page": 13,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "america_mg",
+          "source_label": "América",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athletico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_go",
+          "source_label": "Atlético-GO",
+          "uf": "GO",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético-MG",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "avai",
+          "source_label": "Avaí",
+          "uf": "SC",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Red Bull Bragantino",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "coritiba",
+          "source_label": "Coritiba",
+          "uf": "PR",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "cuiaba",
+          "source_label": "Cuiabá",
+          "uf": "MT",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "goias",
+          "source_label": "Goiás",
+          "uf": "GO",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "juventude",
+          "source_label": "Juventude",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "edition_id": "brasileirao:2023",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2023.pdf#page=13",
+        "observed_pdf_sha256": "a911a2d948721a314d486a9ceb39dd395cfa52a5ae8b301eef29956e5cbd70a0",
+        "annex_page": 13,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "america_mg",
+          "source_label": "América",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athletico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético-MG",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Red Bull Bragantino",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "coritiba",
+          "source_label": "Coritiba",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cruzeiro",
+          "source_label": "Cruzeiro",
+          "uf": "MG",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "cuiaba",
+          "source_label": "Cuiabá",
+          "uf": "MT",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "goias",
+          "source_label": "Goiás",
+          "uf": "GO",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco",
+          "uf": "RJ",
+          "prior_division": "B"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "edition_id": "brasileirao:2024",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2024.pdf#page=17",
+        "observed_pdf_sha256": "d92db9ada1f15f008def5748e5a438dad73c7db53d9b2cd524bee6f47497a9d9",
+        "annex_page": 17,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "athletico_pr",
+          "source_label": "Athletico",
+          "uf": "PR",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "atletico_go",
+          "source_label": "Atlético-GO",
+          "uf": "GO",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético-MG",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Red Bull Bragantino",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "criciuma",
+          "source_label": "Criciúma",
+          "uf": "SC",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "cruzeiro",
+          "source_label": "Cruzeiro",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cuiaba",
+          "source_label": "Cuiabá",
+          "uf": "MT",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "juventude",
+          "source_label": "Juventude",
+          "uf": "RS",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vitoria",
+          "source_label": "Vitória",
+          "uf": "BA",
+          "prior_division": "B"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "edition_id": "brasileirao:2025",
+      "regulation": {
+        "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2025.pdf#page=17",
+        "observed_pdf_sha256": "e7ae651b98d2ac8b2ede37bff210d21dcbecbd921514db8d5d49969f465001b1",
+        "annex_page": 17,
+        "publisher": "CBF",
+        "hosting": "third_party_copy"
+      },
+      "clubs": [
+        {
+          "club_id": "atletico_mg",
+          "source_label": "Atlético-MG",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bahia",
+          "source_label": "Bahia",
+          "uf": "BA",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "botafogo",
+          "source_label": "Botafogo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "bragantino",
+          "source_label": "Red Bull Bragantino",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "ceara",
+          "source_label": "Ceará",
+          "uf": "CE",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "corinthians",
+          "source_label": "Corinthians",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "cruzeiro",
+          "source_label": "Cruzeiro",
+          "uf": "MG",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "flamengo",
+          "source_label": "Flamengo",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fluminense",
+          "source_label": "Fluminense",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "fortaleza",
+          "source_label": "Fortaleza",
+          "uf": "CE",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "gremio",
+          "source_label": "Grêmio",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "internacional",
+          "source_label": "Internacional",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "juventude",
+          "source_label": "Juventude",
+          "uf": "RS",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "mirassol",
+          "source_label": "Mirassol",
+          "uf": "SP",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "palmeiras",
+          "source_label": "Palmeiras",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "santos",
+          "source_label": "Santos",
+          "uf": "SP",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "sao_paulo",
+          "source_label": "São Paulo",
+          "uf": "SP",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "sport",
+          "source_label": "Sport",
+          "uf": "PE",
+          "prior_division": "B"
+        },
+        {
+          "club_id": "vasco",
+          "source_label": "Vasco",
+          "uf": "RJ",
+          "prior_division": "A"
+        },
+        {
+          "club_id": "vitoria",
+          "source_label": "Vitória",
+          "uf": "BA",
+          "prior_division": "A"
+        }
+      ]
+    }
+  ]
+}
