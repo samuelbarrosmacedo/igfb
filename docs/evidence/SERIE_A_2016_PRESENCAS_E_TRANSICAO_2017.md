@@ -1,0 +1,14 @@
+# Série A 2016: presença de 20 clubes e transição para 2017
+
+O [Anexo A do REC da CBF, p. 16, preservado em espelho](https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=16) e a [classificação final arquivada pelo RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2016.htm) coincidem em 20 de 20 clubes. O anexo distingue Atlético-MG de Atlético-PR e identifica Santa Cruz-PE e Figueirense-SC pelo nome completo e pela UF. Esses dois vínculos são documentais para este recorte; a regra geral de identidade no catálogo e as demais temporadas não foram alteradas.
+
+O anexo confirma quem disputou 2016, mas não é fonte suficiente para a divisão de origem: traz América-MG como A e Ponte Preta como B. O [balanço oficial da CBF de dezembro de 2015](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015) confirma América-MG entre os quatro acessos; Ponte Preta já aparece na Série A em 2015. Preservamos o valor impresso sem tratá-lo como origem confirmada.
+
+A tabela histórica registra 38 jogos para 18 clubes e 37 para Atlético-MG e Chapecoense. Na rodada final não houve partida entre os dois: a [notícia contemporânea da CBF, em captura preservada](https://web.archive.org/web/20161221162839id_/http://www.cbf.com.br/noticias/campeonato-brasileiro-serie-a/botafogo-e-atletico-pr-conquistam-vaga-no-g-6) distingue a não realização de um duplo W.O. administrativo. A [comunicação do Atlético](https://atletico.com.br/atletico-termina-brasileiro-em-4o-lugar-com-artilheiro-e-2o-melhor-ataque/) também confirma que não houve jogo. O registro não cria placar, 38º jogo disputado ou pontos.
+
+## Transição de divisão
+
+- **B2016 → A2017.** A [Federação Goiana de Futebol](https://www.fgf.esp.br/pt/noticias/view.php?q=18263) e o [arquivo RSSSF](https://www.rsssf.org/tablesb/braz2016.html) coincidem nos quatro acessos: Atlético-GO (76), Avaí (66), Vasco (65) e Bahia (63). São exatamente os clubes com origem Série B no [Anexo A da Série A 2017, p. 15](https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf#page=15).
+- **A2016 → B2017.** Internacional, Figueirense, Santa Cruz e América-MG, últimas quatro posições da tabela arquivada de 2016, são os quatro de origem Série A no [Anexo A da B2017, p. 13](https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf#page=13), também presentes nas fichas oficiais do [piloto de descenso](PILOTO_DESCENSO_2016_2017.md). O arquivo registra 31 pontos para o Santa Cruz; a imprensa relatou redução posterior para 28 pelo STJD. Sem a decisão primária, preservamos os dois números em campos separados e não atribuímos causa ao descenso.
+
+O [registro estruturado](serie-a-2016-presencas-e-transicao-2017.json) preserva procedência, hashes observados e rótulos do anexo. Isso completa 200 presenças documentais entre 2016 e 2025, em registros separados. Não altera classificação, homologações, pesos, elegibilidade ou ranking do IGFB.
