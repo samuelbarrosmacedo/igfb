@@ -1,0 +1,369 @@
+{
+  "scope": "factual_transitions_no_points",
+  "editions": [
+    {
+      "year": 2010,
+      "destination_year": 2011,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=17212",
+        "kind": "authority_names_four_descents",
+        "sha256": null,
+        "observed_by": "web_text_primary",
+        "clubs": [
+          "goias",
+          "gremio_barueri",
+          "guarani",
+          "vitoria"
+        ]
+      },
+      "rule": {
+        "article": 14,
+        "page": 5,
+        "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5",
+        "pilot_url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5",
+        "extraction": "ocr_p5_cbffacsimile",
+        "sha256": "8e46bfbb816f480103d9d3a58151b7694d52dc1e7f959b7db570839091dd8a2b"
+      },
+      "archive_sha256": "c91411b3495bdaf45b43fc2bd604119fe567cbb70dd6da05814d1b40dbe7208b",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Vitória",
+          "played": 38,
+          "wins": 9,
+          "draws": 15,
+          "losses": 14,
+          "goals_for": 42,
+          "goals_against": 48,
+          "points": 42,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Guarani",
+          "played": 38,
+          "wins": 8,
+          "draws": 13,
+          "losses": 17,
+          "goals_for": 33,
+          "goals_against": 53,
+          "points": 37,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Goiás",
+          "played": 38,
+          "wins": 8,
+          "draws": 9,
+          "losses": 21,
+          "goals_for": 41,
+          "goals_against": 68,
+          "points": 33,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Grêmio Prudente",
+          "played": 38,
+          "wins": 7,
+          "draws": 10,
+          "losses": 21,
+          "goals_for": 39,
+          "goals_against": 64,
+          "points": 28,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "vitoria",
+          "cbf_id": "20018",
+          "label": "Vitória",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2011/vila-nova-x-vitoria/765649?view=escalacao",
+          "sha256": "0f7f91d28df4aadba54af2579409a6471a2c90bbfc7279ed383799c3b7083f00",
+          "source_kind": "cbf_fixture",
+          "page_title": "VIL X VIT ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2011 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "guarani",
+          "cbf_id": "20024",
+          "label": "Guarani",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2011/guarani-x-portuguesa/765683?view=escalacao",
+          "sha256": "e854bbbcd309d2f427670d2b2cbbef27161056f59dfa6aebcc8a4e10881479e8",
+          "source_kind": "cbf_fixture",
+          "page_title": "GUA X POR ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2011 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "goias",
+          "cbf_id": "20028",
+          "label": "Goiás",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2011/asa-x-goias/765670?view=documentos",
+          "sha256": "aa4746135c14908bb1e66d1bddaa28d74d2304530c954922d22c366191dd54b1",
+          "source_kind": "cbf_fixture",
+          "page_title": "ASA X GOI ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2011 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "gremio_barueri",
+          "cbf_id": "21925",
+          "label": "Grêmio Barueri",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2011/gremio-barueri-x-abc-f-c/765806?view=escalacao",
+          "sha256": "caff739de7ffa88d0bea06f6d9e3758f19958b8c4a759bd4567743bc4455c68b",
+          "source_kind": "cbf_fixture",
+          "page_title": "GRÊ X ABC ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2011 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        }
+      ],
+      "identity_note": {
+        "source": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175",
+        "observed_via": "web_text",
+        "sporting_scope": "FPF confirms move from Barueri to Presidente Prudente in 2010 and return to Barueri/old name the following year",
+        "distinct_from_current_desportivo_prudente": true
+      }
+    },
+    {
+      "year": 2011,
+      "destination_year": 2012,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "CBF",
+        "url": "https://web.archive.org/web/20260618050124id_/https://www.campeoesdofutebol.com.br/anexos/regulamento_serieb_2012.pdf#page=8",
+        "kind": "official_roster_records_origin",
+        "sha256": "151372cc4ea199648d7edc5468b2966556325ba829840ac24e66a12f20316fc1",
+        "clubs": [
+          "america_mg",
+          "athletico_pr",
+          "avai",
+          "ceara"
+        ]
+      },
+      "rule": {
+        "article": 12,
+        "page": 5,
+        "url": "https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5",
+        "pilot_url": "https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_976.pdf#page=5",
+        "extraction": "ocr_p5_cbffacsimile",
+        "sha256": "697dbb9271a3778ebb5324b11c1e4562e781b403d1606d2ab8e5c2be0fbce9ea"
+      },
+      "archive_sha256": "c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Atlético-PR",
+          "played": 38,
+          "wins": 10,
+          "draws": 11,
+          "losses": 17,
+          "goals_for": 38,
+          "goals_against": 55,
+          "points": 41,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Ceará",
+          "played": 38,
+          "wins": 10,
+          "draws": 9,
+          "losses": 19,
+          "goals_for": 47,
+          "goals_against": 64,
+          "points": 39,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "América",
+          "played": 38,
+          "wins": 8,
+          "draws": 13,
+          "losses": 17,
+          "goals_for": 51,
+          "goals_against": 69,
+          "points": 37,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Avaí",
+          "played": 38,
+          "wins": 7,
+          "draws": 10,
+          "losses": 21,
+          "goals_for": 45,
+          "goals_against": 75,
+          "points": 31,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "athletico_pr",
+          "cbf_id": "20052",
+          "label": "Athletico Paranaense",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
+          "sha256": "b65c2121a4b6e0a04191eb3cef44dffb1ec141a4640509e554e5cd4dede604a3",
+          "source_kind": "cbf_fixture",
+          "page_title": "ATH X AMÉ ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "ceara",
+          "cbf_id": "20031",
+          "label": "Ceará",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
+          "sha256": "532f28f5293f3a7cb44339fb80164c31818c0086280ed10ab3140fa94e25189c",
+          "source_kind": "cbf_fixture",
+          "page_title": "AVA X CEA ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "america_mg",
+          "cbf_id": "20030",
+          "label": "América",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
+          "sha256": "b65c2121a4b6e0a04191eb3cef44dffb1ec141a4640509e554e5cd4dede604a3",
+          "source_kind": "cbf_fixture",
+          "page_title": "ATH X AMÉ ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "avai",
+          "cbf_id": "20058",
+          "label": "Avaí",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
+          "sha256": "532f28f5293f3a7cb44339fb80164c31818c0086280ed10ab3140fa94e25189c",
+          "source_kind": "cbf_fixture",
+          "page_title": "AVA X CEA ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        }
+      ],
+      "identity_note": null
+    },
+    {
+      "year": 2012,
+      "destination_year": 2013,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=13226",
+        "kind": "authority_names_four_descents",
+        "sha256": null,
+        "observed_by": "web_text_primary",
+        "clubs": [
+          "atletico_go",
+          "figueirense",
+          "palmeiras",
+          "sport"
+        ]
+      },
+      "rule": {
+        "article": 12,
+        "page": 5,
+        "url": "https://web.archive.org/web/20250421164231id_/https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5",
+        "pilot_url": "https://www.campeoesdofutebol.com.br/anexos/regulamento_seriea_2012.pdf#page=5",
+        "extraction": "verified_pdf_archived_mirror",
+        "sha256": "86ab27f6c1dbf8e9f3d3ee71d0ccc4546aded096ca0c05a91979ef6f8ceb3e1e"
+      },
+      "archive_sha256": "8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Sport",
+          "played": 38,
+          "wins": 10,
+          "draws": 11,
+          "losses": 17,
+          "goals_for": 39,
+          "goals_against": 56,
+          "points": 41,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Palmeiras",
+          "played": 38,
+          "wins": 9,
+          "draws": 7,
+          "losses": 22,
+          "goals_for": 39,
+          "goals_against": 54,
+          "points": 34,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Atlético/GO",
+          "played": 38,
+          "wins": 7,
+          "draws": 9,
+          "losses": 22,
+          "goals_for": 37,
+          "goals_against": 67,
+          "points": 30,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Figueirense",
+          "played": 38,
+          "wins": 7,
+          "draws": 9,
+          "losses": 22,
+          "goals_for": 39,
+          "goals_against": 72,
+          "points": 30,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "sport",
+          "cbf_id": "20010",
+          "label": "Sport Recife",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
+          "sha256": "324330f7d681841f1882b1464c983d5bb5930deb5796287cc75027a18ac80f44",
+          "source_kind": "cbf_fixture",
+          "page_title": "SPO X PAL ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2013 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "palmeiras",
+          "cbf_id": "20002",
+          "label": "Palmeiras",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-palmeiras/800746",
+          "sha256": "324330f7d681841f1882b1464c983d5bb5930deb5796287cc75027a18ac80f44",
+          "source_kind": "cbf_fixture",
+          "page_title": "SPO X PAL ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2013 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "atletico_go",
+          "cbf_id": "20093",
+          "label": "Atlético",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2013/sport-recife-x-atletico/800914",
+          "sha256": "3e59619f7eed95863c391589b87c4207514f9cfbdfd32797613ba01564930290",
+          "source_kind": "cbf_fixture",
+          "page_title": "SPO X ATL ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2013 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "figueirense",
+          "cbf_id": "20040",
+          "label": "Figueirense",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2013/figueirense-x-atletico/801019",
+          "sha256": "8e6ad55f3f707ae59e22c5c65d58dfa887395043849958b8a2a05d2b2f33fed5",
+          "source_kind": "cbf_fixture",
+          "page_title": "FIG X ATL ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2013 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        }
+      ],
+      "identity_note": null
+    }
+  ]
+}
