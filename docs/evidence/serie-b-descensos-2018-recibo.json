@@ -1,0 +1,103 @@
+{
+  "origin_year": 2018,
+  "destination_year": 2019,
+  "scope": "evidencia_documental_sem_pontos",
+  "sources": {
+    "regulation": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1283",
+      "sha256": "14375576fb57bb7ab8804ebbe6a61f4e87df2f5fcf556a13555e20b36ddb7b18",
+      "article": 5,
+      "pdf_page": 6
+    },
+    "origin": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2018",
+      "sha256": "8f6d74373c3588a8519893ae404caca8285b699571b8ddd5e8709ed608766b91"
+    },
+    "destination": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2019/1277",
+      "sha256": "fcc14fda2feecbcafc4e5540ff003348fcb480ae4bd9bbcff4ec8b966cb119ef"
+    },
+    "archive": {
+      "url": "https://rsssf.org/tablesb/braz2018.html",
+      "sha256": "c3df788d0ffbce94b8dc16c7690bb09459e316557cea7243573c123c5b7c6829"
+    }
+  },
+  "rows": [
+    {
+      "position": 17,
+      "archive_label": "Paysandu",
+      "cbf_label": "Paysandu",
+      "club_id": "paysandu",
+      "uf": "PA",
+      "origin_registry": 20017,
+      "destination_registry": 20017,
+      "origin_values": [
+        38,
+        10,
+        13,
+        15,
+        42,
+        53,
+        43
+      ],
+      "destination_games": 18
+    },
+    {
+      "position": 18,
+      "archive_label": "Sampaio Corrêa",
+      "cbf_label": "Sampaio Corrêa",
+      "club_id": "sampaio_correa_ma",
+      "uf": "MA",
+      "origin_registry": 20056,
+      "destination_registry": 20056,
+      "origin_values": [
+        38,
+        10,
+        8,
+        20,
+        32,
+        47,
+        38
+      ],
+      "destination_games": 18
+    },
+    {
+      "position": 19,
+      "archive_label": "Juventude",
+      "cbf_label": "Juventude",
+      "club_id": "juventude",
+      "uf": "RS",
+      "origin_registry": 20027,
+      "destination_registry": 20027,
+      "origin_values": [
+        38,
+        7,
+        14,
+        17,
+        27,
+        48,
+        35
+      ],
+      "destination_games": 18
+    },
+    {
+      "position": 20,
+      "archive_label": "Boa Esporte",
+      "cbf_label": "Boa",
+      "club_id": "boa_esporte",
+      "uf": "MG",
+      "origin_registry": 21926,
+      "destination_registry": 21926,
+      "origin_values": [
+        38,
+        7,
+        9,
+        22,
+        26,
+        49,
+        30
+      ],
+      "destination_games": 18
+    }
+  ]
+}
