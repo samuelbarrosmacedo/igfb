@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 368,
-            "unique_canonical_rows": 422,
-            "unique_edition_ids": 205,
-            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 68, "relegation_b_c": 4, "relegation_c_d": 4,
+            "internal_approved": 382,
+            "unique_canonical_rows": 436,
+            "unique_edition_ids": 209,
+            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 82, "relegation_b_c": 4, "relegation_c_d": 4,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -27,6 +27,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "a_b_2014_2017_descent_rows_replayed": 16,
             "a_b_2010_2012_descent_rows_replayed": 12,
             "a_b_2008_2009_descent_rows_replayed": 8,
+            "a_b_2003_2006_descent_rows_replayed": 14,
             "b_c_2025_descent_rows_replayed": 4,
             "c_d_2025_descent_rows_replayed": 4,
             "new_public_approvals": 0,
@@ -120,3 +121,11 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
         out = Result("club", 2007, "relegation_a_b", "relegated", "ev", True, "relegation_a_b:2007")
         with self.assertRaisesRegex(ValueError, "fora do aceite"):
             audit_batch([], [out], {"club"})
+
+    def test_2003_requires_two_teams_not_four(self):
+        title = Result("a", 2003, "brasileirao", "champion", "ev", True, "brasileirao:2003")
+        drops = [Result(c, 2003, "relegation_a_b", "relegated", "ev", True, "relegation_a_b:2003")
+                 for c in "bcde"]
+        self.assertEqual(audit_batch([title], drops[:2], set("abcde"))["internal_approved"], 2)
+        with self.assertRaisesRegex(ValueError, "dois clubes"):
+            audit_batch([title], drops, set("abcde"))

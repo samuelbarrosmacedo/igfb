@@ -1,0 +1,369 @@
+{
+  "status": "observed_not_accepted",
+  "seasons": [
+    {
+      "year": 2003,
+      "article": 15,
+      "rule_url": "https://web.archive.org/web/20060512162114id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2003.pdf#page=4",
+      "facsimile_sha256": "566a01f88e1dee089a0c2f7abc99c1d5aca2dc6238d820f33c24b1768274d50e",
+      "source_sha256": "0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f",
+      "last_rows": [
+        {
+          "position": 23,
+          "source_club": "Fortaleza",
+          "played": 46,
+          "wins": 12,
+          "draws": 13,
+          "losses": 21,
+          "goals_for": 58,
+          "goals_against": 74,
+          "points": 49,
+          "relegation_label": true
+        },
+        {
+          "position": 24,
+          "source_club": "Bahia",
+          "played": 46,
+          "wins": 12,
+          "draws": 10,
+          "losses": 24,
+          "goals_for": 59,
+          "goals_against": 92,
+          "points": 46,
+          "relegation_label": true
+        }
+      ],
+      "named_retrospective_fgf": "https://www.fgf.esp.br/pt/noticias/view.php?q=23715",
+      "presence": [
+        {
+          "id": "fortaleza",
+          "publisher": "Fortaleza",
+          "kind": "club_account",
+          "url": "https://fortaleza1918.com.br/historia/",
+          "destination_year": 2004,
+          "fixture": null
+        },
+        {
+          "id": "bahia",
+          "publisher": "Fortaleza",
+          "kind": "club_account",
+          "url": "https://fortaleza1918.com.br/historia/",
+          "destination_year": 2004,
+          "fixture": null
+        }
+      ],
+      "classification_state": "archive_positions_factual_descents_only",
+      "relegation_count": 2
+    },
+    {
+      "year": 2004,
+      "article": 18,
+      "rule_url": "https://web.archive.org/web/20060512162040id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2004.pdf#page=5",
+      "facsimile_sha256": "4dae6e2e6cdafba4e067b7f3c0ba95a3c647dfbea03a4bcfa71f9d64057028b2",
+      "source_sha256": "355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f",
+      "last_rows": [
+        {
+          "position": 21,
+          "source_club": "Criciúma",
+          "played": 46,
+          "wins": 13,
+          "draws": 11,
+          "losses": 22,
+          "goals_for": 61,
+          "goals_against": 78,
+          "points": 50,
+          "relegation_label": true
+        },
+        {
+          "position": 22,
+          "source_club": "Guarani",
+          "played": 46,
+          "wins": 11,
+          "draws": 16,
+          "losses": 19,
+          "goals_for": 43,
+          "goals_against": 55,
+          "points": 49,
+          "relegation_label": true
+        },
+        {
+          "position": 23,
+          "source_club": "Vitória",
+          "played": 46,
+          "wins": 13,
+          "draws": 9,
+          "losses": 24,
+          "goals_for": 68,
+          "goals_against": 87,
+          "points": 48,
+          "relegation_label": true
+        },
+        {
+          "position": 24,
+          "source_club": "Grêmio",
+          "played": 46,
+          "wins": 9,
+          "draws": 12,
+          "losses": 25,
+          "goals_for": 60,
+          "goals_against": 80,
+          "points": 39,
+          "relegation_label": true
+        }
+      ],
+      "named_retrospective_fgf": "https://www.fgf.esp.br/pt/noticias/view.php?q=23715",
+      "presence": [
+        {
+          "id": "criciuma",
+          "publisher": "FGF",
+          "kind": "fgf_retro_br_b_2005",
+          "url": "https://fgf.esp.br/pt/noticias/view.php?q=23609",
+          "destination_year": 2005,
+          "fixture": null
+        },
+        {
+          "id": "guarani",
+          "publisher": "Guarani",
+          "kind": "club_account",
+          "url": "https://guaranifc.com.br/futebol-profissional/gremio-x-guarani-dados-e-informacoes-do-confronto/",
+          "destination_year": 2005,
+          "fixture": null
+        },
+        {
+          "id": "vitoria",
+          "publisher": "FGF",
+          "kind": "fgf_retro_br_b_2005",
+          "url": "https://fgf.esp.br/pt/noticias/view.php?q=23609",
+          "destination_year": 2005,
+          "fixture": null
+        },
+        {
+          "id": "gremio",
+          "publisher": "Guarani",
+          "kind": "club_account",
+          "url": "https://guaranifc.com.br/futebol-profissional/gremio-x-guarani-dados-e-informacoes-do-confronto/",
+          "destination_year": 2005,
+          "fixture": null
+        }
+      ],
+      "classification_state": "archive_positions_factual_descents_only",
+      "relegation_count": 4
+    },
+    {
+      "year": 2005,
+      "article": 14,
+      "rule_url": "https://web.archive.org/web/20060512162126id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2005.pdf#page=4",
+      "facsimile_sha256": "b047448804063c5f11a05280982a521c33bbd35c89ab03f6cf6e42fe53256a9c",
+      "source_sha256": "af01cb9741fba0c210a229184fd28e78f4961d0d82edf1ddbbbf6f8b54161e65",
+      "last_rows": [
+        {
+          "position": 19,
+          "source_club": "Coritiba",
+          "played": 42,
+          "wins": 13,
+          "draws": 10,
+          "losses": 19,
+          "goals_for": 51,
+          "goals_against": 60,
+          "points": 49,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Atlético-MG",
+          "played": 42,
+          "wins": 13,
+          "draws": 8,
+          "losses": 21,
+          "goals_for": 54,
+          "goals_against": 59,
+          "points": 47,
+          "relegation_label": true
+        },
+        {
+          "position": 21,
+          "source_club": "Paysandu",
+          "played": 42,
+          "wins": 12,
+          "draws": 5,
+          "losses": 25,
+          "goals_for": 63,
+          "goals_against": 92,
+          "points": 41,
+          "relegation_label": true
+        },
+        {
+          "position": 22,
+          "source_club": "Brasiliense",
+          "played": 42,
+          "wins": 10,
+          "draws": 11,
+          "losses": 21,
+          "goals_for": 47,
+          "goals_against": 67,
+          "points": 41,
+          "relegation_label": true
+        }
+      ],
+      "named_retrospective_fgf": "https://www.fgf.esp.br/pt/noticias/view.php?q=22746",
+      "presence": [
+        {
+          "id": "coritiba",
+          "publisher": "Ceará",
+          "kind": "club_account",
+          "url": "https://midia.cearasc.com/noticia/contra-o-coritiba-e-dentro-de-casa-ceara-mantem-se",
+          "destination_year": 2006,
+          "fixture": null
+        },
+        {
+          "id": "atletico_mg",
+          "publisher": "Atlético",
+          "kind": "club_account",
+          "url": "https://atletico.com.br/seja-bem-vindo-professor-levir/",
+          "destination_year": 2006,
+          "fixture": null
+        },
+        {
+          "id": "paysandu",
+          "publisher": "CBF",
+          "kind": "organizer_retro",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-b/paysandu-vence-o-re-pa-pela-serie-b-do-brasileirao-com-gol-de-heroi-improvavel",
+          "destination_year": 2006,
+          "fixture": null
+        },
+        {
+          "id": "brasiliense",
+          "publisher": "Diário Oficial da União",
+          "kind": "indexed_notice",
+          "url": "https://docs.trt10.jus.br/docs/pub/pub000000763.pdf#page=47",
+          "destination_year": 2006,
+          "fixture": null
+        }
+      ],
+      "classification_state": "archive_positions_factual_descents_only",
+      "relegation_count": 4
+    },
+    {
+      "year": 2006,
+      "article": 14,
+      "rule_url": "https://web.archive.org/web/20060512162058id_/http://200.159.15.35:80/cbf/imagens/pdf/regulamento_sa2006.pdf#page=5",
+      "facsimile_sha256": "05a7c6d583ad48eae2ce9914de69319afd27d34579f55db1f062aee3dab93a53",
+      "source_sha256": "5e337da963f54a200829f045945ada5fbc96e542f58fb598c71be79b98378056",
+      "last_rows": [
+        {
+          "position": 17,
+          "source_club": "Ponte Preta",
+          "played": 38,
+          "wins": 10,
+          "draws": 9,
+          "losses": 19,
+          "goals_for": 45,
+          "goals_against": 65,
+          "points": 39,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Fortaleza",
+          "played": 38,
+          "wins": 8,
+          "draws": 14,
+          "losses": 16,
+          "goals_for": 39,
+          "goals_against": 62,
+          "points": 38,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "São Caetano",
+          "played": 38,
+          "wins": 9,
+          "draws": 9,
+          "losses": 20,
+          "goals_for": 37,
+          "goals_against": 53,
+          "points": 36,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Santa Cruz",
+          "played": 38,
+          "wins": 7,
+          "draws": 7,
+          "losses": 24,
+          "goals_for": 41,
+          "goals_against": 76,
+          "points": 28,
+          "relegation_label": true
+        }
+      ],
+      "named_retrospective_fgf": "https://fgf.esp.br/pt/noticias/view.php?q=14857",
+      "presence": [
+        {
+          "id": "ponte_preta",
+          "publisher": "CBF",
+          "kind": "fixture",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2007/gremio-barueri-futebol-ltda-x-ponte-preta/764169",
+          "destination_year": 2007,
+          "fixture": {
+            "sha256": "1e72688cd72583a90208004d9ddd0842e3aee00952a10d6dcd43c69ed294515b",
+            "title": "GRÊ X PON ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2007 | Confederação Brasileira de Futebol",
+            "teams": {
+              "21747": "Grêmio Barueri Futebol Ltda",
+              "20037": "Ponte Preta"
+            }
+          }
+        },
+        {
+          "id": "fortaleza",
+          "publisher": "CBF",
+          "kind": "fixture",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2007/vitoria-x-fortaleza/764046?view=escalacao",
+          "destination_year": 2007,
+          "fixture": {
+            "sha256": "3e7d786604ea8d3e58946c74176ec24abce4931b6ab02270e9a7b1c1d876247a",
+            "title": "VIT X FOR ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2007 | Confederação Brasileira de Futebol",
+            "teams": {
+              "20018": "Vitória",
+              "20048": "Fortaleza Esporte Clube"
+            }
+          }
+        },
+        {
+          "id": "sao_caetano",
+          "publisher": "CBF",
+          "kind": "fixture",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2007/sao-caetano-x-crb/764270",
+          "destination_year": 2007,
+          "fixture": {
+            "sha256": "a7d44bd85d07bf416dd824c8de1f9ac4ae5923b903f74fd9df9702de1dcc5746",
+            "title": "SÃO X CRB ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2007 | Confederação Brasileira de Futebol",
+            "teams": {
+              "20127": "São Caetano",
+              "20032": "CRB"
+            }
+          }
+        },
+        {
+          "id": "santa_cruz",
+          "publisher": "CBF",
+          "kind": "fixture",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2007/santa-cruz-x-coritiba/764307?view=escalacao",
+          "destination_year": 2007,
+          "fixture": {
+            "sha256": "c32a60a53eb3794dfea0fed70aad352339d06bc5a1baf4176eddc22a1463e686",
+            "title": "SAN X COR ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2007 | Confederação Brasileira de Futebol",
+            "teams": {
+              "20039": "Santa Cruz",
+              "20025": "Coritiba"
+            }
+          }
+        }
+      ],
+      "classification_state": "archive_positions_factual_descents_only",
+      "relegation_count": 4
+    }
+  ]
+}
