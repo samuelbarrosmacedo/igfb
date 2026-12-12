@@ -3,7 +3,9 @@ import unittest
 from zipfile import ZipFile
 
 from igfb_agent.public_export import build_public_data
-from igfb_agent.serie_a_participation_1981 import ARCHIVE, ROOT, _archive_lines, build_review, review_lines
+from igfb_agent.serie_a_participation_1981 import (
+    ARCHIVE, ROOT, _archive_lines, _crosscheck_current_prata_routes, build_review, review_lines,
+)
 
 
 class Participation1981Test(unittest.TestCase):
@@ -55,3 +57,24 @@ class Participation1981Test(unittest.TestCase):
         self.assertEqual(before["manifest.json"]["approved_results"], 54)
         self.assertEqual(before["ranking.json"]["ranking"], [])
         self.assertIs(before["ranking.json"]["publication_authorized"], False)
+
+
+class SerieA1981PrataPrimaryRoutesTests(unittest.TestCase):
+    def test_four_group_winners_appear_in_the_regulated_ouro_groups(self):
+        r = build_review()
+        source = r["documented_current_prata_routes"]
+        self.assertEqual(source["regulation"]["ouro_articles_pdf_pages"], [29, 30])
+        self.assertEqual(source["regulation"]["prata_article_7_pdf_page"], 37)
+        self.assertEqual([(x["prata_group"], x["ouro_group"], x["club"]) for x in source["routes"]],
+                         [("G", "F", "Bahia"), ("H", "H", "Náutico"),
+                          ("I", "J", "Palmeiras"), ("J", "L", "Uberaba")])
+        self.assertEqual(r["approved_results"], 0)
+        self.assertIs(r["ranking_authorized"], False)
+
+    def test_missing_and_swapped_groups_are_not_accepted(self):
+        entries = [dict(r) for r in build_review()["participants"] if r["entry_phase"] == 2]
+        with self.assertRaisesRegex(ValueError, "Ingressos da Prata"):
+            _crosscheck_current_prata_routes(entries[1:])
+        entries[0]["entry_group"], entries[1]["entry_group"] = entries[1]["entry_group"], entries[0]["entry_group"]
+        with self.assertRaisesRegex(ValueError, "Ingressos da Prata"):
+            _crosscheck_current_prata_routes(entries)

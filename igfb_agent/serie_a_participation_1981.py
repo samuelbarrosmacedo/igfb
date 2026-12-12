@@ -292,6 +292,30 @@ def review_lines(lines, catalog_ids):
             "approved_results": 0, "ranking_authorized": False}
 
 
+def _crosscheck_current_prata_routes(participants):
+    # Anexo I, Ouro art. 6º e Prata art. 7º: grupos de origem/destino.
+    expected = (("G", "F", "Bahia"), ("H", "H", "Náutico"),
+                ("I", "J", "Palmeiras"), ("J", "L", "Uberaba"))
+    entries = [r for r in participants if r["entry_phase"] == 2]
+    observed = {(r["entry_group"], r["group_match_label"]) for r in entries}
+    if len(entries) != len(expected) or observed != {(dest, club) for _, dest, club in expected}:
+        raise ValueError("Ingressos da Prata não coincidem com a regra e as tabelas verificadas")
+    return {
+        "scope": "ingressos_na_mesma_edicao_sem_inferencia_de_descenso",
+        "regulation": {
+            "source_url": "https://www.spfcpedia.com.br/ebooks/site/Regulamento-Campeonato-Brasileiro_1981.pdf",
+            "sha256": "5f38975c57aeee15c64c007f007c948be05e69c7deb75c93aa4a09822bb64197",
+            "ouro_articles_pdf_pages": [29, 30], "prata_article_7_pdf_page": 37,
+        },
+        "prata_table": {
+            "source_url": "https://rsssfbrasil.com/tablesae/br1981l2.htm",
+            "sha256": "67fa371d47d24e8cd67e9b133c54db463efefa5915da8b1a68b8e1b5674ce5e9",
+        },
+        "routes": [{"prata_group": src, "ouro_group": dest, "club": club}
+                   for src, dest, club in expected],
+    }
+
+
 def build_review(*, root=ROOT):
     root = Path(root)
     inventory = json.loads((root / "config/evidence_inventory.json").read_text(encoding="utf-8"))
@@ -306,9 +330,11 @@ def build_review(*, root=ROOT):
     if sha256(raw).hexdigest() != entry["sha256"]:
         raise ValueError("SHA-256 do membro não corresponde ao inventário")
     clubs = {c["id"] for c in json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))["clubs"]}
+    review = review_lines(_archive_lines(raw), clubs)
     return {"schema_version": 1, "year": YEAR, "edition_id": EDITION, "evidence_id": EVIDENCE,
             "source_url": entry["source_url"], "archived_sha256": entry["sha256"],
-            **review_lines(_archive_lines(raw), clubs)}
+            "documented_current_prata_routes": _crosscheck_current_prata_routes(review["participants"]),
+            **review}
 
 
 if __name__ == "__main__":
