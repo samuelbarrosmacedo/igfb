@@ -162,6 +162,14 @@ test("Brasileirão 2026 aparece para consulta e fica fora do ranking", async ({ 
   await expect(table.locator("tbody tr")).toHaveCount(20);
   await expect(table.getByRole("row").filter({ hasText: /Flamengo.*82/ })).toBeVisible();
   await expect(table.getByRole("row").filter({ hasText: /Chapecoense.*25/ })).toBeVisible();
+  for (const [club, difference] of [
+    ["Cruzeiro", "+11"], ["Fluminense", "+13"], ["Athletico-PR", "+6"],
+    ["Santos", "+5"], ["Corinthians", "+3"], ["Internacional", "-8"],
+  ] as const) {
+    const row = table.getByRole("row").filter({ has: page.getByRole("link", { name: club, exact: true }) });
+    await expect(row.getByRole("cell").last()).toHaveText(difference);
+  }
+
   await expect(table.getByRole("row", { name: /Remo/ }).locator("img")).toBeVisible();
   await expect(table.getByRole("row", { name: /Chapecoense/ }).locator("img")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Campeão homologado no IGFB" })).toHaveCount(0);
