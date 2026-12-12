@@ -875,6 +875,19 @@
       "identity_source_ids": [
         "fcf-joinville-50-anos-consulta"
       ]
+    },
+    {
+      "id": "abc_rn",
+      "name": "ABC",
+      "official_name": "ABC Futebol Clube",
+      "abbreviation": "ABC",
+      "state": "RN",
+      "city": "Natal",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-abc-rn-consulta"
+      ]
     }
   ],
   "competitions": [
@@ -1577,6 +1590,13 @@
       "url": "https://fcf.com.br/joinville-comemora-o-seu-cinquentenario/",
       "publisher": "FCF",
       "note": "Identifica o Joinville Esporte Clube para consulta editorial. Não homologa resultados nem acrescenta pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-abc-rn-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20042?tab=historico-de-partidas",
+      "publisher": "CBF",
+      "note": "Ficha de consulta ABC Futebol Clube em Natal/RN. A CBF usa 20042 na Série C de 2025 e na Série D de 2026. Não homologa campanha, rebaixamento ou pontuação.",
       "checked_on": "2026-12-12"
     }
   ],

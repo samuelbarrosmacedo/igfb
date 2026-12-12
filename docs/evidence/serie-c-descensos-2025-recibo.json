@@ -1,0 +1,96 @@
+{
+  "scope": "normalized_facts_and_current_capture_hashes_not_approval",
+  "year": 2025,
+  "phase": "primeira_fase",
+  "to": {
+    "serie": "D",
+    "year": 2026
+  },
+  "rsssf": {
+    "author": "Gerson Rodrigues Magalhães",
+    "derived_from": "CBF",
+    "sha256": "0e6b56163a59974f58b980730d22b1bd4341a57f16be677110f86d5a5f7bf37b"
+  },
+  "cbf_capture_sha256": "4a483b11b913c7b55bf546fa8ca022b9448d31b7afbfadde1ed750b4de5bd452",
+  "rule": {
+    "article": 6,
+    "page": 5,
+    "source_url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC%20-%20Brasileiro%20S%C3%A9rie%20C%202025.pdf#page=5",
+    "observed_via_web_page_extraction": true
+  },
+  "rows": [
+    [
+      17,
+      "Csa",
+      22,
+      19,
+      5,
+      7,
+      7,
+      21,
+      23
+    ],
+    [
+      18,
+      "Abc Fc",
+      18,
+      19,
+      2,
+      12,
+      5,
+      20,
+      25
+    ],
+    [
+      19,
+      "Retrô",
+      14,
+      19,
+      3,
+      5,
+      11,
+      7,
+      22
+    ],
+    [
+      20,
+      "Tombense",
+      14,
+      19,
+      2,
+      8,
+      9,
+      14,
+      23
+    ]
+  ],
+  "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2025/1899?documento=IMT",
+  "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2026/2040",
+  "destination_capture_sha256": "6513a06c440599018721909d97f21ee662da4abc4e870d91e1f22ec2e3c36872",
+  "registry": [
+    {
+      "club_id": "csa",
+      "cbf_start": "20045",
+      "cbf_end": "20045",
+      "destination_group": "A10"
+    },
+    {
+      "club_id": "abc_rn",
+      "cbf_start": "20042",
+      "cbf_end": "20042",
+      "destination_group": "A8"
+    },
+    {
+      "club_id": "retro_pe",
+      "cbf_start": "55531",
+      "cbf_end": "55531",
+      "destination_group": "A9"
+    },
+    {
+      "club_id": "tombense",
+      "cbf_start": "34027",
+      "cbf_end": "34027",
+      "destination_group": "A12"
+    }
+  ]
+}

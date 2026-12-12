@@ -21,7 +21,7 @@ class SerieAEditorialCrossCatalogueLinksTest(unittest.TestCase):
                             and r["source_kind"] == "archived_rsssf" for r in unresolved))
         self.assertEqual(previous, build_identity_review())
         public = build_public_data(current_year=2026)
-        self.assertEqual(len(public["clubs.json"]["clubs"]), 56)
+        self.assertEqual(len(public["clubs.json"]["clubs"]), 57)
         self.assertEqual(public["manifest.json"]["approved_results"], 54)
         self.assertIs(public["ranking.json"]["publication_authorized"], False)
         self.assertEqual(public["ranking.json"]["ranking"], [])
