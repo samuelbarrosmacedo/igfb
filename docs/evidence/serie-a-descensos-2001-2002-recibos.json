@@ -1,0 +1,297 @@
+{
+  "status": "observed_not_accepted",
+  "scope": "effective_first_phase_relegation_only",
+  "seasons": [
+    {
+      "year": 2001,
+      "origin_archive": {
+        "sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+        "url": "https://www.rsssfbrasil.com/tablesae/br2001.htm"
+      },
+      "destination_archive": {
+        "sha256": "a2b8beb76fe39e83dc91a8f5ba1ccbdbc9cfa0f9905a0999bfe862ca0761c215",
+        "url": "https://www.rsssfbrasil.com/tablesae/br2002l2.htm"
+      },
+      "regulation": {
+        "article": null,
+        "scope": "imprensa_contemporanea",
+        "url": "https://www.uol.com.br/esporte/futebol/brasileiro/2001/regulamento.htm",
+        "sha256": "9b686ddff6c097a386df90d6d9ef216b8d2ac60bc3ac3913b14f451bb00a266f"
+      },
+      "press": {
+        "url": "https://www1.folha.uol.com.br/folha/esporte/2001-campeonato_brasileiro-classificacao.shtml",
+        "sha256": "2ee0792780848b3accc8ab9e2e8ba6d437d44b81719f18a3ddc5cc2c14e18430"
+      },
+      "rows": [
+        {
+          "origin_name": "Santa Cruz",
+          "destination_name": "Santa Cruz",
+          "club_id": "santa_cruz",
+          "state": "PE",
+          "a": {
+            "rank": 25,
+            "winners": 7,
+            "draws": 6,
+            "losers": 14,
+            "games": 27,
+            "goals_for": 31,
+            "goals_against": 50,
+            "points": 27,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 4,
+            "winners": 13,
+            "draws": 8,
+            "losers": 4,
+            "games": 25,
+            "goals_for": 46,
+            "goals_against": 24,
+            "points": 47,
+            "status": "Qualified"
+          },
+          "folha_goal_difference": -17,
+          "other_differences": {
+            "goals_for": [
+              31,
+              33
+            ]
+          }
+        },
+        {
+          "origin_name": "América-MG",
+          "destination_name": "América-MG",
+          "club_id": "america_mg",
+          "state": "MG",
+          "a": {
+            "rank": 26,
+            "winners": 6,
+            "draws": 7,
+            "losers": 14,
+            "games": 27,
+            "goals_for": 32,
+            "goals_against": 46,
+            "points": 25,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 6,
+            "winners": 12,
+            "draws": 4,
+            "losers": 9,
+            "games": 25,
+            "goals_for": 49,
+            "goals_against": 36,
+            "points": 40,
+            "status": "Qualified"
+          },
+          "folha_goal_difference": -14,
+          "other_differences": {}
+        },
+        {
+          "origin_name": "Botafogo-SP",
+          "destination_name": "Botafogo-SP",
+          "club_id": "botafogo_sp",
+          "state": "SP",
+          "a": {
+            "rank": 27,
+            "winners": 6,
+            "draws": 7,
+            "losers": 14,
+            "games": 27,
+            "goals_for": 23,
+            "goals_against": 41,
+            "points": 25,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 22,
+            "winners": 8,
+            "draws": 6,
+            "losers": 11,
+            "games": 25,
+            "goals_for": 36,
+            "goals_against": 60,
+            "points": 30,
+            "status": "Relegated"
+          },
+          "folha_goal_difference": -18,
+          "other_differences": {}
+        },
+        {
+          "origin_name": "Sport Recife",
+          "destination_name": "Sport Recife",
+          "club_id": "sport",
+          "state": "PE",
+          "a": {
+            "rank": 28,
+            "winners": 5,
+            "draws": 4,
+            "losers": 18,
+            "games": 27,
+            "goals_for": 24,
+            "goals_against": 46,
+            "points": 19,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 2,
+            "winners": 15,
+            "draws": 5,
+            "losers": 5,
+            "games": 25,
+            "goals_for": 38,
+            "goals_against": 21,
+            "points": 50,
+            "status": "Qualified"
+          },
+          "folha_goal_difference": -22,
+          "other_differences": {}
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "origin_archive": {
+        "sha256": "3d320024f1f90e508a5e235584e90dac5cc2a3daf872e46da36df58bebfa1a63",
+        "url": "https://www.rsssfbrasil.com/tablesae/br2002.htm"
+      },
+      "destination_archive": {
+        "sha256": "b37025e38df56e5c5b53dd898edafa5cd7f7b6871c18ac7630162aa7db3f74aa",
+        "url": "https://www.rsssfbrasil.com/tablesae/br2003l2.htm"
+      },
+      "regulation": {
+        "article": 15,
+        "scope": "reproducao_do_regulamento_disponibilizado_pela_fpf",
+        "url": "https://www.netvasco.com.br/futebol/brasileiro2002/regulamento.html",
+        "sha256": "9aba9c424c9471d2355b56d4f24adcce79cd45530d8a3fbc45a4dbc94fe5b934"
+      },
+      "press": {
+        "url": "https://www1.folha.uol.com.br/folha/especial/2002/campeonatobrasileiro/classificacao.shtml",
+        "sha256": "89604524047ed9b66589960e6cfa9bcf1c83eb34c5d2a390587b6d644eec0581"
+      },
+      "rows": [
+        {
+          "origin_name": "Portuguesa",
+          "destination_name": "Portuguesa",
+          "club_id": "portuguesa",
+          "state": "SP",
+          "a": {
+            "rank": 23,
+            "winners": 7,
+            "draws": 6,
+            "losers": 12,
+            "games": 25,
+            "goals_for": 26,
+            "goals_against": 40,
+            "points": 27,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 13,
+            "winners": 7,
+            "draws": 9,
+            "losers": 7,
+            "games": 23,
+            "goals_for": 39,
+            "goals_against": 33,
+            "points": 30,
+            "status": "(-)"
+          },
+          "folha_goal_difference": -14,
+          "other_differences": {}
+        },
+        {
+          "origin_name": "Palmeiras",
+          "destination_name": "Palmeiras",
+          "club_id": "palmeiras",
+          "state": "SP",
+          "a": {
+            "rank": 24,
+            "winners": 6,
+            "draws": 9,
+            "losers": 10,
+            "games": 25,
+            "goals_for": 37,
+            "goals_against": 46,
+            "points": 27,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 1,
+            "winners": 13,
+            "draws": 8,
+            "losers": 2,
+            "games": 23,
+            "goals_for": 54,
+            "goals_against": 25,
+            "points": 47,
+            "status": "Qualified (-)"
+          },
+          "folha_goal_difference": -9,
+          "other_differences": {}
+        },
+        {
+          "origin_name": "Gama",
+          "destination_name": "Gama",
+          "club_id": "gama_df",
+          "state": "DF",
+          "a": {
+            "rank": 25,
+            "winners": 7,
+            "draws": 4,
+            "losers": 14,
+            "games": 25,
+            "goals_for": 30,
+            "goals_against": 39,
+            "points": 25,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 23,
+            "winners": 3,
+            "draws": 10,
+            "losers": 10,
+            "games": 23,
+            "goals_for": 28,
+            "goals_against": 41,
+            "points": 19,
+            "status": "Relegated (-)"
+          },
+          "folha_goal_difference": -9,
+          "other_differences": {}
+        },
+        {
+          "origin_name": "Botafogo",
+          "destination_name": "Botafogo",
+          "club_id": "botafogo",
+          "state": "RJ",
+          "a": {
+            "rank": 26,
+            "winners": 6,
+            "draws": 7,
+            "losers": 12,
+            "games": 25,
+            "goals_for": 24,
+            "goals_against": 39,
+            "points": 25,
+            "status": "Relegated"
+          },
+          "b": {
+            "rank": 2,
+            "winners": 11,
+            "draws": 8,
+            "losers": 4,
+            "games": 23,
+            "goals_for": 45,
+            "goals_against": 26,
+            "points": 41,
+            "status": "Qualified (-)"
+          },
+          "folha_goal_difference": -15,
+          "other_differences": {}
+        }
+      ]
+    }
+  ]
+}

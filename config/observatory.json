@@ -1213,6 +1213,19 @@
       "identity_source_ids": [
         "fpf-uniao-sao-joao-araras-2025"
       ]
+    },
+    {
+      "id": "gama_df",
+      "name": "Gama",
+      "official_name": "Sociedade Esportiva do Gama",
+      "abbreviation": "GAM",
+      "state": "DF",
+      "city": "Gama",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffdf-gama-ficha"
+      ]
     }
   ],
   "competitions": [
@@ -2097,6 +2110,13 @@
       "url": "https://futebolpaulista.com.br/Repositorio/Noticia/29168/29168_1.pdf#page=1",
       "publisher": "Federação Paulista de Futebol",
       "note": "União São João Esporte Clube de Araras. Ficha editorial; não promove vínculos históricos preexistentes.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "ffdf-gama-ficha",
+      "url": "https://ffdf.com.br/pt/clubes/view.php?q=324",
+      "publisher": "Federação de Futebol do Distrito Federal",
+      "note": "Ficha da Sociedade Esportiva do Gama, Distrito Federal. Não equipara campeonatos ou resolve o caso jurídico de 1999.",
       "checked_on": "2026-12-12"
     }
   ],
