@@ -1,0 +1,2 @@
+# Byte-exact captures; do not normalize source line endings or render text diffs.
+docs/evidence/rsssf-copa-do-brasil-*-original.bin -text -diff

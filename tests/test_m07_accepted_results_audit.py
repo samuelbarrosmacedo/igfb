@@ -9,14 +9,14 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 157,
-            "unique_canonical_rows": 211,
-            "unique_edition_ids": 119,
-            "internal_by_competition": {"brasileirao": 54, "copa_do_brasil": 62, "libertadores": 41},
-            "held_historical_cup_rows": 12,
-            "held_historical_cup_editions": 6,
+            "internal_approved": 169,
+            "unique_canonical_rows": 223,
+            "unique_edition_ids": 125,
+            "internal_by_competition": {"brasileirao": 54, "copa_do_brasil": 74, "libertadores": 41},
+            "recovered_historical_cup_rows": 12,
+            "recovered_historical_cup_editions": 6,
             "world_documentary_rows_outside_registry_batch": 8,
-            "new_approvals": 0,
+            "new_public_approvals": 0,
             "ranking_authorized": False,
         })
 
