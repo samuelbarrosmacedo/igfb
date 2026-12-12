@@ -31,8 +31,9 @@ Uma execução conjunta reutiliza os carregadores que verificam os lotes histór
 | Série C → D, 2022–2023 | 8 |
 | Série C → D, 2019–2021 | 12 |
 | Série B → C, 2019–2021 | 12 |
-| **Total canônico auditado, em 222 IDs de edição** | **488** |
+| Série A, terceiro e quarto de 1998 | 2 |
+| **Total canônico auditado, em 222 IDs de edição** | **490** |
 
 As **seis finais históricas restantes da Copa do Brasil** ganharam aceite canônico interno no [lote datado](ACEITE_FINAIS_HISTORICAS_COPA_DO_BRASIL.md), incluídas nas 37 finais. A consulta editorial já vinculava as fichas, mas esse vínculo não substituiu o confronto de datas, placares, fontes e identidade por edição. Os **oito títulos mundiais** agora têm [reprodução canônica interna](ACEITE_CANONICO_MUNDIAIS.md) com acervo íntegro e recibo da confirmação institucional. Os contextos separados de 1987 não entram no lote da Série A.
 
-Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 434 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 436 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.

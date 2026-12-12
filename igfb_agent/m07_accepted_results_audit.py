@@ -29,6 +29,7 @@ from .serie_a_descent_2010_2012_acceptance import load_accepted_a_b_2010_2012
 from .serie_a_descent_2014_2017_acceptance import load_accepted_a_b_2014_2017
 from .serie_a_descent_2018_acceptance import load_accepted_a_b_2018
 from .serie_a_modern_placement_acceptance import load_accepted_modern_placements
+from .serie_a_placement_1998_acceptance import AID as EVIDENCE_PLACEMENTS_1998, load_accepted_1998_placements
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .supercopa_brasil_acceptance import load_accepted_supercopa_brasil
@@ -64,6 +65,8 @@ def _recognized_outcome(row):
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
+    if row.competition == "brasileirao" and row.year == 1998 and row.outcome in MODERN_PLACEMENTS:
+        return row.evidence_id == EVIDENCE_PLACEMENTS_1998
     return row.outcome in OUTCOMES or (
         row.competition == "brasileirao" and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS
     )
@@ -160,6 +163,8 @@ def build_audit():
     internal.extend(continental)
     placements = tuple(load_accepted_modern_placements(root))
     internal.extend(placements)
+    historical_1998 = load_accepted_1998_placements(root)
+    internal.extend(historical_1998)
     descents = tuple(load_accepted_recent_descents(root))
     internal.extend(descents)
     descents_2018 = load_accepted_a_b_2018(root)
@@ -208,6 +213,7 @@ def build_audit():
             "supercopa_documentary_rows_replayed": len(supercopa),
             "conmebol_mercosul_documentary_rows_replayed": len(continental),
             "serie_a_modern_placement_rows_replayed": len(placements),
+            "serie_a_1998_placement_rows_replayed": len(historical_1998),
             "recent_a_b_descent_rows_replayed": len(descents),
             "a_b_2018_descent_rows_replayed": len(descents_2018),
             "a_b_2014_2017_descent_rows_replayed": len(earlier_descents),
