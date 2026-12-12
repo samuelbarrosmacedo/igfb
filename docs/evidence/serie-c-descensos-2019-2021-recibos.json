@@ -1,0 +1,310 @@
+{
+  "status": "observed_not_accepted",
+  "seasons": [
+    {
+      "year": 2019,
+      "source_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2019/1277?documento=Regulamento",
+      "source_sha256": "0fbc20ed71b632b63455738bd39d0040eb76fb44f86f8173c3acabe3e40bbef2",
+      "next_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2020/1373?documento=Tabela+Detalhada",
+      "next_sha256": "a68dcaa9884500435f573673a8392010a87d2f96a659b7db4221521ef648d82d",
+      "rule": {
+        "article": 5,
+        "page": 5,
+        "url": "https://conteudo.cbf.com.br/cdn/201903/20190319165949_951.pdf#page=5",
+        "sha256": "9046efb9121900622abbc7ef8c97e403fbf1ed3af007f587d640d19ca9e0047f"
+      },
+      "archive_url": "https://www.rsssfbrasil.com/tablesae/br234hist.htm",
+      "archive_sha256": "3efab33cd9a1532aada892c7c5f27dd29e649da9ab91591fb5dd5b255f3b12e7",
+      "rows": [
+        {
+          "group": "A",
+          "position": 9,
+          "club": "ABC",
+          "cbf_label": "Abc",
+          "club_id": "abc_rn",
+          "uf": "RN",
+          "cbf_id": 20042,
+          "stats": [
+            18,
+            18,
+            4,
+            6,
+            8,
+            19,
+            22
+          ],
+          "destination_group": "A4",
+          "destination_games": 14
+        },
+        {
+          "group": "A",
+          "position": 10,
+          "club": "Globo",
+          "cbf_label": "Globo",
+          "club_id": "globo_rn",
+          "uf": "RN",
+          "cbf_id": 40377,
+          "stats": [
+            16,
+            18,
+            4,
+            4,
+            10,
+            19,
+            27
+          ],
+          "destination_group": "A3",
+          "destination_games": 14
+        },
+        {
+          "group": "B",
+          "position": 9,
+          "club": "Luverdense",
+          "cbf_label": "Luverdense",
+          "club_id": "luverdense",
+          "uf": "MT",
+          "cbf_id": 21725,
+          "stats": [
+            13,
+            18,
+            1,
+            10,
+            7,
+            13,
+            19
+          ],
+          "destination_group": null,
+          "destination_games": null
+        },
+        {
+          "group": "B",
+          "position": 10,
+          "club": "Atlético Acreano",
+          "cbf_label": "Atlético",
+          "club_id": "atletico_acreano",
+          "uf": "AC",
+          "cbf_id": 20381,
+          "stats": [
+            11,
+            18,
+            2,
+            5,
+            11,
+            12,
+            37
+          ],
+          "destination_group": "A1",
+          "destination_games": 14
+        }
+      ],
+      "numeric_confirmation": {
+        "url": "https://www.bolanaarea.com/serie_c_2019_fase1.htm",
+        "sha256": "996c4c97a932e4d1769b4413099f52c98fc0c98097370af4eda46917476d8ccf"
+      },
+      "withdrawal": {
+        "origin_id": 21725,
+        "played_in_destination": false,
+        "replacement_id": 35103,
+        "replacement_group": "A2",
+        "replacement_is_relegated": false,
+        "confirmed_in_revised_table": "https://fpfpara.com.br/images/blog/Tabela%20Revisada%20do%20Turno%20da%20Primeira%20Fase%20da%20S%C3%A9rie%20D.pdf",
+        "revised_table_sha256": "f4c948b8d9579cb8aa2ad03e911efffc11ccefdc74e190eb5d9892fb0971a8c5",
+        "announcement": "https://ge.globo.com/pi/futebol/brasileirao-serie-d/noticia/serie-d-cbf-confirma-desistencia-de-tres-times-escolhe-substitutos-e-agenda-fase-preliminar-confira.ghtml"
+      }
+    },
+    {
+      "year": 2020,
+      "source_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2020/1372",
+      "source_sha256": "d10801ed1a49622b983f93249496a6b700573a568463e6637d6a005324b88f0c",
+      "next_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2021/1452",
+      "next_sha256": "25547c832fd30901d682d482d6dc8151c7f475c305b7f5acb575573cd68dab27",
+      "rule": {
+        "article": 6,
+        "page": 5,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1362#page=5",
+        "sha256": "1960383725ddffe9b1d11e376320e35b9943282edd5566441dc7812e290dc5fb"
+      },
+      "archive_url": "https://rsssf.org/tablesb/braz2020.html",
+      "archive_sha256": "e4b9adb4705981421558de9077b95c7a99701ad43fd4caee4df56df0d4b0db22",
+      "rows": [
+        {
+          "group": "A",
+          "position": 9,
+          "club": "Treze",
+          "cbf_label": "Treze",
+          "club_id": "treze_pb",
+          "uf": "PB",
+          "cbf_id": 20071,
+          "stats": [
+            19,
+            18,
+            4,
+            7,
+            7,
+            19,
+            21
+          ],
+          "destination_group": "A3",
+          "destination_games": 14
+        },
+        {
+          "group": "A",
+          "position": 10,
+          "club": "Imperatriz",
+          "cbf_label": "Imperatriz",
+          "club_id": "imperatriz_ma",
+          "uf": "MA",
+          "cbf_id": 20372,
+          "stats": [
+            1,
+            18,
+            0,
+            1,
+            17,
+            10,
+            60
+          ],
+          "destination_group": "A2",
+          "destination_games": 14
+        },
+        {
+          "group": "B",
+          "position": 9,
+          "club": "São Bento",
+          "cbf_label": "São Bento",
+          "club_id": "sao_bento_sorocaba",
+          "uf": "SP",
+          "cbf_id": 20110,
+          "stats": [
+            17,
+            18,
+            3,
+            8,
+            7,
+            13,
+            19
+          ],
+          "destination_group": "A7",
+          "destination_games": 14
+        },
+        {
+          "group": "B",
+          "position": 10,
+          "club": "Boa Esporte",
+          "cbf_label": "Boa",
+          "club_id": "boa_esporte",
+          "uf": "MG",
+          "cbf_id": 21926,
+          "stats": [
+            15,
+            18,
+            2,
+            9,
+            7,
+            17,
+            23
+          ],
+          "destination_group": "A6",
+          "destination_games": 14
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "source_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2021/1453",
+      "source_sha256": "781b8a5ad8445717446438627f7f13356fba0c1ca31f584e4cce44ae7a34f5b1",
+      "next_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2022/1570",
+      "next_sha256": "552ce4fc9024cd0894395f65992d2ad6e411a9d8677a3c4de99a1c1049be5d2f",
+      "rule": {
+        "article": 6,
+        "page": 5,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1393#page=5",
+        "sha256": "390cdfc86f005190fbff2f72e73d0db88fb40f4b1322de0ec7e0712fbdcc3acc"
+      },
+      "archive_url": "https://rsssf.org/tablesb/braz2021.html",
+      "archive_sha256": "e358b1201e44a7573b42f0482c982dfbb233e7aa33d517d51a1c552b5a97afb2",
+      "rows": [
+        {
+          "group": "A",
+          "position": 9,
+          "club": "Jacuipense",
+          "cbf_label": "Jacuipense",
+          "club_id": "jacuipense",
+          "uf": "BA",
+          "cbf_id": 35152,
+          "stats": [
+            18,
+            18,
+            3,
+            9,
+            6,
+            13,
+            21
+          ],
+          "destination_group": "A4",
+          "destination_games": 14
+        },
+        {
+          "group": "A",
+          "position": 10,
+          "club": "Santa Cruz",
+          "cbf_label": "Santa Cruz",
+          "club_id": "santa_cruz",
+          "uf": "PE",
+          "cbf_id": 20039,
+          "stats": [
+            12,
+            18,
+            2,
+            6,
+            10,
+            11,
+            19
+          ],
+          "destination_group": "A4",
+          "destination_games": 14
+        },
+        {
+          "group": "B",
+          "position": 9,
+          "club": "Paraná",
+          "cbf_label": "Paraná",
+          "club_id": "parana",
+          "uf": "PR",
+          "cbf_id": 20015,
+          "stats": [
+            16,
+            18,
+            4,
+            4,
+            10,
+            17,
+            21
+          ],
+          "destination_group": "A7",
+          "destination_games": 14
+        },
+        {
+          "group": "B",
+          "position": 10,
+          "club": "Oeste",
+          "cbf_label": "Oeste",
+          "club_id": "oeste_sp",
+          "uf": "SP",
+          "cbf_id": 21853,
+          "stats": [
+            7,
+            18,
+            1,
+            4,
+            13,
+            9,
+            27
+          ],
+          "destination_group": "A7",
+          "destination_games": 14
+        }
+      ]
+    }
+  ]
+}

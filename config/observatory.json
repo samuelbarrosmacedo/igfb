@@ -1109,6 +1109,97 @@
       "identity_source_ids": [
         "pouso-alegre-fmf-ficha"
       ]
+    },
+    {
+      "id": "globo_rn",
+      "name": "Globo-RN",
+      "official_name": "Globo Futebol Clube",
+      "abbreviation": "GLO",
+      "state": "RN",
+      "city": "Ceará-Mirim",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "globo-rn-identidade"
+      ]
+    },
+    {
+      "id": "luverdense",
+      "name": "Luverdense",
+      "official_name": "Luverdense Esporte Clube",
+      "abbreviation": "LUV",
+      "state": "MT",
+      "city": "Lucas do Rio Verde",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "luverdense-identidade"
+      ]
+    },
+    {
+      "id": "atletico_acreano",
+      "name": "Atlético Acreano",
+      "official_name": "Clube Atlético Acreano",
+      "abbreviation": "AAC",
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "atletico-acreano-identidade"
+      ]
+    },
+    {
+      "id": "treze_pb",
+      "name": "Treze",
+      "official_name": "Treze Futebol Clube",
+      "abbreviation": "TRE",
+      "state": "PB",
+      "city": "Campina Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "treze-pb-identidade"
+      ]
+    },
+    {
+      "id": "imperatriz_ma",
+      "name": "Imperatriz",
+      "official_name": "Sociedade Imperatriz de Desportos",
+      "abbreviation": "IMP",
+      "state": "MA",
+      "city": "Imperatriz",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "imperatriz-ma-identidade"
+      ]
+    },
+    {
+      "id": "boa_esporte",
+      "name": "Boa Esporte",
+      "official_name": "Boa Esporte Clube",
+      "abbreviation": "BOA",
+      "state": "MG",
+      "city": "Ituiutaba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "boa-esporte-identidade"
+      ]
+    },
+    {
+      "id": "jacuipense",
+      "name": "Jacuipense",
+      "official_name": "Esporte Clube Jacuipense",
+      "abbreviation": "JAC",
+      "state": "BA",
+      "city": "Riachão do Jacuípe",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "jacuipense-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -1937,6 +2028,55 @@
       "url": "https://fmf.com.br/Competicoes/DetalheEquipe.aspx?e=336908E0275CD7BA9FB0EA25BD7D779B",
       "publisher": "Federação Mineira de Futebol",
       "note": "Ficha moderna identifica a SAF e o vínculo com Pouso Alegre; não equipara o cadastro de 2023 à constituição jurídica atual.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "globo-rn-identidade",
+      "url": "https://fnf.org.br/parabens-globo-fc-",
+      "publisher": "Federação Norte-rio-grandense de Futebol",
+      "note": "Globo de Ceará-Mirim; não confundir com extinto clube homônimo de Natal.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "luverdense-identidade",
+      "url": "https://lucasdorioverde.mt.gov.br/arquivos/legislacoes/680/legislacao.pdf#page=1",
+      "publisher": "Prefeitura de Lucas do Rio Verde",
+      "note": "Lei municipal identifica a entidade e sua sede. O descenso de 2019 não implica presença em 2020.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "atletico-acreano-identidade",
+      "url": "https://www.legis.ac.gov.br/detalhar/3234",
+      "publisher": "Governo do Acre",
+      "note": "Lei estadual comprova a identidade de Rio Branco; não confundir com os Atléticos de outros estados.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "treze-pb-identidade",
+      "url": "https://www.auniao.pb.gov.br/servicos/doe/2025-1/outubro/diario-oficial-03-10-2025-portal.pdf/%40%40download/file/Di%C3%A1rio%20Oficial%2003-10-2025%20Portal.pdf#page=2",
+      "publisher": "Diário Oficial do Estado da Paraíba",
+      "note": "Lei estadual confirma o Treze Futebol Clube de Campina Grande; chaves históricas não foram promovidas.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "imperatriz-ma-identidade",
+      "url": "https://imperatriz.ma.gov.br/noticias/esporte/prefeitura-e-cavalo-de-aco-alinham-parceria.html",
+      "publisher": "Prefeitura de Imperatriz",
+      "note": "Imperatriz 20372 no evento; não é o Moto Club 20029.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "boa-esporte-identidade",
+      "url": "https://www.fmf.com.br/Competicoes/DetalheEquipe.aspx?e=D80C37CB2CE9AACB6F3EDBA127543934",
+      "publisher": "Federação Mineira de Futebol",
+      "note": "A ficha estadual atual indica Ituiutaba. Não inferir o mando histórico: a própria FMF listou Varginha em 2015.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "jacuipense-identidade",
+      "url": "https://www.fbf.org.br/noticias/detalhe/10553",
+      "publisher": "Federação Bahiana de Futebol",
+      "note": "Vínculo histórico com Riachão do Jacuípe; não infere local de mando em todos os anos.",
       "checked_on": "2026-12-12"
     }
   ],

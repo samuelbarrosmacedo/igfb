@@ -178,7 +178,7 @@ ROWS_2020 = {
     ],
     "C": [
         (("A", 9), "Treze", "PB", 19, CBF + "jogos/undefined/treze-x-sousa/818858"),
-        (("A", 10), "Imperatriz", "MA", 1, CBF + "times/campeonato-brasileiro/serie-d/2021/20029?tab=historico-de-partidas"),
+        (("A", 10), "Imperatriz", "MA", 1, CBF + "times/campeonato-brasileiro/serie-d/2021/1452/20372?tab=historico-de-partidas"),
         (("B", 9), "São Bento", "SP", 17, CBF + "jogos/campeonato-brasileiro/serie-d/2021/306499/inter-de-limeira-x-sao-bento/819117?view=escala-de-arbitros"),
         (("B", 10), "Boa Esporte", "MG", 15, CBF + "jogos/campeonato-brasileiro/serie-d/2021/boa-x-caldense/819024"),
     ],
