@@ -1,0 +1,10 @@
+# Série A de 2006 e 2007: presenças e transições até 2008
+
+Os 20 clubes da programação divulgada pela CBF e transcrita pelo ge ([2006](https://ge.globo.com/ESP/Noticia/Arquivo/0,,AA1128352-4274,00.html) e [2007](https://ge.globo.com/ESP/Noticia/Arquivo/0,,AA1486163-4411,00.html)) batem, por edição, com a tabela histórica do RSSSF Brasil ([2006](https://www.rsssfbrasil.com/tablesae/br2006.htm) e [2007](https://www.rsssfbrasil.com/tablesae/br2007.htm)). O arquivo preservado registra 38 jogos por clube em cada edição. A programação apoia a presença, não comprova placares ou classificação. Identidades candidatas valem só no recorte documentado.
+
+- **B de 2006 → A de 2007:** Atlético-MG, Sport, Náutico e América-RN. O [RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2006l2.htm) registra 71, 64, 64 e 61 pontos, na ordem observada. Sport e Náutico têm a mesma pontuação; não inferimos o desempate. Todos constam na programação da A de 2007.
+- **B de 2007 → A de 2008:** Coritiba, Ipatinga, Portuguesa e Vitória. O [RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2007l2.htm) registra 69, 67, 63 e 59 pontos. São os quatro novos clubes da [programação de 2008](SERIE_A_2008_2009_PRESENCAS_E_TRANSICOES_2010.md).
+- **A de 2006 → B de 2007:** Ponte Preta, Fortaleza, São Caetano e Santa Cruz, com partidas confirmadas no [piloto de descenso](PILOTO_DESCENSO_2006_2007.md).
+- **A de 2007 → B de 2008:** Corinthians, Juventude, Paraná e América-RN, acompanhados no mesmo piloto com partidas oficiais e o [REC da Série B de 2008, pp. 1–2](https://web.archive.org/web/20090306071633id_/http://www.cbf.com.br:80/regulamento/regulamento_sb2008.pdf#page=1), que identifica a origem dos quatro. Essa confirmação vem do regulamento da divisão de destino, não do REC da Série A de 2007. O original da Série A e o número do artigo seguem sem recuperação.
+
+O [registro estruturado](serie-a-2006-2007-presencas-e-transicoes-2008.json) preserva as fontes, os rótulos e as referências de conferência. Nenhum resultado homologado, peso de pontuação ou ranking mudou.
