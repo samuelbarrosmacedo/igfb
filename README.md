@@ -107,7 +107,7 @@ Pesos **experimentais**, sujeitos à calibração e à análise de sensibilidade
 | Recopa | +100 | +30 | — |
 | Supercopa | +75 | +20 | — |
 | Campeonato estadual | +25 | +8 | — |
-| Permanência na Série A | — | — | +8 por temporada |
+| Participação na Série A | — | — | +8 por temporada disputada |
 | Rebaixamento A → B | — | — | −400 |
 | Rebaixamento B → C | — | — | −600 |
 | Rebaixamento C → D | — | — | −800 |
