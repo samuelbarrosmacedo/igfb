@@ -37,6 +37,20 @@ class EditorialSeasonsTests(TestCase):
         self.assertEqual(source.hostname, "www.cbf.com.br")
         self.assertTrue(source.path.endswith("/palmeiras-e-penta-da-copa-do-brasil"))
 
+    def test_historical_cup_finals_reuse_exact_catalogue_crosswalk(self):
+        from igfb_agent.copa_do_brasil_catalog_crosswalk import build_crosswalk, load_overlay
+        editions = {f'{e["competition"]}:{e["year"]}': e for e in build_editorial_cups()}
+        for entry in build_crosswalk():
+            with self.subTest(id=entry["edition_id"]):
+                role = "Campeão" if entry["outcome"] == "champion" else "Vice-campeão"
+                rows = [r for r in editions[entry["edition_id"]]["rows"] if r["role"] == role]
+                self.assertEqual([r["clubId"] for r in rows], [entry["club_id"]])
+                self.assertIs(entry["identity_only"], True)
+        historical = load_overlay()
+        self.assertEqual(len(historical), 12)
+        self.assertEqual(sum(r["catalog_club_id"] is None for r in historical), 6)
+        self.assertTrue(all(r["ranking_authorized"] is False for r in historical))
+
     def test_state_finals_have_federation_sources_and_do_not_change_scoring(self):
         sources = {(t["competition"],t["year"]):t for t in build_editorial_cups()}
         self.assertEqual([sources["carioca",year]["rows"][1]["name"] for year in (2024,2025,2026)],

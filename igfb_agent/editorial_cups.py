@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from .m07_documentary_summary import CUP_RANGES
+from .copa_do_brasil_catalog_crosswalk import build_crosswalk
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "web/src/data/editorial-cups.json"
@@ -31,7 +32,7 @@ def _name(value):
     return value
 
 
-def _final_rows(edition, clubs):
+def _final_rows(edition, clubs, editorial_links):
     final = edition["final"]
     if "champion" in final or "runner_up" in final:
         finalists = {key: final[key] for key, _ in ROLES}
@@ -53,6 +54,11 @@ def _final_rows(edition, clubs):
             name = _name(clubs[club_id])
         else:
             name = _name(row.get("name"))
+        resolved = editorial_links.pop((edition["edition_id"], key), None)
+        if resolved is not None:
+            if club_id is not None or resolved["club_id"] not in clubs or resolved["identity_only"] is not True:
+                raise ValueError("Vínculo editorial não corresponde à final histórica")
+            club_id = resolved["club_id"]
         rows.append({"name": name, "clubId": club_id, "role": role})
     if len({(row["clubId"], row["name"]) for row in rows}) != 2:
         raise ValueError(f"Finalistas duplicados em {edition['edition_id']}")
@@ -78,6 +84,10 @@ def build_editorial_cups(*, root=ROOT):
     catalog = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))
     clubs = {club["id"]: club["name"] for club in catalog["clubs"]}
     items = []
+    crosswalk = build_crosswalk(root)
+    editorial_links = {(x["edition_id"], x["outcome"]): x for x in crosswalk}
+    if len(editorial_links) != len(crosswalk):
+        raise ValueError("Vínculo editorial duplicado")
     for competition, modules in COMPETITIONS.items():
         seasons = {}
         for module in modules:
@@ -92,11 +102,13 @@ def build_editorial_cups(*, root=ROOT):
                     "competition": competition,
                     "year": year,
                     "source": _source(edition["evidence"]),
-                    "rows": _final_rows(edition, clubs),
+                    "rows": _final_rows(edition, clubs, editorial_links),
                 }
         if set(seasons) != EXPECTED_YEARS[competition]:
             raise ValueError(f"Cobertura editorial divergente: {competition}")
         items.extend(seasons[year] for year in sorted(seasons))
+    if editorial_links:
+        raise ValueError("Final da trilha editorial não localizada")
     # A edição de 2026 é editorial e não amplia o intervalo homologável.
     items.extend([
         {"competition": "libertadores", "year": 2026,
