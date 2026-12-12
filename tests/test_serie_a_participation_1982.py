@@ -12,7 +12,7 @@ class Participation1982Test(unittest.TestCase):
         rows = {r["group_match_label"]: r for r in report["participants"]}
         self.assertEqual((report["state_roster_entries"], report["defending_champion_entries"],
                           report["prior_prata_entries"], report["current_prata_to_ouro_entries"],
-                          report["mapped_count"]), (38, 1, 1, 4, 17))
+                          report["mapped_count"]), (38, 1, 1, 4, 18))
         self.assertEqual(len(rows), 44)
         self.assertEqual(rows["Grêmio"]["entry_route"], "defending_champion")
         self.assertIsNone(rows["Grêmio"]["source_uf"])

@@ -286,6 +286,13 @@ def review_lines(lines, catalog_ids):
                 row = dict(source[label])
                 if "expected_group" in row and row.pop("expected_group") != group:
                     raise ValueError("Clube vindo da Taça de Prata em grupo divergente")
+                if label == "Bangu":
+                    if (phase, group, row["source_name"], row["source_city"], row["source_uf"], row["club_id"],
+                            row["entry_route"], summary["source_table_names"][label]) != (
+                                1, "E", "BANGU Atlético Clube", "Rio de Janeiro", "RJ", None,
+                                "state_roster", "Bangu"):
+                        raise ValueError("Coordenada documental do Bangu em 1982 divergente")
+                    row.update(club_id="bangu", identity_evidence_url="https://www.fferj.com.br/Noticias/View/21454")
                 participants.append({**row, "entry_group": group, "group_match_label": label,
                                      "source_table_name": summary["source_table_names"][label],
                                      "entry_phase": phase, "status": "candidate_requires_review", "approved": False})
