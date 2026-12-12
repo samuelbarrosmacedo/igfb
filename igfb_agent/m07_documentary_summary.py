@@ -30,6 +30,7 @@ from .serie_a_participation_1991_1992 import build_review as review_91_92
 from .serie_a_participation_1995_1996 import build_review as review_95_96
 from .serie_a_participation_1997_1998 import build_review as review_97_98
 from .serie_a_participation_2001_2002 import build_review as review_01_02
+from .serie_a_placement_2003_2011 import build_placement_review as build_placement_2003_2011
 from .serie_a_placement_2012_2014 import build_placement_review as build_placement_2012_2014
 from .serie_a_placement_2015_2017 import build_placement_review as build_placement_2015_2017
 from .serie_a_placement_2018_2019 import build_placement_review
@@ -245,6 +246,7 @@ def build_summary():
         "historical_participations": history, "modern_participation_links": identities["mapped_candidates"],
         "crosschecked_participations": participation_batch,
         "crosschecked_placements": placement_batch,
+        "crosschecked_placements_2003_2011": build_placement_2003_2011(),
         "crosschecked_placements_2012_2014": build_placement_2012_2014(),
         "crosschecked_placements_2015_2017": build_placement_2015_2017(),
         "crosschecked_placements_2018_2019": build_placement_review(),

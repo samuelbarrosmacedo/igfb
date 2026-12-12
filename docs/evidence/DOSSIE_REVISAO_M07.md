@@ -357,10 +357,19 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 
 ## Terceiro e quarto lugares da Série A
 
-28/28 colocações conferidas no lote de 2012 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
+46/46 colocações conferidas no recorte de 2003 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
 
 | Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
 | --- | --- | --- |
+| 2003 | sao_paulo | sao_caetano |
+| 2004 | sao_paulo | palmeiras |
+| 2005 | goias | palmeiras |
+| 2006 | gremio | santos |
+| 2007 | flamengo | fluminense |
+| 2008 | cruzeiro | palmeiras |
+| 2009 | sao_paulo | cruzeiro |
+| 2010 | corinthians | gremio |
+| 2011 | fluminense | flamengo |
 | 2012 | gremio | sao_paulo |
 | 2013 | athletico_pr | botafogo |
 | 2014 | internacional | corinthians |
@@ -376,13 +385,24 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 | 2024 | flamengo | fortaleza |
 | 2025 | cruzeiro | mirassol |
 
-Fontes dos lotes de 2012–2017:
+Fontes dos lotes de 2003–2017:
+- 2003: [Folha de S.Paulo](https://www1.folha.uol.com.br/folha/especial/2003/campeonatobrasileiro/serie_a-classificacao.shtml) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2003.htm); SHA-256 do original RSSSF: `0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f`. [São Paulo FC confirma o 3º lugar](https://www.saopaulofc.net/enciclopedia-campeonato-brasileiro-2/).
+- 2004: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2004/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2004.htm); SHA-256 do original RSSSF: `355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f`. [Folha registra a classificação e a sanção de 2004](https://www1.folha.uol.com.br/folha/especial/2004/campeonatobrasileiro/serie_a-classificacao.shtml).
+- 2005: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2005/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2005.htm); SHA-256 do original RSSSF: `af01cb9741fba0c210a229184fd28e78f4961d0d82edf1ddbbbf6f8b54161e65`.
+- 2006: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2006/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2006.htm); SHA-256 do original RSSSF: `5e337da963f54a200829f045945ada5fbc96e542f58fb598c71be79b98378056`.
+- 2007: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2007/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2007.htm); SHA-256 do original RSSSF: `5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef`.
+- 2008: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/2008/classificacao.jhtm) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2008.htm); SHA-256 do original RSSSF: `2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62`.
+- 2009: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2009/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2009.htm); SHA-256 do original RSSSF: `22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed`.
+- 2010: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2010/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2010.htm); SHA-256 do original RSSSF: `c91411b3495bdaf45b43fc2bd604119fe567cbb70dd6da05814d1b40dbe7208b`.
+- 2011: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2011/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2011.htm); SHA-256 do original RSSSF: `c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f`.
 - 2012: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2012/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2012.htm); SHA-256 do original RSSSF: `8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e`.
 - 2013: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2013/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2013.htm); SHA-256 do original RSSSF: `d7631d3a9ab62bd27d96772e8d56f35875a372cfe1b51be7f1ab646548d1a9de`.
 - 2014: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2014/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2014.htm); SHA-256 do original RSSSF: `f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116`.
 - 2015: [Federação Goiana de Futebol](https://www.fgf.esp.br/pt/noticias/view.php?q=17211) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2015.htm); SHA-256 do original RSSSF: `9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5`.
 - 2016: [Federação Goiana de Futebol](https://www.fgf.esp.br/pt/noticias/view.php?q=17985) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2016.htm); SHA-256 do original RSSSF: `f16bdd0a7cd1e2c8746f71fa5076843aadc1107735a186c8ee1b90c4f8b36f08`. [Registro contemporâneo do W.O. duplo](https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/serie-a/ultimas-noticias/2016/12/11/chapecoense-x-atletico-mg.amp.htm).
 - 2017: [UOL](https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2017/jogos/) e [RSSSF](https://www.rsssfbrasil.com/tablesae/br2017.htm); SHA-256 do original RSSSF: `a24135ee5e1cde4024662d8e76e713ffc81d556d4a16d8eb2a225958071adc50`. [Santos FC confirma 3º lugar](https://www.santosfc.com.br/na-vila-belmiro-santos-fc-se-despede-do-campeonato-brasileiro-com-empate-contra-avai/).
+
+Em 2003, os 74 pontos do São Caetano incluem três pontos atribuídos administrativamente após a partida contra o Paysandu; a linha publicada não é reconstruída apenas por vitórias e empates. Em 2007, as duas fontes preservam Flamengo em 3º e Fluminense em 4º com os mesmos 61 pontos.
 
 Em 2014, Internacional e Corinthians fecharam com 69 pontos; a ordem publicada é Internacional em 3º (21 vitórias) e Corinthians em 4º (19).
 
@@ -394,7 +414,7 @@ Fontes do lote de 2018–2019:
 
 Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: o mesmo documento também inclui Série B e tabelas parciais.
 
-Esse denominador cobre só o lote recente; 2003 a 2011 têm nove tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
+O denominador cobre as 23 edições de 2003 a 2025. O recorte de 1971 a 2002 fica fora deste lote, com formatos e situações administrativas a examinar por edição. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
 ## Fila finita de participação ordinária: 2020–2025
 
