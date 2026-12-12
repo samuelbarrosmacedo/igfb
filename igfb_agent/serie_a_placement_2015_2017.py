@@ -43,14 +43,19 @@ def _check_facts(year, club_id, recorded, corroborated):
 
 
 def build_placement_review(root=ROOT):
+    return review_archived_tables(EVIDENCE, SUPPORT, root=root)
+
+
+def review_archived_tables(evidence, support, *, root=ROOT):
+    """Validate a finite batch against the pinned RSSSF final tables and club IDs."""
     root = Path(root)
-    tables = {t["year"]: t for t in build_review(root)["tables"] if t["year"] in EVIDENCE}
+    tables = {t["year"]: t for t in build_review(root)["tables"] if t["year"] in evidence}
     identities = {(r["year"], r["position"]): r for r in build_identity_review(root)["rows"]
-                  if r["year"] in EVIDENCE and r["position"] in (3, 4)}
-    if len(identities) != 6 or set(tables) != set(EVIDENCE):
-        raise ValueError("Cobertura incompleta para 2015–2017")
+                  if r["year"] in evidence and r["position"] in (3, 4)}
+    if len(identities) != 2 * len(evidence) or set(tables) != set(evidence):
+        raise ValueError("Cobertura incompleta para o lote de colocações")
     editions = []
-    for year, (publisher, url, expected) in EVIDENCE.items():
+    for year, (publisher, url, expected) in evidence.items():
         table = tables[year]
         if (table["edition_id"], table["source_kind"], table["approved"]) != (
                 f"brasileirao:{year}", "archived_rsssf", False):
@@ -65,7 +70,7 @@ def build_placement_review(root=ROOT):
             facts.append(_check_facts(year, club_id, tuple(row[f] for f in FIELDS), other))
         editions.append({"year": year, "edition_id": table["edition_id"],
                          "third_club_id": expected[0][1], "fourth_club_id": expected[1][1],
-                         "source_label": publisher, "source_url": url, "context": SUPPORT.get(year),
+                         "source_label": publisher, "source_url": url, "context": support.get(year),
                          "rsssf_url": table["source_url"], "rsssf_original_sha256": table["sha256"],
                          "administrative_difference": next((value for value in facts if value), None)})
     return {"editions": editions, "positions_documented": 2 * len(editions),
