@@ -3,9 +3,9 @@
 | Edição | No catálogo | Propostas | Ainda sem proposta |
 | --- | ---: | ---: | ---: |
 | 1975 | 21 | 12 | 9 |
-| 1976 | 21 | 22 | 11 |
+| 1976 | 21 | 33 | 0 |
 
-O overlay de 96 participações chegou a 34 propostas, sem alterar
+O overlay de 96 participações chegou a 45 propostas, sem alterar
 as 42 canônicas. Os 10 vínculos de continuidade com 1971–1974 preservam
 edição, evidência, SHA-256 e URL do precedente. A ampliação adiciona sete
 vínculos em 1975 e nove em 1976; exige nome, localidade e UF exatamente
@@ -50,3 +50,28 @@ O PDF de agosto é agenda e prova o local, não o placar. O de setembro
 coordenadas constam em `contemporary_fixture_evidence`. O conflito
 Belém-SP fica exposto, e Operário de Campo Grande não é Operário de
 Várzea Grande. As três propostas não mudam o catálogo nem os pontos.
+
+### Fechamento das identidades de 1976
+
+As 11 ocorrências restantes foram cruzadas com a agenda publicada no
+[Diário de Mato Grosso, edição de abertura, p. 7](https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07465.pdf#page=7)
+e [edição de 31 de agosto, p. 7](https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07466.pdf#page=7).
+Datas e placares registrados abaixo vêm do arquivo da edição
+RSSSF; os recortes de imprensa são previsões de jogos, não súmulas.
+
+| Grupo | Partida no acervo | Identidade conferida |
+| --- | --- | --- |
+| A | 01/09, Rio Branco 1–4 Grêmio | [Rio Branco AC do Espírito Santo](https://site.riobrancoes.com.br/historia/), fundado em Vitória. O [adversário](https://gremio.net/noticias/detalhes/27696/delegacao-gremista-recebida-com-muita-festa-no-espirito-santo-) também confirma placar e mando em Cariacica. O literal Cariacica-ES fica intacto; não é o Rio Branco de Venda Nova. |
+| B | 29/08, Confiança 2–1 Portuguesa | [Confiança de Aracaju](https://fsf-se.com.br/clubes/confianca/); a agenda situa o jogo em Aracaju, no Lourival Batista. |
+| B | 01/09, Uberaba 0–0 Atlético-PR | [Uberaba Sport Club](https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1). A agenda confirma a dupla; não se infere uma cidade no roster que dá só MG. |
+| C | 29/08, Rio Negro 0–3 Guarani | [Atlético Rio Negro Clube de Manaus](https://sapl.cmm.am.gov.br/norma/4511), previsto para jogar no Vivaldo Lima. |
+| D | 05/09, Americano 3–2 Mixto | [Americano de Campos](https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053). O jornal de 31/08 situa o jogo seguinte do Mixto em Campos, no Godofredo Cruz. |
+| E | 29/08, Fluminense-BA 0–0 CSA | [Fluminense de Feira](https://fbf.org.br/noticias/detalhe/11502), com jogo previsto no Joia da Princesa. Não é o Fluminense do Rio de Janeiro. |
+| E | 29/08, Botafogo-PB 1–0 Vitória | [Botafogo da Paraíba](https://sapl3.al.pb.leg.br/media/sapl/public/sessaoplenaria/926/ata/926_ata_sessao.pdf#page=7), indicado pela sigla PB e por João Pessoa na agenda. Não é o clube carioca. |
+| E | 29/08, Treze 0–2 CRB | [Treze de Campina Grande](https://trezefc.com.br/contato/) e [CRB de Maceió](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao); a agenda situa Treze–CR Brasil em Campina Grande. |
+| F | 29/08, Sampaio Corrêa 0–0 Flamengo-PI | [Sampaio Corrêa de São Luís](https://www.sampaiocorreafc.com.br/historia/) e [Esporte Clube Flamengo do Piauí](https://www.ffp-pi.com.br/noticias/v/956). A agenda situa a partida em São Luís e distingue Flamengo-PI. |
+
+As 54 ocorrências únicas de 1976 têm 21 vínculos existentes e 33
+propostas de identidade, sem lacuna. Os dois registros repetidos do
+roster continuam excluídos. Nada nesta revisão muda elegibilidade,
+pontuação, catálogo público ou ranking.
