@@ -362,7 +362,17 @@ def review_lines(lines, catalog_ids):
             entry = initial[label]
             if row["club_id"] != entry["club_id"] or (entry["source_uf"] and row["source_uf"] != entry["source_uf"]):
                 raise ValueError("Identidade divergente entre os dois rosters da fase inicial")
-            participants.append({**row, "entry_route": entry["entry_route"], "entry_roster_literal": entry,
+            identity = {}
+            if label == "Bangu":
+                if (key, row["source_name"], row["source_location"], row["source_uf"], row["club_id"],
+                        entry, table[label]["source_table_name"]) != (
+                            "A", "Bangu AC", "Rio de Janeiro-RJ", "RJ", None,
+                            {"source_name": "Bangu Atlético Clube", "source_location": "Rio de Janeiro",
+                             "source_uf": None, "club_id": None, "entry_route": "previous_runner_up"}, "Bangu"):
+                    raise ValueError("Coordenada documental de ingresso do Bangu divergente")
+                identity = {"club_id": "bangu", "identity_evidence_url":
+                            "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/coritiba-celebra-115-anos"}
+            participants.append({**row, **identity, "entry_route": entry["entry_route"], "entry_roster_literal": entry,
                                  "source_initial_group": key, "entry_level": "main", "main_entry_phase": 1,
                                  "source_initial_table_name": table[label]["source_table_name"],
                                  "source_initial_phase_qualification_mark": table[label]["source_phase_qualification_mark"],

@@ -51,6 +51,7 @@ SOURCES = {
     "sao_jose_sp": "https://museudeesportes.sjc.sp.gov.br/conteudo/informacoes/instituicoes/sao-jose-ec/",
     "sobradinho_df": "https://www.ffdf.com.br/pt/clubes/view.php?q=331",
     "sergipe": "https://fsf-se.com.br/tjd-se-julga-processos-do-sergipano-da-serie-a1-2/",
+    "alecrim": "https://www.fnf.org.br/alecrim",
     "itabaiana": "https://itabaiana.se.gov.br/lei/lei1759/4080",
     "campinense": "https://campinagrande.pb.gov.br/wp-content/uploads/2025/02/Projeto-de-Lei-Patrocinio-aos-Clubes-de-Futebol-da-Cidade-Com-contrapartidas-sociais.pdf#page=3",
     "botafogo_pb": "https://sapl3.al.pb.leg.br/media/sapl/public/sessaoplenaria/926/ata/926_ata_sessao.pdf#page=7",
@@ -242,7 +243,9 @@ KEY_YEARS = {
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta",
         "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico", "mixto", "sergipe"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go", "sergipe",
-           "sobradinho_df", "sampaio_correa", "operario_campo_grande"} | {"ponte_preta", "nacional_am", "csa", "criciuma"},
+           "sobradinho_df", "sampaio_correa", "operario_campo_grande"} | {"ponte_preta", "nacional_am", "csa", "criciuma"}
+    | {"botafogo_pb", "piaui_ec", "rio_branco_es", "tuna_luso", "operario_varzea_grande",
+       "alecrim", "comercial_campo_grande", "treze", "central_caruaru", "inter_limeira"},
 }
 
 
@@ -332,6 +335,10 @@ JOINVILLE_MATCH_1986 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-
 SERGIPE_MATCH_1986 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01569.pdf#page=6"
 GROUP_A_SPFC_1986 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2026.pdf#page=57"
 GROUP_A_OPERARIO_1986 = "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=42"
+OPENING_1986 = "https://hemeroteca-pdf.bn.gov.br/581577/per581577_1986_02562.pdf#page=20"
+GROUP_C_1986 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01553.pdf#page=16"
+OCTOBER_1986 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01592.pdf#page=16"
+MAIN_FIXTURES_1986 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1986_01627.pdf#page=16"
 IDENTITY_COORDS_1986 = {
     ("Sobradinho EC", "Brasília-DF", None, "DF", "Sobradinho"):
         ("sobradinho_df", "A", "state_roster", GROUP_A_SPFC_1986),
@@ -347,6 +354,26 @@ IDENTITY_COORDS_1986 = {
         ("joinville", "B", "state_roster", JOINVILLE_MATCH_1986),
     ("Atlético C Goianiense", "Goiânia-GO", None, "GO", "Atlético-GO"):
         ("atletico_go", "C", "state_roster", GOIAS_DERBY_1986),
+    ("Botafogo FC", "João Pessoa-PB", None, "PB", "Botafogo-PB"):
+        ("botafogo_pb", "B", "state_roster", OPENING_1986),
+    ("Piauí EC", "Teresina-PI", None, "PI", "Piauí"):
+        ("piaui_ec", "C", "state_roster", OPENING_1986),
+    ("Rio Branco AC", "Cariacica-ES", None, "ES", "Rio Branco"):
+        ("rio_branco_es", "C", "state_roster", GROUP_C_1986),
+    ("Tuna Luso Brasileira", "Belém-PA", None, "PA", "Tuna Luso"):
+        ("tuna_luso", "C", "prior_taca_de_prata", GROUP_C_1986),
+    ("CE Operário Varzea-grandense", "Várzea Grande-MT", None, "MT", "Operário-MT"):
+        ("operario_varzea_grande", "C", "state_roster", OPENING_1986),
+    ("Alecrim FC", "Natal-RN", None, "RN", "Alecrim"):
+        ("alecrim", "D", "state_roster", OPENING_1986),
+    ("EC Comercial", "Campo Grande-MS", None, "MS", "Comercial"):
+        ("comercial_campo_grande", "D", "state_roster", OCTOBER_1986),
+}
+
+PARALLEL_COORDS_1986 = {
+    ("Treze FC", "Campina Grande-PB", None, "PB", "Treze"): ("treze", "E", None, "I"),
+    ("Central SC", "Caruaru-PE", None, "PE", "Central"): ("central_caruaru", "F", "J", "J"),
+    ("AA Internacional", "Limeira-SP", None, "SP", "Internacional-SP"): ("inter_limeira", "G", "K", "K"),
 }
 
 DRAW_GROUPS_1982 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/12/DIARIO_DA_MANHA_1981_12_05.pdf#page=18"
@@ -410,7 +437,7 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             slot = LITERALS.get(coord) or (LITERALS_1979.get(coord) if year == 1979 else None)
             if coord == ANAPOLINA_COORDS.get(year):
                 slot = "anapolina"
-            if slot in ("itabuna_ec", "rio_branco_es") and (
+            if year == 1979 and slot in ("itabuna_ec", "rio_branco_es") and (
                 row.get("entry_phase") != 1 or
                 row.get("entry_group") != {"itabuna_ec": "C", "rio_branco_es": "G"}[slot]
             ):
@@ -443,11 +470,20 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 slot, matchday_anchor = new_slot, MIXTO_SERGIPE_1985 if group_c else GROUP_D_1985
             if year == 1986 and coord in IDENTITY_COORDS_1986:
                 new_slot, group, route, anchor = IDENTITY_COORDS_1986[coord]
+                table_label = "Rio Branco-ES" if new_slot == "rio_branco_es" else label
                 if slot not in (None, new_slot) or (row.get("entry_level"), row.get("main_entry_phase"),
                                         row.get("source_initial_group"), row.get("entry_route"),
-                                        row.get("source_initial_table_name")) != ("main", 1, group, route, label):
+                                        row.get("source_initial_table_name")) != ("main", 1, group, route, table_label):
                     raise ValueError("Coordenada de ingresso de 1986 divergente")
                 slot, matchday_anchor = new_slot, anchor
+            if year == 1986 and coord in PARALLEL_COORDS_1986:
+                new_slot, parallel, main, derived = PARALLEL_COORDS_1986[coord]
+                if slot not in (None, new_slot) or (
+                    row.get("entry_level"), row.get("entry_route"), row.get("main_entry_phase"),
+                    row.get("source_parallel_group"), row.get("source_main_group"), row.get("derived_main_group"),
+                ) != ("parallel", "parallel_to_main", 2, parallel, main, derived):
+                    raise ValueError("Coordenada de ingresso do paralelo de 1986 divergente")
+                slot, matchday_anchor = new_slot, MAIN_FIXTURES_1986
             if year == 1983 and (coord in MATCHDAY_COORDS_1983 or coord in JANUARY_COORDS_1983):
                 january = coord in JANUARY_COORDS_1983
                 matchday_slot, group = (JANUARY_COORDS_1983 if january else MATCHDAY_COORDS_1983)[coord]
@@ -519,6 +555,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                               "evidence_id": report["evidence_id"], "archived_sha256": report["archived_sha256"],
                               "source_name": coord[0], "source_location": coord[1], "source_city": coord[2],
                               "source_uf": coord[3], "source_label": coord[4], "identity_source_url": SOURCES[slot],
+                              **({"source_entry_1986": {key: row.get(key) for key in (
+                                  "entry_level", "main_entry_phase", "entry_route", "source_initial_group",
+                                  "source_initial_table_name", "source_parallel_group", "source_main_group",
+                                  "derived_main_group")}}
+                                 if year == 1986 and (coord in IDENTITY_COORDS_1986 or coord in PARALLEL_COORDS_1986) else {}),
                               **({"identity_fixture_url": matchday_anchor} if matchday_anchor else {})})
         if found != KEY_YEARS[year] or len(mapped) != report["mapped_count"]:
             raise ValueError("Cobertura ou coordenada literal divergente")

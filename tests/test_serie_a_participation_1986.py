@@ -13,7 +13,7 @@ class Participation1986Test(unittest.TestCase):
         self.assertEqual((report["main_starting_count"], report["parallel_starting_count"],
                           report["crossover_count"], report["main_second_phase_count"],
                           report["main_final_table_count_checked"], report["mapped_count"]),
-                         (44, 36, 4, 36, 48, 21))
+                         (44, 36, 4, 36, 48, 22))
         self.assertEqual(len(rows), 48)
         self.assertEqual(len(report["parallel_roster_context"]), 36)
         self.assertEqual(report["main_roster_routes"], {"defending_champion": 1, "previous_runner_up": 1,
@@ -27,6 +27,13 @@ class Participation1986Test(unittest.TestCase):
         self.assertEqual(rows["Internacional-RS"]["club_id"], "internacional")
         self.assertIsNone(rows["Internacional-SP"]["club_id"])
         self.assertIsNone(rows["Treze"]["source_main_group"])
+        bangu = rows["Bangu"]
+        self.assertEqual((bangu["club_id"], bangu["entry_route"], bangu["source_initial_group"]),
+                         ("bangu", "previous_runner_up", "A"))
+        self.assertIsNone(bangu["entry_roster_literal"]["source_uf"])
+        self.assertIsNone(bangu["entry_roster_literal"]["club_id"])
+        self.assertTrue(bangu["identity_evidence_url"].endswith("coritiba-celebra-115-anos"))
+        self.assertIs(bangu["approved"], False)
         groups = report["group_evidence"]
         self.assertIsNone(groups["I"]["source_group"])
         self.assertIn("1986_11_17", groups["I"]["derived_group_source_url"])
