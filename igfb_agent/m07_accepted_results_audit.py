@@ -25,6 +25,7 @@ from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
 from .serie_a_descent_2001_2002_acceptance import archive_id as evidence_a_b_2001_2002, load_accepted_a_b_2001_2002
 from .serie_a_descent_1990_1991_acceptance import archive_id as evidence_a_b_1990_1991, load_accepted_a_b_1990_1991
+from .serie_a_descent_1993_acceptance import AID as EVIDENCE_A_B_1993, load_accepted_a_b_1993
 from .serie_a_descent_1994_1995_acceptance import archive_id as evidence_a_b_1994_1995, load_accepted_a_b_1994_1995
 from .serie_a_descent_1997_acceptance import EVIDENCE_ID as EVIDENCE_A_B_1997, load_accepted_a_b_1997
 from .serie_a_descent_1998_acceptance import EVIDENCE_ID as EVIDENCE_A_B_1998, load_accepted_a_b_1998
@@ -65,6 +66,8 @@ def _recognized_outcome(row):
     if row.competition == "relegation_a_b":
         if row.year in {1990, 1991}:
             return row.outcome == "relegated" and row.evidence_id == evidence_a_b_1990_1991(row.year)
+        if row.year == 1993:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1993
         if row.year in {1994, 1995}:
             return row.outcome == "relegated" and row.evidence_id == evidence_a_b_1994_1995(row.year)
         if row.year == 1997:
@@ -112,9 +115,10 @@ def audit_batch(published, internal, catalogue):
     if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
         raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
     descents = Counter(r.year for r in internal if r.competition == "relegation_a_b")
-    if any(count != (2 if year in {1990, 1991, 1994, 1995, 2003} else 4) or f"brasileirao:{year}" not in champion_editions
+    expected_a_b_count = dict.fromkeys((1990, 1991, 1994, 1995, 2003), 2) | {1993: 8}
+    if any(count != expected_a_b_count.get(year, 4) or f"brasileirao:{year}" not in champion_editions
            for year, count in descents.items()):
-        raise ValueError("Descenso exige dois clubes em 1990, 1991, 1994, 1995 e 2003 ou quatro clubes nas demais edições auditadas da Série A")
+        raise ValueError("Descenso exige dois clubes em 1990, 1991, 1994, 1995 e 2003 oito clubes em 1993 ou quatro clubes nas demais edições auditadas da Série A")
     b_c = Counter(r.year for r in internal if r.competition == "relegation_b_c")
     if any(count != 4 for count in b_c.values()):
         raise ValueError("Descenso B→C exige quatro clubes distintos do grupo único")
@@ -204,6 +208,8 @@ def build_audit():
     internal.extend(descents_1994_1995)
     descents_1990_1991 = load_accepted_a_b_1990_1991(root)
     internal.extend(descents_1990_1991)
+    descents_1993 = load_accepted_a_b_1993(root)
+    internal.extend(descents_1993)
     b_c = tuple(load_accepted_b_c_2025(root))
     internal.extend(b_c)
     b_c_2024 = tuple(load_accepted_b_c_2024(root))
@@ -251,6 +257,7 @@ def build_audit():
             "a_b_2001_2002_descent_rows_replayed": len(descents_2001_2002),
             "a_b_1994_1995_descent_rows_replayed": len(descents_1994_1995),
             "a_b_1990_1991_descent_rows_replayed": len(descents_1990_1991),
+            "a_b_1993_descent_rows_replayed": len(descents_1993),
             "b_c_2025_descent_rows_replayed": len(b_c),
             "b_c_2024_descent_rows_replayed": len(b_c_2024),
             "b_c_2022_2023_descent_rows_replayed": len(b_c_2022_2023),

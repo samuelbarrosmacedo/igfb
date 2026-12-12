@@ -33,6 +33,6 @@ class HistoricalDescent1998Tests(unittest.TestCase):
     def test_no_public_results_or_power_added(self):
         data=build_public_data(current_year=2026)
         self.assertEqual(data["manifest.json"]["approved_results"],54)
-        self.assertEqual(len(data["clubs.json"]["clubs"]),85)
+        self.assertEqual(len(data["clubs.json"]["clubs"]),86)
         self.assertFalse(data["ranking.json"]["publication_authorized"])
         self.assertEqual(data["ranking.json"]["ranking"],[])

@@ -1,0 +1,82 @@
+{
+  "status": "candidate_only",
+  "observed": [
+    {
+      "group_1993": "C",
+      "position": 5,
+      "club": "Ceará",
+      "b_1994_group": "A",
+      "member_name": "Ceará SC (Fortaleza-CE)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "C",
+      "position": 6,
+      "club": "Santa Cruz",
+      "b_1994_group": "B",
+      "member_name": "Santa Cruz FC (Recife-PE)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "C",
+      "position": 7,
+      "club": "Goiás",
+      "b_1994_group": "C",
+      "member_name": "Goiás EC (Goiânia-GO)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "C",
+      "position": 8,
+      "club": "Fortaleza",
+      "b_1994_group": "A",
+      "member_name": "Fortaleza EC (CE)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "D",
+      "position": 5,
+      "club": "América-MG",
+      "b_1994_group": null,
+      "member_name": "América Futebol Clube (Belo Horizonte-MG)",
+      "b_1996_confirmed": true
+    },
+    {
+      "group_1993": "D",
+      "position": 6,
+      "club": "Coritiba",
+      "b_1994_group": "D",
+      "member_name": "Coritiba FC (Curitiba-PR)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "D",
+      "position": 7,
+      "club": "Atlético-PR",
+      "b_1994_group": "C",
+      "member_name": "Clube Atlético Paranaense (Curitiba-PR)",
+      "b_1996_confirmed": false
+    },
+    {
+      "group_1993": "D",
+      "position": 8,
+      "club": "Desportiva",
+      "b_1994_group": "B",
+      "member_name": "Associação Desportiva FVRD (Cariacica-ES)",
+      "b_1996_confirmed": false
+    }
+  ],
+  "retained_a_1994": 24,
+  "protected_stayed": 16,
+  "source_sha256": {
+    "a_1993": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+    "b_1994": "94ad25dfec5ee1927bb06e65c44a668f245ab83e269b46b0c68b49727a35e484",
+    "b_1996": "f5d458a52cbd08eb8ea61496ac5ba4dd7c6a1b6652669f3f3a97d4872ceea92f",
+    "a_1994": "86042ac326f434d38f5ad97cf90286ce3f4aad139596e519ae73009ed38f3723"
+  },
+  "corroboration": {
+    "placement_guidance_from_contemporary_publication": "https://placar.com.br/revista/edicao-1087/pagina/3/",
+    "protected_groups_contemporary_report": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1993/08/DIARIO_DA_MANHA_1993_08_25.pdf#page=17",
+    "america_suspension_1994_1995_report": "https://ge.globo.com/futebol/times/america-mg/noticia/2015/08/1000-vezes-coelho-mancini-marca-milesimo-gol-do-clube-em-brasileiros.html"
+  }
+}

@@ -30,7 +30,7 @@ class HistoricalDescent2001And2002Tests(unittest.TestCase):
         data=build_public_data(current_year=2026)
         cards={x["id"]:x for x in data["clubs.json"]["clubs"]}
         gama=cards["gama_df"]
-        self.assertEqual((len(cards),gama["state"],gama["city"],gama["crest"],gama["score"]),(85,"DF","Gama",None,None))
+        self.assertEqual((len(cards),gama["state"],gama["city"],gama["crest"],gama["score"]),(86,"DF","Gama",None,None))
         self.assertEqual(data["manifest.json"]["approved_results"],54)
         self.assertFalse(data["ranking.json"]["publication_authorized"])
         self.assertEqual(data["ranking.json"]["ranking"],[])

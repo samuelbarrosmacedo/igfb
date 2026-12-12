@@ -59,7 +59,7 @@ class AtoB1990_1991Tests(unittest.TestCase):
 
         data = build_public_data(generated_at="2026-12-12T19:16:00Z")
         cards = {p["id"]: p for p in data["clubs.json"]["clubs"]}
-        self.assertEqual(len(cards), 85)
+        self.assertEqual(len(cards), 86)
         for club, city in (("sao_jose_sp", "São José dos Campos"), ("inter_limeira", "Limeira")):
             card = cards[club]
             self.assertEqual((card["state"], card["city"], card["crest"], card["score"]), ("SP", city, None, None))
