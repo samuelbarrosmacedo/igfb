@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1999,
+      "edition_id": "libertadores:1999",
+      "independent_url": "https://www.rsssf.org/sacups/copa99.html",
+      "independent_sha256": "613d018c6234bdde3fb6aea8ad5586023800e936f71ab996350d1b5eaa1bfe1f",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://palmeiras.com.br/noticias/16-de-junho-de-1999-11-anos-da-conquista-da-copa-libertadores-da-america/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Deportivo Cali",
+            "country": "CO"
+          },
+          "eliminated": {
+            "name": "Cerro Porteño",
+            "country": "PY"
+          },
+          "first_leg": [
+            4,
+            0
+          ],
+          "return_leg": [
+            2,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://archivohistoricovenado.com.ar/uploads/r/archivo-historico-digital-de-venado-tuerto/f/a/d/fadd77d88478c95aec7e718e05478475b22ee2dc9033fb64e6ea7ddf882c767b/EI_19990526P.pdf#page=11",
+            "https://www.dgabc.com.br/Noticia/396595/palmeiras-e-finalista-na-libertadores"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "edition_id": "libertadores:2000",
+      "independent_url": "https://www.rsssf.org/sacups/copa00.html",
+      "independent_sha256": "5776b19577a6fb9a879e5c1e6a94955ca6a134974c3dce9a1bd0782ffab2bffb",
+      "ties": [
+        {
+          "winner": "palmeiras",
+          "eliminated": "corinthians",
+          "first_leg": [
+            3,
+            4
+          ],
+          "return_leg": [
+            3,
+            2
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "source_urls": [
+            "https://www.palmeiras.com.br/noticias/vinte-anos-depois-a-historica-virada-sobre-o-rival-nas-palavras-do-heroi-galeano/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Club América",
+            "country": "MX"
+          },
+          "first_leg": [
+            4,
+            1
+          ],
+          "return_leg": [
+            1,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.afa.com.ar/11747/posts/una-sana-costumbre"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "edition_id": "libertadores:2001",
+      "independent_url": "https://www.rsssf.org/sacups/copa01.html",
+      "independent_sha256": "6175445fb87bc7770448cfae0e187ae727f766c38c1b49891d6412ad9058c04a",
+      "ties": [
+        {
+          "winner": {
+            "name": "Cruz Azul",
+            "country": "MX"
+          },
+          "eliminated": {
+            "name": "Rosario Central",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            3,
+            3
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.jornada.com.mx/2001/06/08/28an2dep.html",
+            "https://www.emol.com/noticias/deportes/2001/06/14/57619/cruz-azul-finalista-en-la-copa-libertadores.html"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": "palmeiras",
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": [
+            3,
+            2
+          ],
+          "source_urls": [
+            "https://gol.conmebol.com/sudamericana/pt-br/news/como-se-estivesse-em-casa-boca-amplia-sua-lenda-em-solo-brasileiro"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "edition_id": "libertadores:2002",
+      "independent_url": "https://www.rsssf.org/sacups/copa02.html",
+      "independent_sha256": "e63520b0340a3290023d29d96e422e01ee4a0f7810b8b2936dcbf7bc55197f53",
+      "ties": [
+        {
+          "winner": "sao_caetano",
+          "eliminated": {
+            "name": "Club América",
+            "country": "MX"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www1.folha.uol.com.br/folha/esporte/ult92u44852.shtml"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "eliminated": "gremio",
+          "first_leg": [
+            3,
+            2
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "source_urls": [
+            "https://www1.folha.uol.com.br/fsp/esporte/fk1807200209.htm"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,13 +13,14 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (46, 38, 14))
+                          data["brazilian_eliminations_documented"]), (54, 45, 17))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(2003, []), (2004, ["sao_paulo"]), (2005, []), (2006, []),
+            [(1999, []), (2000, ["corinthians"]), (2001, ["palmeiras"]), (2002, ["gremio"]),
+             (2003, []), (2004, ["sao_paulo"]), (2005, []), (2006, []),
              (2007, ["santos"]), (2008, []), (2009, ["gremio"]), (2010, ["sao_paulo"]),
              (2011, []), (2012, ["santos"]), (2013, []), (2014, []), (2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
              (2023, ["internacional", "palmeiras"]), (2024, []), (2025, [])])
@@ -28,7 +29,7 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
         self.assertEqual(historic[2011][1]["away_goals_tiebreak"]["winner_home_leg"], 1)
         self.assertEqual(historic[2013][0]["penalties"], [3, 2])
         self.assertEqual(historic[2014][1]["winner"], {"name": "Nacional", "country": "PY"})
-        self.assertEqual(data["editions"][20]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(data["editions"][24]["ties"][1]["penalties"], [4, 2])
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
@@ -195,3 +196,31 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
             edit(row)
             with self.assertRaises(ValueError):
                 validate_semifinals(row, finals, review, clubs, years=PRE_2007_YEARS)
+
+
+    def test_1999_2002_score_conflict_and_penalties_stay_separate(self):
+        from igfb_agent.libertadores_1996_2000_final_acceptance import load_documentary_accepted_libertadores_1996_2000
+        from igfb_agent.libertadores_1996_2000_final_review import build_review as review_1996
+        from igfb_agent.libertadores_2001_2005_final_acceptance import load_documentary_accepted_libertadores_2001_2005
+        from igfb_agent.libertadores_2001_2005_final_review import build_review as review_2001
+        from igfb_agent.libertadores_semifinal_documentary import PRE_2003_PATH, PRE_2003_YEARS
+
+        cfg = json.loads((ROOT / PRE_2003_PATH).read_text())
+        finals = (*load_documentary_accepted_libertadores_1996_2000(), *load_documentary_accepted_libertadores_2001_2005())
+        review = {e["edition_id"]: e["final"] for r in (review_1996(), review_2001()) for e in r["editions"]}
+        clubs = {c["id"] for c in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
+        data = validate_semifinals(cfg, finals, review, clubs, years=PRE_2003_YEARS)
+        self.assertEqual(data["editions"][0]["ties"][1]["aggregate"], [6, 3])
+        self.assertEqual(data["editions"][1]["ties"][0]["aggregate"], [6, 6])
+        self.assertEqual(data["editions"][1]["ties"][0]["penalties"], [5, 4])
+        self.assertEqual(data["editions"][2]["ties"][1]["penalties"], [3, 2])
+        self.assertEqual(data["editions"][3]["ties"][1]["penalties"], [5, 4])
+        for edit in (
+            lambda d: d["editions"][0]["ties"][1].update(return_leg=[2, 4]),
+            lambda d: d["editions"][1]["ties"][0].update(penalties=[4, 2]),
+            lambda d: d["editions"][3]["ties"][1].update(penalties=[4, 2]),
+        ):
+            altered = deepcopy(cfg)
+            edit(altered)
+            with self.assertRaises(ValueError):
+                validate_semifinals(altered, finals, review, clubs, years=PRE_2003_YEARS)
