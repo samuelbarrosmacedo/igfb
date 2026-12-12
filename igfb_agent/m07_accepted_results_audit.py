@@ -16,6 +16,7 @@ from .serie_a_acceptance import ROOT, load_accepted_champions
 from .serie_b_descent_acceptance import load_accepted_b_c_2025
 from .serie_c_descent_acceptance import load_accepted_c_d_2025
 from .serie_a_descent_acceptance import load_accepted_recent_descents
+from .serie_a_descent_2018_acceptance import load_accepted_a_b_2018
 from .serie_a_modern_placement_acceptance import load_accepted_modern_placements
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
@@ -45,7 +46,7 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.competition == "relegation_a_b":
-        return 2019 <= row.year <= 2025 and row.outcome == "relegated"
+        return 2018 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition in {"relegation_b_c", "relegation_c_d"}:
         return row.year == 2025 and row.outcome == "relegated"
     return row.outcome in OUTCOMES or (
@@ -145,6 +146,8 @@ def build_audit():
     internal.extend(placements)
     descents = tuple(load_accepted_recent_descents(root))
     internal.extend(descents)
+    descents_2018 = load_accepted_a_b_2018(root)
+    internal.extend(descents_2018)
     b_c = tuple(load_accepted_b_c_2025(root))
     internal.extend(b_c)
     c_d = tuple(load_accepted_c_d_2025(root))
@@ -168,6 +171,7 @@ def build_audit():
             "conmebol_mercosul_documentary_rows_replayed": len(continental),
             "serie_a_modern_placement_rows_replayed": len(placements),
             "recent_a_b_descent_rows_replayed": len(descents),
+            "a_b_2018_descent_rows_replayed": len(descents_2018),
             "b_c_2025_descent_rows_replayed": len(b_c),
             "c_d_2025_descent_rows_replayed": len(c_d),
             "new_public_approvals": 0, "ranking_authorized": False}
