@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "status": "observational_receipt_no_approval",
+  "checked_utc_date": "2026-12-12",
+  "scope": "partial_normalized_facts_not_publisher_bytes",
+  "seasons": [
+    {
+      "year": 2019,
+      "a": {
+        "capture_sha256": "617984f2367423131a04d2333e2df9fe9af4f15016a6d0b36873c318b5d8111c",
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019",
+        "positions": [
+          [
+            17,
+            "Cruzeiro",
+            36,
+            38
+          ],
+          [
+            18,
+            "Csa",
+            32,
+            38
+          ],
+          [
+            19,
+            "Chapecoense",
+            32,
+            38
+          ],
+          [
+            20,
+            "Avaí",
+            20,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "capture_sha256": "d28e02a6771a7e7ac34f18ab93789eb44113dca326ef8569a72c3a9f1a8ccbb9",
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2020",
+        "positions": [
+          [
+            1,
+            "Chapecoense",
+            73,
+            38
+          ],
+          [
+            5,
+            "Csa",
+            58,
+            38
+          ],
+          [
+            9,
+            "Avaí",
+            55,
+            38
+          ],
+          [
+            11,
+            "Cruzeiro",
+            49,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "article": 8,
+        "page": 7,
+        "capture_sha256": "f568f959612f097143b177b43cebd4c1124bf7774af1586239618f3d74e7a4e2",
+        "target_year": 2020,
+        "last_places": 4,
+        "target_tier": "B",
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2019.pdf#page=7"
+      }
+    },
+    {
+      "year": 2020,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2020",
+        "capture_sha256": "e1fa6b28fbf1767e4a35c3c480eb7a12d2eca152a3da51be43550cd4ed40bae9",
+        "positions": [
+          [
+            17,
+            "Vasco da Gama",
+            41,
+            38
+          ],
+          [
+            18,
+            "Goiás",
+            37,
+            38
+          ],
+          [
+            19,
+            "Coritiba",
+            31,
+            38
+          ],
+          [
+            20,
+            "Botafogo",
+            27,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2021",
+        "capture_sha256": "b9ba932e872916110959171f225f80ffaaf05bb102c1e005810d54d8f1626b24",
+        "positions": [
+          [
+            1,
+            "Botafogo",
+            70,
+            38
+          ],
+          [
+            2,
+            "Goiás",
+            65,
+            38
+          ],
+          [
+            3,
+            "Coritiba",
+            64,
+            38
+          ],
+          [
+            10,
+            "Vasco da Gama",
+            49,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "target_year": 2021,
+        "page": 7,
+        "article": 8,
+        "last_places": 4,
+        "capture_sha256": "03ae1eed73bdc08a52615db5dfcd2d3ceb0628fee9f0eb6f4f042600dcd82833",
+        "target_tier": "B",
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2020.pdf#page=7"
+      }
+    },
+    {
+      "year": 2021,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021",
+        "capture_sha256": "07edf8fd259e95f943d1d90c92c73199e8c87a4339bcab47d56395080d1cfce3",
+        "positions": [
+          [
+            17,
+            "Grêmio",
+            43,
+            38
+          ],
+          [
+            18,
+            "Bahia",
+            43,
+            38
+          ],
+          [
+            19,
+            "Sport",
+            38,
+            38
+          ],
+          [
+            20,
+            "Chapecoense",
+            15,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2022",
+        "capture_sha256": "5da950f3d97c564326670a00480d81dce0283b841e4ee40a4b9c33f021ad1c2b",
+        "positions": [
+          [
+            2,
+            "Grêmio",
+            65,
+            38
+          ],
+          [
+            3,
+            "Bahia",
+            62,
+            38
+          ],
+          [
+            7,
+            "Sport",
+            57,
+            38
+          ],
+          [
+            14,
+            "Chapecoense",
+            45,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "target_year": 2022,
+        "page": 6,
+        "article": 8,
+        "last_places": 4,
+        "capture_sha256": "05167af51650c152d4339c179b7810016736f947de10558faf7f11cd22ce113f",
+        "target_tier": "B",
+        "mirror_url": "https://www.gremiopedia.com/images/e/e0/Regulamento_do_Campeonato_Brasileiro_de_Futebol_de_2021.pdf#page=6"
+      }
+    },
+    {
+      "year": 2022,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2022",
+        "capture_sha256": "b0716f4ce137697b4b7a2ce21a277b905a40c776a15f975eac2c3440a657c727",
+        "positions": [
+          [
+            17,
+            "Ceará",
+            37,
+            38
+          ],
+          [
+            18,
+            "Atlético",
+            36,
+            38
+          ],
+          [
+            19,
+            "Avaí",
+            35,
+            38
+          ],
+          [
+            20,
+            "Juventude",
+            22,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2023",
+        "capture_sha256": "2a23b85fa0df6c5b0e550f7e49a71f457fdf4f54155a5b15f19a0f1a3a3f9455",
+        "positions": [
+          [
+            2,
+            "Juventude",
+            65,
+            38
+          ],
+          [
+            4,
+            "Atlético",
+            64,
+            38
+          ],
+          [
+            11,
+            "Ceará",
+            50,
+            38
+          ],
+          [
+            13,
+            "Avaí",
+            44,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "target_year": 2023,
+        "page": 6,
+        "article": 8,
+        "last_places": 4,
+        "capture_sha256": "3cc3d8388ba69bea86be1bf61b06c163a4f7c8343cd0c6893f1cd07420877a44",
+        "target_tier": "B",
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2022.pdf#page=6"
+      },
+      "identity_match": {
+        "club_id": "atletico_go",
+        "cbf_registry": "20093",
+        "exact_origin_and_destination": [
+          "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2022/20093",
+          "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2023/20093"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2023",
+        "capture_sha256": "1835c555b7e48899f9cbb62000cc15258e6cd64d0b03a16de48b827dd48948f7",
+        "positions": [
+          [
+            17,
+            "Santos Fc",
+            43,
+            38
+          ],
+          [
+            18,
+            "Goiás",
+            38,
+            38
+          ],
+          [
+            19,
+            "Coritiba S.a.f.",
+            30,
+            38
+          ],
+          [
+            20,
+            "America Saf",
+            24,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2024",
+        "capture_sha256": "80f5a1cc8dfa98c10a86233c7503d89c44a5e90cfa00adcb32fea5208c77e19b",
+        "positions": [
+          [
+            1,
+            "Santos Fc",
+            68,
+            38
+          ],
+          [
+            6,
+            "Goiás",
+            63,
+            38
+          ],
+          [
+            8,
+            "America Saf",
+            58,
+            38
+          ],
+          [
+            12,
+            "Coritiba S.a.f.",
+            50,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "target_year": 2024,
+        "page": 6,
+        "article": 8,
+        "last_places": 4,
+        "capture_sha256": "a911a2d948721a314d486a9ceb39dd395cfa52a5ae8b301eef29956e5cbd70a0",
+        "target_tier": "B",
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2023.pdf#page=6"
+      },
+      "identity_match": {
+        "club_id": "america_mg",
+        "cbf_registry": "59897",
+        "exact_origin_and_destination": [
+          "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2023/59897",
+          "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2024/59897"
+        ]
+      }
+    }
+  ]
+}
