@@ -235,7 +235,9 @@ KEY_YEARS = {
        "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
        "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana", "uberaba"},
     1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze", "sao_jose_sp"}
-    | {"gremio_maringa", "taguatinga_df", "xv_jau", "internacional_santa_maria", "londrina"},
+    | {"gremio_maringa", "taguatinga_df", "xv_jau", "internacional_santa_maria", "londrina"}
+    | {"moto_club", "river_pi", "inter_limeira", "itabaiana", "operario_campo_grande", "mixto",
+       "desportiva_es", "sao_paulo_rio_grande"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
         "comercial_campo_grande", "mixto", "vila_nova_go",
@@ -384,6 +386,17 @@ PARALLEL_COORDS_1986 = {
 
 DRAW_GROUPS_1982 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/12/DIARIO_DA_MANHA_1981_12_05.pdf#page=18"
 STATE_COORDS_1982 = {
+    ("MOTO CLUBE", None, "São Luís", "MA", "Moto Clube"): ("moto_club", "A", DRAW_GROUPS_1982),
+    ("RIVER Atlético Clube", None, "Teresina", "PI", "River"): ("river_pi", "B", DRAW_GROUPS_1982),
+    ("Associação Atlética INTERNACIONAL", None, "Limeira", "SP", "Internacional-SP"):
+        ("inter_limeira", "D", DRAW_GROUPS_1982),
+    ("Associação Olímpica de ITABAIANA", None, "Itabaiana", "SE", "Itabaiana"):
+        ("itabaiana", "D", DRAW_GROUPS_1982),
+    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"):
+        ("operario_campo_grande", "E", DRAW_GROUPS_1982),
+    ("MIXTO Esporte Clube", None, "Cuiabá", "MT", "Mixto"): ("mixto", "E", DRAW_GROUPS_1982),
+    ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"):
+        ("desportiva_es", "F", DRAW_GROUPS_1982),
     ("GRÊMIO de Esportes MARINGÁ", None, "Maringá", "PR", "Grêmio Maringá"): ("gremio_maringa", "G", DRAW_GROUPS_1982),
     ("TAGUATINGA Esporte Clube", None, "Brasília", "DF", "Taguatinga"): ("taguatinga_df", "G", DRAW_GROUPS_1982),
     ("Esporte Clube XV DE NOVEMBRO", None, "Jaú", "SP", "XV/Novembro (Jaú)"): ("xv_jau", "H", DRAW_GROUPS_1982),
@@ -395,6 +408,7 @@ STATE_COORDS_1982 = {
     ("SÃO JOSÉ Esporte Clube", None, "São José dos Campos", "SP", "São José"): (
         "sao_jose_sp", "F", SOURCES["sao_jose_sp"]),
 }
+SAO_PAULO_RS_1982 = ("Sport Club SÃO PAULO", "Rio Grande-RS", None, "RS", "São Paulo-RS")
 GROUP_D_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01086.pdf#page=9"
 MIXTO_SERGIPE_1985 = "https://hemeroteca-pdf.bn.gov.br/581577/per581577_1985_02145.pdf#page=1"
 GROUP_C_COORDS_1985 = {
@@ -504,6 +518,12 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 ) != (1, group, "state_roster", match_label):
                     raise ValueError("Coordenada de ingresso de 1982 divergente")
                 slot, matchday_anchor = new_slot, anchor
+            if year == 1982 and coord == SAO_PAULO_RS_1982:
+                if slot is not None or (row.get("entry_phase"), row.get("entry_group"),
+                        row.get("entry_route"), row.get("group_match_label")) != (
+                            2, "M", "current_taca_de_prata_to_second_phase", "São Paulo-RS"):
+                    raise ValueError("Coordenada de ingresso do São Paulo-RS em 1982 divergente")
+                slot, matchday_anchor = "sao_paulo_rio_grande", "https://placar.com.br/revista/edicao-616/"
             if year == 1985 and (coord in GROUP_C_COORDS_1985 or coord in GROUP_D_COORDS_1985):
                 group_c = coord in GROUP_C_COORDS_1985
                 new_slot = (GROUP_C_COORDS_1985 if group_c else GROUP_D_COORDS_1985)[coord]
@@ -609,6 +629,8 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                               **({"source_entry_1980": {key: row.get(key) for key in (
                                   "entry_phase", "entry_group", "source_group", "entry_route")}}
                                  if year == 1980 and (coord in STATE_COORDS_1980 or coord in PRATA_COORDS_1980) else {}),
+                              **({"source_entry_1982": {key: row.get(key) for key in ("entry_phase", "entry_group", "entry_route")}}
+                                 if year == 1982 and (coord in STATE_COORDS_1982 or coord == SAO_PAULO_RS_1982) else {}),
                               **({"source_entry_1985": {key: row.get(key) for key in ("source_group", "entry_route")}}
                                  if year == 1985 and coord in LAST_COORDS_1985 else {}),
                               **({"source_entry_1986": {key: row.get(key) for key in (

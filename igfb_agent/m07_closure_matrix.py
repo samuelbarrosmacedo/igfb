@@ -31,6 +31,11 @@ def build_matrix():
         raise ValueError("A matriz não concorda com a linha de base pública")
     dossier = "DOSSIE_REVISAO_M07.md"
     world = "FILA_TITULOS_MUNDIAIS.md"
+    identity_next = (
+        f"Resolver {historical['unresolved']} lacunas e testar as {historical['identity_proposals']} propostas de identidade"
+        if historical["unresolved"] else
+        f"Identidades sem lacunas neste recorte; auditar as {historical['identity_proposals']} propostas antes do aceite e conferir elegibilidade à parte"
+    )
     # Coverage is descriptive and can mix units, never a completion denominator.
     specs = {
         "world_classic": (f"{w['editions_checked_by_series']['classic_intercontinental']} edições pesquisadas, {wc['world_classic']} títulos brasileiros conferidos", "Aceite documental interno", "Manter o Mundial FIFA de 2000 separado; não há pontos aplicados.", world),
@@ -44,7 +49,7 @@ def build_matrix():
         "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", "Documental", "Resolver rótulos de edição e manter a edição sem jogo sem vice; não duplicar partidas compartilhadas.", dossier),
         "supercopa": (f"{sum(e['year']<=THROUGH_YEAR for e in supercopa)} edições no recorte; 2026 só consulta", "Documental", "Validar o identificador da copa doméstica e os jogos compartilhados de 1990, separados da competição continental.", dossier),
         "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
-        "serie_a_participation": (f"{doc['modern_participation_links']} linhas modernas, {historical['candidates']} históricas ordinárias, {doc['crosschecked_participations']['occurrences']} presenças cruzadas", "Presença factual não prova elegibilidade", f"Resolver {historical['unresolved']} lacunas e testar as {historical['identity_proposals']} propostas de identidade; preservar contextos de 1987 e 2000.", dossier),
+        "serie_a_participation": (f"{doc['modern_participation_links']} linhas modernas, {historical['candidates']} históricas ordinárias, {doc['crosschecked_participations']['occurrences']} presenças cruzadas", "Presença factual não prova elegibilidade", f"{identity_next}; preservar contextos de 1987 e 2000.", dossier),
         "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", "Documental", f"Resolver {transitions['primary_rule_unverified']} casos sem regra primária da Série A e auditar o recorte anterior a 2003.", dossier),
         "relegation_b_c": (f"{lower['B']} de 28 na Série B de 2019–2025", "Piloto documental; sem vínculo canônico", "Expandir por edição somente após cruzar regra, posição final e presença na divisão seguinte. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", descent),
         "relegation_c_d": (f"{lower['C']} de 28 na Série C de 2019–2025", "Piloto documental; sem vínculo canônico", "Verificar a fase definida no regulamento de cada ano e distinguir descenso de substituição da vaga. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", descent),

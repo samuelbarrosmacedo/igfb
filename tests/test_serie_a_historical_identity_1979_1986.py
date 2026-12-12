@@ -180,7 +180,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
 
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 245)
+        self.assertEqual(r["proposed_count"], 253)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 4,
             "historical:colorado_curitiba": 4,
@@ -204,13 +204,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:brasil_pelotas": 3,
             "historical:caldense": 1,
             "historical:operario_ponta_grossa": 1,
-            "historical:sao_paulo_rio_grande": 2,
+            "historical:sao_paulo_rio_grande": 3,
             "historical:villa_nova_mg": 2,
             "historical:tuna_luso": 3,
             "historical:asa": 1,
             "historical:itumbiara": 1,
             "historical:brasilia_ec": 5,
-            "historical:river_pi": 2,
+            "historical:river_pi": 3,
             "historical:america_gb": 7, "historical:goias": 7, "historical:joinville": 8, "historical:atletico_go": 3,
             "historical:nautico": 8, "historical:paysandu": 6, "historical:remo": 4, "historical:santa_cruz": 6,
             "historical:ponte_preta": 6, "historical:america_rn": 5, "historical:csa": 6,
@@ -228,13 +228,13 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:goiania",
                              "historical:sampaio_correa"), 1),
             "historical:uberlandia": 3, "historical:corumbaense": 1, "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 5, "historical:botafogo_pb": 4,
-            "historical:comercial_campo_grande": 3, "historical:mixto": 5, "historical:vila_nova_go": 5,
+            "historical:comercial_campo_grande": 3, "historical:mixto": 6, "historical:vila_nova_go": 5,
             "historical:uberaba": 3, "historical:americano_campos": 3, "historical:america_rio_preto": 1, "historical:botafogo_ribeirao": 1,
-            "historical:inter_limeira": 3, "historical:londrina": 3,
-            "historical:operario_campo_grande": 5, "historical:operario_varzea_grande": 3, "historical:desportiva_es": 4, "historical:pinheiros_curitiba": 2,
-            "historical:campinense": 2, "historical:crb": 4, "historical:itabaiana": 3, "historical:sampaio_correa": 4,
+            "historical:inter_limeira": 4, "historical:londrina": 3,
+            "historical:operario_campo_grande": 6, "historical:operario_varzea_grande": 3, "historical:desportiva_es": 5, "historical:pinheiros_curitiba": 2,
+            "historical:campinense": 2, "historical:crb": 4, "historical:itabaiana": 4, "historical:sampaio_correa": 4,
             "historical:abc": 3, "historical:confianca": 2,
-            "historical:sao_jose_sp": 1, "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 3,
+            "historical:sao_jose_sp": 1, "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 4,
         })
         self.assertEqual(len(r["rows"]), 403)
         self.assertEqual(sum(x["club_id"] is not None for x in r["rows"]),
@@ -354,6 +354,26 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             reports = deepcopy(self.reports)
             edition = next(r for r in reports if r["year"] == 1985)
             next(r for r in edition["participants"] if r["match_name"] == club)[k] = wrong
+            with self.assertRaisesRegex(ValueError, "ingresso"):
+                build_overlay(reports, self.archives, self.catalog)
+
+    def test_1982_closure_only_links_the_rio_grande_club_in_phase_two(self):
+        report = build_review()
+        lot = {r["club_id_candidate"]: r for r in report["proposals"] if r["year"] == 1982}
+        self.assertEqual(len(lot), 26)
+        self.assertNotIn("historical:bangu", lot)
+        self.assertEqual(sum(r["year"] == 1982 and r["club_id"] == "bangu" for r in report["rows"]), 1)
+        self.assertEqual(lot["historical:sao_paulo_rio_grande"]["source_entry_1982"],
+                         {"entry_phase": 2, "entry_group": "M", "entry_route": "current_taca_de_prata_to_second_phase"})
+        self.assertEqual(lot["historical:inter_limeira"]["source_city"], "Limeira")
+        self.assertEqual(lot["historical:operario_campo_grande"]["source_uf"], "MS")
+        for label, field, value in (("São Paulo-RS", "entry_phase", 1),
+                                    ("São Paulo-RS", "entry_group", "E"),
+                                    ("Internacional-SP", "entry_group", "H"),
+                                    ("Desportiva", "entry_route", "current_taca_de_prata_to_second_phase")):
+            reports = deepcopy(self.reports)
+            edition = next(r for r in reports if r["year"] == 1982)
+            next(r for r in edition["participants"] if r["group_match_label"] == label)[field] = value
             with self.assertRaisesRegex(ValueError, "ingresso"):
                 build_overlay(reports, self.archives, self.catalog)
 

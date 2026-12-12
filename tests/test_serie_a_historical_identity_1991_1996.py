@@ -4,6 +4,7 @@ import json
 import unittest
 
 from igfb_agent.public_export import build_public_data
+from igfb_agent.serie_a_identity_review import CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
 from igfb_agent.serie_a_historical_identity_1991_1996 import (
     ROOT, build_overlay, build_review, review_91_92, review_93, review_94, review_95_96,
 )
@@ -13,17 +14,25 @@ class HistoricalIdentity19911996Test(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         config = json.loads((ROOT / "config/observatory.json").read_text(encoding="utf-8"))
-        cls.catalog = {c["id"] for c in config["clubs"]}
-        cls.reports = [review_91_92(y) for y in (1991, 1992)] + [review_93(), review_94(), review_95_96(1996)]
+        cls.catalog = {c["id"] for c in config["clubs"]} - CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW
+        cls.reports = [review_91_92(y) for y in (1991, 1992)] + [
+            review_93(), review_94(), review_95_96(1995), review_95_96(1996),
+        ]
         cls.archives = {r["year"]: r["archived_sha256"] for r in cls.reports}
 
     def test_counts_and_exclusions(self):
         report = build_review()
-        self.assertEqual((len(report["rows"]), report["proposed_count"], len(report["coverage"])), (120, 23, 9))
-        self.assertEqual(sum(x["club_id"] is not None for x in report["rows"]), 96)
-        self.assertEqual({x["year"] for x in report["rows"]}, {1991, 1992, 1993, 1994, 1996})
+        self.assertEqual((len(report["rows"]), report["proposed_count"], len(report["coverage"])), (144, 29, 10))
+        self.assertEqual(sum(x["club_id"] is not None for x in report["rows"]), 115)
+        self.assertEqual({x["year"] for x in report["rows"]}, set(range(1991, 1997)))
         self.assertTrue(all(p["club_id"] is None and p["approved"] is False for p in report["proposals"]))
-        self.assertFalse(any(p["source_label"] == "Desportiva" for p in report["proposals"]))
+        desportiva, = [p for p in report["proposals"] if p["source_label"] == "Desportiva"]
+        self.assertEqual((desportiva["year"], desportiva["source_city"], desportiva["source_group"]), (1993, "Vitória", "D"))
+        self.assertTrue(desportiva["identity_fixture_url"].endswith("1993_09_03.pdf#page=16"))
+        rows_95 = [p for p in report["proposals"] if p["year"] == 1995]
+        self.assertEqual(len(rows_95), 5)
+        self.assertTrue(all(p["source_city"] is None and p["source_uf"] is None and p["source_roster"] is None
+                            and p["raw_roster_present"] is False for p in rows_95))
         p = next(r for r in report["proposals"] if r["year"] == 1994 and r["source_label"] == "Criciúma")
         self.assertEqual(p["source_roster"], "CRICIÚMA Esporte Clube (SC)")
 
@@ -46,3 +55,14 @@ class HistoricalIdentity19911996Test(unittest.TestCase):
         self.assertIs(report["ranking_authorized"], False)
         self.assertEqual(before["manifest.json"]["approved_results"], 54)
         self.assertEqual(before["ranking.json"]["ranking"], [])
+
+    def test_1993_literal_city_and_1995_absent_roster_are_fail_closed(self):
+        for year, label, field, value in ((1993, "Desportiva", "source_city", "Cariacica"),
+                                         (1995, "Criciúma", "source_group", "A"),
+                                         (1995, "Paysandu", "raw_roster_present", True),
+                                         (1995, "Paraná", "source_city", "Curitiba")):
+            reports = deepcopy(self.reports)
+            r = next(i for i in reports if i["year"] == year)
+            next(p for p in r["participants"] if p["match_name"] == label)[field] = value
+            with self.assertRaises(ValueError):
+                build_overlay(reports, self.archives, self.catalog)
