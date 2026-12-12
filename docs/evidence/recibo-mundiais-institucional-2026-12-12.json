@@ -1,0 +1,39 @@
+{
+  "capture_scope": "current_publisher_html_not_contemporaneous",
+  "checked_on": "2026-12-12",
+  "institutional": {
+    "fla": {
+      "capture_sha256": "2e59b54b6ede5875e806e65360c96e09bca39bd51927f6eb0482105e6157f781",
+      "fact_sha256": {
+        "intercontinental:1981": "611e74a41fb6989710c815687df610ac0d851ad17969a69311d0497255182131"
+      },
+      "url": "https://gol.conmebol.com/libertadores/en/news/flamengo-look-extend-their-golden-era-conmebol-libertadores"
+    },
+    "gremio": {
+      "capture_sha256": "4180f55808f53db17d26505a211e435db46031d306cd46c952fcea263df5589e",
+      "fact_sha256": {
+        "intercontinental:1983": "a7aac7592c422c9c1553b03f38cd6521b9665b364c7d440ddf08f587ada7891b"
+      },
+      "url": "https://inside.fifa.com/en/tournaments/mens/clubworldcup/uae2017/news/renato-gaucho-bringing-belief-to-gremio-2920869"
+    },
+    "spfc": {
+      "capture_sha256": "39cf5cfd80cb3468f9c079e08f6374d7b2b3c96636373d00b465a4b86ee56770",
+      "fact_sha256": {
+        "intercontinental:1992": "c740080f1210206b8bacc896df8bfbb6fda494575427541c674cfb765f918faf",
+        "intercontinental:1993": "13d341830f95ae59f39a0971f2f71e12955ac53a89fdedc05735ff25884a1f6a"
+      },
+      "url": "https://www.saopaulofc.net/enciclopedia-os-titulos-em-detalhes/"
+    },
+    "winners": {
+      "capture_sha256": "dd1608ab46bd79b254085662b323efc03dc5dcd1638c8e2126b40656a29dea22",
+      "fact_sha256": {
+        "mundial_fifa:2000": "9f2a4896daabe4bef752a3987db5742dab72108a892e577d825852635a14b75f",
+        "mundial_fifa:2005": "ea9a94c938424213c93a1cf602d91d1fb1eb7ea9d995bd9086cd3298546d3be9",
+        "mundial_fifa:2006": "6bd0fceb728d1b049ca8a7cd0cacbc0b8458868ecbe41c34c762b59dd285b0a8",
+        "mundial_fifa:2012": "cc7fedfd71236b2c478f0474521c31c8d4cdd2f18c293e3f8c4401e49bbcd38d"
+      },
+      "url": "https://inside.fifa.com/organisation/president/news/fifa-president-says-football-must-embrace-the-entire-world-during-fifa-club"
+    }
+  },
+  "schema_version": 1
+}

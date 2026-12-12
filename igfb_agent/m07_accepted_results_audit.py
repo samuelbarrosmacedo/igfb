@@ -11,9 +11,10 @@ from .m07_documentary_summary import CUP_RANGES
 from .public_export import build_public_data
 from .serie_a_acceptance import ROOT, load_accepted_champions
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
-from .world_champion_acceptance import load_accepted_world_titles
+from .world_champion_registry_acceptance import load_canonical_world_titles
 
-SCOPES = {"brasileirao", "libertadores", "copa_do_brasil"}
+PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil",
+            "world_classic": "intercontinental", "world_fifa_annual": "mundial_fifa"}
 OUTCOMES = {"champion", "runner_up"}
 
 
@@ -25,9 +26,10 @@ def audit_batch(published, internal, catalogue):
     published, internal = tuple(published), tuple(internal)
     all_rows = published + internal
     for row in all_rows:
-        if (row.approved is not True or row.competition not in SCOPES
-                or row.outcome not in OUTCOMES or not 1971 <= row.year <= 2025
-                or row.edition_id != f"{row.competition}:{row.year}"
+        if (row.approved is not True or row.competition not in PREFIXES
+                or row.outcome not in OUTCOMES
+                or (row.competition.startswith("world_") and row.outcome != "champion") or not 1971 <= row.year <= 2025
+                or row.edition_id != f"{PREFIXES[row.competition]}:{row.year}"
                 or row.club not in catalogue or not row.evidence_id
                 or (row.competition == "brasileirao" and row.year == 1987)):
             raise ValueError("Registro fora do aceite canônico auditado")
@@ -67,7 +69,6 @@ def build_audit():
     internal.extend(load_documentary_accepted_libertadores_finals(root))
     internal.extend(row for load in LOADERS for row in load(root))
     overlay = load_overlay(root)
-    worlds = load_accepted_world_titles(root)
     held = {(r["edition_id"], r["outcome"]) for r in overlay}
     registered = {(r.edition_id, r.outcome) for r in internal if r.competition == "copa_do_brasil"}
     if held & registered or len(held) != len(overlay):
@@ -76,6 +77,8 @@ def build_audit():
     if held != {(r.edition_id, r.outcome) for r in recovered} or len(held) != len(recovered):
         raise ValueError("A trilha datada não cobre exatamente os resultados mantidos fora do primeiro lote")
     internal.extend(recovered)
+    worlds = tuple(load_canonical_world_titles(root))
+    internal.extend(worlds)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -88,7 +91,7 @@ def build_audit():
         raise ValueError("O ensaio não autoriza ranking")
     return {**report, "recovered_historical_cup_rows": len(recovered),
             "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
-            "world_documentary_rows_outside_registry_batch": len(worlds),
+            "world_documentary_rows_replayed": len(worlds),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
