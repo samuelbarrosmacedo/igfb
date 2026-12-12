@@ -303,6 +303,13 @@ def review_lines(lines, catalog_ids):
                 row = dict(source[label])
                 if phase == 2 and row.pop("expected_group") != group:
                     raise ValueError("Clube vindo da Taça de Prata em grupo divergente")
+                if label == "Bangu":
+                    if (phase, group, group_list[group][1]["source_group"], row["source_name"],
+                            row["source_location"], row["source_uf"], row["club_id"], row["entry_route"]) != (
+                                2, "J", None, "BANGU Esporte Clube", "Rio de Janeiro-RJ", "RJ",
+                                None, "taca_de_prata_to_second_phase"):
+                        raise ValueError("Coordenada de ingresso do Bangu em 1980 divergente")
+                    row.update(club_id="bangu", identity_evidence_url="https://www.fferj.com.br/Noticias/View/21454")
                 participants.append({**row, "entry_group": group, "source_group": group_list[group][1]["source_group"],
                                      "group_match_label": label, "entry_phase": phase,
                                      "status": "candidate_requires_review", "approved": False})

@@ -47,6 +47,7 @@ SOURCES = {
     "xv_jau": "https://futebolpaulista.com.br/Repositorio/Noticia/18802/18802_254202219162_3.pdf#page=23",
     "goytacaz": "https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090",
     "americano_campos": "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053",
+    "america_rio_preto": "https://futebolpaulista.com.br/Repositorio/Noticia/16850/16850_1.pdf#page=18",
     "galicia": "https://www.fbf.org.br/index.php/noticias/detalhe/9976",
     "sao_jose_sp": "https://museudeesportes.sjc.sp.gov.br/conteudo/informacoes/instituicoes/sao-jose-ec/",
     "sobradinho_df": "https://www.ffdf.com.br/pt/clubes/view.php?q=331",
@@ -85,6 +86,7 @@ SOURCES = {
     "rio_negro_am": "https://www.fafamazonas.com.br/site/clubes/atlatico-rio-negro-clube/",
     "maranhao_ac": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/maranhao-completa-92-anos-de-historia",
     "central_caruaru": "https://fpf-pe.com.br/pt/noticias/view.php?q=6351",
+    "corumbaense": "https://do.corumba.ms.gov.br/portal/edicoes/download/22#page=1",
     "piaui_ec": "https://www.pi.gov.br/secepi-e-ffp-anunciam-ingressos-gratuitos-para-as-finais-do-campeonato-piauiense-de-futebol/",
     "tiradentes_pi": "https://www.pm.pi.gov.br/set.php",
     "leonico": "https://fbf.org.br/documentos/noticia/202603141231reg_serie_B_2026_130326.pdf#page=5",
@@ -224,7 +226,9 @@ KEY_YEARS = {
     | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"}
     | set(LITERALS_1979.values()) | {"anapolina"},
     1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"}
-    | {"colorado_curitiba", "operario_campo_grande", "crb", "desportiva_es", "flamengo_pi"},
+    | {"colorado_curitiba", "operario_campo_grande", "crb", "desportiva_es", "flamengo_pi"}
+    | {"vila_nova_go", "botafogo_pb", "itabaiana", "mixto", "sao_paulo_rio_grande", "atletico_go",
+       "maranhao_ac", "americano_campos", "america_rio_preto"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"}
     | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
@@ -241,7 +245,9 @@ KEY_YEARS = {
         "brasil_pelotas", "operario_varzea_grande", "moto_club", "santo_andre", "catuense",
         "rio_branco_es", "joinville", "auto_esporte_pi", "uberlandia"},
     1985: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"} | {"csa", "nacional_am", "ponte_preta",
-        "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico", "mixto", "sergipe"},
+        "pinheiros_curitiba", "vila_nova_go", "villa_nova_mg", "leonico", "mixto", "sergipe"}
+    | {"botafogo_pb", "abc", "flamengo_pi", "sampaio_correa", "brasil_pelotas", "brasilia_ec",
+       "desportiva_es", "uberlandia", "corumbaense"},
     1986: {"america_gb", "goias", "nautico", "paysandu", "remo", "santa_cruz", "joinville", "atletico_go", "sergipe",
            "sobradinho_df", "sampaio_correa", "operario_campo_grande"} | {"ponte_preta", "nacional_am", "csa", "criciuma"}
     | {"botafogo_pb", "piaui_ec", "rio_branco_es", "tuna_luso", "operario_varzea_grande",
@@ -401,16 +407,46 @@ GROUP_D_COORDS_1985 = {
     ("Villa Nova AC", "Nova Lima-MG", None, "MG", "Villa Nova-MG"): "villa_nova_mg",
     ("AD Leônico", "Salvador-BA", None, "BA", "Leônico"): "leonico",
 }
+FEBRUARY_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01087.pdf#page=9"
+MARCH_1985 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1985_01120.pdf#page=16"
+LAST_COORDS_1985 = {
+    ("Botafogo FC", "João Pessoa-PB", None, "PB", "Botafogo-PB"):
+        ("botafogo_pb", "C", "state_roster", MARCH_1985),
+    ("ABC FC", "Natal-RN", None, "RN", "ABC"): ("abc", "C", "state_roster", FEBRUARY_1985),
+    ("Flamengo FC", "Teresina-PI", None, "PI", "Flamengo-PI"): ("flamengo_pi", "C", "state_roster", FEBRUARY_1985),
+    ("Sampaio Corrêa FC", "São Luís-MA", None, "MA", "Sampaio Corrêa"):
+        ("sampaio_correa", "C", "state_roster", FEBRUARY_1985),
+    ("GE Brasil", "Pelotas-RS", None, "RS", "Brasil"): ("brasil_pelotas", "D", "state_roster", MARCH_1985),
+    ("Brasília EC", "Brasília-DF", None, "DF", "Brasília"): ("brasilia_ec", "D", "state_roster", FEBRUARY_1985),
+    ("Associação Desportiva FVRD", "Cariacica-ES", None, "ES", "Desportiva"):
+        ("desportiva_es", "D", "state_roster", FEBRUARY_1985),
+    ("Uberlândia EC", "Uberlândia-MG", None, "MG", "Uberlândia"): ("uberlandia", "D", "prior_taca_cbf", FEBRUARY_1985),
+    ("Corumbaense FC", "Corumbá-MS", None, "MS", "Corumbaense"):
+        ("corumbaense", "D", "state_roster", FEBRUARY_1985),
+}
 
 
 GROUP_A_1980 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00814.pdf#page=15"
 GROUP_B_1980 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00810.pdf#page=16"
+GROUPS_C_D_1980 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00801.pdf#page=16"
+SECOND_PHASE_1980 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1980/04/DIARIO_DA_MANHA_1980_04_13.pdf#page=17"
 STATE_COORDS_1980 = {
     ("COLORADO Esporte Clube", None, "Curitiba", "PR", "Colorado"): ("colorado_curitiba", "A", GROUP_A_1980),
     ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): ("operario_campo_grande", "A", GROUP_A_1980),
     ("Clube de Regatas Brasil - CRB", None, "Maceió", "AL", "CRB"): ("crb", "A", GROUP_A_1980),
     ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"): ("desportiva_es", "B", GROUP_B_1980),
     ("Esporte Clube FLAMENGO", None, "Teresina", "PI", "Flamengo-PI"): ("flamengo_pi", "B", GROUP_B_1980),
+    ("VILA NOVA Futebol Clube", None, "Goiânia", "GO", "Vila Nova"): ("vila_nova_go", "B", GROUP_A_1980),
+    ("BOTAFOGO Futebol Clube", None, "João Pessoa", "PB", "Botafogo-PB"): ("botafogo_pb", "C", GROUPS_C_D_1980),
+    ("Associação Olímpica de ITABAIANA", None, "Itabaiana", "SE", "Itabaiana"): ("itabaiana", "C", GROUPS_C_D_1980),
+    ("MIXTO Esporte Clube", None, "Cuiabá", "MT", "Mixto"): ("mixto", "C", GROUPS_C_D_1980),
+    ("Sport Club SÃO PAULO", None, "Rio Grande", "RS", "São Paulo-RS"): ("sao_paulo_rio_grande", "C", GROUPS_C_D_1980),
+    ("ATLÉTICO Clube Goianiense", None, "Goiânia", "GO", "Atlético-GO"): ("atletico_go", "D", GROUP_A_1980),
+    ("MARANHÃO Atlético Clube", None, "São Luís", "MA", "Maranhão"): ("maranhao_ac", "D", GROUPS_C_D_1980),
+}
+PRATA_COORDS_1980 = {
+    ("AMERICANO Futebol Clube", "Campos-RJ", None, "RJ", "Americano"): ("americano_campos", "F"),
+    ("AMÉRICA Futebol Clube", "São José do Rio Preto-SP", None, "SP", "América-SP"): ("america_rio_preto", "L"),
 }
 
 
@@ -451,6 +487,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 ) != (1, group, "state_roster", group, label):
                     raise ValueError("Coordenada de ingresso de 1980 divergente")
                 slot, matchday_anchor = new_slot, anchor
+            if year == 1980 and coord in PRATA_COORDS_1980:
+                new_slot, group = PRATA_COORDS_1980[coord]
+                if slot not in (None, new_slot) or (
+                    row.get("entry_phase"), row.get("entry_group"), row.get("entry_route"),
+                    row.get("source_group"), row.get("group_match_label"),
+                ) != (2, group, "taca_de_prata_to_second_phase", group, label):
+                    raise ValueError("Coordenada de ingresso da Taça de Prata de 1980 divergente")
+                slot, matchday_anchor = new_slot, SECOND_PHASE_1980
             if year == 1982 and coord in STATE_COORDS_1982:
                 new_slot, group, anchor = STATE_COORDS_1982[coord]
                 match_label = "XV de Novembro" if new_slot == "xv_jau" else label
@@ -468,6 +512,13 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 ) != ("C" if group_c else "D", "state_roster", label):
                     raise ValueError("Coordenada de ingresso de 1985 divergente")
                 slot, matchday_anchor = new_slot, MIXTO_SERGIPE_1985 if group_c else GROUP_D_1985
+            if year == 1985 and coord in LAST_COORDS_1985:
+                new_slot, group, route, anchor = LAST_COORDS_1985[coord]
+                if slot not in (None, new_slot) or (
+                    row.get("source_group"), row.get("entry_route"), row.get("match_name")
+                ) != (group, route, label):
+                    raise ValueError("Coordenada de ingresso de 1985 divergente")
+                slot, matchday_anchor = new_slot, anchor
             if year == 1986 and coord in IDENTITY_COORDS_1986:
                 new_slot, group, route, anchor = IDENTITY_COORDS_1986[coord]
                 table_label = "Rio Branco-ES" if new_slot == "rio_branco_es" else label
@@ -555,6 +606,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                               "evidence_id": report["evidence_id"], "archived_sha256": report["archived_sha256"],
                               "source_name": coord[0], "source_location": coord[1], "source_city": coord[2],
                               "source_uf": coord[3], "source_label": coord[4], "identity_source_url": SOURCES[slot],
+                              **({"source_entry_1980": {key: row.get(key) for key in (
+                                  "entry_phase", "entry_group", "source_group", "entry_route")}}
+                                 if year == 1980 and (coord in STATE_COORDS_1980 or coord in PRATA_COORDS_1980) else {}),
+                              **({"source_entry_1985": {key: row.get(key) for key in ("source_group", "entry_route")}}
+                                 if year == 1985 and coord in LAST_COORDS_1985 else {}),
                               **({"source_entry_1986": {key: row.get(key) for key in (
                                   "entry_level", "main_entry_phase", "entry_route", "source_initial_group",
                                   "source_initial_table_name", "source_parallel_group", "source_main_group",
