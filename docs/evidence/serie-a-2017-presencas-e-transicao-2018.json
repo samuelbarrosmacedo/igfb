@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presence_2017_and_transition_2018",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2017": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf",
+      "annex_page": 15,
+      "rule_page": 10,
+      "sha256": "a9a1a210390c871375e86a36ed07edbc3c16086b6c266bc9bbad200e27210fc1",
+      "file_scope": "observed_publisher_pdf_bytes"
+    },
+    "b2017": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf",
+      "annex_page": 13,
+      "rule_page": 8,
+      "sha256": "5399dbfde540393f86621b61bdeafee1ac73ac579bf45c7c793941d321e3356e",
+      "file_scope": "observed_publisher_pdf_bytes"
+    },
+    "a2018": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201802/20180215120825_0.pdf",
+      "annex_page": 14,
+      "rule_page": 7,
+      "sha256": "40ce73fa0a8dcc59a604b540808f1c671f641e88704c8c0ee03cced501045f55",
+      "file_scope": "observed_publisher_pdf_bytes"
+    },
+    "b2018": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201802/20180215121132_0.pdf",
+      "annex_page": 13,
+      "rule_page": 6,
+      "sha256": "a7289d45d92225429c17185b6dc1d69057da2d70f1bf059ed8111c81dbc3880a",
+      "file_scope": "observed_publisher_pdf_bytes"
+    }
+  },
+  "2017_serie_a_presence": {
+    "edition_id": "brasileirao:2017",
+    "evidence_id": "rsssf-a-2017",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2017.htm",
+    "sha256": "a24135ee5e1cde4024662d8e76e713ffc81d556d4a16d8eb2a225958071adc50",
+    "club_editions": [
+      {
+        "club_id": "athletico_pr",
+        "source_label": "Atlético",
+        "uf": "PR",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "atletico_go",
+        "source_label": "Atlético",
+        "uf": "GO",
+        "prior_division": "B"
+      },
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético",
+        "uf": "MG",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "avai",
+        "source_label": "Avaí",
+        "uf": "SC",
+        "prior_division": "B"
+      },
+      {
+        "club_id": "bahia",
+        "source_label": "Bahia",
+        "uf": "BA",
+        "prior_division": "B"
+      },
+      {
+        "club_id": "botafogo",
+        "source_label": "Botafogo",
+        "uf": "RJ",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "chapecoense",
+        "source_label": "Chapecoense",
+        "uf": "SC",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "palmeiras",
+        "source_label": "Palmeiras",
+        "uf": "SP",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "ponte_preta",
+        "source_label": "Ponte Preta",
+        "uf": "SP",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "sport",
+        "source_label": "Sport Recife",
+        "uf": "PE",
+        "prior_division": "A"
+      },
+      {
+        "club_id": "vasco",
+        "source_label": "Vasco da Gama",
+        "uf": "RJ",
+        "prior_division": "B"
+      },
+      {
+        "club_id": "vitoria",
+        "source_label": "Vitória",
+        "uf": "BA",
+        "prior_division": "A"
+      }
+    ]
+  },
+  "b2017_promoted": {
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2017l2.htm",
+    "observed_html_sha256": "3c190f72846a737b0400d52da8fd1a1cc9411cecfe4c8872c13b9c368067384d",
+    "author": "Gerson Rodrigues Magalhães (RSSSF Brasil)",
+    "observations": [
+      {
+        "club_id": "america_mg",
+        "source_label": "América/MG",
+        "position": 1,
+        "points": 73,
+        "played": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional/RS",
+        "position": 2,
+        "points": 71,
+        "played": 38
+      },
+      {
+        "club_id": "ceara",
+        "source_label": "Ceará/CE",
+        "position": 3,
+        "points": 67,
+        "played": 38
+      },
+      {
+        "club_id": "parana",
+        "source_label": "Paraná/PR",
+        "position": 4,
+        "points": 64,
+        "played": 38
+      }
+    ]
+  },
+  "b2018_from_a2017": {
+    "annex_a_ids": [
+      "atletico_go",
+      "avai",
+      "coritiba",
+      "ponte_preta"
+    ],
+    "a2017_relegation_pilot_ids": [
+      "atletico_go",
+      "avai",
+      "coritiba",
+      "ponte_preta"
+    ]
+  }
+}

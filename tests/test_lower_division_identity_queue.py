@@ -12,7 +12,7 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
     def test_evidence_buckets_and_conflicts(self):
         rows = build_queue()
         self.assertEqual(Counter(r["status"] for r in rows),
-                         {"ID no catálogo": 2, "proposta interna": 6, "colisão interna": 1,
+                         {"ID no catálogo": 3, "proposta interna": 5, "colisão interna": 1,
                           "ficha editorial nova": 7})
         by_name = {r["club"]: r for r in rows}
         self.assertEqual(by_name["Guarani"]["options"], ("guarani",))
