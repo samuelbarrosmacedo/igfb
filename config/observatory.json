@@ -6,7 +6,7 @@
       "name": "Atlético-MG",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "MG",
       "city": null,
       "colors": [],
       "crest": {
@@ -17,25 +17,29 @@
         "attribution": "Clube Atlético Mineiro; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "corinthians",
       "name": "Corinthians",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "SP",
       "city": null,
       "colors": [],
       "crest": null,
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "flamengo",
       "name": "Flamengo",
       "official_name": "Clube de Regatas do Flamengo",
       "abbreviation": null,
-      "state": null,
+      "state": "RJ",
       "city": null,
       "colors": [],
       "crest": {
@@ -46,14 +50,16 @@
         "attribution": "Clube de Regatas do Flamengo; vetor distribuído pelo Wikimedia Commons",
         "usage_note": "Uso editorial para identificação do clube. Marca pertence ao clube; não implica parceria ou endosso. Arquivo sem alterações."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "gremio",
       "name": "Grêmio",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "RS",
       "city": null,
       "colors": [],
       "crest": {
@@ -64,14 +70,16 @@
         "attribution": "Grêmio Foot-Ball Porto Alegrense; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "internacional",
       "name": "Internacional",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "RS",
       "city": null,
       "colors": [],
       "crest": {
@@ -82,14 +90,16 @@
         "attribution": "Sport Club Internacional; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "palmeiras",
       "name": "Palmeiras",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "SP",
       "city": null,
       "colors": [],
       "crest": {
@@ -100,14 +110,16 @@
         "attribution": "Sociedade Esportiva Palmeiras; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Removida só a declaração DTD externa legada. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "sao_paulo",
       "name": "São Paulo",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "SP",
       "city": null,
       "colors": [],
       "crest": {
@@ -118,47 +130,55 @@
         "attribution": "São Paulo Futebol Clube; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "fluminense",
       "name": "Fluminense",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "RJ",
       "city": null,
       "colors": [],
       "crest": null,
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "vasco",
       "name": "Vasco",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "RJ",
       "city": null,
       "colors": [],
       "crest": null,
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "guarani",
       "name": "Guarani",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "SP",
       "city": null,
       "colors": [],
       "crest": null,
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-guarani-uf-ficha"
+      ]
     },
     {
       "id": "cruzeiro",
       "name": "Cruzeiro",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "MG",
       "city": null,
       "colors": [],
       "crest": {
@@ -169,14 +189,16 @@
         "attribution": "Cruzeiro Esporte Clube; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "santos",
       "name": "Santos",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "SP",
       "city": null,
       "colors": [],
       "crest": {
@@ -187,14 +209,16 @@
         "attribution": "Santos Futebol Clube; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "botafogo",
       "name": "Botafogo",
       "official_name": "Botafogo de Futebol e Regatas",
       "abbreviation": null,
-      "state": null,
+      "state": "RJ",
       "city": null,
       "colors": [],
       "crest": {
@@ -205,25 +229,29 @@
         "attribution": "Botafogo de Futebol e Regatas; vetor distribuído pelo Wikimedia Commons",
         "usage_note": "Uso editorial para identificação do clube. Marca pertence ao clube; não implica parceria ou endosso. Arquivo sem alterações."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "coritiba",
       "name": "Coritiba",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "PR",
       "city": null,
       "colors": [],
       "crest": null,
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2020-uf"
+      ]
     },
     {
       "id": "bahia",
       "name": "Bahia",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "BA",
       "city": null,
       "colors": [],
       "crest": {
@@ -234,14 +262,16 @@
         "attribution": "Esporte Clube Bahia; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "athletico_pr",
       "name": "Athletico-PR",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "PR",
       "city": null,
       "colors": [],
       "crest": {
@@ -252,19 +282,22 @@
         "attribution": "Club Athletico Paranaense; Wikimedia Commons",
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados apenas espaços de borda e finais de linha; desenho inalterado."
       },
-      "identity_source_ids": []
+      "identity_source_ids": [
+        "cbf-rec-serie-a-2018-uf"
+      ]
     },
     {
       "id": "madureira",
       "name": "Madureira",
       "official_name": null,
       "abbreviation": null,
-      "state": null,
+      "state": "RJ",
       "city": null,
       "colors": [],
       "crest": null,
       "identity_source_ids": [
-        "ferj-carioca-2026-formato"
+        "ferj-carioca-2026-formato",
+        "cbf-madureira-uf-ficha"
       ]
     },
     {
@@ -1356,6 +1389,34 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2019/20045",
       "publisher": "CBF",
       "note": "Ficha da Série A de 2019, ID 20045, também confirmado no diretório da FAF. Cadastro editorial sem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-rec-serie-a-2018-uf",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1282#page=14",
+      "publisher": "CBF",
+      "note": "Anexo A do regulamento, PDF de autoria da CBF hospedado por terceiro. Usado apenas para confirmar a UF da ficha editorial.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-rec-serie-a-2020-uf",
+      "url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2020.pdf#page=16",
+      "publisher": "CBF",
+      "note": "Anexo A do regulamento, PDF de autoria da CBF hospedado por terceiro. Usado apenas para confirmar a UF da ficha editorial.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-guarani-uf-ficha",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/20024?tab=historico-de-partidas",
+      "publisher": "CBF",
+      "note": "Ficha CBF confirma a UF do clube. A competição da ficha não acrescenta campanha, pontos ou elegibilidade ao IGFB.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-madureira-uf-ficha",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20249",
+      "publisher": "CBF",
+      "note": "Ficha CBF confirma a UF do clube. A competição da ficha não acrescenta campanha, pontos ou elegibilidade ao IGFB.",
       "checked_on": "2026-12-12"
     }
   ],
