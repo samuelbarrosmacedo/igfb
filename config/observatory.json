@@ -1252,6 +1252,19 @@
       "identity_source_ids": [
         "fpf-sao-jose-sp-inter-limeira-2026"
       ]
+    },
+    {
+      "id": "desportiva_es",
+      "name": "Desportiva Ferroviária",
+      "official_name": "Associação Desportiva Ferroviária Vale do Rio Doce",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Cariacica",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fes-desportiva-ferroviaria"
+      ]
     }
   ],
   "competitions": [
@@ -2150,6 +2163,13 @@
       "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/1549/1549_639017689014382005.pdf#page=3",
       "publisher": "Federação Paulista de Futebol",
       "note": "Art. 3º, identificação do clube e município. A forma societária atual do São José não é atribuída ao time de 1990.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "fes-desportiva-ferroviaria",
+      "url": "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/",
+      "publisher": "Federação de Futebol do Estado do Espírito Santo",
+      "note": "Identifica o clube e a sua sede em Cariacica. Não homologa continuidade jurídica ou mando de campo histórico.",
       "checked_on": "2026-12-12"
     }
   ],

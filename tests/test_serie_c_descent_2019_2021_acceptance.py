@@ -44,7 +44,7 @@ class SerieC2019To2021AcceptanceTests(unittest.TestCase):
             with self.subTest(cid=cid):
                 c=cards[cid]
                 self.assertEqual((c["state"],c["city"],c["crest"],c["score"],c["relegations"]),(uf,city,None,None,None))
-        self.assertEqual(len(cards),85)
+        self.assertEqual(len(cards),86)
         self.assertEqual(snap["manifest.json"]["approved_results"],54)
         self.assertFalse(snap["ranking.json"]["publication_authorized"])
         self.assertEqual(snap["ranking.json"]["ranking"],[])
