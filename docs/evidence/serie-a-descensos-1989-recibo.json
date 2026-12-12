@@ -1,0 +1,54 @@
+{
+  "status": "candidate_only",
+  "observed": [
+    {
+      "name": "Atlético-PR",
+      "kind": "sporting_pentagonal",
+      "position_in_group": 3,
+      "points_in_group": 10,
+      "club_id": "athletico_pr",
+      "state": "PR",
+      "b_1990_group": "A",
+      "b_member": "Clube ATLÉTICO Paranaense (Curitiba-PR)"
+    },
+    {
+      "name": "Guarani",
+      "kind": "sporting_pentagonal",
+      "position_in_group": 4,
+      "points_in_group": 7,
+      "club_id": "guarani",
+      "state": "SP",
+      "b_1990_group": "B",
+      "b_member": "GUARANI Futebol Clube (Campinas-SP)"
+    },
+    {
+      "name": "Sport",
+      "kind": "sporting_pentagonal",
+      "position_in_group": 5,
+      "points_in_group": 3,
+      "club_id": "sport",
+      "state": "PE",
+      "b_1990_group": "D",
+      "b_member": "SPORT Club do RECIFE (Recife-PE)"
+    },
+    {
+      "name": "Coritiba",
+      "kind": "administrative",
+      "position_in_group": null,
+      "points_in_group": null,
+      "club_id": "coritiba",
+      "state": "PR",
+      "b_1990_group": "A",
+      "b_member": "CORITIBA Football Club (Curitiba-PR)"
+    }
+  ],
+  "source_sha256": {
+    "a_1989": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+    "b_1990": "fe0fafa89d213d75e5e47ed677d92e9713b3de8a41afe5210a06e6a268e84f04"
+  },
+  "corroboration": [
+    "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22527.pdf#page=43",
+    "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22508.pdf#page=19",
+    "https://archive.coritiba.com.br/arq/sanfonas/lt/content/1981.html"
+  ]
+}
