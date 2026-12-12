@@ -36,7 +36,7 @@ class LowerDivisionDescentPilotTest(unittest.TestCase):
         self.assertFalse(matrix["ranking_authorized"])
         self.assertEqual([r["coverage"] for r in matrix["families"] if r["id"] in
                           {"relegation_b_c", "relegation_c_d"}],
-                         ["28 de 28 na Série B de 2019–2025", "28 de 28 na Série C de 2019–2025"])
+                         ["32 de 32 na Série B de 2018–2025", "28 de 28 na Série C de 2019–2025"])
 
     def test_2024_rules_and_results_are_bound_to_the_correct_year(self):
         rows = build_pilot(2024)
