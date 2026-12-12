@@ -23,6 +23,7 @@ from .serie_c_descent_2022_2023_acceptance import load_accepted_c_d_2022_2023
 from .serie_c_descent_2024_acceptance import load_accepted_c_d_2024
 from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
+from .serie_a_descent_1997_acceptance import EVIDENCE_ID as EVIDENCE_A_B_1997, load_accepted_a_b_1997
 from .serie_a_descent_1998_acceptance import EVIDENCE_ID as EVIDENCE_A_B_1998, load_accepted_a_b_1998
 from .serie_a_descent_2007_acceptance import EVIDENCE_ID as EVIDENCE_A_B_2007, load_accepted_a_b_2007
 from .serie_a_descent_2008_2009_acceptance import load_accepted_a_b_2008_2009
@@ -59,6 +60,8 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.competition == "relegation_a_b":
+        if row.year == 1997:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1997
         if row.year == 1998:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1998
         if row.year == 2007:
@@ -184,6 +187,8 @@ def build_audit():
     internal.extend(descents_2007)
     descents_1998=load_accepted_a_b_1998(root)
     internal.extend(descents_1998)
+    descents_1997=load_accepted_a_b_1997(root)
+    internal.extend(descents_1997)
     b_c = tuple(load_accepted_b_c_2025(root))
     internal.extend(b_c)
     b_c_2024 = tuple(load_accepted_b_c_2024(root))
@@ -227,6 +232,7 @@ def build_audit():
             "a_b_2003_2006_descent_rows_replayed": len(descents_2003_2006),
             "a_b_2007_descent_rows_replayed": len(descents_2007),
             "a_b_1998_descent_rows_replayed": len(descents_1998),
+            "a_b_1997_descent_rows_replayed": len(descents_1997),
             "b_c_2025_descent_rows_replayed": len(b_c),
             "b_c_2024_descent_rows_replayed": len(b_c_2024),
             "b_c_2022_2023_descent_rows_replayed": len(b_c_2022_2023),

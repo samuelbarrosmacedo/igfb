@@ -1200,6 +1200,19 @@
       "identity_source_ids": [
         "jacuipense-identidade"
       ]
+    },
+    {
+      "id": "uniao_sao_joao_araras",
+      "name": "União São João",
+      "official_name": "União São João Esporte Clube",
+      "abbreviation": "USJ",
+      "state": "SP",
+      "city": "Araras",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-uniao-sao-joao-araras-2025"
+      ]
     }
   ],
   "competitions": [
@@ -2077,6 +2090,13 @@
       "url": "https://www.fbf.org.br/noticias/detalhe/10553",
       "publisher": "Federação Bahiana de Futebol",
       "note": "Vínculo histórico com Riachão do Jacuípe; não infere local de mando em todos os anos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "fpf-uniao-sao-joao-araras-2025",
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/29168/29168_1.pdf#page=1",
+      "publisher": "Federação Paulista de Futebol",
+      "note": "União São João Esporte Clube de Araras. Ficha editorial; não promove vínculos históricos preexistentes.",
       "checked_on": "2026-12-12"
     }
   ],
