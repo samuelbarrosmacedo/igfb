@@ -9,7 +9,7 @@ class LibertadoresSemifinalGroupsTest(TestCase):
     def test_replays_exact_1987_scope_and_distinguishes_tiebreaks(self):
         report = build_semifinal_group_review()
         self.assertEqual((report["groups_documented"], report["groups_expected"],
-                          report["matches_documented"]), (6, 34, 36))
+                          report["matches_documented"]), (12, 34, 71))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
         one, two = report["editions"][-1]["groups"]
@@ -22,9 +22,9 @@ class LibertadoresSemifinalGroupsTest(TestCase):
 
     def test_1986_playoff_is_not_a_seventh_group_game(self):
         report = build_semifinal_group_review()
-        self.assertEqual([e["year"] for e in report["editions"]], [1985, 1986, 1987])
-        self.assertEqual(report["playoffs_documented"], 1)
-        group = report["editions"][1]["groups"][0]
+        self.assertEqual([e["year"] for e in report["editions"]], list(range(1982, 1988)))
+        self.assertEqual(report["playoffs_documented"], 2)
+        group = report["editions"][-2]["groups"][0]
         self.assertEqual(len(group["matches"]), 6)
         self.assertEqual([x["points"] for x in group["standings"]], [5, 5, 2])
         self.assertEqual(group["playoff"]["score_after_extra_time"], [0, 0])
@@ -41,3 +41,18 @@ class LibertadoresSemifinalGroupsTest(TestCase):
         with self.assertRaisesRegex(ValueError, "duplicada"):
             _replay("1 Sep: Cobreloa - Barcelona 3-0\n2 Sep: Cobreloa - Barcelona 3-0",
                     TABLES[0], "goal_difference")
+
+    def test_1984_unplayed_game_and_extra_match_remain_distinct(self):
+        one, two = build_semifinal_group_review()["editions"][2]["groups"]
+        self.assertEqual(len(one["matches"]), 5)
+        self.assertEqual(one["unplayed"]["home"]["name"], "Universidad Católica")
+        self.assertEqual(one["unplayed"]["away"]["name"], "Nacional")
+        self.assertEqual([r["played"] for r in one["standings"]], [4, 3, 3])
+        self.assertEqual(len(two["matches"]), 6)
+        self.assertEqual(two["playoff"]["score"], [0, 0])
+        self.assertNotIn("score_after_extra_time", two["playoff"])
+        self.assertEqual(two["qualifier"], {"country": "BR", "club_id": "gremio"})
+
+    def test_an_unrecognized_unplayed_fixture_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "sem documentação"):
+            _replay("  Cobreloa - Barcelona n/p", TABLES[0], "goal_difference")
