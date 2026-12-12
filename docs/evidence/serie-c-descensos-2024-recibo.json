@@ -1,0 +1,103 @@
+{
+  "status": "observed_not_accepted",
+  "year": 2024,
+  "destination_year": 2025,
+  "source_phase": "primeira_fase",
+  "archive": {
+    "author": "Karel Stokkermans",
+    "url": "https://rsssf.org/tablesb/braz2024.html",
+    "sha256": "44c115c74461f29613b4922cac7720be4c253d044ed7cdb45dbc073e6e33f3b8"
+  },
+  "cbf": {
+    "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2024/1783",
+    "source_sha256": "a16d657f7617e8351deadb7c0847e609821b56ac3148f1e2f370b79cb88443e1",
+    "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2025/1900",
+    "destination_sha256": "b82ba35954cc19c8646d5296635e964727c42313f51466e02151ea6921db7012"
+  },
+  "rule": {
+    "article": 6,
+    "page": 5,
+    "sha256": "b9f00f4552ba0a55e9521ed6b1474d3f83e6498f82dc548314790a934ee70cb7",
+    "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1498#page=5"
+  },
+  "observed": [
+    [
+      17,
+      "Sampaio Corrêa",
+      19,
+      19,
+      4,
+      7,
+      8,
+      16,
+      21
+    ],
+    [
+      18,
+      "Aparecidense",
+      16,
+      19,
+      3,
+      7,
+      9,
+      18,
+      28
+    ],
+    [
+      19,
+      "Ferroviário",
+      15,
+      19,
+      3,
+      6,
+      10,
+      19,
+      38
+    ],
+    [
+      20,
+      "São José",
+      11,
+      19,
+      2,
+      5,
+      12,
+      12,
+      22
+    ]
+  ],
+  "registries": [
+    {
+      "archive_name": "Sampaio Corrêa",
+      "origin_label": "Sampaio Corrêa",
+      "position": 17,
+      "cbf_start": 20056,
+      "cbf_end": 20056,
+      "destination_group": "A2"
+    },
+    {
+      "archive_name": "Aparecidense",
+      "origin_label": "Aparecidense",
+      "position": 18,
+      "cbf_start": 21889,
+      "cbf_end": 21889,
+      "destination_group": "A5"
+    },
+    {
+      "archive_name": "Ferroviário",
+      "origin_label": "Ferroviário",
+      "position": 19,
+      "cbf_start": 20091,
+      "cbf_end": 20091,
+      "destination_group": "A3"
+    },
+    {
+      "archive_name": "São José",
+      "origin_label": "São José",
+      "position": 20,
+      "cbf_start": 20319,
+      "cbf_end": 20319,
+      "destination_group": "A8"
+    }
+  ]
+}
