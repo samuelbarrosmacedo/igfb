@@ -71,6 +71,7 @@ SOURCES = {
     "itumbiara": "https://www.fgf.esp.br/pt/clubes/view.php?q=160",
     "brasilia_ec": "https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15",
     "river_pi": "https://antigo.pmt.pi.gov.br/2024/01/22/nova-programacao-esportiva-da-radio-fm-cultura-estreia-em-cobertura-de-jogo-entre-river-atletico-clube-e-altos/",
+    "flamengo_pi": "https://www.ffp-pi.com.br/noticias/v/956",
     "colorado_curitiba": "https://www.curitiba.pr.gov.br/noticias/viaduto-do-colorado-ganha-sistema-de-iluminacao-mais-moderno/55792",
     "gremio_maringa": "https://www.cmm.pr.gov.br/?id=5254&inc=noticia",
     "aa_colatina": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919530.pdf#page=9",
@@ -219,7 +220,8 @@ KEY_YEARS = {
     1979: {"america_gb", "goias", "joinville", "nautico", "paysandu", "remo", "santa_cruz"}
     | {"criciuma", "gama", "america_mg", "csa", "ferroviario_ce", "america_rn", "figueirense", "nacional_am"}
     | set(LITERALS_1979.values()) | {"anapolina"},
-    1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"},
+    1980: {"america_gb", "joinville", "nautico", "remo", "santa_cruz"} | {"america_rn", "ponte_preta", "ferroviario_ce", "gama", "nacional_am"}
+    | {"colorado_curitiba", "operario_campo_grande", "crb", "desportiva_es", "flamengo_pi"},
     1981: {"goias", "joinville", "nautico", "paysandu", "santa_cruz"}
     | {"ponte_preta", "ferroviario_ce", "csa", "america_rn", "nacional_am",
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
@@ -365,6 +367,17 @@ GROUP_D_COORDS_1985 = {
 }
 
 
+GROUP_A_1980 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00814.pdf#page=15"
+GROUP_B_1980 = "https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00810.pdf#page=16"
+STATE_COORDS_1980 = {
+    ("COLORADO Esporte Clube", None, "Curitiba", "PR", "Colorado"): ("colorado_curitiba", "A", GROUP_A_1980),
+    ("OPERÁRIO Futebol Clube", None, "Campo Grande", "MS", "Operário-MS"): ("operario_campo_grande", "A", GROUP_A_1980),
+    ("Clube de Regatas Brasil - CRB", None, "Maceió", "AL", "CRB"): ("crb", "A", GROUP_A_1980),
+    ("Associação DESPORTIVA Ferroviária", None, "Cariacica", "ES", "Desportiva"): ("desportiva_es", "B", GROUP_B_1980),
+    ("Esporte Clube FLAMENGO", None, "Teresina", "PI", "Flamengo-PI"): ("flamengo_pi", "B", GROUP_B_1980),
+}
+
+
 def build_overlay(reports, archive_hashes, catalog_ids):
     seen_years, rows, proposals = set(), [], []
     for report in reports:
@@ -394,6 +407,14 @@ def build_overlay(reports, archive_hashes, catalog_ids):
             ):
                 raise ValueError("Grupo das identidades conciliadas de 1979 divergente")
             matchday_anchor = None
+            if year == 1980 and coord in STATE_COORDS_1980:
+                new_slot, group, anchor = STATE_COORDS_1980[coord]
+                if slot not in (None, new_slot) or (
+                    row.get("entry_phase"), row.get("entry_group"), row.get("entry_route"),
+                    row.get("source_group"), row.get("group_match_label"),
+                ) != (1, group, "state_roster", group, label):
+                    raise ValueError("Coordenada de ingresso de 1980 divergente")
+                slot, matchday_anchor = new_slot, anchor
             if year == 1982 and coord in STATE_COORDS_1982:
                 new_slot, group, anchor = STATE_COORDS_1982[coord]
                 if slot not in (None, new_slot) or (

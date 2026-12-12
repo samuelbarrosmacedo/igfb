@@ -1,0 +1,8 @@
+# IGFB | Cinco identidades do Brasileiro de 1980
+
+O roster e as partidas do arquivo da RSSSF foram preservados. As propostas abaixo são vínculos documentais, não novos clubes do catálogo, participações homologadas ou pontos.
+
+- **Grupo A:** Colorado Esporte Clube (Curitiba–PR), Operário Futebol Clube (Campo Grande–MS) e Clube de Regatas Brasil (Maceió–AL). A tabela contemporânea do [Correio de Notícias de 1º de abril](https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00814.pdf#page=15) inclui os três no Grupo A da Taça de Ouro. Identidade corroborada pela [história do Paraná Clube](https://paranaclube.com.br/historia/), pelo [registro da Fundesporte](https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2) e pelo [perfil do CRB na CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao), respectivamente.
+- **Grupo B:** Desportiva Ferroviária (Cariacica–ES) e Esporte Clube Flamengo (Teresina–PI). A [notícia contemporânea do confronto](https://hemeroteca-pdf.bn.gov.br/325538/per325538_1980_00810.pdf#page=16) os situa no contexto do Grupo B da Taça de Ouro. A [Federação de Futebol do Piauí](https://www.ffp-pi.com.br/noticias/v/956) identifica o Esporte Clube Flamengo.
+
+Colorado não vira Paraná Clube em 1980; a união foi posterior. Operário-MS não é o Operário de Várzea Grande-MT ou de Ponta Grossa-PR. Desportiva não é a Ferroviária de Araraquara; Flamengo-PI não é Flamengo-RJ. Os nomes literais, a UF, os grupos e a rota estadual são testados. Restam dez ocorrências sem proposta nesta edição.

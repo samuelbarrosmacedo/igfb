@@ -344,6 +344,8 @@ Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: 
 
 O denominador cobre as 23 edições de 2003 a 2025. O recorte de 1971 a 2002 fica fora deste lote, com formatos e situações administrativas a examinar por edição. As auditorias de [1994 a 1996](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1994_1996.md), [1997 a 1999](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1997_1999.md) e [2000 a 2002](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_2000_2002.md) distinguem fase alcançada, classificação para a Libertadores e ordem final da edição. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
+Cinco propostas históricas de 1980 estão na [conferência dos grupos A e B](IDENTIDADES_SERIE_A_1980_GRUPOS_A_B.md), sem alterar elegibilidade.
+
 ## Fila finita de participação ordinária: 2020–2025
 
 Conferência documental: {cross["occurrences"]} ocorrências clube-temporada em {len(cross["by_year"])} tabelas finais ([2020](PILOTO_PARTICIPACAO_2020_CBF.md), [2021](PILOTO_PARTICIPACAO_2021_CBF_RSSSF.md), [2022–2023](PILOTO_PARTICIPACAO_2022_2023_CBF.md), [2024](PILOTO_PARTICIPACAO_2024_CBF.md) e [2025](PILOTO_PARTICIPACAO_2025_CBF.md)). A concordância entre CBF e RSSSF comprova a presença na edição, não altera o aceite de elegibilidade.
