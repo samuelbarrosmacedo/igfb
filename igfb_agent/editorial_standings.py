@@ -33,11 +33,31 @@ TABLE_2026 = (
 )
 
 
+# Fichas de Copa que também podem abrir nessas linhas exatas da Série A.
+# Não muda o resolver esportivo nem cria um alias global.
+COPA_CARDS_IN_SERIE_A = {
+    (2003, 11, "Figueirense"): "figueirense",
+    (2004, 11, "Figueirense"): "figueirense",
+    (2005, 16, "Figueirense"): "figueirense",
+    (2005, 22, "Brasiliense"): "brasiliense",
+    (2006, 7, "Figueirense"): "figueirense",
+    (2007, 13, "Figueirense"): "figueirense",
+    (2008, 17, "Figueirense"): "figueirense",
+    (2009, 18, "Santo André"): "santo_andre",
+    (2011, 7, "Figueirense"): "figueirense",
+    (2012, 20, "Figueirense"): "figueirense",
+    (2014, 13, "Figueirense"): "figueirense",
+    (2015, 16, "Figueirense"): "figueirense",
+    (2016, 18, "Figueirense"): "figueirense",
+}
+
+
 def build_standings():
     clubs = {r["id"]: r["name"] for r in json.loads((ROOT / "config/observatory.json").read_text())["clubs"]}
     tables = build_review()["tables"]
     links = {(r["year"], r["position"]): r for r in resolve_rows(tables, set(clubs))}
     result = []
+    linked_copa = set()
     for table in tables:
         assert table["approved"] is False
         year = table["year"]
@@ -49,13 +69,22 @@ def build_standings():
             cid = ref["club_id_candidate"]
             # A ficha deve existir para abrir na consulta. Isso não muda
             # o estado do candidato usado na revisão esportiva.
-            cid = cid if cid in clubs and cid not in COPA_FINAL_CATALOG_ONLY else None
+            if cid in COPA_FINAL_CATALOG_ONLY:
+                row_key = (year, i, row["source_club"])
+                if table["source_kind"] == "archived_rsssf" and COPA_CARDS_IN_SERIE_A.get(row_key) == cid and cid in clubs:
+                    linked_copa.add(row_key)
+                else:
+                    cid = None
+            else:
+                cid = cid if cid in clubs else None
             name = clubs[cid] if cid and cid != "gremio_barueri" else row["source_club"]
             items.append([i, name, cid, row["points"], row["played"], row["goals_for"] - row["goals_against"]])
         assert [r[0] for r in items] == list(range(1, len(items) + 1))
         result.append(dict(year=year, source=table["source_url"],
                            publisher="CBF" if table["source_kind"]=="cbf_normalized_final_table" else "RSSSF Brasil",
                            rows=items))
+    if linked_copa != COPA_CARDS_IN_SERIE_A.keys():
+        raise ValueError("A tabela já não corresponde aos vínculos editoriais revisados")
     assert len(TABLE_2026) == 20 and len({name for _,name,_,_ in TABLE_2026}) == 20
     assert all(cid is None or cid in clubs for cid, *_ in TABLE_2026)
     result.append(dict(year=2026,source=CBF_2026,publisher="CBF",
