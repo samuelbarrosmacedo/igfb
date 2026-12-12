@@ -1,0 +1,26 @@
+{
+  "status": "documentation_only",
+  "origin_year": 1996,
+  "retained_in_a": 24,
+  "added_to_a": 2,
+  "actual_a_b_descents": 0,
+  "records": {
+    "Fluminense": {
+      "in_a_1997": true,
+      "in_b_1997": false,
+      "label": "cancelado_sem_transicao"
+    },
+    "Bragantino": {
+      "in_a_1997": true,
+      "in_b_1997": false,
+      "label": "cancelado_sem_transicao"
+    }
+  },
+  "source_sha256": {
+    "a96": "49c7c804f998efcc6cc533edd2c781e4f75093199eaf5a7ca950a4ed38b968a5",
+    "a97": "889fa65d3ca0741d74f08858b671c077feb82f3c1a5419d6af86442b1f176ece",
+    "b97": "6ac0aba6718a90394a3a6b8b3b96f6111d16880ea352be0b88b20fc2ce3fced7"
+  },
+  "contemporary_decision": "https://www1.folha.uol.com.br/fol/esp/s2028230.htm",
+  "contemporary_b_roster": "https://www1.folha.uol.com.br/fsp/1997/7/02/esporte/17.html"
+}
