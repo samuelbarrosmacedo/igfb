@@ -1,10 +1,15 @@
 """Propostas conservadoras de continuidade de identidade; sem efeitos públicos."""
 from collections import Counter, defaultdict
+from hashlib import sha256
 import json
+from zipfile import ZipFile
 
 from .serie_a_historical_identity_completion import build_review as prior_review
+from .serie_a_historical_identity_completion import MATO_GROSSO_DIVISION
 from .serie_a_historical_identity_extension import IDENTITY_SOURCES as EARLY_SOURCES
+from .serie_a_participation_1971_1972 import DATE, GAME, _archive_lines
 from .serie_a_participation_1975_1976 import ROOT, build_review as participation_review
+from .serie_a_standings_review import ARCHIVE
 
 
 # A expansão exige chave completa e atestação institucional. Não há aliases
@@ -156,7 +161,81 @@ def _overlay(previous, report):
 
 
 def build_review(*, root=ROOT):
-    return _overlay(prior_review(root=root), participation_review(root=root))
+    prior = _overlay(prior_review(root=root), participation_review(root=root))
+    with ZipFile(root / ARCHIVE) as bundle:
+        return _with_group_cd_evidence(prior, bundle.read("br1976.bin"))
+
+
+_ARCHIVE_1976_HASH = "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e"
+_MATCHES_CD = {
+    "C": ("Aug 29", ("Remo", "2", "0", "Ceará"),
+          "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07465.pdf#page=7",
+          "c8bd49f00836bcbdd1b7a68b36ff8c709e829eff3fc4e1b56178b053092138b4",
+          "contemporary_fixture_city"),
+    "D": ("Sep 16", ("Operário", "5", "3", "Goiânia"),
+          "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07479.pdf#page=9",
+          "4a0187faa37dff6f74180f224a6574665b87f106b8413cc640b46bcd64563d95",
+          "contemporary_result"),
+}
+_ROWS_CD = {
+    "Remo": ("Clube do Remo", "Belém-SP", "SP", "Remo", "C", "remo",
+             "https://clubedoremo.com.br/contato"),
+    "Operário": ("Operário FC", "Campo Grande-MT", "MT", "Operário/CG-MT", "D", "operario_campo_grande",
+                 "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20041"),
+    "Goiânia": ("Goiânia EC", "GO", "GO", "Goiânia", "D", "goiania",
+                "https://www.fgf.esp.br/media/downloads/374345.pdf#page=1"),
+}
+
+
+def _with_group_cd_evidence(prior, raw):
+    """Vincula só três ocorrências de 1976; não corrige a geografia do acervo."""
+    if (prior["proposed_count"], prior["approved_results"], prior["ranking_authorized"],
+            sha256(raw).hexdigest()) != (31, 0, False, _ARCHIVE_1976_HASH):
+        raise ValueError("Base do lote C/D de 1976 divergente")
+    group = date = None
+    matches = Counter()
+    for line in _archive_lines(raw):
+        if line.startswith("Group "):
+            group, date = line.removeprefix("Group "), None
+        elif match := DATE.fullmatch(line):
+            date = match[1]
+        elif group in _MATCHES_CD and (match := GAME.fullmatch(line)):
+            if (date, match.groups()) == _MATCHES_CD[group][:2]:
+                matches[group] += 1
+    if matches != {"C": 1, "D": 1}:
+        raise ValueError("Partida C/D divergente ou repetida")
+
+    rows, seen = [], set()
+    fields = ("source_name", "source_location", "source_uf", "source_table_name", "source_group")
+    for original in prior["rows"]:
+        row = dict(original)
+        label = row["game_label"]
+        if row["year"] == 1976 and label in _ROWS_CD:
+            *coordinates, candidate, anchor = _ROWS_CD[label]
+            if (tuple(row[k] for k in fields) != tuple(coordinates)
+                    or row["edition_id"] != "brasileirao:1976" or row["evidence_id"] != "rsssf-a-1976"
+                    or row["archived_sha256"] != _ARCHIVE_1976_HASH
+                    or row["club_id"] is not None or row["club_id_candidate"] is not None
+                    or row["approved"] is not False or label in seen):
+                raise ValueError("Identidade C/D de 1976 divergente ou ocupada")
+            if label == "Remo" and (row.get("identity_context_uf"), row.get("identity_context_source_url")) != ("PA", anchor):
+                raise ValueError("Divergência de UF do Remo sem contexto separado")
+            date, fixture, url, digest, kind = _MATCHES_CD[row["source_group"]]
+            row.update(club_id_candidate=candidate, identity_method="exact_edition_group_fixture_corroborated",
+                       identity_anchor_url=anchor, contemporary_fixture_evidence={
+                           "archive_date": date, "home": fixture[0], "away": fixture[3],
+                           "url": url, "sha256": digest, "role": kind})
+            if label == "Operário":
+                row["historical_jurisdiction_evidence_url"] = MATO_GROSSO_DIVISION
+            seen.add(label)
+        rows.append(row)
+    canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
+    candidates = [(r["edition_id"], r["club_id_candidate"]) for r in rows if r["club_id_candidate"] is not None]
+    if (seen != _ROWS_CD.keys() or len(candidates) != 34 or len(set(candidates)) != len(candidates)
+            or canonical & {candidate for _, candidate in candidates}):
+        raise ValueError("Cobertura ou segregação C/D de 1976 divergente")
+    return {**prior, "rows": rows, "proposed_count": 34, "remaining_unproposed_count": 20,
+            "proposed_by_year": {1975: 12, 1976: 22}}
 
 
 if __name__ == "__main__":
