@@ -27,7 +27,7 @@ class HistoricalDescent1994And1995Tests(unittest.TestCase):
 
     def test_preserves_catalog_and_score_gate(self):
         data=build_public_data(current_year=2026)
-        self.assertEqual(len(data["clubs.json"]["clubs"]),87)
+        self.assertEqual(len(data["clubs.json"]["clubs"]),90)
         self.assertEqual(data["manifest.json"]["approved_results"],54)
         self.assertFalse(data["ranking.json"]["publication_authorized"])
         self.assertEqual(data["ranking.json"]["ranking"],[])

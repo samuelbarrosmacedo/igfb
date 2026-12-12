@@ -39,7 +39,7 @@ class Relegation1988Tests(unittest.TestCase):
         cards = {r["id"]: r for r in d["clubs.json"]["clubs"]}
         card = cards["america_gb"]
         self.assertEqual((len(cards), card["state"], card["city"], card["crest"], card["score"], card["relegations"]),
-                         (87, "RJ", "Rio de Janeiro", None, None, None))
+                         (90, "RJ", "Rio de Janeiro", None, None, None))
         self.assertIn("america_mg", cards)
         self.assertEqual(d["manifest.json"]["approved_results"], 54)
         self.assertEqual(d["ranking.json"]["ranking"], [])

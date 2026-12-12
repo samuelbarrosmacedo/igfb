@@ -1278,6 +1278,45 @@
       "identity_source_ids": [
         "ferj-america-rj-ficha"
       ]
+    },
+    {
+      "id": "juazeirense_ba",
+      "name": "Juazeirense",
+      "official_name": "Sociedade Desportiva Juazeirense",
+      "abbreviation": "JUA",
+      "state": "BA",
+      "city": "Juazeiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-juazeirense-ba-serie-d-2019"
+      ]
+    },
+    {
+      "id": "salgueiro_pe",
+      "name": "Salgueiro",
+      "official_name": "Salgueiro Atlético Clube",
+      "abbreviation": "SAL",
+      "state": "PE",
+      "city": "Salgueiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-salgueiro-pe-serie-d-2019"
+      ]
+    },
+    {
+      "id": "tupi_mg",
+      "name": "Tupi",
+      "official_name": "Tupi Football Club",
+      "abbreviation": "TUP",
+      "state": "MG",
+      "city": "Juiz de Fora",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-tupi-mg-serie-d-2019"
+      ]
     }
   ],
   "competitions": [
@@ -2190,6 +2229,27 @@
       "url": "https://www.fferj.com.br/clubes/america-fc-rj",
       "publisher": "Federação de Futebol do Estado do Rio de Janeiro",
       "note": "Identifica América do Rio de Janeiro. Usar Rio como sede, não como local de mando de todas as partidas.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-juazeirense-ba-serie-d-2019",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2019/juazeirense-x-itabaiana/813634",
+      "publisher": "CBF",
+      "note": "Ficha oficial para identificar Juazeirense de Juazeiro-BA; sem escudo, pontuação ou elegibilidade presumidos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-salgueiro-pe-serie-d-2019",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2019/salgueiro-x-coruripe/813631",
+      "publisher": "CBF",
+      "note": "Ficha oficial para identificar Salgueiro de Salgueiro-PE; sem escudo, pontuação ou elegibilidade presumidos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-tupi-mg-serie-d-2019",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2019/tupi-x-hercilio-luz-futebol-clube/813779",
+      "publisher": "CBF",
+      "note": "Ficha oficial para identificar Tupi de Juiz de Fora-MG; sem escudo, pontuação ou elegibilidade presumidos.",
       "checked_on": "2026-12-12"
     }
   ],

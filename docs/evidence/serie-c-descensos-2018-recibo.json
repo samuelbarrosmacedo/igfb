@@ -1,0 +1,147 @@
+{
+  "origin_year": 2018,
+  "destination_year": 2019,
+  "scope": "evidencia_documental_sem_pontos",
+  "sources": {
+    "rule_c": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1284",
+      "sha256": "c58167399d0f27a67f2d9c791a5741446ed60fda758f727a11d911a28e64b0cc",
+      "article": 5,
+      "pdf_page": 5
+    },
+    "rule_d": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1330",
+      "sha256": "c0d3c33e67b3bce780e961db6e471846f752a37d2eabaff57407e14578109906"
+    },
+    "origin": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2018/1222",
+      "sha256": "74bbd81187e85077dbc2c9ef4e1a8f7506405ce3e4f6c1ec444dc694383b3c2a"
+    },
+    "archive": {
+      "url": "https://rsssfbrasil.com/tablesae/br2018l3.htm",
+      "sha256": "c6b9fe821a8f179850990949384a9977fdf71623dceb263c6237dd9196ce72e1"
+    }
+  },
+  "rows": [
+    {
+      "group": "A",
+      "position": 9,
+      "label": "Juazeirense",
+      "uf": "BA",
+      "club_id": "juazeirense_ba",
+      "cbf_registry": 35212,
+      "origin_values": [
+        19,
+        18,
+        4,
+        7,
+        7,
+        16,
+        20
+      ],
+      "destination_group": "A9",
+      "roster_page": 18,
+      "group_page": 21,
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2019/35212?tab=historico-de-partidas",
+      "destination_sha256": "c28ded5b2154675af510c98d20157f3f6aef76a9238f999d15fff8fd503a8dfe",
+      "first_phase_match_ids": [
+        813600,
+        813634,
+        813667,
+        813702,
+        813736,
+        813770
+      ]
+    },
+    {
+      "group": "A",
+      "position": 10,
+      "label": "Salgueiro",
+      "uf": "PE",
+      "club_id": "salgueiro_pe",
+      "cbf_registry": 21788,
+      "origin_values": [
+        17,
+        18,
+        3,
+        8,
+        7,
+        11,
+        19
+      ],
+      "destination_group": "A8",
+      "roster_page": 19,
+      "group_page": 21,
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2019/21788?tab=historico-de-partidas",
+      "destination_sha256": "f6a0828d56d94d666671299c2e33e19566ed1b13302de4b5c90bc96739b08e1f",
+      "first_phase_match_ids": [
+        813597,
+        813631,
+        813665,
+        813700,
+        813733,
+        813767
+      ]
+    },
+    {
+      "group": "B",
+      "position": 9,
+      "label": "Tupi",
+      "uf": "MG",
+      "club_id": "tupi_mg",
+      "cbf_registry": 20219,
+      "origin_values": [
+        20,
+        18,
+        6,
+        2,
+        10,
+        19,
+        30
+      ],
+      "destination_group": "A14",
+      "roster_page": 18,
+      "group_page": 21,
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2019/20219?tab=historico-de-partidas",
+      "destination_sha256": "c9c74e75c66976fc09ae02d91085e825288b82ac0ccdfa45f0e176392ce6a877",
+      "first_phase_match_ids": [
+        813609,
+        813643,
+        813677,
+        813712,
+        813745,
+        813779
+      ]
+    },
+    {
+      "group": "B",
+      "position": 10,
+      "label": "Joinville",
+      "uf": "SC",
+      "club_id": "joinville",
+      "cbf_registry": 20076,
+      "origin_values": [
+        14,
+        18,
+        4,
+        2,
+        12,
+        13,
+        35
+      ],
+      "destination_group": "A17",
+      "roster_page": 20,
+      "group_page": 22,
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2019/20076?tab=historico-de-partidas",
+      "destination_sha256": "cc08eccf4fd6dea09524bcc52422da56797044d59ffeb8e87de1d1ffc6163929",
+      "first_phase_match_ids": [
+        813616,
+        813650,
+        813683,
+        813718,
+        813752,
+        813786
+      ]
+    }
+  ]
+}
