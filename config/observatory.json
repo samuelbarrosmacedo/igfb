@@ -953,6 +953,19 @@
       "identity_source_ids": [
         "londrina-fpf-consulta"
       ]
+    },
+    {
+      "id": "ferroviario_ce",
+      "name": "Ferroviário",
+      "official_name": "Ferroviário Atlético Clube",
+      "abbreviation": "FAC",
+      "state": "CE",
+      "city": "Fortaleza",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferroviario-ce-estatuto"
+      ]
     }
   ],
   "competitions": [
@@ -1697,6 +1710,13 @@
       "url": "https://federacaopr.com.br/noticias/fpf/ato-da-presidencia-no-17-2025/",
       "publisher": "Federação Paranaense de Futebol",
       "note": "Consulta editorial da equipe de Londrina-PR; a filiação esportiva não altera vínculos históricos nem funde pessoas jurídicas.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "ferroviario-ce-estatuto",
+      "url": "https://www.ferroviario.com.br/estatuto-social/",
+      "publisher": "Ferroviário Atlético Clube",
+      "note": "Consulta editorial do clube de Fortaleza-CE. Não confundir com Ferroviária-SP ou Operário Ferroviário-PR, nem promover ocorrências históricas.",
       "checked_on": "2026-12-12"
     }
   ],
