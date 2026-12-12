@@ -18,7 +18,7 @@ A equivalência documental das duas chaves maranhenses não altera os registros 
 | 2025 | Ferroviária-SP | proposta interna | `historical:ferroviaria_araraquara` | — | [Fonte 1](https://ferroviariasaf.com/sobre-a-ferroviaria/) | — |
 | 2025 | Amazonas SAF-AM | ficha editorial nova | `amazonas_saf` | 64052 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/64052) | — |
 | 2025 | Volta Redonda-RJ | proposta interna | `volta_redonda` | — | [Fonte 1](https://www.rsssfbrasil.com/tablesae/br1976.htm) | — |
-| 2025 | Paysandu-PA | proposta interna | `paysandu` | — | [Fonte 1](https://www.paysandu.com.br/clube/historia) | — |
+| 2025 | Paysandu-PA | proposta interna | `paysandu` | — | [Fonte 1](https://www.paysandu.com.br/clube/historia) | Ficha de consulta publicada à parte; vínculo esportivo permanece candidato. |
 | 2025 | CSA-AL | ID no catálogo | `csa` | — | [Fonte 1](https://www.futeboldealagoas.net/novo/clube/csa) | — |
 | 2025 | ABC-RN | proposta interna | `abc_rn` | — | [Fonte 1](https://novo.abcfc.com.br/historia) | — |
 | 2025 | Retrô-PE | ficha editorial nova | `retro_pe` | 55531 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/55531) | — |

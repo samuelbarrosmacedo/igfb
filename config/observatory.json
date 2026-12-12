@@ -784,6 +784,45 @@
       "identity_source_ids": [
         "cbf-ponte-preta-identidade"
       ]
+    },
+    {
+      "id": "nautico",
+      "name": "Náutico",
+      "official_name": "Clube Náutico Capibaribe",
+      "abbreviation": null,
+      "state": "PE",
+      "city": "Recife",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-nautico-124-anos-consulta"
+      ]
+    },
+    {
+      "id": "paysandu",
+      "name": "Paysandu",
+      "official_name": "Paysandu Sport Club",
+      "abbreviation": null,
+      "state": "PA",
+      "city": "Belém",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-paysandu-pa-20017"
+      ]
+    },
+    {
+      "id": "santa_cruz",
+      "name": "Santa Cruz",
+      "official_name": "Santa Cruz Futebol Clube",
+      "abbreviation": null,
+      "state": "PE",
+      "city": "Recife",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-santa-cruz-pe-20039"
+      ]
     }
   ],
   "competitions": [
@@ -1437,6 +1476,27 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/sub-17/ponte-preta-completa-125-anos",
       "publisher": "CBF",
       "note": "Identifica Associação Atlética Ponte Preta, de Campinas-SP. Consulta editorial; não homologa campanha ou pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-nautico-124-anos-consulta",
+      "url": "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7",
+      "publisher": "CBF",
+      "note": "Identifica Náutico (PE) para consulta. Não homologa resultados, nem define elegibilidade ou pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-paysandu-pa-20017",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2025/20017",
+      "publisher": "CBF",
+      "note": "Identifica Paysandu (PA) para consulta. Não homologa resultados, nem define elegibilidade ou pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-santa-cruz-pe-20039",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2025/20039?tab=historico-de-partidas",
+      "publisher": "CBF",
+      "note": "Identifica Santa Cruz (PE) para consulta. Não homologa resultados, nem define elegibilidade ou pontos.",
       "checked_on": "2026-12-12"
     }
   ],
