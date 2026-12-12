@@ -134,7 +134,7 @@ def render_packet(summary):
     group_rows = "\n".join(
         f"| {edition['year']} / {g['group']} | {label(g['qualifier'])} | " +
         "; ".join(f"{label(x['club'])}: {x['points']} pts, saldo {x['gf'] - x['ga']:+d}"
-                  for x in g["standings"]) + f" | [Corroboração]({g['source_url']}) |"
+                  for x in g["standings"]) + " | " + " · ".join(f"[Fonte {i}]({url})" for i, url in enumerate(g["source_urls"], 1)) + " |"
         for edition in groups["editions"] for g in edition["groups"]
     )
     sul = summary["sul_americana_finals"]
@@ -242,7 +242,7 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ### Grupos semifinais da Libertadores (1971–1987)
 
-{groups["groups_documented"]} de {groups["groups_expected"]} grupos conferidos em trilha separada, com {groups["matches_documented"]} jogos recontados e os classificados reconciliados com a final de 1987. Não são chaves de mata-mata. A recontagem usa o [original histórico](rsssf-libertadores-grupos-semifinais-1987.bin) de Pablo Ciullini e Karel Stokkermans ([RSSSF](https://www.rsssf.org/sacups/copa87.html)). Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
+{groups["groups_documented"]} de {groups["groups_expected"]} grupos conferidos em trilha separada, com {groups["matches_documented"]} jogos de grupo recontados, {groups["playoffs_documented"]} desempate fora da tabela e os classificados reconciliados com as finais de 1985 a 1987. Não são chaves de mata-mata. A recontagem usa os originais da RSSSF de Pablo Ciullini e Karel Stokkermans, com John Beuker no acervo de 1986: [1985](rsssf-libertadores-grupos-semifinais-1985.bin), [1986](rsssf-libertadores-grupos-semifinais-1986.bin) e [1987](rsssf-libertadores-grupos-semifinais-1987.bin). Em 1986, River e Argentinos empataram em pontos; só após o 0–0 no desempate, com prorrogação, valeu o saldo do grupo (+4 contra +2). As fontes divergem na data desse jogo e nenhuma data é imputada. Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
 
 | Edição / grupo | Classificado | Tabela recontada | Fonte complementar |
 | --- | --- | --- | --- |

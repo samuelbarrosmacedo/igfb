@@ -189,12 +189,16 @@ O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou 
 
 ### Grupos semifinais da Libertadores (1971–1987)
 
-2 de 34 grupos conferidos em trilha separada, com 12 jogos recontados e os classificados reconciliados com a final de 1987. Não são chaves de mata-mata. A recontagem usa o [original histórico](rsssf-libertadores-grupos-semifinais-1987.bin) de Pablo Ciullini e Karel Stokkermans ([RSSSF](https://www.rsssf.org/sacups/copa87.html)). Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
+6 de 34 grupos conferidos em trilha separada, com 36 jogos de grupo recontados, 1 desempate fora da tabela e os classificados reconciliados com as finais de 1985 a 1987. Não são chaves de mata-mata. A recontagem usa os originais da RSSSF de Pablo Ciullini e Karel Stokkermans, com John Beuker no acervo de 1986: [1985](rsssf-libertadores-grupos-semifinais-1985.bin), [1986](rsssf-libertadores-grupos-semifinais-1986.bin) e [1987](rsssf-libertadores-grupos-semifinais-1987.bin). Em 1986, River e Argentinos empataram em pontos; só após o 0–0 no desempate, com prorrogação, valeu o saldo do grupo (+4 contra +2). As fontes divergem na data desse jogo e nenhuma data é imputada. Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
 
 | Edição / grupo | Classificado | Tabela recontada | Fonte complementar |
 | --- | --- | --- | --- |
-| 1987 / 1 | América de Cali (CO) | América de Cali (CO): 6 pts, saldo +6; Cobreloa (CL): 6 pts, saldo +5; Barcelona SC (EC): 0 pts, saldo -11 | [Corroboração](https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21) |
-| 1987 / 2 | Peñarol (UY) | Peñarol (UY): 5 pts, saldo +4; River Plate (AR): 4 pts, saldo -1; Independiente (AR): 3 pts, saldo -3 | [Corroboração](https://1891.uy/campeonatos/11/1987/partidos?order=A&search=) |
+| 1985 / 1 | América de Cali (CO) | América de Cali (CO): 5 pts, saldo +7; El Nacional (EC): 4 pts, saldo -3; Peñarol (UY): 3 pts, saldo -4 | [Fonte 1](https://1891.uy/partidos?order=D&type=I&year=1985) · [Fonte 2](https://www.winsports.co/futbol-internacional/noticias/conoce-aqui-los-hechos-mas-destacados-de-los-equipos-colombianos-en-la-libertadores-12452) |
+| 1985 / 2 | Argentinos Juniors (AR) | Argentinos Juniors (AR): 6 pts, saldo +2; Independiente (AR): 4 pts, saldo +1; Blooming (BO): 2 pts, saldo -3 | [Fonte 1](https://argentinosjuniors.com.ar/el-club/titulos/) |
+| 1986 / 1 | River Plate (AR) | River Plate (AR): 5 pts, saldo +4; Argentinos Juniors (AR): 5 pts, saldo +2; Barcelona SC (EC): 2 pts, saldo -6 | [Fonte 1](https://www.clarin.com/deportes/river-argentinos-juniors-libertadores-recuerdo-partido-historico-1986_0_a3QGr8_Yo.amp.html) · [Fonte 2](https://www.minutouno.com/a-21-la-primera-copa-libertadores-river-n55310) |
+| 1986 / 2 | América de Cali (CO) | América de Cali (CO): 5 pts, saldo +0; Olimpia (PY): 4 pts, saldo +1; Bolívar (BO): 3 pts, saldo -1 | [Fonte 1](https://www.americadecali.com/pages/timeline-club) · [Fonte 2](https://josecarluccio.blogspot.com/2007/09/copa-libertadores-de-amrica-1986.html?m=0) |
+| 1987 / 1 | América de Cali (CO) | América de Cali (CO): 6 pts, saldo +6; Cobreloa (CL): 6 pts, saldo +5; Barcelona SC (EC): 0 pts, saldo -11 | [Fonte 1](https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21) |
+| 1987 / 2 | Peñarol (UY) | Peñarol (UY): 5 pts, saldo +4; River Plate (AR): 4 pts, saldo -1; Independiente (AR): 3 pts, saldo -3 | [Fonte 1](https://1891.uy/campeonatos/11/1987/partidos?order=A&search=) |
 
 ## Finais da Copa Sul-Americana
 
