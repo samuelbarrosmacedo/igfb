@@ -4,10 +4,10 @@ Atualizado em 2026-12-12. Fonte de verdade: código, configuração e evidência
 
 ## Checkpoint de continuidade — 12/12/2026
 
-- [Matriz de fechamento](docs/evidence/MATRIZ_FECHAMENTO_M07.md) e [inventário canônico auditado](docs/evidence/AUDITORIA_LOTES_ACEITOS_M07.md): 422 resultados únicos em 205 IDs de edição, 54 públicos e 368 internos. Nenhum novo ponto ou alteração de peso; ranking não autorizado.
-- Transições com aceite interno: Série A → B, 68 de 2008–2012 e 2014–2025; Série B → C e Série C → D, quatro cada em 2025. Em 2018, a divergência de pontos/ordem do Sport permanece separada do fato da transição. Em 2014–2017, provas de presença na divisão seguinte não homologam posições da Série B.
+- [Matriz de fechamento](docs/evidence/MATRIZ_FECHAMENTO_M07.md) e [inventário canônico auditado](docs/evidence/AUDITORIA_LOTES_ACEITOS_M07.md): 436 resultados únicos em 209 IDs de edição, 54 públicos e 382 internos. Nenhum novo ponto ou alteração de peso; ranking não autorizado.
+- Transições com aceite interno: Série A → B, 82 de 2003–2006, 2008–2012 e 2014–2025; Série B → C e Série C → D, quatro cada em 2025. Em 2018, a divergência de pontos/ordem do Sport permanece separada do fato da transição. Em 2014–2017, provas de presença na divisão seguinte não homologam posições da Série B.
 - O [site público](https://samuelbarrosmacedo.github.io/igfb/) mantinha 54 aprovações e 59 fichas no último deploy independentemente conferido, [PR #267](https://github.com/samuelbarrosmacedo/igfb/pull/267). Aceites novos entram inicialmente no inventário interno.
-- M07 e M08 ainda abertas; 8/10 metas estruturais aceitas, sem percentual global de conclusão. Próximo P0: auditar descensos de 2003–2007 e das divisões inferiores; tratar 2013 separadamente e manter o recorte de 1971–2025. Não inferir elegibilidade a partir de presença factual. Pesos só podem ser avaliados com a base homologada nos gates existentes.
+- M07 e M08 ainda abertas; 8/10 metas estruturais aceitas, sem percentual global de conclusão. Próximo P0: isolar 2007 e 2013 e auditar descensos das divisões inferiores e manter o recorte de 1971–2025. Não inferir elegibilidade a partir de presença factual. Pesos só podem ser avaliados com a base homologada nos gates existentes.
 
 ## Painel de métricas
 
@@ -51,7 +51,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 401 Python, 21 Vitest e 28 Playwright na publicação 47854737910; 408 Python no PR #84 integrado, 412 Python no PR #85** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento.** A base publicada tem 54 campeões da Série A homologados. Na base interna: 368 resultados auditados, listados por família no inventário canônico; 68 transições A→B de 2008–2012 e 2014–2025 e oito das divisões inferiores em 2025. Nenhum ponto aplicado. Em pesquisa: 470 vínculos candidatos de 2003–2025, 90 transições à Série B e 1097 ocorrências históricas ordinárias. Não converter esses candidatos nem os contextos de 1987 e 2000 em pontos ou aceite esportivo. |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento.** A base publicada tem 54 campeões da Série A homologados. Na base interna: 382 resultados auditados, listados por família no inventário canônico; 82 transições A→B de 2003–2006, 2008–2012 e 2014–2025 e oito das divisões inferiores em 2025. Nenhum ponto aplicado. Em pesquisa: 470 vínculos candidatos de 2003–2025, 90 transições à Série B e 1097 ocorrências históricas ordinárias. Não converter esses candidatos nem os contextos de 1987 e 2000 em pontos ou aceite esportivo. |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47854737910** |
