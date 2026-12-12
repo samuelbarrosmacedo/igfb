@@ -22,12 +22,13 @@ def render_packet(summary):
     prior_placements, recent_placements = (
         summary[k] for k in ("crosschecked_placements_2018_2019", "crosschecked_placements")
     )
-    batches = (prior_placements, recent_placements)
+    early_placements = summary["crosschecked_placements_2015_2017"]
+    batches = (early_placements, prior_placements, recent_placements)
     placement_editions = [row for batch in batches for row in batch["editions"]]
     placement_count = sum(batch["positions_documented"] for batch in batches)
     if (any(b["approved_results"] != 0 or b["ranking_authorized"] is not False
             or b["positions_documented"] != 2 * len(b["editions"]) for b in batches)
-            or [row["year"] for row in placement_editions] != list(range(2018, 2026))):
+            or [row["year"] for row in placement_editions] != list(range(2015, 2026))):
         raise ValueError("O lote de colocações exige cobertura exata e estado documental")
     placement_rows = "\n".join(
         f"| {row['year']} | {row['third_club_id']} | {row['fourth_club_id']} |"
@@ -37,6 +38,12 @@ def render_packet(summary):
         f"- {r['year']}: [CBF]({r['cbf_url']}) e [RSSSF]({r['rsssf_url']}); "
         f"SHA-256 do original RSSSF: `{r['rsssf_original_sha256']}`."
         for r in prior_placements["editions"]
+    )
+    early_sources = "\n".join(
+        f"- {r['year']}: [{r['source_label']}]({r['source_url']}) e [RSSSF]({r['rsssf_url']}); "
+        f"SHA-256 do original RSSSF: `{r['rsssf_original_sha256']}`."
+        + (f" [{r['context'][0]}]({r['context'][1]})." if r["context"] else "")
+        for r in early_placements["editions"]
     )
     transitions = summary["transitions"]
     copa, lib = summary["copa_do_brasil"], summary["libertadores"]
@@ -313,18 +320,23 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 
 ## Terceiro e quarto lugares da Série A
 
-{placement_count}/16 colocações conferidas no lote de 2018 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
+{placement_count}/22 colocações conferidas no lote de 2015 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
 
 | Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
 | --- | --- | --- |
 {placement_rows}
+
+Fontes do lote de 2015–2017:
+{early_sources}
+
+Em 2016, as fontes concordam no 4º lugar e nos 62 pontos do Atlético-MG. A RSSSF conta 37 partidas disputadas e 50 gols sofridos. A FGF conta 38 registros e 53 gols sofridos incluindo o W.O. duplo com a Chapecoense. A partida não foi jogada. As duas linhas ficam separadas.
 
 Fontes do lote de 2018–2019:
 {placement_sources}
 
 Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: o mesmo documento também inclui Série B e tabelas parciais.
 
-Esse denominador cobre só o lote recente; 2003 a 2017 têm 15 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
+Esse denominador cobre só o lote recente; 2003 a 2014 têm 12 tabelas completas no inventário moderno, mas ainda não têm este cruzamento de colocações; 1971 a 2002 também ficam fora deste lote. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
 ## Fila finita de participação ordinária: 2020–2025
 
