@@ -58,141 +58,141 @@
         "club_id": "america_mg",
         "source_label": "América",
         "uf": "MG",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "atletico_mg",
         "source_label": "Atlético",
         "uf": "MG",
-        "prior_division": "A",
-        "played_in_archived_table": 37
+        "played_in_archived_table": 37,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "athletico_pr",
         "source_label": "Atlético",
         "uf": "PR",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "botafogo",
         "source_label": "Botafogo",
         "uf": "RJ",
-        "prior_division": "B",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "B"
       },
       {
         "club_id": "chapecoense",
         "source_label": "Chapecoense",
         "uf": "SC",
-        "prior_division": "A",
-        "played_in_archived_table": 37
+        "played_in_archived_table": 37,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "corinthians",
         "source_label": "Corinthians",
         "uf": "SP",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "coritiba",
         "source_label": "Coritiba",
         "uf": "PR",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "cruzeiro",
         "source_label": "Cruzeiro",
         "uf": "MG",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "figueirense",
         "source_label": "Figueirense",
         "uf": "SC",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "flamengo",
         "source_label": "Flamengo",
         "uf": "RJ",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "fluminense",
         "source_label": "Fluminense",
         "uf": "RJ",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "gremio",
         "source_label": "Grêmio",
         "uf": "RS",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "internacional",
         "source_label": "Internacional",
         "uf": "RS",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "palmeiras",
         "source_label": "Palmeiras",
         "uf": "SP",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "ponte_preta",
         "source_label": "Ponte Preta",
         "uf": "SP",
-        "prior_division": "B",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "B"
       },
       {
         "club_id": "santa_cruz",
         "source_label": "Santa Cruz",
         "uf": "PE",
-        "prior_division": "B",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "B"
       },
       {
         "club_id": "santos",
         "source_label": "Santos",
         "uf": "SP",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "sao_paulo",
         "source_label": "São Paulo",
         "uf": "SP",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "sport",
         "source_label": "Sport Recife",
         "uf": "PE",
-        "prior_division": "A",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "A"
       },
       {
         "club_id": "vitoria",
         "source_label": "Vitória",
         "uf": "BA",
-        "prior_division": "B",
-        "played_in_archived_table": 38
+        "played_in_archived_table": 38,
+        "prior_division_as_printed_in_annex": "B"
       }
     ]
   },
@@ -250,5 +250,26 @@
     "archived_table": 31,
     "later_stjd_points_reported_by_press": 28,
     "primary_decision_verified": false
+  },
+  "origin_cross_check": {
+    "independent_cbf_publication_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015",
+    "promoted_from_b_confirmed_by_cbf": [
+      "america_mg",
+      "botafogo",
+      "santa_cruz",
+      "vitoria"
+    ],
+    "disagreements_in_annex": [
+      {
+        "club_id": "america_mg",
+        "printed": "A",
+        "observed": "B"
+      },
+      {
+        "club_id": "ponte_preta",
+        "printed": "B",
+        "observed": "A"
+      }
+    ]
   }
 }

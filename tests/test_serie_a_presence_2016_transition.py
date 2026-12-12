@@ -29,6 +29,13 @@ class Presence2016TransitionTest(unittest.TestCase):
         self.assertIs(d["round_38_exception"]["on_field_score"], None)
         self.assertEqual({r["uf"]:r["club_id"] for r in a16["club_editions"] if r["source_label"]=="Atlético"},
                          {"MG":"atletico_mg", "PR":"athletico_pr"})
+        latest_2015 = next(x for x in build_review()["tables"] if x["year"] == 2015)
+        self.assertIn("Ponte Preta", {r["source_club"] for r in latest_2015["rows"]})
+        origins = d["origin_cross_check"]
+        printed_b = {r["club_id"] for r in a16["club_editions"] if r["prior_division_as_printed_in_annex"] == "B"}
+        confirmed_b = set(origins["promoted_from_b_confirmed_by_cbf"])
+        self.assertEqual(printed_b - confirmed_b, {"ponte_preta"})
+        self.assertEqual(confirmed_b - printed_b, {"america_mg"})
         a17 = json.loads((root / "serie-a-2017-presencas-e-transicao-2018.json").read_text())
         for name in ("a2017", "b2017"):
             self.assertEqual(d["sources"][name], a17["sources"][name])

@@ -2,6 +2,8 @@
 
 O [Anexo A do REC da CBF, p. 16, preservado em espelho](https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=16) e a [classificação final arquivada pelo RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2016.htm) coincidem em 20 de 20 clubes. O anexo distingue Atlético-MG de Atlético-PR e identifica Santa Cruz-PE e Figueirense-SC pelo nome completo e pela UF. Esses dois vínculos são documentais para este recorte; a regra geral de identidade no catálogo e as demais temporadas não foram alteradas.
 
+O anexo confirma quem disputou 2016, mas não é fonte suficiente para a divisão de origem: traz América-MG como A e Ponte Preta como B. O [balanço oficial da CBF de dezembro de 2015](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015) confirma América-MG entre os quatro acessos; Ponte Preta já aparece na Série A em 2015. Preservamos o valor impresso sem tratá-lo como origem confirmada.
+
 A tabela histórica registra 38 jogos para 18 clubes e 37 para Atlético-MG e Chapecoense. Na rodada final não houve partida entre os dois: a [notícia contemporânea da CBF, em captura preservada](https://web.archive.org/web/20161221162839id_/http://www.cbf.com.br/noticias/campeonato-brasileiro-serie-a/botafogo-e-atletico-pr-conquistam-vaga-no-g-6) distingue a não realização de um duplo W.O. administrativo. A [comunicação do Atlético](https://atletico.com.br/atletico-termina-brasileiro-em-4o-lugar-com-artilheiro-e-2o-melhor-ataque/) também confirma que não houve jogo. O registro não cria placar, 38º jogo disputado ou pontos.
 
 ## Transição de divisão
