@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presences_2010_2011_and_transitions_2010_2012",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2010_schedule": {
+      "publisher": "CBF",
+      "mirror": "Portal NE10 / SlideShare",
+      "url": "https://pt.slideshare.net/slideshow/campeonato-brasileiro-da-srie-a-2010/3368584",
+      "page": 1,
+      "edition_date": "2010-03-08",
+      "page_thumbnail_url": "https://image.slidesharecdn.com/a-100308144841-phpapp01/85/Campeonato-Brasileiro-da-Serie-A-2010-1-320.jpg",
+      "page_thumbnail_sha256": "4b6da7273b8be3574cd9b8cf95cba212dd2fd335ef84d83b78826440351cbec2"
+    },
+    "a2011_schedule": {
+      "publisher": "CBF",
+      "mirror": "Federação Cearense de Futebol",
+      "url": "https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_977.pdf",
+      "page": 1,
+      "sha256": "04ecfdcd904e8c96da7fbb803650e0a2d64894103cf7b1eeb156fcb9d747d1d6"
+    },
+    "fgf2010": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=11102",
+      "observed_html_sha256": "287e65d3feb0bb462c9e6859058c5377727716ba3ffdf2689767fc7a31d67fe6"
+    },
+    "rsssf2010_b": {
+      "publisher": "RSSSF Brasil",
+      "url": "https://rsssfbrasil.com/tablesae/br2010l2.htm",
+      "observed_html_sha256": "3cfc1e8a52cb43b4836e02901a1eb91244a74c57d848e51e86e47d98e3e5a13c"
+    },
+    "fgf2011": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=12160",
+      "observed_html_sha256": "086eed8af3c0999c3d3ff67e7f8239145846004ffa00209468cb1029e9e277a7"
+    },
+    "rsssf2011_b": {
+      "publisher": "RSSSF Brasil",
+      "url": "https://rsssfbrasil.com/tablesae/br2011l2.htm",
+      "observed_html_sha256": "d07a0359fb3a1d36f4db145a6e39e55009b7410419fe9f4edcc7e47e0cbbf81a"
+    },
+    "fpf_barueri": {
+      "publisher": "Federação Paulista de Futebol",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175"
+    },
+    "b2012": {
+      "publisher": "CBF",
+      "hosting": "archived_third_party_mirror",
+      "url": "https://web.archive.org/web/20260618050124id_/https://www.campeoesdofutebol.com.br/anexos/regulamento_serieb_2012.pdf",
+      "annex_page": 8,
+      "sha256": "151372cc4ea199648d7edc5468b2966556325ba829840ac24e66a12f20316fc1"
+    }
+  },
+  "2010_serie_a_presence": {
+    "edition_id": "brasileirao:2010",
+    "evidence_id": "rsssf-a-2010",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2010.htm",
+    "sha256": "c91411b3495bdaf45b43fc2bd604119fe567cbb70dd6da05814d1b40dbe7208b",
+    "club_editions": [
+      {
+        "club_id": "botafogo",
+        "schedule_label": "Botafogo",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "001",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "schedule_label": "Santos",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "001",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_go",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "GO",
+        "first_round_ref": "002",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "schedule_label": "Grêmio",
+        "uf_printed_in_fixture": "RS",
+        "first_round_ref": "002",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "schedule_label": "Palmeiras",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "003",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "schedule_label": "Vitória",
+        "uf_printed_in_fixture": "BA",
+        "first_round_ref": "003",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "schedule_label": "Flamengo",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "004",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "schedule_label": "São Paulo",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "004",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_mg",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "MG",
+        "first_round_ref": "005",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "schedule_label": "Vasco",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "005",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "schedule_label": "Internacional",
+        "uf_printed_in_fixture": "RS",
+        "first_round_ref": "006",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "schedule_label": "Cruzeiro",
+        "uf_printed_in_fixture": "MG",
+        "first_round_ref": "006",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "schedule_label": "Corinthians",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "007",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "PR",
+        "first_round_ref": "007",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ceara",
+        "schedule_label": "Ceará",
+        "uf_printed_in_fixture": "CE",
+        "first_round_ref": "008",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "schedule_label": "Fluminense",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "008",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "guarani",
+        "schedule_label": "Guarani",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "009",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "schedule_label": "Goiás",
+        "uf_printed_in_fixture": "GO",
+        "first_round_ref": "009",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "avai",
+        "schedule_label": "Avai",
+        "uf_printed_in_fixture": "SC",
+        "first_round_ref": "010",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio_barueri",
+        "schedule_label": "Barueri",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "010",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "2011_serie_a_presence": {
+    "edition_id": "brasileirao:2011",
+    "evidence_id": "rsssf-a-2011",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2011.htm",
+    "sha256": "c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f",
+    "club_editions": [
+      {
+        "club_id": "flamengo",
+        "schedule_label": "Flamengo",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "001",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "avai",
+        "schedule_label": "Avai",
+        "uf_printed_in_fixture": "SC",
+        "first_round_ref": "001",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ceara",
+        "schedule_label": "Ceará",
+        "uf_printed_in_fixture": "CE",
+        "first_round_ref": "002",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "schedule_label": "Vasco",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "002",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_mg",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "MG",
+        "first_round_ref": "003",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "PR",
+        "first_round_ref": "003",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "schedule_label": "Santos",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "004",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "schedule_label": "Internacional",
+        "uf_printed_in_fixture": "RS",
+        "first_round_ref": "004",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "schedule_label": "Palmeiras",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "005",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "schedule_label": "Botafogo",
+        "uf_printed_in_fixture": null,
+        "first_round_ref": "005",
+        "played_in_archived_table": 38,
+        "additional_uf_evidence": {
+          "ref": "012",
+          "uf": "RJ"
+        }
+      },
+      {
+        "club_id": "gremio",
+        "schedule_label": "Grêmio",
+        "uf_printed_in_fixture": "RS",
+        "first_round_ref": "006",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "schedule_label": "Corinthians",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "006",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "schedule_label": "Coritiba",
+        "uf_printed_in_fixture": "PR",
+        "first_round_ref": "007",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_go",
+        "schedule_label": "Atlético",
+        "uf_printed_in_fixture": "GO",
+        "first_round_ref": "007",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "schedule_label": "Figueirense",
+        "uf_printed_in_fixture": "SC",
+        "first_round_ref": "008",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "schedule_label": "Cruzeiro",
+        "uf_printed_in_fixture": "MG",
+        "first_round_ref": "008",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "schedule_label": "Fluminense",
+        "uf_printed_in_fixture": "RJ",
+        "first_round_ref": "009",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "schedule_label": "São Paulo",
+        "uf_printed_in_fixture": "SP",
+        "first_round_ref": "009",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "america_mg",
+        "schedule_label": "América",
+        "uf_printed_in_fixture": "MG",
+        "first_round_ref": "010",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "bahia",
+        "schedule_label": "Bahia",
+        "uf_printed_in_fixture": "BA",
+        "first_round_ref": "010",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "b2010_to_a2011": [
+    {
+      "club_id": "coritiba",
+      "position": 1,
+      "points": 71,
+      "played": 38
+    },
+    {
+      "club_id": "figueirense",
+      "position": 2,
+      "points": 67,
+      "played": 38
+    },
+    {
+      "club_id": "bahia",
+      "position": 3,
+      "points": 65,
+      "played": 38
+    },
+    {
+      "club_id": "america_mg",
+      "position": 4,
+      "points": 63,
+      "played": 38
+    }
+  ],
+  "b2011_to_a2012": [
+    {
+      "club_id": "portuguesa",
+      "position": 1,
+      "points": 81,
+      "played": 38
+    },
+    {
+      "club_id": "nautico",
+      "position": 2,
+      "points": 64,
+      "played": 38
+    },
+    {
+      "club_id": "ponte_preta",
+      "position": 3,
+      "points": 63,
+      "played": 38
+    },
+    {
+      "club_id": "sport",
+      "position": 4,
+      "points": 61,
+      "played": 38
+    }
+  ],
+  "a2010_to_b2011": [
+    {
+      "club_id": "vitoria",
+      "position_in_archive": 17,
+      "points_in_archive": 42
+    },
+    {
+      "club_id": "guarani",
+      "position_in_archive": 18,
+      "points_in_archive": 37
+    },
+    {
+      "club_id": "goias",
+      "position_in_archive": 19,
+      "points_in_archive": 33
+    },
+    {
+      "club_id": "gremio_barueri",
+      "position_in_archive": 20,
+      "points_in_archive": 28
+    }
+  ],
+  "a2011_to_b2012": [
+    {
+      "club_id": "athletico_pr",
+      "position_in_archive": 17,
+      "points_in_archive": 41
+    },
+    {
+      "club_id": "ceara",
+      "position_in_archive": 18,
+      "points_in_archive": 39
+    },
+    {
+      "club_id": "america_mg",
+      "position_in_archive": 19,
+      "points_in_archive": 37
+    },
+    {
+      "club_id": "avai",
+      "position_in_archive": 20,
+      "points_in_archive": 31
+    }
+  ],
+  "identity_scope": {
+    "gremio_barueri_2010_schedule": "Barueri SP",
+    "gremio_barueri_2010_archive": "Grêmio Prudente",
+    "resolver_policy_changed": false
+  },
+  "b2012_annex_a_origins": [
+    "america_mg",
+    "athletico_pr",
+    "avai",
+    "ceara"
+  ]
+}
