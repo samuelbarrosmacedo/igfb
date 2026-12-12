@@ -2,10 +2,10 @@
 
 | Edição | No catálogo | Propostas | Ainda sem proposta |
 | --- | ---: | ---: | ---: |
-| 1975 | 21 | 12 | 9 |
+| 1975 | 21 | 21 | 0 |
 | 1976 | 21 | 33 | 0 |
 
-O overlay de 96 participações chegou a 45 propostas, sem alterar
+O overlay de 96 participações chegou a 54 propostas, sem alterar
 as 42 canônicas. Os 10 vínculos de continuidade com 1971–1974 preservam
 edição, evidência, SHA-256 e URL do precedente. A ampliação adiciona sete
 vínculos em 1975 e nove em 1976; exige nome, localidade e UF exatamente
@@ -75,3 +75,20 @@ As 54 ocorrências únicas de 1976 têm 21 vínculos existentes e 33
 propostas de identidade, sem lacuna. Os dois registros repetidos do
 roster continuam excluídos. Nada nesta revisão muda elegibilidade,
 pontuação, catálogo público ou ranking.
+
+### Fechamento das identidades de 1975
+
+As nove ocorrências restantes foram confrontadas com recortes
+contemporâneos e fontes de identidade. Os grupos do roster não mudaram:
+na primeira fase o arquivo registra partidas em blocos A/B e C/D.
+
+| Grupo do roster | Identidade | Cotejo |
+| --- | --- | --- |
+| A | Moto Clube de São Luís e Comercial de Campo Grande | O [jornal de 30/09](https://hemeroteca-pdf.bn.gov.br/098086/per098086_1975_07185.pdf#page=11) registra Moto Clube 1–3 Guarani e Comercial 1–4 Atlético-PR. A ordem impressa varia: o mando é lido apenas no arquivo da edição. O Comercial é o [clube de Campo Grande](https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/); a tabela escreve `Comercial-MS`, mas o roster preserva `Campo Grande-MT` da época. O Moto Clube conserva a chave histórica já proposta para a entidade de São Luís no lote de 1973. |
+| A/B | Rio Negro de Manaus e Tiradentes de Teresina | A [agenda da CBD](https://hemeroteca-pdf.bn.gov.br/030678/per030678_1975_06857.pdf#page=8) situa o par Rio Negro–Tiradentes em Manaus; o arquivo registra 1–1 em 20/08. A [PM do Piauí](https://www.pm.pi.gov.br/download/202003/PM18_5c407534b5.pdf#page=41) documenta que a Sociedade Esportiva Tiradentes representou o estado no Brasileiro naquele período. |
+| C | Campinense, Sergipe e Goiânia | O [recorte de 30/09](https://hemeroteca-pdf.bn.gov.br/098086/per098086_1975_07185.pdf#page=11) confirma Campinense 2–5 Bahia, Sergipe 1–0 Americano e Goiânia 4–2 Desportiva. O estatuto do Goiânia confirma a associação, sem preencher o local ausente no roster além de GO. |
+| D | Americano de Campos e CEUB de Brasília | A [agenda do jogo em Brasília](https://hemeroteca-pdf.bn.gov.br/030678/per030678_1975_06919.pdf#page=8) e o arquivo de 01/11 (CEUB 0–2 Americano, Grupo 6) corroboram identidades, não novas ocorrências da primeira fase. O [arquivo institucional do CEUB](https://memoria.uniceub.br/jspui/handle/prefix/5612?mode=full) preserva outro confronto do clube em 1975. Não é Brasília EC. A indicação `Americano (GB)` no recorte de setembro não substitui Campos-RJ no roster. |
+
+As 42 ocorrências da edição têm 21 vínculos existentes e 21 propostas.
+Nenhuma proposta substitui campo original ou equivale a elegibilidade,
+homologação, ponto ou ranking.

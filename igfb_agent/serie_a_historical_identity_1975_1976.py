@@ -163,7 +163,8 @@ def _overlay(previous, report):
 def build_review(*, root=ROOT):
     prior = _overlay(prior_review(root=root), participation_review(root=root))
     with ZipFile(root / ARCHIVE) as bundle:
-        return _with_1976_evidence(prior, bundle.read("br1976.bin"))
+        resolved_1976 = _with_1976_evidence(prior, bundle.read("br1976.bin"))
+        return _with_1975_evidence(resolved_1976, bundle.read("br1975.bin"))
 
 
 _ARCHIVE_1976_HASH = "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e"
@@ -284,6 +285,101 @@ def _with_1976_evidence(prior, raw):
         raise ValueError("Cobertura ou segregação de 1976 divergente")
     return {**prior, "rows": rows, "proposed_count": 45, "remaining_unproposed_count": 9,
             "proposed_by_year": {1975: 12, 1976: 33}}
+
+
+_ARCHIVE_1975_HASH = "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c"
+_SEPTEMBER_1975 = ("https://hemeroteca-pdf.bn.gov.br/098086/per098086_1975_07185.pdf#page=11",
+                   "ce0c0fef0c15033c8ad1b7f02a1a441f50de6a0871bb01ed9d97a83d1e74bcb8",
+                   "contemporary_result_no_home_inference")
+_MATCHES_1975 = {
+    "moto": ("Groups A and B", "Sep 28", ("Moto Clube", "1", "3", "Guarani"), _SEPTEMBER_1975),
+    "comercial": ("Groups A and B", "Sep 28", ("Atlético-PR", "4", "1", "Comercial"), _SEPTEMBER_1975),
+    "amazonas": ("Groups A and B", "Aug 20", ("Rio Negro", "1", "1", "Tiradentes"),
+                 ("https://hemeroteca-pdf.bn.gov.br/030678/per030678_1975_06857.pdf#page=8",
+                  "f4b2b4bd465019daa8e502038c78999170118c640d5be6b9c5ab2f1c2e3bb992",
+                  "contemporary_cbd_fixture_city")),
+    "sergipe": ("Groups C And D", "Sep 28", ("Sergipe", "1", "0", "Americano"), _SEPTEMBER_1975),
+    "campinense": ("Groups C And D", "Sep 28", ("Campinense", "2", "5", "Bahia"), _SEPTEMBER_1975),
+    "goiania": ("Groups C And D", "Sep 28", ("Goiânia", "4", "2", "Desportiva"), _SEPTEMBER_1975),
+    "brasilia": ("Group 6", "Nov 1", ("CEUB", "0", "2", "Americano"),
+                  ("https://hemeroteca-pdf.bn.gov.br/030678/per030678_1975_06919.pdf#page=8",
+                   "5bf340fe1dca48631c51fddde325f29e1c1a4446c91a5b532422b00bdd6b5730",
+                   "contemporary_fixture_city_later_stage")),
+}
+_ROWS_1975 = {
+    "Moto Clube": ("Moto Clube", "São Luís-MA", "MA", "Moto Clube", "A", "moto_club_ma", "moto",
+                   "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"),
+    "Comercial": ("EC Comercial", "Campo Grande-MT", "MT", "Comercial-MS", "A",
+                  "comercial_campo_grande", "comercial",
+                  "https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/"),
+    "Rio Negro": ("Atl. Rio Negro Clube", "Manaus-AM", "AM", "Rio Negro", "A", "rio_negro_am", "amazonas",
+                  "https://sapl.cmm.am.gov.br/norma/4511"),
+    "Tiradentes": ("SE Tiradentes", "Teresina-PI", "PI", "Tiradentes", "B", "tiradentes_pi", "amazonas",
+                    "https://www.pm.pi.gov.br/download/202003/PM18_5c407534b5.pdf#page=41"),
+    "Americano": ("Americano FC", "Campos-RJ", "RJ", "Americano", "D", "americano_campos", "brasilia",
+                  "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053"),
+    "Campinense": ("Campinense Clube", "Campina Grande-PB", "PB", "Campinense", "C", "campinense", "campinense",
+                   "https://www.al.pb.leg.br/wp-content/uploads/2025/08/DPL-06.08.2025.pdf#page=5"),
+    "CEUB": ("CEUB EC", "Brasília-DF", "DF", "CEUB", "D", "ceub", "brasilia",
+             "https://memoria.uniceub.br/jspui/handle/prefix/5612?mode=full"),
+    "Sergipe": ("Sergipe SC", "Aracaju-SE", "SE", "Sergipe", "C", "sergipe", "sergipe",
+                "https://fsf-se.com.br/fsf-e-clubes-filiados-participam-de-reuniao-na-cbf/"),
+    "Goiânia": ("Goiânia EC", "GO", "GO", "Goiânia", "C", "goiania", "goiania",
+                "https://www.fgf.esp.br/media/downloads/374345.pdf#page=1"),
+}
+
+
+def _with_1975_evidence(prior, raw):
+    """Coteja blocos combinados e prova tardia de identidade sem somar presenças."""
+    if (prior["proposed_count"], prior["approved_results"], prior["ranking_authorized"],
+            sha256(raw).hexdigest()) != (45, 0, False, _ARCHIVE_1975_HASH):
+        raise ValueError("Base do fechamento de 1975 divergente")
+    expected = {(section, date, fixture): key for key, (section, date, fixture, _) in _MATCHES_1975.items()}
+    section = date = None
+    matches = Counter()
+    for line in _archive_lines(raw):
+        if line.startswith(("Group", "First Phase", "Second Phase", "Third Phase")):
+            section, date = line, None
+        elif match := DATE.fullmatch(line):
+            date = match[1]
+        elif match := GAME.fullmatch(line):
+            key = expected.get((section, date, match.groups()))
+            if key:
+                matches[key] += 1
+    if matches != dict.fromkeys(_MATCHES_1975, 1):
+        raise ValueError("Partida de 1975 divergente ou repetida")
+
+    rows, seen = [], set()
+    fields = ("source_name", "source_location", "source_uf", "source_table_name", "source_group")
+    for original in prior["rows"]:
+        row = dict(original)
+        label = row["game_label"]
+        if row["year"] == 1975 and label in _ROWS_1975:
+            *coords, candidate, key, anchor = _ROWS_1975[label]
+            if (tuple(row[k] for k in fields) != tuple(coords)
+                    or row["edition_id"] != "brasileirao:1975" or row["evidence_id"] != "rsssf-a-1975"
+                    or row["archived_sha256"] != _ARCHIVE_1975_HASH
+                    or row["club_id"] is not None or row["club_id_candidate"] is not None
+                    or row["approved"] is not False or label in seen):
+                raise ValueError("Identidade de 1975 divergente ou ocupada")
+            section, date, fixture, (url, digest, role) = _MATCHES_1975[key]
+            if label not in (fixture[0], fixture[3]):
+                raise ValueError("Partida sem identidade no grupo de 1975")
+            row.update(club_id_candidate=candidate, identity_method="exact_roster_and_press_fixture_1975",
+                       identity_anchor_url=anchor, contemporary_fixture_evidence={
+                           "archive_section": section, "archive_date": date, "home": fixture[0], "away": fixture[3],
+                           "url": url, "sha256": digest, "role": role})
+            if label == "Comercial":
+                row["historical_jurisdiction_evidence_url"] = MATO_GROSSO_DIVISION
+            seen.add(label)
+        rows.append(row)
+    canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
+    candidates = [(r["edition_id"], r["club_id_candidate"]) for r in rows if r["club_id_candidate"] is not None]
+    if (seen != _ROWS_1975.keys() or len(candidates) != 54 or len(set(candidates)) != len(candidates)
+            or canonical & {candidate for _, candidate in candidates}):
+        raise ValueError("Cobertura ou segregação de 1975 divergente")
+    return {**prior, "rows": rows, "proposed_count": 54, "remaining_unproposed_count": 0,
+            "proposed_by_year": {1975: 21, 1976: 33}}
 
 
 if __name__ == "__main__":
