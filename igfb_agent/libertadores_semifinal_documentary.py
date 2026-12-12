@@ -6,6 +6,8 @@ from urllib.parse import urlparse
 
 from .candidates import ROOT
 from .copa_do_brasil_final_review import _score_pair
+from .libertadores_1991_1995_final_acceptance import load_documentary_accepted_libertadores_1991_1995
+from .libertadores_1991_1995_final_review import build_review as build_1991_1995_final_review
 from .libertadores_1996_2000_final_acceptance import load_documentary_accepted_libertadores_1996_2000
 from .libertadores_1996_2000_final_review import build_review as build_1996_2000_final_review
 from .libertadores_2001_2005_final_acceptance import load_documentary_accepted_libertadores_2001_2005
@@ -21,7 +23,9 @@ from .libertadores_final_review import build_review as build_final_review
 
 PATH = "config/libertadores_semifinal_documentary_2023_2025.json"
 PRIOR_PATH = 'config/libertadores_semifinal_documentary_2019_2020.json'
-PRIOR_YEARS = tuple(range(1999, 2021))
+PRIOR_YEARS = tuple(range(1995, 2021))
+PRE_1999_YEARS = (1995, 1996, 1997, 1998)
+PRE_1999_PATH = "config/libertadores_semifinal_documentary_1995_1998.json"
 PRE_2003_YEARS = (1999, 2000, 2001, 2002)
 PRE_2003_PATH = "config/libertadores_semifinal_documentary_1999_2002.json"
 PRE_2007_YEARS = (2003, 2004, 2005, 2006)
@@ -32,6 +36,9 @@ HISTORIC_YEARS = (2011, 2012, 2013, 2014)
 HISTORIC_PATH = "config/libertadores_semifinal_documentary_2011_2014.json"
 AWAY_RULE_2011 = 'https://www1.folha.uol.com.br/especial/2011/libertadores/regulamento.shtml'
 HISTORIC_PENALTIES = {
+    (1995, ('CO', 'Atlético Nacional'), ('AR', 'River Plate')): [8, 7],
+    (1997, ('BR', 'cruzeiro'), ('CL', 'Colo Colo')): [4, 1],
+    (1998, ('EC', 'Barcelona de Guayaquil'), ('PY', 'Cerro Porteño')): [4, 3],
     (2000, ('BR', 'palmeiras'), ('BR', 'corinthians')): [5, 4],
     (2001, ('AR', 'Boca Juniors'), ('BR', 'palmeiras')): [3, 2],
     (2002, ('PY', 'Olimpia'), ('BR', 'gremio')): [5, 4],
@@ -42,8 +49,21 @@ FIRST_PATH = "config/libertadores_semifinal_documentary_2015_2016.json"
 OLDER_YEARS = (2017, 2018)
 OLDER_PATH = 'config/libertadores_semifinal_documentary_2017_2018.json'
 AWAY_RULE_2018 = 'https://cdn.conmebol.com/wp-content/uploads/documents/reglamento-conmebol-libertadores-2018-espanol.pdf#page=31'
-PRIOR_SHA256 = {1999: '613d018c6234bdde3fb6aea8ad5586023800e936f71ab996350d1b5eaa1bfe1f', 2000: '5776b19577a6fb9a879e5c1e6a94955ca6a134974c3dce9a1bd0782ffab2bffb', 2001: '6175445fb87bc7770448cfae0e187ae727f766c38c1b49891d6412ad9058c04a', 2002: 'e63520b0340a3290023d29d96e422e01ee4a0f7810b8b2936dcbf7bc55197f53', 2003: 'a7814c8fd609fe34fe6201ff703b24862a6200aa11dab4aa5eedf29fec47cefb', 2004: '2debf9d167b47d09322d83051af8aaa64eaa7bdd93113dc80d35209a15463c3d', 2005: '15c5dc4010a61f87ec246e51455fd3993d3d809ce3e4fbf84ebacffe1c0efb66', 2006: '6ca152db3fcb2d17025057772bd9a5bb53ccfbd5a055ea5c4b160b97e4e21285', 2007: '8e0ebce184795258179409594d2b79f98aca80d6000165980049ab0318a61cae', 2008: 'b519d7211a9682f6622d93eb40fe6d472406089a3ae14f48b7400ea25ec38c77', 2009: '987fea9b06a2746e6bd4d3f2f98aa62f6e0c5b4ccb4d3f7854524f8ad343dbaf', 2010: '1b72117aafafa19d4b54877c446799f033f7cc581409abd53cdfff56714e3c5c', 2011: '1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29', 2012: '330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b', 2013: 'f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75', 2014: '763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba', 2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
+PRIOR_SHA256 = {
+    1995: '6f9612243b16453ef84730b73b3cbe1d1cb8577c618ea347dc9cf1f52bb03b1f',
+    1996: '77a65149ce8199a2561f10a463419bc492fa2c7d8f2061e084feb859141ddb9d',
+    1997: '2fdf1d963b24d44631632763507c23e3a5eb19877516a359a5e6d5ea90f507f7',
+    1998: '9421a31b6d052ba515eea51fb6b277237cf11853b7c34d4b85c192edf70476da',
+    1999: '613d018c6234bdde3fb6aea8ad5586023800e936f71ab996350d1b5eaa1bfe1f', 2000: '5776b19577a6fb9a879e5c1e6a94955ca6a134974c3dce9a1bd0782ffab2bffb', 2001: '6175445fb87bc7770448cfae0e187ae727f766c38c1b49891d6412ad9058c04a', 2002: 'e63520b0340a3290023d29d96e422e01ee4a0f7810b8b2936dcbf7bc55197f53', 2003: 'a7814c8fd609fe34fe6201ff703b24862a6200aa11dab4aa5eedf29fec47cefb', 2004: '2debf9d167b47d09322d83051af8aaa64eaa7bdd93113dc80d35209a15463c3d', 2005: '15c5dc4010a61f87ec246e51455fd3993d3d809ce3e4fbf84ebacffe1c0efb66', 2006: '6ca152db3fcb2d17025057772bd9a5bb53ccfbd5a055ea5c4b160b97e4e21285', 2007: '8e0ebce184795258179409594d2b79f98aca80d6000165980049ab0318a61cae', 2008: 'b519d7211a9682f6622d93eb40fe6d472406089a3ae14f48b7400ea25ec38c77', 2009: '987fea9b06a2746e6bd4d3f2f98aa62f6e0c5b4ccb4d3f7854524f8ad343dbaf', 2010: '1b72117aafafa19d4b54877c446799f033f7cc581409abd53cdfff56714e3c5c', 2011: '1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29', 2012: '330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b', 2013: 'f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75', 2014: '763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba', 2015: '3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b', 2016: '17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc', 2017: '90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61', 2018: '456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7', 2019: '30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea', 2020: 'bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217'}
 PRIOR_TIES = {
+    (1995, ('BR', 'gremio'), ('EC', 'Emelec')): ([0, 0], [2, 0], ['https://gremio.net/titulos/titulo/42']),
+    (1995, ('CO', 'Atlético Nacional'), ('AR', 'River Plate')): ([1, 0], [0, 1], ['https://www.spfcpedia.com.br/ebooks/2021-05-01_revista-conmebol_042.pdf#page=17']),
+    (1996, ('CO', 'América de Cali'), ('BR', 'gremio')): ([0, 1], [3, 1], ['https://ge.globo.com/rs/futebol/times/gremio/noticia/gremio-passou-por-guayaquil-em-semi-que-levou-ao-bi-da-america-veja-historico.ghtml']),
+    (1996, ('AR', 'River Plate'), ('CL', 'Universidad de Chile')): ([2, 2], [1, 0], ['https://www.spfcpedia.com.br/ebooks/2021-05-02_revista-conmebol_045.pdf#page=122', 'https://www.udechile.cl/club/historia']),
+    (1997, ('BR', 'cruzeiro'), ('CL', 'Colo Colo')): ([1, 0], [2, 3], ['https://www.spfcpedia.com.br/ebooks/2021-05-03_revista-conmebol_050.pdf#page=35']),
+    (1997, ('PE', 'Sporting Cristal'), ('AR', 'Racing Club')): ([2, 3], [4, 1], ['https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-vs-racing-copa-libertadores-cristal-y-la-noche-en-la-que-salio-vivo-del-infierno-de-avellaneda-copa-libertadores-1997-noticia/']),
+    (1998, ('BR', 'vasco'), ('AR', 'River Plate')): ([1, 0], [1, 1], ['https://vasco.com.br/vasco/libertadores-25-anos-a-forca-da-torcida-em-campanha-quase-perfeita-no-caldeirao/']),
+    (1998, ('EC', 'Barcelona de Guayaquil'), ('PY', 'Cerro Porteño')): ([1, 0], [1, 2], ['https://www.spfcpedia.com.br/ebooks/2021-05-04_revista-conmebol_054.pdf#page=19', 'https://www.abc.com.py/deportes/futbol/el-fantasma-de-la-semifinal-1531626.html']),
     (1999, ('BR', 'palmeiras'), ('AR', 'River Plate')): ([0, 1], [3, 0], ['https://palmeiras.com.br/noticias/16-de-junho-de-1999-11-anos-da-conquista-da-copa-libertadores-da-america/']),
     (1999, ('CO', 'Deportivo Cali'), ('PY', 'Cerro Porteño')): ([4, 0], [2, 3], ['https://archivohistoricovenado.com.ar/uploads/r/archivo-historico-digital-de-venado-tuerto/f/a/d/fadd77d88478c95aec7e718e05478475b22ee2dc9033fb64e6ea7ddf882c767b/EI_19990526P.pdf#page=11', 'https://www.dgabc.com.br/Noticia/396595/palmeiras-e-finalista-na-libertadores']),
     (2000, ('BR', 'palmeiras'), ('BR', 'corinthians')): ([3, 4], [3, 2], ['https://www.palmeiras.com.br/noticias/vinte-anos-depois-a-historica-virada-sobre-o-rival-nas-palavras-do-heroi-galeano/']),
@@ -110,7 +130,9 @@ EXTERNAL = {"Deportivo Cali": "CO", "Cruz Azul": "MX", "Rosario Central": "AR",
             "Bolívar": "BO", "Nacional": "PY", "Defensor Sporting": "UY",
             "Guaraní": "PY", "Tigres UANL": "MX", "Atlético Nacional": "CO", "Independiente del Valle": "EC", "Lanús": "AR", "Boca Juniors": "AR", "River Plate": "AR", "Peñarol": "UY",
             "Racing Club": "AR", "LDU Quito": "EC",
-            "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC"}
+            "Vélez Sarsfield": "AR", "Barcelona de Guayaquil": "EC",
+            "Emelec": "EC", "Colo Colo": "CL", "Sporting Cristal": "PE"}
+EXTERNAL_ALIASES = {("EC", "Barcelona SC"): "Barcelona de Guayaquil"}
 
 
 def _club_key(club, catalog):
@@ -118,6 +140,8 @@ def _club_key(club, catalog):
         return ("BR", club)
     if isinstance(club, dict) and set(club) == {"name", "country"}:
         name, country = club["name"], club["country"]
+        if isinstance(name, str) and isinstance(country, str):
+            name = EXTERNAL_ALIASES.get((country, name), name)
         if isinstance(name, str) and name in EXTERNAL and EXTERNAL[name] == country:
             return (country, name)
     raise ValueError("Clube sem identidade ou contexto externo inválido")
@@ -233,18 +257,21 @@ def build_semifinal_review(root=ROOT):
     final_review.update({e["edition_id"]: e["final"] for e in build_2001_2005_final_review(root=root)["editions"]
                          if 2001 <= e["year"] <= 2005})
     final_review.update({e["edition_id"]: e["final"] for e in build_1996_2000_final_review(root=root)["editions"]
-                         if 1999 <= e["year"] <= 2000})
+                         if 1996 <= e["year"] <= 2000})
+    final_review.update({e["edition_id"]: e["final"] for e in build_1991_1995_final_review(root=root)["editions"]
+                         if e["year"] == 1995})
     finals = [*load_documentary_accepted_libertadores_finals(root),
               *load_documentary_accepted_libertadores_2016_2020(root),
               *load_documentary_accepted_libertadores_2011_2015(root),
               *load_documentary_accepted_libertadores_2006_2010(root),
               *load_documentary_accepted_libertadores_2001_2005(root),
-              *load_documentary_accepted_libertadores_1996_2000(root)]
+              *load_documentary_accepted_libertadores_1996_2000(root),
+              *load_documentary_accepted_libertadores_1991_1995(root)]
     club_ids = {c["id"] for c in catalog["clubs"]}
     batches = [
         validate_semifinals(json.loads((root / path).read_text(encoding="utf-8")), finals,
                             final_review, club_ids, years=years)
-        for path, years in ((PRE_2003_PATH, PRE_2003_YEARS), (PRE_2007_PATH, PRE_2007_YEARS), (PRE_2011_PATH, PRE_2011_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
+        for path, years in ((PRE_1999_PATH, PRE_1999_YEARS), (PRE_2003_PATH, PRE_2003_YEARS), (PRE_2007_PATH, PRE_2007_YEARS), (PRE_2011_PATH, PRE_2011_YEARS), (HISTORIC_PATH, HISTORIC_YEARS), (FIRST_PATH, FIRST_YEARS), (OLDER_PATH, OLDER_YEARS), (PRIOR_PATH, (2019, 2020)),
                             (EARLIER_PATH, EARLIER_YEARS), (PATH, YEARS))
     ]
     keys = ("ties_documented", "external_context_ties", "brazilian_eliminations_documented")

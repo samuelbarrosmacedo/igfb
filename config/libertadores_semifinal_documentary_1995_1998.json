@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1995,
+      "edition_id": "libertadores:1995",
+      "independent_url": "https://www.rsssf.org/sacups/copa95.html",
+      "independent_sha256": "6f9612243b16453ef84730b73b3cbe1d1cb8577c618ea347dc9cf1f52bb03b1f",
+      "ties": [
+        {
+          "winner": "gremio",
+          "eliminated": {
+            "name": "Emelec",
+            "country": "EC"
+          },
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://gremio.net/titulos/titulo/42"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Atlético Nacional",
+            "country": "CO"
+          },
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            0,
+            1
+          ],
+          "penalties": [
+            8,
+            7
+          ],
+          "source_urls": [
+            "https://www.spfcpedia.com.br/ebooks/2021-05-01_revista-conmebol_042.pdf#page=17"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "edition_id": "libertadores:1996",
+      "independent_url": "https://www.rsssf.org/sacups/copa96.html",
+      "independent_sha256": "77a65149ce8199a2561f10a463419bc492fa2c7d8f2061e084feb859141ddb9d",
+      "ties": [
+        {
+          "winner": {
+            "name": "América de Cali",
+            "country": "CO"
+          },
+          "eliminated": "gremio",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            3,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://ge.globo.com/rs/futebol/times/gremio/noticia/gremio-passou-por-guayaquil-em-semi-que-levou-ao-bi-da-america-veja-historico.ghtml"
+          ]
+        },
+        {
+          "winner": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "Universidad de Chile",
+            "country": "CL"
+          },
+          "first_leg": [
+            2,
+            2
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.spfcpedia.com.br/ebooks/2021-05-02_revista-conmebol_045.pdf#page=122",
+            "https://www.udechile.cl/club/historia"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "edition_id": "libertadores:1997",
+      "independent_url": "https://www.rsssf.org/sacups/copa97.html",
+      "independent_sha256": "2fdf1d963b24d44631632763507c23e3a5eb19877516a359a5e6d5ea90f507f7",
+      "ties": [
+        {
+          "winner": "cruzeiro",
+          "eliminated": {
+            "name": "Colo Colo",
+            "country": "CL"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            3
+          ],
+          "penalties": [
+            4,
+            1
+          ],
+          "source_urls": [
+            "https://www.spfcpedia.com.br/ebooks/2021-05-03_revista-conmebol_050.pdf#page=35"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Sporting Cristal",
+            "country": "PE"
+          },
+          "eliminated": {
+            "name": "Racing Club",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            3
+          ],
+          "return_leg": [
+            4,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-vs-racing-copa-libertadores-cristal-y-la-noche-en-la-que-salio-vivo-del-infierno-de-avellaneda-copa-libertadores-1997-noticia/"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "edition_id": "libertadores:1998",
+      "independent_url": "https://www.rsssf.org/sacups/copa98.html",
+      "independent_sha256": "9421a31b6d052ba515eea51fb6b277237cf11853b7c34d4b85c192edf70476da",
+      "ties": [
+        {
+          "winner": "vasco",
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://vasco.com.br/vasco/libertadores-25-anos-a-forca-da-torcida-em-campanha-quase-perfeita-no-caldeirao/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Barcelona SC",
+            "country": "EC"
+          },
+          "eliminated": {
+            "name": "Cerro Porteño",
+            "country": "PY"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": [
+            4,
+            3
+          ],
+          "source_urls": [
+            "https://www.spfcpedia.com.br/ebooks/2021-05-04_revista-conmebol_054.pdf#page=19",
+            "https://www.abc.com.py/deportes/futbol/el-fantasma-de-la-semifinal-1531626.html"
+          ]
+        }
+      ]
+    }
+  ]
+}
