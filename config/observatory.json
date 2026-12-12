@@ -1044,6 +1044,71 @@
       "identity_source_ids": [
         "brasil-pelotas-estatuto"
       ]
+    },
+    {
+      "id": "atletico_cearense",
+      "name": "Atlético Cearense",
+      "official_name": "Futebol Clube Atlético Cearense",
+      "abbreviation": "FAC",
+      "state": "CE",
+      "city": "Fortaleza",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "atletico-cearense-fcf-ficha"
+      ]
+    },
+    {
+      "id": "campinense_pb",
+      "name": "Campinense",
+      "official_name": "Campinense Clube",
+      "abbreviation": "CAP",
+      "state": "PB",
+      "city": "Campina Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "campinense-pb-prefeitura"
+      ]
+    },
+    {
+      "id": "manaus",
+      "name": "Manaus",
+      "official_name": "Manaus Futebol Clube",
+      "abbreviation": "MAN",
+      "state": "AM",
+      "city": "Manaus",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "manaus-faf-ficha"
+      ]
+    },
+    {
+      "id": "altos",
+      "name": "Altos",
+      "official_name": "Associação Atlética de Altos",
+      "abbreviation": "ALT",
+      "state": "PI",
+      "city": "Altos",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "altos-ffp-ficha"
+      ]
+    },
+    {
+      "id": "pouso_alegre",
+      "name": "Pouso Alegre",
+      "official_name": "Pouso Alegre Futebol Clube",
+      "abbreviation": "PAF",
+      "state": "MG",
+      "city": "Pouso Alegre",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "pouso-alegre-fmf-ficha"
+      ]
     }
   ],
   "competitions": [
@@ -1837,6 +1902,41 @@
       "url": "https://www.gebrasil.com.br/wp-content/uploads/2017/01/estatuto-brasil-registrado-2015.pdf#page=2",
       "publisher": "Grêmio Esportivo Brasil",
       "note": "Identidade de Pelotas-RS. Não corresponde a outro clube denominado Brasil. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "atletico-cearense-fcf-ficha",
+      "url": "https://www.futebolcearense.com.br/2020/clube.asp?id=47",
+      "publisher": "Federação Cearense de Futebol",
+      "note": "Ficha 47 do Futebol Clube Atlético Cearense, fundado em 1997; distinta da ficha 90 do clube fundado em 1988.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "campinense-pb-prefeitura",
+      "url": "https://campinagrande.pb.gov.br/wp-content/uploads/2025/02/Projeto-de-Lei-Patrocinio-aos-Clubes-de-Futebol-da-Cidade-Com-contrapartidas-sociais.pdf#page=3",
+      "publisher": "Prefeitura de Campina Grande",
+      "note": "Identidade do Campinense de Campina Grande; não altera a chave de propostas históricas campinense.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "manaus-faf-ficha",
+      "url": "https://www.fafamazonas.com.br/site/clubes/manaus-f.c/",
+      "publisher": "Federação Amazonense de Futebol",
+      "note": "Ficha estadual do Manaus Futebol Clube; não confundir com Nacional-AM.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "altos-ffp-ficha",
+      "url": "https://www.ffp-pi.com.br/noticias/view.php?id=396",
+      "publisher": "Federação de Futebol do Piauí",
+      "note": "A federação confirma o nome e a identidade esportiva; referências de mando em Altos sustentam a cidade editorial.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "pouso-alegre-fmf-ficha",
+      "url": "https://fmf.com.br/Competicoes/DetalheEquipe.aspx?e=336908E0275CD7BA9FB0EA25BD7D779B",
+      "publisher": "Federação Mineira de Futebol",
+      "note": "Ficha moderna identifica a SAF e o vínculo com Pouso Alegre; não equipara o cadastro de 2023 à constituição jurídica atual.",
       "checked_on": "2026-12-12"
     }
   ],

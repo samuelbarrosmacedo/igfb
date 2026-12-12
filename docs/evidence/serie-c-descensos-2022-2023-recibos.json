@@ -1,0 +1,215 @@
+{
+  "status": "observed_not_accepted",
+  "seasons": [
+    {
+      "year": 2022,
+      "phase": "primeira_fase",
+      "archive_author": "RSSSF Brazil",
+      "archive_url": "https://rsssf.org/tablesb/braz2022.html",
+      "archive_sha256": "246c0b8b98eaa570418e87ba70e338208898910d4136206997e047a23e2a3919",
+      "source_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2022/1566",
+      "source_sha256": "08a057bdf6ba5a90d0b4ff1d8ba843bf335203f2ad08595704d044689cc6049d",
+      "next_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2023/1674",
+      "next_sha256": "caaf4e50d91e87b8f42ccca5fa39c7358d2852a51babf4d6603378771d462f9a",
+      "rule": {
+        "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/202202/20220210190227_421.pdf#page=5",
+        "article": 6,
+        "page": 5,
+        "sha256": "ab07d9b73a133622a4f0328c9348c8fc0edf3daf7c927214bc3e09f2d481c1e1"
+      },
+      "rows": [
+        [
+          17,
+          "Atlético/CE",
+          19,
+          19,
+          5,
+          4,
+          10,
+          17,
+          35
+        ],
+        [
+          18,
+          "Brasil de Pelotas",
+          17,
+          19,
+          4,
+          5,
+          10,
+          19,
+          29
+        ],
+        [
+          19,
+          "Ferroviário",
+          16,
+          19,
+          5,
+          1,
+          13,
+          15,
+          27
+        ],
+        [
+          20,
+          "Campinense",
+          16,
+          19,
+          4,
+          4,
+          11,
+          15,
+          28
+        ]
+      ],
+      "registries": [
+        {
+          "archive_name": "Atlético/CE",
+          "source_name": "Atlético Cearense",
+          "cbf_start": 35316,
+          "cbf_end": 35316,
+          "position": 17,
+          "destination_group": "A2",
+          "destination_label": "2+1Atlético Cearense"
+        },
+        {
+          "archive_name": "Brasil de Pelotas",
+          "source_name": "Brasil",
+          "cbf_start": 20090,
+          "cbf_end": 20090,
+          "position": 18,
+          "destination_group": "A8",
+          "destination_label": "4+2Brasil"
+        },
+        {
+          "archive_name": "Ferroviário",
+          "source_name": "Ferroviário",
+          "cbf_start": 20091,
+          "cbf_end": 20091,
+          "position": 19,
+          "destination_group": "A2",
+          "destination_label": "10Ferroviário"
+        },
+        {
+          "archive_name": "Campinense",
+          "source_name": "Campinense",
+          "cbf_start": 20060,
+          "cbf_end": 20060,
+          "position": 20,
+          "destination_group": "A3",
+          "destination_label": "5+1Campinense"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "phase": "primeira_fase",
+      "archive_author": "RSSSF Brazil",
+      "archive_url": "https://rsssf.org/tablesb/braz2023.html",
+      "archive_sha256": "65531757b58b5be41300320e381029146bd774eef3a211582a1a30743f9fa123",
+      "source_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2023/1673",
+      "source_sha256": "e9dc41afca71c4fdfece5dd9432dd5189222a67f6c9f4a1f2ed389dd9955be1d",
+      "next_table": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-d/2024/1785",
+      "next_sha256": "2c6dc9b9291b1ff3039d25d70e09376bee73e03a985e588cf19741e39ab41081",
+      "rule": {
+        "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/202303/20230303171001_906.pdf#page=5",
+        "article": 6,
+        "page": 5,
+        "sha256": "4383264e47d4fc59048fbcab1e4e8958e4d455204cdf1eae2c3ecf75328bbafa"
+      },
+      "rows": [
+        [
+          17,
+          "Manaus",
+          20,
+          19,
+          5,
+          5,
+          9,
+          13,
+          24
+        ],
+        [
+          18,
+          "América/RN",
+          19,
+          19,
+          4,
+          7,
+          8,
+          12,
+          21
+        ],
+        [
+          19,
+          "Altos",
+          13,
+          19,
+          2,
+          7,
+          10,
+          14,
+          28
+        ],
+        [
+          20,
+          "Pouso Alegre",
+          12,
+          19,
+          3,
+          3,
+          13,
+          11,
+          26
+        ]
+      ],
+      "registries": [
+        {
+          "archive_name": "Manaus",
+          "source_name": "Manaus",
+          "cbf_start": 52844,
+          "cbf_end": 52844,
+          "position": 17,
+          "destination_group": "A1",
+          "destination_label": "40Manaus"
+        },
+        {
+          "archive_name": "América/RN",
+          "source_name": "América",
+          "cbf_start": 20030,
+          "cbf_end": 62025,
+          "position": 18,
+          "destination_group": "A3",
+          "destination_label": "30America F.c. Saf"
+        },
+        {
+          "archive_name": "Altos",
+          "source_name": "Altos",
+          "cbf_start": 53914,
+          "cbf_end": 53914,
+          "position": 19,
+          "destination_group": "A2",
+          "destination_label": "20Altos"
+        },
+        {
+          "archive_name": "Pouso Alegre",
+          "source_name": "Pouso Alegre",
+          "cbf_start": 34519,
+          "cbf_end": 34519,
+          "position": 20,
+          "destination_group": "A7",
+          "destination_label": "60Pouso Alegre"
+        }
+      ],
+      "america_rn_scope": {
+        "institution_url": "https://fnf.org.br/america-comunica-transferencia-do-controle-acionario-da-saf-para-hi-pe",
+        "start": 20030,
+        "end": 62025,
+        "uf": "RN",
+        "legal_equivalence": false,
+        "not_america_mg": true
+      }
+    }
+  ]
+}

@@ -18,6 +18,7 @@ from .serie_b_descent_2019_2021_acceptance import load_accepted_b_c_2019_2021
 from .serie_b_descent_2022_2023_acceptance import load_accepted_b_c_2022_2023
 from .serie_b_descent_2024_acceptance import load_accepted_b_c_2024
 from .serie_c_descent_acceptance import load_accepted_c_d_2025
+from .serie_c_descent_2022_2023_acceptance import load_accepted_c_d_2022_2023
 from .serie_c_descent_2024_acceptance import load_accepted_c_d_2024
 from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
@@ -61,7 +62,7 @@ def _recognized_outcome(row):
     if row.competition == "relegation_b_c":
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
-        return row.year in {2024, 2025} and row.outcome == "relegated"
+        return 2022 <= row.year <= 2025 and row.outcome == "relegated"
     return row.outcome in OUTCOMES or (
         row.competition == "brasileirao" and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS
     )
@@ -184,6 +185,8 @@ def build_audit():
     internal.extend(c_d)
     c_d_2024 = tuple(load_accepted_c_d_2024(root))
     internal.extend(c_d_2024)
+    c_d_2022_2023 = load_accepted_c_d_2022_2023(root)
+    internal.extend(c_d_2022_2023)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -215,6 +218,7 @@ def build_audit():
             "b_c_2019_2021_descent_rows_replayed": len(b_c_2019_2021),
             "c_d_2025_descent_rows_replayed": len(c_d),
             "c_d_2024_descent_rows_replayed": len(c_d_2024),
+            "c_d_2022_2023_descent_rows_replayed": len(c_d_2022_2023),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
