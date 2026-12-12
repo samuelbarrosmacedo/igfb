@@ -24,6 +24,7 @@ from .serie_c_descent_2024_acceptance import load_accepted_c_d_2024
 from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
 from .serie_a_descent_2001_2002_acceptance import archive_id as evidence_a_b_2001_2002, load_accepted_a_b_2001_2002
+from .serie_a_descent_1988_acceptance import AID as EVIDENCE_A_B_1988, load_accepted_a_b_1988
 from .serie_a_descent_1989_acceptance import admissible_evidence as evidence_a_b_1989, load_accepted_a_b_1989
 from .serie_a_descent_1990_1991_acceptance import archive_id as evidence_a_b_1990_1991, load_accepted_a_b_1990_1991
 from .serie_a_descent_1993_acceptance import AID as EVIDENCE_A_B_1993, load_accepted_a_b_1993
@@ -65,6 +66,8 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.competition == "relegation_a_b":
+        if row.year == 1988:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1988
         if row.year == 1989:
             return row.outcome == "relegated" and evidence_a_b_1989(row.club, row.evidence_id)
         if row.year in {1990, 1991}:
@@ -215,6 +218,8 @@ def build_audit():
     internal.extend(descents_1993)
     descents_1989 = load_accepted_a_b_1989(root)
     internal.extend(descents_1989)
+    descents_1988 = load_accepted_a_b_1988(root)
+    internal.extend(descents_1988)
     b_c = tuple(load_accepted_b_c_2025(root))
     internal.extend(b_c)
     b_c_2024 = tuple(load_accepted_b_c_2024(root))
@@ -264,6 +269,7 @@ def build_audit():
             "a_b_1990_1991_descent_rows_replayed": len(descents_1990_1991),
             "a_b_1993_descent_rows_replayed": len(descents_1993),
             "a_b_1989_descent_rows_replayed": len(descents_1989),
+            "a_b_1988_descent_rows_replayed": len(descents_1988),
             "b_c_2025_descent_rows_replayed": len(b_c),
             "b_c_2024_descent_rows_replayed": len(b_c_2024),
             "b_c_2022_2023_descent_rows_replayed": len(b_c_2022_2023),

@@ -1265,6 +1265,19 @@
       "identity_source_ids": [
         "fes-desportiva-ferroviaria"
       ]
+    },
+    {
+      "id": "america_gb",
+      "name": "América-RJ",
+      "official_name": "America Football Club",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferj-america-rj-ficha"
+      ]
     }
   ],
   "competitions": [
@@ -2170,6 +2183,13 @@
       "url": "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/",
       "publisher": "Federação de Futebol do Estado do Espírito Santo",
       "note": "Identifica o clube e a sua sede em Cariacica. Não homologa continuidade jurídica ou mando de campo histórico.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "ferj-america-rj-ficha",
+      "url": "https://www.fferj.com.br/clubes/america-fc-rj",
+      "publisher": "Federação de Futebol do Estado do Rio de Janeiro",
+      "note": "Identifica América do Rio de Janeiro. Usar Rio como sede, não como local de mando de todas as partidas.",
       "checked_on": "2026-12-12"
     }
   ],
