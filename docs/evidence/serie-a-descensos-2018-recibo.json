@@ -1,0 +1,112 @@
+{
+  "status": "observed_not_accepted",
+  "rule": {
+    "article": 7,
+    "page": 7,
+    "destination_edition": 2019,
+    "sha256_original": "40ce73fa0a8dcc59a604b540808f1c671f641e88704c8c0ee03cced501045f55",
+    "url": "https://conteudo.cbf.com.br/cdn/201802/20180215120825_0.pdf#page=7"
+  },
+  "cbf_a_capture_hash": "5003da8032236a623df677940e87b0bfd43a2df8d35b6fb36d6dcbaaea30f366",
+  "archive_a_sha256": "95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329",
+  "classification_cbf": [
+    [
+      "america_mg",
+      17,
+      "America Fc",
+      40,
+      38,
+      10,
+      10,
+      18,
+      30,
+      47
+    ],
+    [
+      "sport",
+      18,
+      "Sport",
+      39,
+      38,
+      11,
+      9,
+      18,
+      35,
+      57
+    ],
+    [
+      "vitoria",
+      19,
+      "Vitória",
+      37,
+      38,
+      9,
+      10,
+      19,
+      36,
+      63
+    ],
+    [
+      "parana",
+      20,
+      "Paraná",
+      23,
+      38,
+      4,
+      11,
+      23,
+      18,
+      57
+    ]
+  ],
+  "classification_rsssf": [
+    {
+      "source_club": "Sport/PE",
+      "position": 17,
+      "points": 42,
+      "played": 38
+    },
+    {
+      "source_club": "América/MG",
+      "position": 18,
+      "points": 40,
+      "played": 38
+    },
+    {
+      "source_club": "Vitória/BA",
+      "position": 19,
+      "points": 37,
+      "played": 38
+    },
+    {
+      "source_club": "Paraná/PR",
+      "position": 20,
+      "points": 23,
+      "played": 38
+    }
+  ],
+  "destination_edition": 2019,
+  "destination_evidence": [
+    {
+      "club_id_candidate": "sport",
+      "appearances_url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2019/20010/21853?tab=historico-de-partidas",
+      "final_position": null
+    },
+    {
+      "club_id_candidate": "america_mg",
+      "appearances_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+      "final_position": null
+    },
+    {
+      "club_id_candidate": "vitoria",
+      "appearances_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2019/america-x-vitoria/812855",
+      "final_position": null
+    },
+    {
+      "club_id_candidate": "parana",
+      "appearances_url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2019/america-x-parana/812825",
+      "final_position": null
+    }
+  ],
+  "administrative_scope": "no inference of final STJD ruling or causality"
+}
