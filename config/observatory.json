@@ -823,6 +823,58 @@
       "identity_source_ids": [
         "cbf-santa-cruz-pe-20039"
       ]
+    },
+    {
+      "id": "america_rn",
+      "name": "América-RN",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "RN",
+      "city": "Natal",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-america-rn-2007-consulta"
+      ]
+    },
+    {
+      "id": "gremio_barueri",
+      "name": "Grêmio Barueri",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Barueri",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-barueri-prudente-consulta"
+      ]
+    },
+    {
+      "id": "ipatinga",
+      "name": "Ipatinga",
+      "official_name": null,
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Ipatinga",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-ipatinga-2008-consulta"
+      ]
+    },
+    {
+      "id": "joinville",
+      "name": "Joinville",
+      "official_name": "Joinville Esporte Clube",
+      "abbreviation": null,
+      "state": "SC",
+      "city": "Joinville",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fcf-joinville-50-anos-consulta"
+      ]
     }
   ],
   "competitions": [
@@ -1497,6 +1549,34 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2025/20039?tab=historico-de-partidas",
       "publisher": "CBF",
       "note": "Identifica Santa Cruz (PE) para consulta. Não homologa resultados, nem define elegibilidade ou pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-america-rn-2007-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2007/america-x-fluminense/755261?view=escalacao",
+      "publisher": "CBF",
+      "note": "América de Natal na Série A de 2007. Não identifica o cadastro atual da SAF. Não homologa resultados nem acrescenta pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "fpf-barueri-prudente-consulta",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175",
+      "publisher": "FPF",
+      "note": "Documenta a mudança para Presidente Prudente e o nome Grêmio Prudente em 2010. A cidade da ficha é a origem do clube, não a sede de 2010. Não vincula o Grêmio Desportivo Prudente. Não homologa resultados nem acrescenta pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-ipatinga-2008-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2008/ipatinga-x-fluminense/755763",
+      "publisher": "CBF",
+      "note": "Ipatinga na Série A de 2008. Não estabelece equivalência com registros societários posteriores. Não homologa resultados nem acrescenta pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "fcf-joinville-50-anos-consulta",
+      "url": "https://fcf.com.br/joinville-comemora-o-seu-cinquentenario/",
+      "publisher": "FCF",
+      "note": "Identifica o Joinville Esporte Clube para consulta editorial. Não homologa resultados nem acrescenta pontos.",
       "checked_on": "2026-12-12"
     }
   ],

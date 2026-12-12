@@ -50,7 +50,7 @@ def build_standings():
             # A ficha deve existir para abrir na consulta. Isso não muda
             # o estado do candidato usado na revisão esportiva.
             cid = cid if cid in clubs and cid not in COPA_FINAL_CATALOG_ONLY else None
-            name = clubs[cid] if cid else row["source_club"]
+            name = clubs[cid] if cid and cid != "gremio_barueri" else row["source_club"]
             items.append([i, name, cid, row["points"], row["played"], row["goals_for"] - row["goals_against"]])
         assert [r[0] for r in items] == list(range(1, len(items) + 1))
         result.append(dict(year=year, source=table["source_url"],

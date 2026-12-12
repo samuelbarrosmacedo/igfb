@@ -155,9 +155,11 @@ CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
 # Clubes admitidos apenas para a consulta editorial não mudam os
 # retratos documentais históricos de identidade ainda não homologada.
 COPA_FINAL_CATALOG_ONLY = frozenset({"brasiliense", "santo_andre", "paulista_jundiai", "figueirense"})
-# Estas três fichas podem abrir na consulta moderna, mas não mudam os
+# Estas fichas podem abrir na consulta moderna, mas não mudam os
 # estados de identidade usados na validação de resultados históricos.
-SERIE_A_EDITORIAL_ONLY = frozenset({"nautico", "paysandu", "santa_cruz"})
+SERIE_A_EDITORIAL_ONLY = frozenset({
+    "nautico", "paysandu", "santa_cruz", "america_rn", "gremio_barueri", "ipatinga", "joinville",
+})
 CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = (
     CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY | SERIE_A_EDITORIAL_ONLY
 )
