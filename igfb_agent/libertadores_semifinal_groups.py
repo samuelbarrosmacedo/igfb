@@ -19,6 +19,8 @@ CLUBS = {
     "América": ("CO", "América de Cali"), "Cobreloa": ("CL", "Cobreloa"),
     "Barcelona": ("EC", "Barcelona SC"), "Peñarol": ("UY", "Peñarol"),
     "River Plate": ("AR", "River Plate"), "Independiente": ("AR", "Independiente"),
+    "El Nacional": ("EC", "El Nacional"), "Argentinos Jrs.": ("AR", "Argentinos Juniors"),
+    "Blooming": ("BO", "Blooming"), "Olimpia": ("PY", "Olimpia"), "Bolívar": ("BO", "Bolívar"),
 }
 # Standings, retained independently of the match computation; each row is
 # (played, wins, draws, losses, goals for, goals against, points).
@@ -28,7 +30,42 @@ TABLES = (
     {"Peñarol": (4, 2, 1, 1, 7, 3, 5), "River Plate": (4, 1, 2, 1, 1, 2, 4),
      "Independiente": (4, 1, 1, 2, 4, 7, 3)},
 )
-MATCH = r"^\s*\d{1,2} [A-Za-z]{3}: (.+?) - (.+?)\s+(\d+)-(\d+)\s*$"
+EARLIER = {
+    1985: {
+        "sha256": "e9da32cf1fa4451fdc401d1486b5e572e1bb0a1f134b96d025447f2a91e90816",
+        "credit": "Pablo Ciullini e Karel Stokkermans / RSSSF",
+        "tables": (
+            {"América": (4, 2, 1, 1, 10, 3, 5), "El Nacional": (4, 2, 0, 2, 4, 7, 4),
+             "Peñarol": (4, 1, 1, 2, 3, 7, 3)},
+            {"Argentinos Jrs.": (4, 2, 2, 0, 6, 4, 6), "Independiente": (4, 1, 2, 1, 6, 5, 4),
+             "Blooming": (4, 0, 2, 2, 2, 5, 2)},
+        ),
+        "sources": (
+            ("https://1891.uy/partidos?order=D&type=I&year=1985",
+             "https://www.winsports.co/futbol-internacional/noticias/conoce-aqui-los-hechos-mas-destacados-de-los-equipos-colombianos-en-la-libertadores-12452"),
+            ("https://argentinosjuniors.com.ar/el-club/titulos/",),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1986: {
+        "sha256": "e693df19ccfcc0cb7d5bed732815e176a8aa75658ffd73074a2b515f96519be0",
+        "credit": "Pablo Ciullini, Karel Stokkermans e John Beuker / RSSSF",
+        "tables": (
+            {"River Plate": (4, 2, 1, 1, 7, 3, 5), "Argentinos Jrs.": (4, 2, 1, 1, 3, 1, 5),
+             "Barcelona": (4, 1, 0, 3, 2, 8, 2)},
+            {"América": (4, 2, 1, 1, 4, 4, 5), "Olimpia": (4, 1, 2, 1, 5, 4, 4),
+             "Bolívar": (4, 1, 1, 2, 5, 6, 3)},
+        ),
+        "sources": (
+            ("https://www.clarin.com/deportes/river-argentinos-juniors-libertadores-recuerdo-partido-historico-1986_0_a3QGr8_Yo.amp.html",
+             "https://www.minutouno.com/a-21-la-primera-copa-libertadores-river-n55310"),
+            ("https://www.americadecali.com/pages/timeline-club",
+             "https://josecarluccio.blogspot.com/2007/09/copa-libertadores-de-amrica-1986.html?m=0"),
+        ),
+        "criteria": ("drawn_playoff_then_goal_difference", "points"),
+    },
+}
+MATCH = r"^\s*(?:\d{1,2} [A-Za-z]{3}|[A-Za-z]{3}\s+\d{1,2}): (.+?) - (.+?)\s+(\d+)-(\d+)\s*$"
 
 
 def _identity(club):
@@ -62,7 +99,8 @@ def _replay(block, expected, tiebreak):
     a, b = (tally[c] for c in order[:2])
     by_diff = a["points"] == b["points"] and a["gf"] - a["ga"] > b["gf"] - b["ga"]
     by_points = a["points"] > b["points"]
-    if not ((tiebreak == "goal_difference" and by_diff) or (tiebreak == "points" and by_points)):
+    if not ((tiebreak in {"goal_difference", "drawn_playoff_then_goal_difference"} and by_diff)
+            or (tiebreak == "points" and by_points)):
         raise ValueError("Classificado não confirmado pela evidência do grupo")
     return {"qualifier": _identity(order[0]), "qualification": tiebreak,
             "matches": games, "standings": [{"club": _identity(c), **dict(zip(keys, expected[c]))}
@@ -80,7 +118,7 @@ def validate_1987(raw, finalists):
     groups = []
     for i, (block, expected, criterion, source) in enumerate(
             zip(blocks[1:], TABLES, ("goal_difference", "points"), SOURCES, strict=True), 1):
-        groups.append({"group": i, "source_url": source, **_replay(block, expected, criterion)})
+        groups.append({"group": i, "source_urls": [source], **_replay(block, expected, criterion)})
     if {tuple(sorted(c.items())) for c in finalists} != {
             tuple(sorted(g["qualifier"].items())) for g in groups}:
         raise ValueError("Os classificados divergem da final documental de 1987")
@@ -93,7 +131,48 @@ def validate_1987(raw, finalists):
             "approved_results": 0, "ranking_authorized": False}
 
 
+def validate_earlier(year, raw, finalists):
+    record = EARLIER[year]
+    if hashlib.sha256(raw).hexdigest() != record["sha256"]:
+        raise ValueError("Original RSSSF diferente do documento conferido")
+    raw_text = unescape(re.sub(r"<[^>]+>", "", raw.decode("latin1")))
+    body = raw_text.split("\nSemi-Finals\n", 1)[1].split("\nFinal ", 1)[0]
+    blocks = re.split(r"^Group [12]\s*$", body, flags=re.MULTILINE)
+    if len(blocks) != 3:
+        raise ValueError("Esperados dois grupos semifinais")
+    groups = []
+    for i, (block, table, rule, sources) in enumerate(zip(
+            blocks[1:], record["tables"], record["criteria"], record["sources"], strict=True), 1):
+        ordinary, marker, playoff = block.partition("First Place Playoff")
+        if bool(marker) != (rule == "drawn_playoff_then_goal_difference"):
+            raise ValueError("Jogo extra não corresponde ao formato conferido")
+        group = _replay(ordinary, table, rule)
+        if marker:
+            pattern = r"River Plate - Argentinos Jrs\.\s+0-0 \(aet\)\s*River Plate qualify due to better goal difference in group"
+            if not re.search(pattern, playoff):
+                raise ValueError("Desempate após prorrogação não confirmado")
+            group["playoff"] = {"teams": [_identity("River Plate"), _identity("Argentinos Jrs.")],
+                                "score_after_extra_time": [0, 0], "qualifier": _identity("River Plate")}
+        groups.append({"group": i, "source_urls": list(sources), **group})
+    if {tuple(sorted(c.items())) for c in finalists} != {
+            tuple(sorted(g["qualifier"].items())) for g in groups}:
+        raise ValueError("Os classificados divergem da final documental")
+    return {"year": year, "edition_id": f"libertadores:{year}", "groups": groups,
+            "source_url": f"https://www.rsssf.org/sacups/copa{year % 100:02d}.html",
+            "source_sha256": record["sha256"], "source_credit": record["credit"]}
+
+
 def build_semifinal_group_review(root=ROOT):
     root = Path(root)
-    final, = [e["final"] for e in build_final_review(root=root)["editions"] if e["year"] == 1987]
-    return validate_1987((root / ARCHIVE).read_bytes(), [final["champion"], final["runner_up"]])
+    finals = {e["year"]: [e["final"][role] for role in ("champion", "runner_up")]
+              for e in build_final_review(root=root)["editions"]}
+    report = validate_1987((root / ARCHIVE).read_bytes(), finals[1987])
+    report["editions"][:0] = [
+        validate_earlier(year, (root / ARCHIVE.replace("1987", str(year))).read_bytes(), finals[year])
+        for year in EARLIER
+    ]
+    groups = [g for e in report["editions"] for g in e["groups"]]
+    report["groups_documented"] = len(groups)
+    report["matches_documented"] = sum(len(g["matches"]) for g in groups)
+    report["playoffs_documented"] = sum("playoff" in g for g in groups)
+    return report

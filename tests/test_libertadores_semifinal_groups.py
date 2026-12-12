@@ -9,16 +9,26 @@ class LibertadoresSemifinalGroupsTest(TestCase):
     def test_replays_exact_1987_scope_and_distinguishes_tiebreaks(self):
         report = build_semifinal_group_review()
         self.assertEqual((report["groups_documented"], report["groups_expected"],
-                          report["matches_documented"]), (2, 34, 12))
+                          report["matches_documented"]), (6, 34, 36))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
-        one, two = report["editions"][0]["groups"]
+        one, two = report["editions"][-1]["groups"]
         self.assertEqual([one["qualification"], two["qualification"]], ["goal_difference", "points"])
         self.assertEqual([x["club"]["country"] for x in one["standings"]], ["CO", "CL", "EC"])
         self.assertEqual([x["points"] for x in one["standings"]], [6, 6, 0])
         self.assertEqual([x["gf"] - x["ga"] for x in one["standings"]], [6, 5, -11])
         self.assertEqual([x["points"] for x in two["standings"]], [5, 4, 3])
         self.assertEqual([x["qualifier"]["name"] for x in (one, two)], ["América de Cali", "Peñarol"])
+
+    def test_1986_playoff_is_not_a_seventh_group_game(self):
+        report = build_semifinal_group_review()
+        self.assertEqual([e["year"] for e in report["editions"]], [1985, 1986, 1987])
+        self.assertEqual(report["playoffs_documented"], 1)
+        group = report["editions"][1]["groups"][0]
+        self.assertEqual(len(group["matches"]), 6)
+        self.assertEqual([x["points"] for x in group["standings"]], [5, 5, 2])
+        self.assertEqual(group["playoff"]["score_after_extra_time"], [0, 0])
+        self.assertEqual(group["playoff"]["qualifier"]["name"], "River Plate")
 
     def test_rejects_changed_archive_wrong_finalists_and_incomplete_games(self):
         raw = (ROOT / ARCHIVE).read_bytes()
