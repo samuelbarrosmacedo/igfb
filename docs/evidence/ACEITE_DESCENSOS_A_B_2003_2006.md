@@ -9,4 +9,4 @@
 
 As classificações são dos originais licenciados da RSSSF que já integram o acervo. O [recibo](serie-a-descensos-2003-2006-recibos.json) preserva hashes dos fac-símiles, os clubes e as fontes de destino verificadas. Para Brasiliense, o registro do Diário Oficial (processo 177/2006, p. 47), conferido na extração indexada, serve apenas para provar a participação na Série B de 2006. Não é uma homologação disciplinar. Para 2005, usa-se a classificação arquivada, sem tentar reconstruir torneio ou atribuir causa às quedas.
 
-Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. Restam os quatro casos de 2007 sem o REC de origem e os quatro casos de 2013 em trilha administrativa própria. Nenhum peso, ponto ou autorização de publicação mudou.
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. Os quatro fatos de 2007 são aceitos à parte [pelo REC de destino](ACEITE_DESCENSOS_A_B_2007.md), sem o REC de origem. Os quatro casos de 2013 continuam em trilha administrativa própria. Nenhum peso, ponto ou autorização de publicação mudou.

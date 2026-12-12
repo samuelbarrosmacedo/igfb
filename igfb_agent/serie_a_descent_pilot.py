@@ -68,7 +68,7 @@ _B_PRESENCE = {
     2011: {
         "athletico_pr": CBF + "jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
         "ceara": CBF + "jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
-        "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
+        "america_mg": CBF + "jogos/campeonato-brasileiro/serie-b/2012/america-x-asa/766164?view=documentos",
         "avai": CBF + "jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros",
     },
     2012: {

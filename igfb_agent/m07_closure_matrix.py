@@ -15,6 +15,7 @@ from .serie_b_descent_acceptance import load_accepted_b_c_2025
 from .serie_c_descent_acceptance import load_accepted_c_d_2025
 from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
+from .serie_a_descent_2007_acceptance import load_accepted_a_b_2007
 from .serie_a_descent_2008_2009_acceptance import load_accepted_a_b_2008_2009
 from .serie_a_descent_2010_2012_acceptance import load_accepted_a_b_2010_2012
 from .serie_a_descent_2014_2017_acceptance import load_accepted_a_b_2014_2017
@@ -39,7 +40,7 @@ def build_matrix():
     old_cups_accepted = load_accepted_conmebol_mercosul_finals()
     b_c_accepted = load_accepted_b_c_2025()
     c_d_accepted = load_accepted_c_d_2025()
-    recent_descents_accepted = load_accepted_a_b_2003_2006() + load_accepted_a_b_2008_2009() + load_accepted_a_b_2010_2012() + load_accepted_a_b_2014_2017() + load_accepted_a_b_2018() + load_accepted_recent_descents()
+    recent_descents_accepted = load_accepted_a_b_2003_2006() + load_accepted_a_b_2007() + load_accepted_a_b_2008_2009() + load_accepted_a_b_2010_2012() + load_accepted_a_b_2014_2017() + load_accepted_a_b_2018() + load_accepted_recent_descents()
     modern_placements_accepted = load_accepted_modern_placements()
     supercopa_accepted = load_accepted_supercopa_brasil()
     lower = Counter(r["origin"] for y in range(2019, 2026) for r in build_pilot(y))
@@ -70,7 +71,7 @@ def build_matrix():
         "supercopa": (f"{sum(e['year']<=THROUGH_YEAR for e in supercopa)} edições no recorte; 2026 só consulta", f"{len(supercopa_accepted)} resultados da copa doméstica com aceite interno", "1990 preserva as partidas compartilhadas com a Libertadores; 2026 permanece apenas editorial. Sem novos pontos.", "ACEITE_SUPERCOPA_BRASIL.md"),
         "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
         "serie_a_participation": (f"{doc['documentary_presence_coverage']['occurrences']}/{doc['modern_participation_links']} presenças factuais (2003–2025); {doc['crosschecked_participations']['occurrences']} também com tabela completa cruzada (2020–2025); {historical['candidates']} históricas ordinárias", "Presença factual não prova elegibilidade", f"{identity_next}; preservar contextos de 1987 e 2000.", dossier),
-        "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", f"{len(recent_descents_accepted)} transições de 2003–2006, 2008–2012 e 2014–2025 com aceite interno", f"Isolar os {transitions['primary_rule_unverified']} casos de 2007 sem REC da Série A e os quatro casos da edição administrativa de 2013. [2008–2009](ACEITE_DESCENSOS_A_B_2008_2009.md), [2010–2012](ACEITE_DESCENSOS_A_B_2010_2012.md), [2014–2017](ACEITE_DESCENSOS_A_B_2014_2017.md), [2018](ACEITE_DESCENSOS_A_B_2018.md), [2019–2023](ACEITE_DESCENSOS_A_B_2019_2023.md).", "ACEITE_DESCENSOS_A_B_2003_2006.md"),
+        "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A (não é o mesmo conjunto do aceite)", f"{len(recent_descents_accepted)} transições de 2003–2012 e 2014–2025 com aceite interno", "Preservar a ressalva de 2007: fatos corroborados pelo REC de destino, sem recuperar o REC de origem. Manter os quatro casos de 2013 na trilha administrativa. [2008–2009](ACEITE_DESCENSOS_A_B_2008_2009.md), [2010–2012](ACEITE_DESCENSOS_A_B_2010_2012.md), [2014–2017](ACEITE_DESCENSOS_A_B_2014_2017.md), [2018](ACEITE_DESCENSOS_A_B_2018.md), [2019–2023](ACEITE_DESCENSOS_A_B_2019_2023.md). [2003–2006](ACEITE_DESCENSOS_A_B_2003_2006.md).", "ACEITE_DESCENSOS_A_B_2007.md"),
         "relegation_b_c": (f"{lower['B']} de 28 na Série B de 2019–2025", f"{len(b_c_accepted)} transições de 2025 com aceite interno", "Expandir por edição somente após cruzar regra, posição final e presença na divisão seguinte. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", "ACEITE_DESCENSOS_B_C_2025.md"),
         "relegation_c_d": (f"{lower['C']} de 28 na Série C de 2019–2025", f"{len(c_d_accepted)} transições de 2025 com aceite interno", "Verificar a fase definida no regulamento de cada ano e distinguir descenso de substituição da vaga. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", "ACEITE_DESCENSOS_C_D_2025.md"),
     }
