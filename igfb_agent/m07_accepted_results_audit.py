@@ -9,12 +9,13 @@ from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_result
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
 from .public_export import build_public_data
+from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .world_champion_registry_acceptance import load_canonical_world_titles
 
-PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil", "sul_americana": "sul_americana",
+PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil", "sul_americana": "sul_americana", "recopa": "recopa",
             "world_classic": "intercontinental", "world_fifa_annual": "mundial_fifa"}
 OUTCOMES = {"champion", "runner_up"}
 
@@ -82,6 +83,8 @@ def build_audit():
     internal.extend(worlds)
     sudamericana = tuple(load_accepted_sul_americana_finals(root))
     internal.extend(sudamericana)
+    recopa = tuple(load_accepted_recopa_finals(root))
+    internal.extend(recopa)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -96,6 +99,7 @@ def build_audit():
             "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
             "world_documentary_rows_replayed": len(worlds),
             "sul_americana_documentary_rows_replayed": len(sudamericana),
+            "recopa_documentary_rows_replayed": len(recopa),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
