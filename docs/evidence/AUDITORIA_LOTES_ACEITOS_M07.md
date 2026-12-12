@@ -6,6 +6,7 @@ Uma execução conjunta reutiliza os carregadores que verificam os lotes histór
 | --- | ---: |
 | Série A: campeões já homologados e publicados | 54 |
 | Série A: vices com aceite só interno | 54 |
+| Série A: terceiros/quartos de 2003–2025 com [aceite só interno](ACEITE_TERCEIROS_QUARTOS_SERIE_A.md) | 46 |
 | Libertadores: resultados brasileiros de finais com aceite só interno | 41 |
 | Copa do Brasil: 37 finais com os dois IDs e aceite só interno | 74 |
 | Intercontinental clássica: títulos brasileiros com aceite só interno | 4 |
@@ -14,8 +15,8 @@ Uma execução conjunta reutiliza os carregadores que verificam os lotes histór
 | Recopa: resultados brasileiros com [aceite só interno](ACEITE_FINAIS_RECOPA.md) | 25 |
 | Supercopa do Brasil: resultados com [aceite só interno](ACEITE_SUPERCOPA_BRASIL.md) | 16 |
 | Copas CONMEBOL e Mercosul: resultados brasileiros com [aceite só interno](ACEITE_COPA_CONMEBOL_MERCOSUL.md) | 14 |
-| **Total canônico auditado, em 186 edições** | **300** |
+| **Total canônico auditado, em 186 edições** | **346** |
 
 As **seis finais históricas restantes da Copa do Brasil** ganharam aceite canônico interno no [lote datado](ACEITE_FINAIS_HISTORICAS_COPA_DO_BRASIL.md), incluídas nas 37 finais. A consulta editorial já vinculava as fichas, mas esse vínculo não substituiu o confronto de datas, placares, fontes e identidade por edição. Os **oito títulos mundiais** agora têm [reprodução canônica interna](ACEITE_CANONICO_MUNDIAIS.md) com acervo íntegro e recibo da confirmação institucional. Os contextos separados de 1987 não entram no lote da Série A.
 
-Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 246 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 292 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.

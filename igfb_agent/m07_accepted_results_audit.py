@@ -13,6 +13,7 @@ from .m07_documentary_summary import CUP_RANGES
 from .public_export import build_public_data
 from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
+from .serie_a_modern_placement_acceptance import load_accepted_modern_placements
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .supercopa_brasil_acceptance import load_accepted_supercopa_brasil
@@ -21,6 +22,7 @@ from .world_champion_registry_acceptance import load_canonical_world_titles
 PREFIXES = {"brasileirao": "brasileirao", "libertadores": "libertadores", "copa_do_brasil": "copa_do_brasil", "sul_americana": "sul_americana", "recopa": "recopa", "supercopa": "supercopa",
             "world_classic": "intercontinental", "world_fifa_annual": "mundial_fifa"}
 OUTCOMES = {"champion", "runner_up"}
+MODERN_PLACEMENTS = {"third", "fourth"}
 
 
 def _key(row):
@@ -43,15 +45,16 @@ def audit_batch(published, internal, catalogue):
     all_rows = published + internal
     for row in all_rows:
         if (row.approved is not True or not _recognized_edition(row)
-                or row.outcome not in OUTCOMES
+                or (row.outcome not in OUTCOMES and not (row.competition == "brasileirao"
+                    and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS))
                 or (row.competition.startswith("world_") and row.outcome != "champion") or not 1971 <= row.year <= 2025
                 or row.club not in catalogue or not row.evidence_id
                 or (row.competition == "brasileirao" and row.year == 1987)):
             raise ValueError("Registro fora do aceite canônico auditado")
     if any(row.competition != "brasileirao" or row.outcome != "champion" for row in published):
         raise ValueError("Escopo público deve conter apenas os campeões da Série A")
-    if any(row.competition == "brasileirao" and row.outcome != "runner_up" for row in internal):
-        raise ValueError("A trilha interna da Série A deste inventário deve conter apenas vices")
+    if any(row.competition == "brasileirao" and row.outcome == "champion" for row in internal):
+        raise ValueError("Campeões da Série A não entram pela trilha interna")
     if len({_key(r) for r in all_rows}) != len(all_rows):
         raise ValueError("Resultado repetido entre lotes, inclusive com evidência diferente")
     if len({(r.edition_id, r.outcome) for r in all_rows}) != len(all_rows):
@@ -61,6 +64,12 @@ def audit_batch(published, internal, catalogue):
     champion_editions = {r.edition_id for r in published}
     if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
         raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
+    positions = {}
+    for r in internal:
+        if r.competition == "brasileirao":
+            positions.setdefault(r.edition_id, set()).add(r.outcome)
+    if any(roles & MODERN_PLACEMENTS and roles != MODERN_PLACEMENTS | {"runner_up"} for roles in positions.values()):
+        raise ValueError("Terceiro e quarto exigem par completo e vice na mesma edição")
     return {
         "published_approved": len(published),
         "internal_approved": len(internal),
@@ -102,6 +111,8 @@ def build_audit():
     internal.extend(supercopa)
     continental = tuple(load_accepted_conmebol_mercosul_finals(root))
     internal.extend(continental)
+    placements = tuple(load_accepted_modern_placements(root))
+    internal.extend(placements)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -119,6 +130,7 @@ def build_audit():
             "recopa_documentary_rows_replayed": len(recopa),
             "supercopa_documentary_rows_replayed": len(supercopa),
             "conmebol_mercosul_documentary_rows_replayed": len(continental),
+            "serie_a_modern_placement_rows_replayed": len(placements),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 

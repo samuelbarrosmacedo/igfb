@@ -14,7 +14,7 @@ class M07ClosureMatrixTests(unittest.TestCase):
         self.assertEqual(len(rows), len(report["families"]))
         self.assertEqual({k: set(r["outcomes"]) for k,r in rows.items()},
                          {k: set(outcomes) for k,outcomes in WEIGHTS.items()})
-        self.assertIn("54 vices com aceite interno", rows["brasileirao"]["state"])
+        self.assertIn("54 vices e 46 terceiros/quartos com aceite interno", rows["brasileirao"]["state"])
         self.assertIn("8 edições no recorte", rows["supercopa"]["coverage"])
         self.assertIn("sem vínculo canônico", rows["relegation_b_c"]["state"])
 

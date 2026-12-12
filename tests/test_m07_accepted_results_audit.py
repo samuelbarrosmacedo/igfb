@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 246,
-            "unique_canonical_rows": 300,
+            "internal_approved": 292,
+            "unique_canonical_rows": 346,
             "unique_edition_ids": 186,
-            "internal_by_competition": {"brasileirao": 54, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25,
+            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -21,6 +21,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "recopa_documentary_rows_replayed": 25,
             "supercopa_documentary_rows_replayed": 16,
             "conmebol_mercosul_documentary_rows_replayed": 14,
+            "serie_a_modern_placement_rows_replayed": 46,
             "new_public_approvals": 0,
             "ranking_authorized": False,
         })
@@ -56,3 +57,15 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             audit_batch([], [replace(right, edition_id="conmebol_mercosul:1998")], {"a", "b"})
         with self.assertRaisesRegex(ValueError, "fora do aceite"):
             audit_batch([], [replace(right, year=1997, edition_id="copa_mercosul:1997")], {"a", "b"})
+
+    def test_modern_placements_cannot_be_partial_or_old(self):
+        first = Result("a", 2021, "brasileirao", "champion", "ev", True, "brasileirao:2021")
+        vice = replace(first, club="b", outcome="runner_up")
+        third = replace(first, club="c", outcome="third")
+        fourth = replace(first, club="d", outcome="fourth")
+        catalogue = {"a", "b", "c", "d"}
+        self.assertEqual(audit_batch([first], [vice, third, fourth], catalogue)["internal_approved"], 3)
+        with self.assertRaisesRegex(ValueError, "par completo"):
+            audit_batch([first], [vice, third], catalogue)
+        with self.assertRaisesRegex(ValueError, "fora do aceite"):
+            audit_batch([first], [replace(third, year=2002, edition_id="brasileirao:2002")], catalogue)
