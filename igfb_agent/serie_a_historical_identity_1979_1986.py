@@ -71,6 +71,8 @@ SOURCES = {
     "itumbiara": "https://www.fgf.esp.br/pt/clubes/view.php?q=160",
     "brasilia_ec": "https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15",
     "river_pi": "https://antigo.pmt.pi.gov.br/2024/01/22/nova-programacao-esportiva-da-radio-fm-cultura-estreia-em-cobertura-de-jogo-entre-river-atletico-clube-e-altos/",
+    "taguatinga_df": "https://www.ffdf.com.br/pt/clubes/view.php?q=430",
+    "internacional_santa_maria": "https://www.diariosm.com.br/esportes/relembre-o-ano-em-que-inter-sm-e-novo-hamburgo-enfrentaram-o-palmeiras-no-campeonato-brasileiro.15431757",
     "flamengo_pi": "https://www.ffp-pi.com.br/noticias/v/956",
     "colorado_curitiba": "https://www.curitiba.pr.gov.br/noticias/viaduto-do-colorado-ganha-sistema-de-iluminacao-mais-moderno/55792",
     "gremio_maringa": "https://www.cmm.pr.gov.br/?id=5254&inc=noticia",
@@ -227,7 +229,8 @@ KEY_YEARS = {
        "colorado_curitiba", "inter_limeira", "vila_nova_go", "londrina",
        "operario_campo_grande", "galicia", "pinheiros_curitiba", "brasilia_ec", "desportiva_es",
        "mixto", "campinense", "river_pi", "crb", "sampaio_correa", "itabaiana", "uberaba"},
-    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze", "sao_jose_sp"},
+    1982: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"nacional_am", "america_rn", "ferroviario_ce", "csa", "ponte_preta", "anapolina", "treze", "sao_jose_sp"}
+    | {"gremio_maringa", "taguatinga_df", "xv_jau", "internacional_santa_maria", "londrina"},
     1983: {"america_gb", "goias", "joinville", "nautico", "paysandu"} | {"ponte_preta", "america_rn", "csa", "ferroviario_ce", "rio_negro_am", "moto_club", "sergipe", "galicia", "tiradentes_pi",
         "campo_grande_rj", "juventus_sp", "rio_branco_es", "ferroviaria_araraquara", "brasilia_ec", "treze",
         "comercial_campo_grande", "mixto", "vila_nova_go",
@@ -346,7 +349,13 @@ IDENTITY_COORDS_1986 = {
         ("atletico_go", "C", "state_roster", GOIAS_DERBY_1986),
 }
 
+DRAW_GROUPS_1982 = "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/12/DIARIO_DA_MANHA_1981_12_05.pdf#page=18"
 STATE_COORDS_1982 = {
+    ("GRÊMIO de Esportes MARINGÁ", None, "Maringá", "PR", "Grêmio Maringá"): ("gremio_maringa", "G", DRAW_GROUPS_1982),
+    ("TAGUATINGA Esporte Clube", None, "Brasília", "DF", "Taguatinga"): ("taguatinga_df", "G", DRAW_GROUPS_1982),
+    ("Esporte Clube XV DE NOVEMBRO", None, "Jaú", "SP", "XV/Novembro (Jaú)"): ("xv_jau", "H", DRAW_GROUPS_1982),
+    ("Esporte Clube INTERNACIONAL", None, "Santa Maria", "RS", "Internacional/SM"): ("internacional_santa_maria", "H", DRAW_GROUPS_1982),
+    ("LONDRINA Esporte Clube", None, "Londrina", "PR", "Londrina"): ("londrina", "H", DRAW_GROUPS_1982),
     ("TREZE Futebol Clube", None, "Campina Grande", "PB", "Treze"): (
         "treze", "C",
         "https://www.spfcpedia.com.br/ebooks/site/guia-historico-do-campeonato-brasileiro-2020.pdf#page=39"),
@@ -417,10 +426,11 @@ def build_overlay(reports, archive_hashes, catalog_ids):
                 slot, matchday_anchor = new_slot, anchor
             if year == 1982 and coord in STATE_COORDS_1982:
                 new_slot, group, anchor = STATE_COORDS_1982[coord]
+                match_label = "XV de Novembro" if new_slot == "xv_jau" else label
                 if slot not in (None, new_slot) or (
                     row.get("entry_phase"), row.get("entry_group"), row.get("entry_route"),
                     row.get("group_match_label")
-                ) != (1, group, "state_roster", label):
+                ) != (1, group, "state_roster", match_label):
                     raise ValueError("Coordenada de ingresso de 1982 divergente")
                 slot, matchday_anchor = new_slot, anchor
             if year == 1985 and (coord in GROUP_C_COORDS_1985 or coord in GROUP_D_COORDS_1985):

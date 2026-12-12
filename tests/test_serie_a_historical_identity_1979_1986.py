@@ -166,14 +166,27 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ingresso de 1980"):
             build_overlay(wrong, self.archives, self.catalog)
 
+    def test_1982_keeps_the_two_historical_homonyms_distinct(self):
+        rows = {x["club_id_candidate"]: x for x in build_review()["proposals"] if x["year"] == 1982}
+        self.assertEqual(rows["historical:internacional_santa_maria"]["source_city"], "Santa Maria")
+        self.assertEqual(rows["historical:xv_jau"]["source_city"], "Jaú")
+        self.assertEqual(rows["historical:taguatinga_df"]["source_uf"], "DF")
+        self.assertTrue(all(x["approved"] is False for x in rows.values()))
+        wrong = deepcopy(self.reports)
+        year = next(r for r in wrong if r["year"] == 1982)
+        next(r for r in year["participants"] if r["group_match_label"] == "Internacional/SM")["entry_group"] = "G"
+        with self.assertRaisesRegex(ValueError, "ingresso de 1982"):
+            build_overlay(wrong, self.archives, self.catalog)
+
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 212)
+        self.assertEqual(r["proposed_count"], 217)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
             "historical:colorado_curitiba": 4,
-            "historical:flamengo_pi": 1,
-            "historical:gremio_maringa": 1,
+            "historical:flamengo_pi": 1, "historical:xv_jau": 2,
+            "historical:taguatinga_df": 1, "historical:internacional_santa_maria": 1,
+            "historical:gremio_maringa": 2,
             "historical:aa_colatina": 1,
             "historical:fluminense_feira": 1,
             "historical:guara_df": 1,
@@ -210,7 +223,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
                              "historical:caxias", "historical:confianca",
                              "historical:santo_andre", "historical:catuense", "historical:auto_esporte_pi",
                              "historical:francana", "historical:sao_bento_sorocaba",
-                             "historical:xv_piracicaba", "historical:xv_jau", "historical:goytacaz",
+                             "historical:xv_piracicaba", "historical:goytacaz",
                              "historical:itabaiana",
                              "historical:botafogo_pb",
                              "historical:goiania",
@@ -218,7 +231,7 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:uberlandia": 2, "historical:juventus_sp": 1, "historical:ferroviaria_araraquara": 1, "historical:treze": 4,
             "historical:comercial_campo_grande": 2, "historical:mixto": 4, "historical:vila_nova_go": 4,
             "historical:uberaba": 3, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
-            "historical:inter_limeira": 2, "historical:londrina": 2,
+            "historical:inter_limeira": 2, "historical:londrina": 3,
             "historical:operario_campo_grande": 5, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 3, "historical:pinheiros_curitiba": 2,
             "historical:campinense": 2, "historical:crb": 4, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
             "historical:abc": 2, "historical:confianca": 2,

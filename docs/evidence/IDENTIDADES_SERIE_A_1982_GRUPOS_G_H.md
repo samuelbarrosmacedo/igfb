@@ -1,0 +1,8 @@
+# IGFB | Cinco identidades do Brasileiro de 1982
+
+O [sorteio publicado no Diário da Manhã](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/12/DIARIO_DA_MANHA_1981_12_05.pdf#page=18) e os grupos efetivamente disputados do arquivo RSSSF ancoram as propostas abaixo, sem alterar o roster nem converter a fase de ingresso em elegibilidade.
+
+- **Grupo G:** Grêmio de Esportes Maringá e Taguatinga Esporte Clube. [Federação Paranaense](https://federacaopr.com.br/noticias/fpf/gremio-maringa-comemora-52-anos-de-fundacao/) e [Federação do DF](https://www.ffdf.com.br/pt/clubes/view.php?q=430) ajudam a distinguir as identidades. Não confundir Maringá com o Grêmio porto-alegrense ou outra associação maringaense.
+- **Grupo H:** XV de Novembro de Jaú, Internacional de Santa Maria e Londrina. O [perfil oficial do XV](https://xvdejau.com.br/clube/), [caso do Inter-SM documentado no Diário de Santa Maria](https://www.diariosm.com.br/esportes/relembre-o-ano-em-que-inter-sm-e-novo-hamburgo-enfrentaram-o-palmeiras-no-campeonato-brasileiro.15431757) e [história do Londrina](https://www.londrinaesporteclube.com.br/clube/nossa-historia) dão contexto de identidade; a ordem e fase de 1982 vêm do arquivo da edição. O [registro do grupo H](https://www.futebolinterior.com.br/segundona-ha-35-anos-o-xv-de-jau-estreava-na-taca-ouro/) corrobora a participação do XV. Internacional-SM não é o Internacional de Porto Alegre, e XV de Jaú não é XV de Piracicaba.
+
+Testes fixam nomes originais, cidades, UFs, etapa e grupos. São propostas de vínculo, ainda fora do catálogo público; restam nove ocorrências sem proposta nesta edição.
