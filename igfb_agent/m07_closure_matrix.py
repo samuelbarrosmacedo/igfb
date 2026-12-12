@@ -5,6 +5,8 @@ from .copa_do_brasil_catalog_crosswalk import build_crosswalk
 from .conmebol_mercosul_documentary import build_conmebol_mercosul
 from .lower_division_descent_pilot import build_pilot
 from .m07_documentary_summary import build_summary
+from .recopa_final_acceptance import load_accepted_recopa_finals
+from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .recopa_historical_documentary import build_historical_recopa
 from .scoring import THROUGH_YEAR, WEIGHTS
 from .serie_a_acceptance import load_accepted_champions
@@ -20,6 +22,8 @@ def build_matrix():
     historical = doc["historical_participations"]
     transitions = doc["transitions"]
     recopa = build_historical_recopa()
+    recopa_accepted = load_accepted_recopa_finals()
+    sudamericana_accepted = load_accepted_sul_americana_finals()
     supercopa = build_supercopa_brasil()["editions"]
     lower = Counter(r["origin"] for y in range(2019, 2026) for r in build_pilot(y))
     descent = "PILOTO_DESCENSOS_B_C_D_2025.md"
@@ -44,9 +48,9 @@ def build_matrix():
         "libertadores": (f"{doc['libertadores']['finals_documented']} finais 1971–2025 e {doc['libertadores_semifinals']['ties_documented']} de 76 chaves do recorte 1988–2025; {doc['libertadores_semifinal_groups']['groups_documented']} de 34 grupos do recorte 1971–1987", f"{doc['libertadores']['accepted_internal_results']} resultados brasileiros de finais com aceite interno", "Chaves e grupos completos no recorte documental; não contar contexto estrangeiro como resultado brasileiro nem presumir elegibilidade.", dossier),
         "brasileirao": (f"{public_champions} campeões, {vice} vices e {doc['crosschecked_placements']['positions_documented']+doc['crosschecked_placements_2018_2019']['positions_documented']+doc['crosschecked_placements_2015_2017']['positions_documented']+doc['crosschecked_placements_2012_2014']['positions_documented']+doc['crosschecked_placements_2003_2011']['positions_documented']} terceiros/quartos recentes", f"{public_champions} campeões no recorte público; {vice} vices com aceite interno", "Terceiros/quartos de 2003–2025 documentados. Auditar 1971–2002 por edição; 1994–2002 têm evidência em trilha separada, sem preencher lacunas por inferência.", dossier),
         "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves de 1989–2025", f"{doc['copa_do_brasil']['validated_internal_results']} resultados de finais validados internamente", f"IDs editoriais ligados nas {copa_ids} finais isoladas; semifinais documentadas até 2025; verificar separadamente a elegibilidade sem lançar pontos.", dossier),
-        "sul_americana": (f"{len(doc['sul_americana_finals']['editions'])} finais ordinárias e {len(doc['sul_americana_exceptional_finals']['editions'])} edições excepcionais", "Documental", "Reconciliar registros de 2012 e 2016 sem inventar jogo ou atribuição; verificar elegibilidade dos demais.", dossier),
+        "sul_americana": (f"{len(doc['sul_americana_finals']['editions'])} finais ordinárias e {len(doc['sul_americana_exceptional_finals']['editions'])} edições excepcionais", f"{len(sudamericana_accepted)} resultados brasileiros com aceite interno", "Manter a decisão de 2012 e a atribuição sem final de 2016 separadas dos placares completos. Sem novos pontos.", "ACEITE_FINAIS_SUL_AMERICANA.md"),
         "conmebol_mercosul": (f"{len(old_cups)} finais, {sum(e['brazilian_results'] for e in old_cups)} resultados brasileiros", "Documental", "Reconciliar clube e edição na chave do catálogo; preservar as duas copas nos anos sobrepostos.", dossier),
-        "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", "Documental", "Resolver rótulos de edição e manter a edição sem jogo sem vice; não duplicar partidas compartilhadas.", dossier),
+        "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", f"{len(recopa_accepted)} resultados brasileiros com aceite interno", "Preservar 1991 sem vice e os jogos de 1998/1999 compartilhados com a Mercosul. Sem novos pontos.", "ACEITE_FINAIS_RECOPA.md"),
         "supercopa": (f"{sum(e['year']<=THROUGH_YEAR for e in supercopa)} edições no recorte; 2026 só consulta", "Documental", "Validar o identificador da copa doméstica e os jogos compartilhados de 1990, separados da competição continental.", dossier),
         "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
         "serie_a_participation": (f"{doc['documentary_presence_coverage']['occurrences']}/{doc['modern_participation_links']} presenças factuais (2003–2025); {doc['crosschecked_participations']['occurrences']} também com tabela completa cruzada (2020–2025); {historical['candidates']} históricas ordinárias", "Presença factual não prova elegibilidade", f"{identity_next}; preservar contextos de 1987 e 2000.", dossier),
