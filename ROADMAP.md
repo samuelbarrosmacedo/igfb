@@ -1,6 +1,15 @@
 # ROADMAP — IGFB
 
-Atualizado em 2026-12-08 (aceite documental autônomo de 54 vices da Série A). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+Atualizado em 2026-12-12 (integração do aceite interno da Recopa e reconciliação dos PRs #252–257). Fonte de verdade: código, configuração e evidências versionadas neste repositório. **Não confundir cobertura documental com conclusão do projeto.**
+
+## Checkpoint de continuidade — 12/12/2026
+
+- PRs [#254](https://github.com/samuelbarrosmacedo/igfb/pull/254), [#255](https://github.com/samuelbarrosmacedo/igfb/pull/255), [#256](https://github.com/samuelbarrosmacedo/igfb/pull/256) e [#257](https://github.com/samuelbarrosmacedo/igfb/pull/257) integrados. Recopa: merge `7b0d18f382bc0543929752e28386360b7fecce45`, 32 confrontos, 56 partidas, 13 títulos e 12 vices brasileiros em 21 edições; preservada a atribuição sem jogo de 1991, os jogos compartilhados de 1998/1999 e a exclusão da edição de 2026.
+- Auditoria canônica testada no PR #257: **245 → 270 registros únicos**, dos quais **191 → 216 internos** e **54 públicos**. Composição interna: 54 vices Série A, 74 finais Copa do Brasil (resultados), 41 resultados Libertadores, 8 títulos mundiais, 14 resultados Sul-Americana e 25 Recopa. Nenhum ponto ou aprovação pública nova; ranking bloqueado.
+- CI do PR [Python](https://github.com/samuelbarrosmacedo/igfb/actions/runs/48981315931) e [web](https://github.com/samuelbarrosmacedo/igfb/actions/runs/48981315929): logs conferidos, **645 testes Python, 21 Vitest e 30 Playwright aprovados**. CI pós-merge iniciou; publicação pós-merge ainda não confirmada neste registro.
+- M07 e M08 continuam abertas, 8/10 metas estruturais concluídas; não há percentual global auditável. A tabela histórica abaixo conserva os demais indicadores da última consolidação de 08/12 enquanto não forem recontados. A matriz M07 anterior ainda descreve Sul-Americana e Recopa como documentais; este checkpoint registra o aceite posterior.
+- Próxima ação P0: concluir a reconciliação canônica de Copa CONMEBOL/Mercosul e Supercopa do Brasil já documentadas, com identidade/edição, exceções, evidência original e testes; depois os demais resultados (semifinais, posições, presenças e descensos) conforme a matriz. Manter 1987 separado, o recorte 1971–2025 de pontuação, a consulta editorial de 2026 e o bloqueio de ranking. Não alterar pesos antes de fechar a base elegível.
+- Continuidade Dots: o repositório é a fonte de verdade; não foi possível recuperar um relatório independente completo do J.A.R.V.I.S. Não atribuir a ele a autoria dos PRs sem evidência.
 
 ## Painel de métricas
 
@@ -12,6 +21,7 @@ Atualizado em 2026-12-08 (aceite documental autônomo de 54 vices da Série A). 
 | Temporadas com pelo menos uma fonte institucional com conferência registrada | **55/55** | Conferência por edição; 1987 considera a resolução vigente para a atribuição oficial, sem alterar a convenção IGFB |
 | Registros de fontes institucionais e históricas cadastrados | **84** | Registros de `sources` no arquivo de pistas |
 | Afirmações candidatas | **121** | Soma de `claim_years`; não são registros aprovados |
+| Registros canônicos únicos (PR #257) | **270** | 216 aceites internos + 54 aprovações públicas, sem novos pontos. |
 | Resultados homologados | **54** | Títulos da Série A, exceto 1987. [Decisões e escopo](docs/evidence/ACEITE_CAMPEOES_SERIE_A.md) |
 | Tabelas de pontos corridos extraídas para revisão | **23/23** | 2003–2025; acervo e CBF, [revisão documental](docs/evidence/REVISAO_CLASSIFICACOES_SERIE_A.md); não homologado |
 | Linhas candidatas de participação | **470/470** | 24 clubes em 2003 e 2004, 22 em 2005, 20 de 2006 a 2025; não equivalem a participações homologadas |
@@ -20,7 +30,7 @@ Atualizado em 2026-12-08 (aceite documental autônomo de 54 vices da Série A). 
 | Copa João Havelange 2000, em separado | **25 clubes e 300 jogos no Azul** | Oitavas: 16 clubes, 12 do Azul, três do Amarelo e um do Verde/Branco; 29 clubes distintos nos dois recortes. [Evidências](docs/evidence/PILOTO_COPA_JOAO_HAVELANGE_2000.md). Fora do agregado ordinário |
 | Finais de copas documentadas | **92** | 37 da Copa do Brasil (31 com IDs de catálogo e seis finais com uma identidade proposta) e 55 da Libertadores (1971–2025); 74 resultados da Copa do Brasil validados internamente e 41 resultados brasileiros da Libertadores aceitos internamente. Não são pontos nem dados de um ranking publicado |
 | Transições documentadas para a Série B | **90** | 2003–2025; 86 com REC da Série A; quatro de 2007 corroboradas pelo REC oficial da Série B de 2008, sem REC A recuperado; 90 presenças na Série B com fonte primária |
-| Títulos mundiais candidatos (PR #84 integrado) | **8** | 55 eventos pesquisados em quatro séries; lote documental integrado; sem homologação |
+| Títulos mundiais com aceite canônico interno | **8** | PR #255 integrado; sem alteração da publicação |
 | Vices confrontados para revisão | **54/54** | 52 originais e duas classificações finais CBF; 1987 separado do lote. [Fila](docs/evidence/FILA_VICES_SERIE_A.md) |
 | Vices com aceite documental interno | **54/54** | [PR #85 integrado](https://github.com/samuelbarrosmacedo/igfb/pull/85); hashes, identidades e contraposição aos campeões verificados. 1987 separado; [2019/2021 integrados no PR #86](https://github.com/samuelbarrosmacedo/igfb/pull/86) com o RSSSF e confronto da CBF. Sem efeito no ranking público. |
 | Evidências originais arquivadas e verificadas | **55/55 temporadas** | RSSSF Brasil: bytes e SHA-256 conferidos por edição. [Autoria e condições de cópia](docs/evidence/RSSSF_ATRIBUICAO.md) |
@@ -43,7 +53,7 @@ Uma tarefa só é marcada concluída quando o artefato correspondente existe e f
 | M04 | P0 | Suíte de testes completa com execução bem-sucedida documentada | **Concluído — 401 Python, 21 Vitest e 28 Playwright na publicação 47854737910; 408 Python no PR #84 integrado, 412 Python no PR #85** |
 | M05 | P0 | Fonte oficial localizada para cada uma das 55 temporadas | **Concluído — 55/55 com fonte localizada e conferência registrada; homologação separada** |
 | M06 | P0 | Evidências originais arquivadas com SHA-256 e procedência auditável | **Concluído — 55/55 documentos originais arquivados e verificados**, com atribuição por página |
-| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento.** A base publicada tem 54 campeões da Série A homologados. Na base interna: 54 vices da Série A com aceite documental, 41 resultados brasileiros da Libertadores aceitos e 74 resultados de 37 finais da Copa do Brasil validados. Em pesquisa: 470 vínculos candidatos de 2003–2025, 90 transições à Série B e 1097 ocorrências históricas ordinárias. Não converter esses candidatos nem os contextos de 1987 e 2000 em pontos ou aceite esportivo. |
+| M07 | P0 | Resultados esportivos homologados por edição, sem duplicidade e com revisão | **Em andamento.** A base publicada tem 54 campeões da Série A homologados. Na base interna: 54 vices da Série A com aceite documental, 41 resultados brasileiros da Libertadores aceitos, 74 resultados de 37 finais da Copa do Brasil validados, 8 títulos mundiais, 14 resultados da Sul-Americana e 25 da Recopa (216 registros internos). Em pesquisa: 470 vínculos candidatos de 2003–2025, 90 transições à Série B e 1097 ocorrências históricas ordinárias. Não converter esses candidatos nem os contextos de 1987 e 2000 em pontos ou aceite esportivo. |
 | M08 | P1 | Modelo de pesos calibrado e análise de sensibilidade com dados homologados | **Em andamento:** sensibilidade univariada reproduzida; calibração geral pendente |
 | M09 | P1 | Site responsivo com metodologia, pesquisa, cobertura e estado de homologação | **Concluído — interface desktop/mobile e publicação verificadas** |
 | M10 | P1 | Build e publicação verificáveis, acessibilidade e testes de ponta a ponta | **Concluído — CI e deploy 47854737910** |
