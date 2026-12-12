@@ -8,9 +8,9 @@ Oito linhas documentadas adicionais. Posição e pontos na Série A são os do a
 | 2010 | Guarani | 18 / 37 | [Guarani × Portuguesa](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2011/guarani-x-portuguesa/765683?view=escalacao) |
 | 2010 | Goiás | 19 / 33 | [ASA × Goiás](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2011/asa-x-goias/765670?view=documentos) |
 | 2010 | Grêmio Prudente (Grêmio Barueri) | 20 / 28 | [Grêmio Barueri × ABC](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2011/gremio-barueri-x-abc-f-c/765806?view=escalacao) |
-| 2011 | Atlético-PR | 17 / 41 | [Athletico Paranaense × América-MG](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176) |
+| 2011 | Atlético-PR | 17 / 41 | [Athletico Paranaense × América-RN](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176) |
 | 2011 | Ceará | 18 / 39 | [Avaí × Ceará](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros) |
-| 2011 | América-MG | 19 / 37 | [Athletico Paranaense × América-MG](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176) |
+| 2011 | América-MG | 19 / 37 | [América-MG × ASA em Belo Horizonte](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/america-x-asa/766164?view=documentos) |
 | 2011 | Avaí | 20 / 31 | [Avaí × Ceará](https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/avai-x-ceara/765978?view=escala-de-arbitros) |
 
 - **2010:** [REC de autoria CBF, art. 14, página 5 do PDF espelhado](https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seriea2010.pdf#page=5). A capa e o dispositivo foram lidos por OCR: os quatro últimos seguem para a Série B de 2011.

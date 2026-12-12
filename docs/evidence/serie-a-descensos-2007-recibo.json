@@ -1,0 +1,107 @@
+{
+  "status": "observed_not_accepted",
+  "scope": "documented_fact_not_origin_regulation",
+  "year": 2007,
+  "original_serie_a_regulation_missing": true,
+  "destination_rule": {
+    "year": 2008,
+    "competition": "serie_b",
+    "document_url": "https://web.archive.org/web/20090306071633id_/http://www.cbf.com.br:80/regulamento/regulamento_sb2008.pdf#page=1",
+    "entry_criterion": {
+      "article": 2,
+      "clause": "b",
+      "page": 1,
+      "bottom_clubs": 4
+    },
+    "named_entries_article": 3,
+    "named_entries_by_page": {
+      "america_rn": 1,
+      "corinthians": 2,
+      "juventude": 2,
+      "parana": 2
+    },
+    "not_the_original_serie_a_regulation": true
+  },
+  "sha256_pdf": "f623f7a4fff4b9ef21f0a6c82be4b9b1dd6f8830be28251ad3aa2c60087ba4cf",
+  "sha256_archived_standings": "5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef",
+  "archived_bottom_four": [
+    {
+      "position": 17,
+      "source_club": "Corinthians",
+      "played": 38,
+      "wins": 10,
+      "draws": 14,
+      "losses": 14,
+      "goals_for": 40,
+      "goals_against": 50,
+      "points": 44,
+      "relegation_label": true
+    },
+    {
+      "position": 18,
+      "source_club": "Juventude",
+      "played": 38,
+      "wins": 11,
+      "draws": 8,
+      "losses": 19,
+      "goals_for": 43,
+      "goals_against": 65,
+      "points": 41,
+      "relegation_label": true
+    },
+    {
+      "position": 19,
+      "source_club": "Paraná",
+      "played": 38,
+      "wins": 11,
+      "draws": 8,
+      "losses": 19,
+      "goals_for": 42,
+      "goals_against": 64,
+      "points": 41,
+      "relegation_label": true
+    },
+    {
+      "position": 20,
+      "source_club": "América-RN",
+      "played": 38,
+      "wins": 4,
+      "draws": 5,
+      "losses": 29,
+      "goals_for": 24,
+      "goals_against": 80,
+      "points": 17,
+      "relegation_label": true
+    }
+  ],
+  "destination_fixtures": [
+    {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2008/america-x-corinthians/764688",
+      "title": "AMÉ X COR ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2008 | Confederação Brasileira de Futebol",
+      "teams": {
+        "20030": "América",
+        "20001": "Corinthians"
+      },
+      "sha256": "a4aa535fff6651cfec8d1e1ef1f4707ddc9cbbcc747422456025e329ed673cb2"
+    },
+    {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2008/parana-x-juventude/764416?view=escalacao",
+      "title": "PAR X JUV ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2008 | Confederação Brasileira de Futebol",
+      "teams": {
+        "20015": "Parana",
+        "20027": "Juventude"
+      },
+      "sha256": "308362a46ba5b2249fbddaea7351cf0ae2b2ba0bc9722103478beb92a8c7ff1a"
+    }
+  ],
+  "institutional_corroboration": {
+    "publisher": "FGF",
+    "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=19339",
+    "exact_clubs": [
+      "america_rn",
+      "corinthians",
+      "juventude",
+      "parana"
+    ]
+  }
+}

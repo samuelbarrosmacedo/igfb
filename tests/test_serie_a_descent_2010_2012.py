@@ -28,3 +28,8 @@ class SerieADescent2010To2012Tests(unittest.TestCase):
         wrong["editions"][2]["clubs"][-1]["page_title"]="Gol"
         with self.assertRaisesRegex(ValueError,"presença na Série B"):
             tuple(reconcile(wrong,t,p,ids))
+        wrong=deepcopy(rec)
+        mineiro=next(c for c in wrong["editions"][1]["clubs"] if c["id"]=="america_mg")
+        mineiro["cbf_id"]="20030"
+        with self.assertRaisesRegex(ValueError,"identidade"):
+            tuple(reconcile(wrong,t,p,ids))

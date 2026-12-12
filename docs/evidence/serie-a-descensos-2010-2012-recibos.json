@@ -224,13 +224,14 @@
         },
         {
           "id": "america_mg",
-          "cbf_id": "20030",
-          "label": "América",
-          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/athletico-paranaense-x-america/766176",
-          "sha256": "b65c2121a4b6e0a04191eb3cef44dffb1ec141a4640509e554e5cd4dede604a3",
+          "cbf_id": "20047",
+          "label": "America",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2012/america-x-asa/766164?view=documentos",
+          "sha256": "45d91a574a161c7305342bd0314a6c860b46da6aca1a0d2a92cd27baa6248cdb",
           "source_kind": "cbf_fixture",
-          "page_title": "ATH X AMÉ ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
-          "position_confirmed": null
+          "page_title": "AME X ASA ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2012 | Confederação Brasileira de Futebol",
+          "position_confirmed": null,
+          "venue": "Independência - Belo Horizonte - MG"
         },
         {
           "id": "avai",

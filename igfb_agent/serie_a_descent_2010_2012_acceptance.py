@@ -16,7 +16,7 @@ YEARS = range(2010, 2013)
 RULES = {2010:(14,5),2011:(12,5),2012:(12,5)}
 CLUBS = {
     2010: {'vitoria': ('Vitória', 'BA', '20018', 'Vitória'), 'guarani': ('Guarani', 'SP', '20024', 'Guarani'), 'goias': ('Goiás', 'GO', '20028', 'Goiás'), 'gremio_barueri': ('Grêmio Prudente', 'SP', '21925', 'Grêmio Barueri')},
-    2011: {'athletico_pr': ('Atlético-PR', 'PR', '20052', 'Athletico Paranaense'), 'ceara': ('Ceará', 'CE', '20031', 'Ceará'), 'america_mg': ('América', 'MG', '20030', 'América'), 'avai': ('Avaí', 'SC', '20058', 'Avaí')},
+    2011: {'athletico_pr': ('Atlético-PR', 'PR', '20052', 'Athletico Paranaense'), 'ceara': ('Ceará', 'CE', '20031', 'Ceará'), 'america_mg': ('América', 'MG', '20047', 'America'), 'avai': ('Avaí', 'SC', '20058', 'Avaí')},
     2012: {'sport': ('Sport', 'PE', '20010', 'Sport Recife'), 'palmeiras': ('Palmeiras', 'SP', '20002', 'Palmeiras'), 'atletico_go': ('Atlético/GO', 'GO', '20093', 'Atlético'), 'figueirense': ('Figueirense', 'SC', '20040', 'Figueirense')},
 }
 AUTHORITIES = {
@@ -72,7 +72,8 @@ def reconcile(rec, tables, pilots, catalogue):
                 raise ValueError(f"{y}: identidade, posição na origem ou escopo discordante")
             expected=FIG_CORRECT if cid=="figueirense" and y==2012 else ev["next_serie_b_participation_evidence_url"]
             correct=(dst["source_kind"]=="cbf_fixture" and dst["url"]==expected
-                     and f"Série B ㆍ {tgt}" in dst["page_title"])
+                     and f"Série B ㆍ {tgt}" in dst["page_title"]
+                     and ((y,cid)!=(2011,"america_mg") or dst.get("venue")=="Independência - Belo Horizonte - MG"))
             if not correct:
                 raise ValueError(f"{y}: presença na Série B não comprovada para {cid}")
         yield y,source,tuple(by_id)
@@ -100,4 +101,4 @@ def load_accepted_a_b_2010_2012(root=ROOT):
                                           "Transição esportiva corroborada; não homologa posição de destino ou juízo administrativo."))
         return materialize_approved(decisions,editions,sources,archive_root=folder)
 
-RECEIPT_DIGEST = "dd8f209001d6dc2de6194a23efc936c568955fe3f1acf3e7ef4565c84739a259"
+RECEIPT_DIGEST = "98a652ffe82a38d359c5703edc674b6964e48016b4b25c86ff519105ea42a21f"
