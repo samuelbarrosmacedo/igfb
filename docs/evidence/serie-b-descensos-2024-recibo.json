@@ -1,0 +1,117 @@
+{
+  "status": "observed_not_accepted",
+  "origin_year": 2024,
+  "destination_year": 2025,
+  "scope": "only_event_sporting_continuity_not_legal_entity",
+  "source": {
+    "rsssf_url": "https://rsssf.org/tablesb/braz2024.html",
+    "rsssf_author": "Karel Stokkermans",
+    "rsssf_sha256": "44c115c74461f29613b4922cac7720be4c253d044ed7cdb45dbc073e6e33f3b8",
+    "cbf_b": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2024?doc=Documentos+Gerais",
+    "cbf_b_sha256": "e79cbc2d8126dfd99341d9c6b5224a1c05e7d77aec973c57c7956159045590ef",
+    "cbf_c": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2025/1899",
+    "cbf_c_sha256": "130efd11a8afdfaa30d2f20f533fdab1212190f6f58e243f1279a5b85382cf14"
+  },
+  "rule": {
+    "article": 5,
+    "page": 6,
+    "mirror": "https://www.srgoool.com.br/downloads.php?id_anexo=1497#page=6",
+    "sha256": "b6a26c1d5934b580c266318f515dbba278a6b3da6f13b266098e9e3ba8869b53"
+  },
+  "rows": [
+    [
+      17,
+      "Ponte Preta",
+      38,
+      38,
+      10,
+      8,
+      20,
+      37,
+      55
+    ],
+    [
+      18,
+      "Ituano",
+      37,
+      38,
+      11,
+      4,
+      23,
+      43,
+      63
+    ],
+    [
+      19,
+      "Brusque",
+      36,
+      38,
+      8,
+      12,
+      18,
+      24,
+      44
+    ],
+    [
+      20,
+      "Guarani",
+      33,
+      38,
+      8,
+      9,
+      21,
+      33,
+      53
+    ]
+  ],
+  "registries": [
+    {
+      "club": "Ponte Preta",
+      "position": 17,
+      "cbf_start": 20037,
+      "cbf_end": 20037,
+      "destination_label": "20Ponte Preta",
+      "destination_games": 19
+    },
+    {
+      "club": "Ituano",
+      "position": 18,
+      "cbf_start": 20281,
+      "cbf_end": 20281,
+      "destination_label": "12-4Ituano",
+      "destination_games": 19
+    },
+    {
+      "club": "Brusque",
+      "position": 19,
+      "cbf_start": 20233,
+      "cbf_end": 63843,
+      "destination_label": "6+1Brusque Futebol Clube Saf",
+      "destination_games": 19
+    },
+    {
+      "club": "Guarani",
+      "position": 20,
+      "cbf_start": 20024,
+      "cbf_end": 20024,
+      "destination_label": "7-1Guarani",
+      "destination_games": 19
+    }
+  ],
+  "registry_exception": {
+    "club": "Brusque",
+    "before": 20233,
+    "after": 63843,
+    "fcf_resolution_27_2025": "https://fcf.com.br/resolucao-de-diretoria-no-27-2025-dispoe-sobre-a-concessao-de-filiacao-e-sucessao-dos-direitos-futebolisticos-das-organizacoes-esportivas-que-menciona-e-da-outras-providencias/",
+    "official_index_confirms_title": true,
+    "reason": "FCF facsimile read from a 2025 archive; document confirms succession of sporting rights, not identity of legal entities. CBF registry changes from 20233 to 63843 for the observed B 2024 to C 2025 event.",
+    "fcf_pdf_checked": true,
+    "archive_url": "https://web.archive.org/web/20251206181023id_/https://fcf-sc.s3.sa-east-1.amazonaws.com/wp-content/uploads/2025/08/07170842/Resolucao-de-Diretoria-No-27-de-21.07.2025.-Filiacao-ao-Brusque-S.A.F.pdf",
+    "facsimile_sha256": "cf842e47a8447f98c891640ead7b6329115a0ea71b06a3d888d64ab4f5949e1d",
+    "articles": {
+      "page": 1,
+      "affiliation_replacement": 1,
+      "sporting_rights_transfer_fcf_and_cbf": 2
+    }
+  }
+}

@@ -14,6 +14,7 @@ from .public_export import build_public_data
 from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
 from .serie_b_descent_acceptance import load_accepted_b_c_2025
+from .serie_b_descent_2024_acceptance import load_accepted_b_c_2024
 from .serie_c_descent_acceptance import load_accepted_c_d_2025
 from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_descent_2003_2006_acceptance import load_accepted_a_b_2003_2006
@@ -54,7 +55,9 @@ def _recognized_outcome(row):
         if row.year == 2007:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
-    if row.competition in {"relegation_b_c", "relegation_c_d"}:
+    if row.competition == "relegation_b_c":
+        return row.year in {2024, 2025} and row.outcome == "relegated"
+    if row.competition == "relegation_c_d":
         return row.year == 2025 and row.outcome == "relegated"
     return row.outcome in OUTCOMES or (
         row.competition == "brasileirao" and 2003 <= row.year <= 2025 and row.outcome in MODERN_PLACEMENTS
@@ -89,8 +92,8 @@ def audit_batch(published, internal, catalogue):
     if any(count != (2 if year == 2003 else 4) or f"brasileirao:{year}" not in champion_editions
            for year, count in descents.items()):
         raise ValueError("Descenso exige dois clubes em 2003 ou quatro clubes nas demais edições da Série A")
-    b_c = [r for r in internal if r.competition == "relegation_b_c"]
-    if b_c and len(b_c) != 4:
+    b_c = Counter(r.year for r in internal if r.competition == "relegation_b_c")
+    if any(count != 4 for count in b_c.values()):
         raise ValueError("Descenso B→C exige quatro clubes distintos do grupo único")
     c_d = [r for r in internal if r.competition == "relegation_c_d"]
     if c_d and len(c_d) != 4:
@@ -168,6 +171,8 @@ def build_audit():
     internal.extend(descents_2007)
     b_c = tuple(load_accepted_b_c_2025(root))
     internal.extend(b_c)
+    b_c_2024 = tuple(load_accepted_b_c_2024(root))
+    internal.extend(b_c_2024)
     c_d = tuple(load_accepted_c_d_2025(root))
     internal.extend(c_d)
     report = audit_batch(published, internal, ids)
@@ -196,6 +201,7 @@ def build_audit():
             "a_b_2003_2006_descent_rows_replayed": len(descents_2003_2006),
             "a_b_2007_descent_rows_replayed": len(descents_2007),
             "b_c_2025_descent_rows_replayed": len(b_c),
+            "b_c_2024_descent_rows_replayed": len(b_c_2024),
             "c_d_2025_descent_rows_replayed": len(c_d),
             "new_public_approvals": 0, "ranking_authorized": False}
 
