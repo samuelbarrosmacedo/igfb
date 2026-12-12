@@ -187,6 +187,9 @@ test("Libertadores e Copa do Brasil abrem na mesma navegação de temporadas", a
   await expect(final.locator("tbody tr")).toHaveCount(2);
   await expect(final.getByRole("row").filter({ hasText: /Campeão.*Palmeiras/ })).toBeVisible();
   await expect(final.getByRole("row").filter({ hasText: /Vice-campeão.*Grêmio/ })).toBeVisible();
+  await page.getByRole("combobox", { name: "Temporada" }).selectOption("copa_do_brasil:2005");
+  await expect(final.getByRole("row").filter({ hasText: /Campeão.*Paulista/ }).getByRole("link", { name: /Paulista/ }))
+    .toHaveAttribute("href", /clubes\/paulista_jundiai$/);
 });
 
 test("Estaduais têm filtro direto e a mesma página de temporada", async ({ page }) => {
