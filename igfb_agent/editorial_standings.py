@@ -6,31 +6,49 @@ from .serie_a_identity_review import COPA_FINAL_CATALOG_ONLY, resolve_rows
 from .serie_a_standings_review import ROOT, build_review
 
 CBF_2026 = "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?doc=Tabela+Detalhada"
-# Classificação da CBF consultada em 05/12/2026 após 38 jogos.
-# Ordem da fonte: não recalcular desempates.
-# Chave de catálogo, nome se a chave não existe no catálogo, pontos e saldo.
-TABLE_2026 = (
-    ("flamengo", "Flamengo", 82, 43),
-    ("palmeiras", "Palmeiras", 75, 35),
-    ("cruzeiro", "Cruzeiro", 72, 20),
-    ("fluminense", "Fluminense", 63, 14),
-    ("bahia", "Bahia", 60, 6),
-    ("athletico_pr", "Athletico-PR", 58, 8),
-    ("santos", "Santos", 56, 6),
-    ("bragantino", "Red Bull Bragantino", 53, 5),
-    ("vasco", "Vasco", 53, 0),
-    ("atletico_mg", "Atlético-MG", 52, 1),
-    ("sao_paulo", "São Paulo", 49, 1),
-    ("corinthians", "Corinthians", 47, 4),
-    ("coritiba", "Coritiba", 47, -11),
-    ("vitoria", "Vitória", 44, -16),
-    ("mirassol", "Mirassol", 44, -8),
-    ("gremio", "Grêmio", 44, -8),
-    ("botafogo", "Botafogo", 43, -16),
-    ("internacional", "Internacional", 41, -4),
-    ("remo", "Remo", 32, -25),
-    ("chapecoense", "Chapecoense", 25, -37),
-)
+# Classificação final com 38 jogos; preservar ordem e desempates da CBF.
+TABLE_2026_RECEIPT = "docs/evidence/serie-a-2026-classificacao-final-cbf.json"
+DISPLAY_2026 = {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro",
+    "fluminense": "Fluminense",
+    "bahia": "Bahia",
+    "athletico_pr": "Athletico-PR",
+    "santos": "Santos",
+    "bragantino": "Red Bull Bragantino",
+    "vasco": "Vasco",
+    "atletico_mg": "Atlético-MG",
+    "sao_paulo": "São Paulo",
+    "corinthians": "Corinthians",
+    "coritiba": "Coritiba",
+    "vitoria": "Vitória",
+    "mirassol": "Mirassol",
+    "gremio": "Grêmio",
+    "botafogo": "Botafogo",
+    "internacional": "Internacional",
+    "remo": "Remo",
+    "chapecoense": "Chapecoense",
+}
+
+def load_table_2026(root=ROOT):
+    packet = json.loads((root / TABLE_2026_RECEIPT).read_text())
+    if (packet["edition"], packet["source_url"], packet["published_cutoff"], packet["editorial_only"]) != (
+        "brasileirao:2026", CBF_2026, 2025, True
+    ):
+        raise ValueError("Consulta de 2026 fora do escopo")
+    raw = packet["rows"]
+    if [r["position"] for r in raw] != list(range(1, 21)) or len({r["club_id"] for r in raw}) != 20 or len({r["cbf_id"] for r in raw}) != 20:
+        raise ValueError("A Série A 2026 exige 20 cadastros distintos na ordem da fonte")
+    if any(r["games"] != 38 or r["wins"] + r["draws"] + r["losses"] != r["games"]
+           or 3*r["wins"]+r["draws"] != r["points"]
+           or r["goals_for"]-r["goals_against"] != r["goal_difference"] for r in raw):
+        raise ValueError("Os totais de uma linha da CBF divergem")
+    sums={k: sum(r[k] for r in raw) for k in ("games","wins","draws","losses","goals_for","goals_against")}
+    if sums != packet["totals"] or sums["games"] != 760 or sums["wins"] != sums["losses"] or sums["goals_for"] != sums["goals_against"]:
+        raise ValueError("A tabela não concilia os totais do campeonato")
+    return [[r["position"], DISPLAY_2026[r["club_id"]], r["club_id"], r["points"], r["games"], r["goal_difference"]]
+            for r in raw]
 
 
 # Fichas de Copa que também podem abrir nessas linhas exatas da Série A.
@@ -85,11 +103,9 @@ def build_standings():
                            rows=items))
     if linked_copa != COPA_CARDS_IN_SERIE_A.keys():
         raise ValueError("A tabela já não corresponde aos vínculos editoriais revisados")
-    assert len(TABLE_2026) == 20 and len({name for _,name,_,_ in TABLE_2026}) == 20
-    assert all(cid is None or cid in clubs for cid, *_ in TABLE_2026)
-    result.append(dict(year=2026,source=CBF_2026,publisher="CBF",
-                       rows=[[i, name, cid, points, 38, diff]
-                             for i,(cid,name,points,diff) in enumerate(TABLE_2026,1)]))
+    table_2026 = load_table_2026()
+    assert all(r[2] in clubs for r in table_2026)
+    result.append(dict(year=2026,source=CBF_2026,publisher="CBF",rows=table_2026))
     assert [x["year"] for x in result] == list(range(2003, 2027))
     return result
 
