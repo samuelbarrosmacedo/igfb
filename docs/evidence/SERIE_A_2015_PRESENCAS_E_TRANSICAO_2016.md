@@ -1,0 +1,9 @@
+# Série A de 2015: 20 presenças e transição para 2016
+
+Os 20 inscritos do [Anexo A do REC da CBF, p. 16, preservado em espelho](https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=16) correspondem a 20 clubes da [classificação final arquivada pelo RSSSF Brasil](https://www.rsssfbrasil.com/tablesae/br2015.htm), todos com 38 partidas. O cruzamento é por identidade, rótulo e UF. Atlético-MG e Atlético-PR são clubes distintos; Figueirense-SC e Joinville-SC ficam vinculados apenas para esta evidência, sem mudança da regra geral do catálogo.
+
+- **Quatro acessos da B de 2015:** Botafogo-RJ, Santa Cruz-PE, Vitória-BA e América-MG, listados no [balanço oficial da CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015). São os quatro primeiros no [acervo RSSSF](https://www.rsssf.org/tablesb/braz2015.html) e na [reprodução atribuída à CBF](https://soesporte.com.br/resultado-oficial-do-brasileiro-serie-b-2015/): 72, 67, 66 e 65 pontos, respectivamente, 38 partidas cada. Não recuperamos a tabela original no servidor CBF.
+- **Quatro descensos da A de 2015:** Avaí, Vasco, Goiás e Joinville, 17º a 20º no acervo, constam como rebaixados no mesmo balanço oficial e como oriundos da A no [Anexo A da Série B de 2016, p. 13](https://www.srgoool.com.br/downloads.php?id_anexo=1188#page=13).
+- **Ressalva:** para confirmar os acessos, usamos o balanço da CBF e a diferença entre os elencos de 2015 e 2016. O [registro de 2016](SERIE_A_2016_PRESENCAS_E_TRANSICAO_2017.md) preserva a divergência de origem de América-MG e Ponte Preta no REC A2016, sem passar por cima da presença em si.
+
+O [registro estruturado](serie-a-2015-presencas-e-transicao-2016.json) preserva os rótulos e os hashes das fontes. Nenhuma homologação, elegibilidade, posição, pontuação ou autorização de ranking foi alterada.

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presence_2014_and_transition_2015",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "sources": {
+    "a2014": {
+      "publisher": "CBF",
+      "url": "https://conteudo.cbf.com.br/cdn/201403/48489904.pdf",
+      "sha256": "546800247c7865727e92f48093721e3643dbe9072ef1315faf1e26f00f0fe0ed",
+      "annex_page": 9
+    },
+    "a2015": {
+      "publisher": "CBF",
+      "hosting": "third_party_mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=16",
+      "sha256": "66df391952e6f3067735048d8ce1d6219a6dc52c4aad7c493e47196f38e5d6ab",
+      "annex_page": 16
+    },
+    "b2015": {
+      "publisher": "CBF",
+      "hosting": "third_party_mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1142#page=13",
+      "sha256": "e21d7a2d4a49e0abaff6c8eb61a9eb5d703a900d9823d235677fe52b579ddd6d",
+      "annex_page": 13
+    },
+    "fgf_accesses": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://fgf.esp.br/pt/noticias/view.php?q=16141",
+      "observed_html_sha256": "ed76b12bf47c76cf5bd295b44f0a717dcff1b15f0c0e37c13835f22b56377895"
+    }
+  },
+  "2014_serie_a_presence": {
+    "edition_id": "brasileirao:2014",
+    "evidence_id": "rsssf-a-2014",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2014.htm",
+    "sha256": "f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116",
+    "club_editions": [
+      {
+        "club_id": "atletico_mg",
+        "source_label": "Atlético Mineiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "source_label": "Atlético Paranaense",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "bahia",
+        "source_label": "Bahia",
+        "uf": "BA",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "source_label": "Botafogo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "chapecoense",
+        "source_label": "Chapecoense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "corinthians",
+        "source_label": "Corinthians",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "source_label": "Coritiba",
+        "uf": "PR",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "criciuma",
+        "source_label": "Criciúma",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "source_label": "Cruzeiro",
+        "uf": "MG",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "source_label": "Flamengo",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "source_label": "Fluminense",
+        "uf": "RJ",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "source_label": "Goiás",
+        "uf": "GO",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "source_label": "Grêmio",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "source_label": "Internacional",
+        "uf": "RS",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "source_label": "Palmeiras",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "source_label": "Santos",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "source_label": "São Paulo",
+        "uf": "SP",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "source_label": "Sport Recife",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "source_label": "Vitória",
+        "uf": "BA",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      }
+    ]
+  },
+  "b2014_promoted_unranked_ids": [
+    "avai",
+    "joinville",
+    "ponte_preta",
+    "vasco"
+  ],
+  "a2014_to_b2015": [
+    {
+      "club_id": "vitoria",
+      "position": 17,
+      "points_in_archive": 38
+    },
+    {
+      "club_id": "bahia",
+      "position": 18,
+      "points_in_archive": 37
+    },
+    {
+      "club_id": "botafogo",
+      "position": 19,
+      "points_in_archive": 34
+    },
+    {
+      "club_id": "criciuma",
+      "position": 20,
+      "points_in_archive": 32
+    }
+  ],
+  "identity_scope": {
+    "documentary_edition_only": [
+      "figueirense"
+    ],
+    "resolver_policy_changed": false
+  },
+  "criciuma_admin_points": {
+    "archived_table": 32,
+    "dossier": "PILOTO_DESCENSO_2014_2015.md",
+    "primary_final_decision_verified": false
+  }
+}
