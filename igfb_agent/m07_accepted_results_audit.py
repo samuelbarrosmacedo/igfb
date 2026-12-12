@@ -14,6 +14,7 @@ from .public_export import build_public_data
 from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
 from .serie_b_descent_acceptance import load_accepted_b_c_2025
+from .serie_b_descent_2019_2021_acceptance import load_accepted_b_c_2019_2021
 from .serie_b_descent_2022_2023_acceptance import load_accepted_b_c_2022_2023
 from .serie_b_descent_2024_acceptance import load_accepted_b_c_2024
 from .serie_c_descent_acceptance import load_accepted_c_d_2025
@@ -58,7 +59,7 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
     if row.competition == "relegation_b_c":
-        return 2022 <= row.year <= 2025 and row.outcome == "relegated"
+        return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
         return row.year in {2024, 2025} and row.outcome == "relegated"
     return row.outcome in OUTCOMES or (
@@ -177,6 +178,8 @@ def build_audit():
     internal.extend(b_c_2024)
     b_c_2022_2023 = tuple(load_accepted_b_c_2022_2023(root))
     internal.extend(b_c_2022_2023)
+    b_c_2019_2021 = tuple(load_accepted_b_c_2019_2021(root))
+    internal.extend(b_c_2019_2021)
     c_d = tuple(load_accepted_c_d_2025(root))
     internal.extend(c_d)
     c_d_2024 = tuple(load_accepted_c_d_2024(root))
@@ -209,6 +212,7 @@ def build_audit():
             "b_c_2025_descent_rows_replayed": len(b_c),
             "b_c_2024_descent_rows_replayed": len(b_c_2024),
             "b_c_2022_2023_descent_rows_replayed": len(b_c_2022_2023),
+            "b_c_2019_2021_descent_rows_replayed": len(b_c_2019_2021),
             "c_d_2025_descent_rows_replayed": len(c_d),
             "c_d_2024_descent_rows_replayed": len(c_d_2024),
             "new_public_approvals": 0, "ranking_authorized": False}
