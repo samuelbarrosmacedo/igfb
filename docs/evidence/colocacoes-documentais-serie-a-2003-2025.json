@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_documentary_placement_2003_2025",
+  "placement_count": 46,
+  "editions": [
+    {
+      "edition_id": "brasileirao:2003",
+      "year": 2003,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2003.htm",
+          "sha256": "0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www1.folha.uol.com.br/folha/especial/2003/campeonatobrasileiro/serie_a-classificacao.shtml",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "sao_paulo"
+        },
+        {
+          "position": 4,
+          "club_id": "sao_caetano"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2004",
+      "year": 2004,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2004.htm",
+          "sha256": "355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2004/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "sao_paulo"
+        },
+        {
+          "position": 4,
+          "club_id": "palmeiras"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2005",
+      "year": 2005,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2005.htm",
+          "sha256": "af01cb9741fba0c210a229184fd28e78f4961d0d82edf1ddbbbf6f8b54161e65",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2005/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "goias"
+        },
+        {
+          "position": 4,
+          "club_id": "palmeiras"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2006",
+      "year": 2006,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2006.htm",
+          "sha256": "5e337da963f54a200829f045945ada5fbc96e542f58fb598c71be79b98378056",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2006/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "gremio"
+        },
+        {
+          "position": 4,
+          "club_id": "santos"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2007",
+      "year": 2007,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2007.htm",
+          "sha256": "5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2007/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "flamengo"
+        },
+        {
+          "position": 4,
+          "club_id": "fluminense"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2008",
+      "year": 2008,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2008.htm",
+          "sha256": "2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/2008/classificacao.jhtm",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "cruzeiro"
+        },
+        {
+          "position": 4,
+          "club_id": "palmeiras"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2009",
+      "year": 2009,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2009.htm",
+          "sha256": "22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2009/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "sao_paulo"
+        },
+        {
+          "position": 4,
+          "club_id": "cruzeiro"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2010",
+      "year": 2010,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2010.htm",
+          "sha256": "c91411b3495bdaf45b43fc2bd604119fe567cbb70dd6da05814d1b40dbe7208b",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2010/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "corinthians"
+        },
+        {
+          "position": 4,
+          "club_id": "gremio"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2011",
+      "year": 2011,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2011.htm",
+          "sha256": "c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2011/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "fluminense"
+        },
+        {
+          "position": 4,
+          "club_id": "flamengo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2012",
+      "year": 2012,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2012.htm",
+          "sha256": "8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2012/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "gremio"
+        },
+        {
+          "position": 4,
+          "club_id": "sao_paulo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2013",
+      "year": 2013,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2013.htm",
+          "sha256": "d7631d3a9ab62bd27d96772e8d56f35875a372cfe1b51be7f1ab646548d1a9de",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2013/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "athletico_pr"
+        },
+        {
+          "position": 4,
+          "club_id": "botafogo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2014",
+      "year": 2014,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2014.htm",
+          "sha256": "f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2014/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "internacional"
+        },
+        {
+          "position": 4,
+          "club_id": "corinthians"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2015",
+      "year": 2015,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2015.htm",
+          "sha256": "9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=17211",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "gremio"
+        },
+        {
+          "position": 4,
+          "club_id": "sao_paulo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2016",
+      "year": 2016,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2016.htm",
+          "sha256": "f16bdd0a7cd1e2c8746f71fa5076843aadc1107735a186c8ee1b90c4f8b36f08",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=17985",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "flamengo"
+        },
+        {
+          "position": 4,
+          "club_id": "atletico_mg"
+        }
+      ],
+      "administrative_difference": {
+        "rsssf_played": {
+          "position": 4,
+          "points": 62,
+          "played": 37,
+          "wins": 17,
+          "draws": 11,
+          "losses": 9,
+          "goals_for": 61,
+          "goals_against": 50
+        },
+        "fgf_administrative": {
+          "position": 4,
+          "points": 62,
+          "played": 38,
+          "wins": 17,
+          "draws": 11,
+          "losses": 10,
+          "goals_for": 61,
+          "goals_against": 53
+        }
+      }
+    },
+    {
+      "edition_id": "brasileirao:2017",
+      "year": 2017,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2017.htm",
+          "sha256": "a24135ee5e1cde4024662d8e76e713ffc81d556d4a16d8eb2a225958071adc50",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/2017/jogos/",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "santos"
+        },
+        {
+          "position": 4,
+          "club_id": "gremio"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2018",
+      "year": 2018,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2018.htm",
+          "sha256": "95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "internacional"
+        },
+        {
+          "position": 4,
+          "club_id": "gremio"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2019",
+      "year": 2019,
+      "sources": [
+        {
+          "url": "https://www.rsssf.org/tablesb/braz2019.html",
+          "sha256": "e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751",
+          "digest_scope": "archived_original_bytes"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019",
+          "digest_scope": "checked_classification_transcription"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "palmeiras"
+        },
+        {
+          "position": 4,
+          "club_id": "gremio"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2020",
+      "year": 2020,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2020.htm",
+          "sha256": "e04082541c3d8331c8996bfaee18a2b66466e2f26c1dd8294362dcbbe5dbfe2f",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2020"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2020",
+          "sha256": "b33978cecb45b1be743bb59310392bf982a90290ee7d3be2bab009f69f6175d6",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2020-cbf-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "atletico_mg"
+        },
+        {
+          "position": 4,
+          "club_id": "sao_paulo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2021",
+      "year": 2021,
+      "sources": [
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2021",
+          "sha256": "ea8f6e03e54d87a5c02391da4882dd188a5a9acd703741341ce14732aa8d142f",
+          "digest_scope": "normalized_transcription_not_publisher_bytes",
+          "evidence_id": "cbf-a-final-2021"
+        },
+        {
+          "url": "https://www.rsssf.org/tablesb/braz2021.html",
+          "sha256": "57de50841c2624b3b71b88d6f640fe8f49612e7dca1abcddadcbc3c60ed674d3",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2021-rsssf-org-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "palmeiras"
+        },
+        {
+          "position": 4,
+          "club_id": "fortaleza"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2022",
+      "year": 2022,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2022.htm",
+          "sha256": "0bae666f27de4c69f75c132c292f18c6fb3ca1c4221dac1442e28eedfff404d0",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2022"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2022",
+          "sha256": "42715c54884d0692d56e68c845e6bbd88f9801772d91ea185455eda8f2d66709",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2022-cbf-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "fluminense"
+        },
+        {
+          "position": 4,
+          "club_id": "corinthians"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2023",
+      "year": 2023,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2023.htm",
+          "sha256": "d25d4f21f3a438ae9f07004e4a88a09e1e500667438cafd72cb5e7f99cf31514",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2023"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2023",
+          "sha256": "0da39ffa0532049f733427fd4eb8876e02693ca42a2e3f751c5b141c2a626d20",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2023-cbf-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "atletico_mg"
+        },
+        {
+          "position": 4,
+          "club_id": "flamengo"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2024",
+      "year": 2024,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2024.htm",
+          "sha256": "f10b7d6c9ac868273dbfe1a49a0844c901417f19eba297893185f02ab04e1b62",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2024"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024",
+          "sha256": "71101eeeeb7cd3d76b51bf953371992d5376623a864aec2fc4f5dcea2c1403d1",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2024-cbf-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "flamengo"
+        },
+        {
+          "position": 4,
+          "club_id": "fortaleza"
+        }
+      ]
+    },
+    {
+      "edition_id": "brasileirao:2025",
+      "year": 2025,
+      "sources": [
+        {
+          "url": "https://www.rsssfbrasil.com/tablesae/br2025.htm",
+          "sha256": "e6f052bf8db648a42fa5235df1ca5f2f22c75ce19c95234baee4a43d54bf04b0",
+          "digest_scope": "archived_original_bytes",
+          "evidence_id": "rsssf-a-2025"
+        },
+        {
+          "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025/1779",
+          "sha256": "93401805c0e4475db72e24c45415f0a23488376f32ae1603b489db5877931462",
+          "digest_scope": "repository_transcription_bytes",
+          "repository_path": "docs/evidence/serie-a-2025-cbf-final.json"
+        }
+      ],
+      "positions": [
+        {
+          "position": 3,
+          "club_id": "cruzeiro"
+        },
+        {
+          "position": 4,
+          "club_id": "mirassol"
+        }
+      ]
+    }
+  ],
+  "approved_results": 0,
+  "eligibility_decided": false,
+  "ranking_authorized": false
+}

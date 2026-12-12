@@ -357,7 +357,7 @@ O torneio disputado em 2026 não integra este lote, ainda que apareça com rótu
 
 ## Terceiro e quarto lugares da Série A
 
-46/46 colocações conferidas no recorte de 2003 a 2025. Os nomes são IDs do catálogo. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
+46/46 colocações conferidas no recorte de 2003 a 2025. Os nomes são IDs do catálogo. O [registro factual reproduzível](colocacoes-documentais-serie-a-2003-2025.json) inclui a procedência de cada edição e confere que nenhum terceiro ou quarto coincide com o campeão ou o vice. De 2020 a 2025, foram cruzadas as tabelas finais completas; o [registro factual de presenças](presencas-documentais-serie-a-2020-2025.json) lista as fontes por edição. De 2018 a 2019, foram cruzadas apenas as duas linhas de interesse, com sete campos numéricos além da posição. Os hashes identificam fontes, não aprovações esportivas.
 
 | Temporada | 3º lugar na tabela final | 4º lugar na tabela final |
 | --- | --- | --- |
