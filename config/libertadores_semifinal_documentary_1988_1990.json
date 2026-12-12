@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 1988,
+      "edition_id": "libertadores:1988",
+      "independent_url": "https://www.rsssf.org/sacups/copa88.html",
+      "independent_sha256": "a1e3fa3e15f612b5662957481f5be084baab4bd703fed4618c98d0cca5bd6e79",
+      "ties": [
+        {
+          "winner": {
+            "name": "Nacional",
+            "country": "UY"
+          },
+          "eliminated": {
+            "name": "América de Cali",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://nacional.uy/noticias/un-nuevo-aniversario-de-la-conmebol-libertadores-1988"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Newell’s Old Boys",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "San Lorenzo",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.lacapital.com.ar/ovacion/la-historia-newells-la-instancia-semifinales-la-copa-libertadores-n433615.html",
+            "https://contenidos1.sanlorenzo.com.ar/club/historia"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "edition_id": "libertadores:1989",
+      "independent_url": "https://www.rsssf.org/sacups/copa89.html",
+      "independent_sha256": "0eae12853857340050f3c234b08328fd29da4c28e03983b4c835e6470e8cd2b4",
+      "ties": [
+        {
+          "winner": {
+            "name": "Atlético Nacional",
+            "country": "CO"
+          },
+          "eliminated": {
+            "name": "Danubio",
+            "country": "UY"
+          },
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            6,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://atlnacional.com.co/nacional-contra-uruguayos/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "eliminated": "internacional",
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            3,
+            2
+          ],
+          "penalties": [
+            5,
+            3
+          ],
+          "source_urls": [
+            "https://www.abc.com.py/deportes/futbol/olimpia/2020/05/17/el-dia-que-aparecio-la-estirpe-copera/",
+            "https://www.abc.com.py/deportes/futbol/olimpia/2021/06/01/olimpia-contra-su-rival-de-octavos/"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "edition_id": "libertadores:1990",
+      "independent_url": "https://www.rsssf.org/sacups/copa90.html",
+      "independent_sha256": "0f68bb8a3a5e584a555d2a2c57e2cd27f2aaa60958cd05571417bdeccf750299",
+      "ties": [
+        {
+          "winner": {
+            "name": "Olimpia",
+            "country": "PY"
+          },
+          "eliminated": {
+            "name": "Atlético Nacional",
+            "country": "CO"
+          },
+          "first_leg": [
+            2,
+            1
+          ],
+          "return_leg": [
+            2,
+            3
+          ],
+          "penalties": [
+            2,
+            1
+          ],
+          "source_urls": [
+            "https://www.vssports.com.py/versus/2022/02/24/olimpia-vs-atletico-nacional-una-rivalidad-copera-con-mucha-historia",
+            "https://cihf.com.ar/wp-content/uploads/2025/06/Boletin5.pdf#page=13"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Barcelona SC",
+            "country": "EC"
+          },
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            0,
+            1
+          ],
+          "return_leg": [
+            1,
+            0
+          ],
+          "penalties": [
+            4,
+            3
+          ],
+          "source_urls": [
+            "https://www.barcelonasc.com.ec/atajada-carlos-luis-morales/"
+          ]
+        }
+      ]
+    }
+  ]
+}
