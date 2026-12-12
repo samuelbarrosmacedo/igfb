@@ -5,6 +5,7 @@ import json
 
 from .copa_do_brasil_documentary_coverage import LOADERS
 from .copa_do_brasil_historical_result_overlay import load_overlay
+from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
 from .public_export import build_public_data
@@ -65,13 +66,17 @@ def build_audit():
         internal.extend(loader(root))
     internal.extend(load_documentary_accepted_libertadores_finals(root))
     internal.extend(row for load in LOADERS for row in load(root))
-    report = audit_batch(published, internal, ids)
     overlay = load_overlay(root)
     worlds = load_accepted_world_titles(root)
     held = {(r["edition_id"], r["outcome"]) for r in overlay}
     registered = {(r.edition_id, r.outcome) for r in internal if r.competition == "copa_do_brasil"}
     if held & registered or len(held) != len(overlay):
         raise ValueError("Sobreposição entre a trilha histórica isolada e as finais canônicas")
+    recovered = tuple(load_isolated_final_results(root))
+    if held != {(r.edition_id, r.outcome) for r in recovered} or len(held) != len(recovered):
+        raise ValueError("A trilha datada não cobre exatamente os resultados mantidos fora do primeiro lote")
+    internal.extend(recovered)
+    report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
     observations = {(r["id"], r["champion"]["club_id"], "champion") for r in public["editions.json"]["editions"]
@@ -81,10 +86,10 @@ def build_audit():
     rank = public["ranking.json"]
     if rank["ranking"] or rank["publication_authorized"] is not False:
         raise ValueError("O ensaio não autoriza ranking")
-    return {**report, "held_historical_cup_rows": len(overlay),
-            "held_historical_cup_editions": len({r["edition_id"] for r in overlay}),
+    return {**report, "recovered_historical_cup_rows": len(recovered),
+            "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
             "world_documentary_rows_outside_registry_batch": len(worlds),
-            "new_approvals": 0, "ranking_authorized": False}
+            "new_public_approvals": 0, "ranking_authorized": False}
 
 
 if __name__ == "__main__":
