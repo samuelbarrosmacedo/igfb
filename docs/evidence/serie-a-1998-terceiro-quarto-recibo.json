@@ -1,0 +1,37 @@
+{
+  "year": 1998,
+  "scope": "verified_regulation_and_archive_not_public_scoring",
+  "rule": {
+    "organizer": "CBF",
+    "mirror": "https://www.uol.com.br/esporte/futebol/bras98reg.htm",
+    "edition_date": "1998-05-15",
+    "article": 10,
+    "sha256": "1e5bda1671a5c90f5d6e8f12efed02a427973b76d032d316ea5e309903f02c8c",
+    "rule_id": "cbf_1998_art10_melhor_fase_inicial_dos_eliminados",
+    "organizer_scope": "general_placements_3_to_8_in_technical_council_section"
+  },
+  "archive": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1998.htm",
+    "sha256": "8eca7b274694553701d50473792f5e26a248c2faad04bd75dfce8df249fb0cb1",
+    "member": "br1998.bin"
+  },
+  "regular_stage": [
+    {
+      "id": "santos",
+      "position": 4,
+      "points": 41
+    },
+    {
+      "id": "portuguesa",
+      "position": 6,
+      "points": 40
+    }
+  ],
+  "independent_outcome": {
+    "source": "https://www.spfcpedia.com.br/ebooks/site/placar_1366b_guia-do-brasileiro-2012.pdf#page=27",
+    "reported": [
+      "santos",
+      "portuguesa"
+    ]
+  }
+}
