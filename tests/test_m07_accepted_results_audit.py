@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 324,
-            "unique_canonical_rows": 378,
-            "unique_edition_ids": 194,
-            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 28, "relegation_c_d": 4,
+            "internal_approved": 328,
+            "unique_canonical_rows": 382,
+            "unique_edition_ids": 195,
+            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 28, "relegation_b_c": 4, "relegation_c_d": 4,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -23,6 +23,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "conmebol_mercosul_documentary_rows_replayed": 14,
             "serie_a_modern_placement_rows_replayed": 46,
             "recent_a_b_descent_rows_replayed": 28,
+            "b_c_2025_descent_rows_replayed": 4,
             "c_d_2025_descent_rows_replayed": 4,
             "new_public_approvals": 0,
             "ranking_authorized": False,
@@ -95,3 +96,13 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             audit_batch([top], ab+cd[:3], catalogue)
         with self.assertRaisesRegex(ValueError, "dois descensos"):
             audit_batch([top], ab+cd[:3]+[replace(cd[3], club="b")], catalogue)
+
+    def test_b_c_needs_four_and_cannot_overlap_c_d(self):
+        bc = [Result(c, 2025, "relegation_b_c", "relegated", "ev", True, "relegation_b_c:2025") for c in "abcd"]
+        cd = [replace(row, club=club, competition="relegation_c_d", edition_id="relegation_c_d:2025")
+              for row, club in zip(bc, "efgh", strict=True)]
+        self.assertEqual(audit_batch([], bc+cd, set("abcdefgh"))["internal_approved"], 8)
+        with self.assertRaisesRegex(ValueError, "B→C exige quatro"):
+            audit_batch([], bc[:3]+cd, set("abcdefgh"))
+        with self.assertRaisesRegex(ValueError, "dois descensos"):
+            audit_batch([], bc+cd[:3]+[replace(cd[3], club="a")], set("abcdefgh"))

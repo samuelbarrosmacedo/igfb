@@ -12,8 +12,8 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
     def test_evidence_buckets_and_conflicts(self):
         rows = build_queue()
         self.assertEqual(Counter(r["status"] for r in rows),
-                         {"ID no catálogo": 3, "proposta interna": 4, "colisão interna": 1,
-                          "ficha editorial nova": 8})
+                         {"ID no catálogo": 3, "proposta interna": 2, "colisão interna": 1,
+                          "ficha editorial nova": 10})
         by_name = {r["club"]: r for r in rows}
         self.assertEqual(by_name["ABC"]["cbf_id"], "20042")
         self.assertEqual(by_name["ABC"]["editorial_id"], "abc_rn")
@@ -54,8 +54,10 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
             self.assertEqual(sources[source_id]["publisher"], "CBF")
             self.assertEqual(club["state"], row["uf"])
             self.assertTrue(all(club[k] is None for k in ("crest", "titles", "score", "relegations", "participations")))
-        self.assertEqual(len(new_ids), 8)
-        self.assertIn("abc_rn", new_ids)
+        self.assertEqual(len(new_ids), 10)
+        self.assertTrue({"abc_rn", "ferroviaria_sp", "volta_redonda"} <= new_ids)
+        self.assertEqual(clubs["ferroviaria_sp"]["city"], "Araraquara")
+        self.assertEqual(clubs["volta_redonda"]["city"], "Volta Redonda")
         self.assertEqual(clubs["abc_rn"]["city"], "Natal")
         self.assertEqual(data["manifest.json"]["approved_results"], 54)
         self.assertEqual(data["ranking.json"]["ranking"], [])

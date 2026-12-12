@@ -1,0 +1,96 @@
+{
+  "scope": "normalized_facts_and_current_capture_hashes_not_approval",
+  "year": 2025,
+  "phase": "classificacao_final",
+  "to": {
+    "serie": "C",
+    "year": 2026
+  },
+  "rsssf": {
+    "author": "Gerson Rodrigues Magalhães",
+    "derived_from": "CBF",
+    "sha256": "daa97f9cb92e471cd87618aed5b1b676c96f9d173c0d76560af5126d88bb42f9"
+  },
+  "cbf_capture_sha256": "800adda4d6261241966b6480a15467380337092d37136952def41ac5b2c87b5b",
+  "destination_capture_sha256": "5cd4485565f065f5fc4e62a009919b8bd39850fdb91f141173dd529ce784cd6f",
+  "rule": {
+    "article": 5,
+    "page": 6,
+    "source_url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC%20-%20Brasileiro%20S%C3%A9rie%20B%202025.pdf#page=6",
+    "observed_via_web_page_extraction": true
+  },
+  "rows": [
+    [
+      17,
+      "Ferroviária",
+      40,
+      38,
+      8,
+      16,
+      14,
+      43,
+      52
+    ],
+    [
+      18,
+      "Amazonas Saf",
+      36,
+      38,
+      8,
+      12,
+      18,
+      38,
+      55
+    ],
+    [
+      19,
+      "Volta Redonda",
+      36,
+      38,
+      8,
+      12,
+      18,
+      26,
+      43
+    ],
+    [
+      20,
+      "Paysandu",
+      28,
+      38,
+      5,
+      13,
+      20,
+      36,
+      52
+    ]
+  ],
+  "registry": [
+    {
+      "club_id": "ferroviaria_sp",
+      "cbf_start": "20038",
+      "cbf_end": "20038",
+      "destination_group": "A"
+    },
+    {
+      "club_id": "amazonas_saf",
+      "cbf_start": "64052",
+      "cbf_end": "64052",
+      "destination_group": "A"
+    },
+    {
+      "club_id": "volta_redonda",
+      "cbf_start": "20065",
+      "cbf_end": "20065",
+      "destination_group": "A"
+    },
+    {
+      "club_id": "paysandu",
+      "cbf_start": "20017",
+      "cbf_end": "20017",
+      "destination_group": "A"
+    }
+  ],
+  "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2025",
+  "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2013"
+}

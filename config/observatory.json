@@ -888,6 +888,32 @@
       "identity_source_ids": [
         "cbf-abc-rn-consulta"
       ]
+    },
+    {
+      "id": "ferroviaria_sp",
+      "name": "Ferroviária",
+      "official_name": "Ferroviária SAF",
+      "abbreviation": "AFE",
+      "state": "SP",
+      "city": "Araraquara",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-ferroviaria-sp-consulta"
+      ]
+    },
+    {
+      "id": "volta_redonda",
+      "name": "Volta Redonda",
+      "official_name": "Volta Redonda Futebol Clube",
+      "abbreviation": "VRE",
+      "state": "RJ",
+      "city": "Volta Redonda",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-volta-redonda-consulta"
+      ]
     }
   ],
   "competitions": [
@@ -1597,6 +1623,20 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20042?tab=historico-de-partidas",
       "publisher": "CBF",
       "note": "Ficha de consulta ABC Futebol Clube em Natal/RN. A CBF usa 20042 na Série C de 2025 e na Série D de 2026. Não homologa campanha, rebaixamento ou pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-ferroviaria-sp-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/20038",
+      "publisher": "CBF",
+      "note": "Ficha esportiva de consulta para Araraquara/SP. Identidade e sede: https://ferroviariasaf.com/sobre-a-ferroviaria/. Não promove ocorrências históricas nem autoriza pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-volta-redonda-consulta",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/20065",
+      "publisher": "CBF",
+      "note": "Ficha esportiva de consulta para Volta Redonda/RJ. Identidade e sede: https://www.fferj.com.br/clubes/volta-redonda-fc. Não promove ocorrências históricas nem autoriza pontos.",
       "checked_on": "2026-12-12"
     }
   ],

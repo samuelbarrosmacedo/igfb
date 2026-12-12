@@ -28,6 +28,8 @@ PROFILE = {
     ("Aparecidense", "GO"): ("d", 2025, "21889"),
     ("São José", "RS"): ("d", 2025, "20319"),
     ("Amazonas SAF", "AM"): ("c", 2026, "64052"),
+    ("Ferroviária", "SP"): ("c", 2026, "20038"),
+    ("Volta Redonda", "RJ"): ("c", 2026, "20065"),
     ("Retrô", "PE"): ("d", 2026, "55531"),
     ("ABC", "RN"): ("d", 2026, "20042"),
     ("Tombense", "MG"): ("d", 2026, "34027"),
@@ -39,6 +41,8 @@ EDITORIAL_IDS = {
     ("Aparecidense", "GO"): "aparecidense",
     ("São José", "RS"): "sao_jose_rs",
     ("Amazonas SAF", "AM"): "amazonas_saf",
+    ("Ferroviária", "SP"): "ferroviaria_sp",
+    ("Volta Redonda", "RJ"): "volta_redonda",
     ("Retrô", "PE"): "retro_pe",
     ("ABC", "RN"): "abc_rn",
     ("Tombense", "MG"): "tombense",
@@ -105,7 +109,12 @@ def build_queue():
             if (division, year) != (r["destination"].lower(), r["destination_year"]):
                 raise ValueError(f"Ficha CBF não aponta para a divisão de destino: {key!r}")
             sources.append(CBF_PROFILE + f"serie-{division}/{year}/{cbf_id}")
-        if key == ("São José", "RS"):
+        if key == ("Ferroviária", "SP"):
+            disambiguation = ("Araraquara-SP; ficha moderna separada da chave histórica e de "
+                              "Ferroviário-CE e Operário Ferroviário-PR.")
+        elif key == ("Volta Redonda", "RJ"):
+            disambiguation = "Voltaço na CBF; ficha moderna não promove vínculos de edições históricas."
+        elif key == ("São José", "RS"):
             disambiguation = "Porto Alegre-RS; não vincular ao São José dos Campos-SP"
             sources.append(_evidence(evidence, "historical:sao_jose_sp", "SP")[0])
         elif key == ("Sampaio Corrêa", "MA"):

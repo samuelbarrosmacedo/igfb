@@ -1,0 +1,9 @@
+# Série B → C, 2025: aceite documental interno
+
+O [art. 5, p. 6, do REC da CBF](https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC%20-%20Brasileiro%20S%C3%A9rie%20B%202025.pdf#page=6) determina a queda dos quatro últimos. A [classificação do grupo único](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2025) registra Ferroviária-SP (17ª, 40 pontos), Amazonas SAF-AM (18º, 36), Volta Redonda-RJ (19º, 36) e Paysandu-PA (20º, 28). Os IDs CBF 20038, 64052, 20065 e 20017 são os mesmos na [primeira fase da Série C de 2026](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2013). “Voltaço” é o rótulo da CBF na Série C. O regulamento foi lido pela extração web; não se atribui hash ao PDF.
+
+A [cópia integral arquivada](rsssf-serie-b-2025-original.bin) é de **Gerson Rodrigues Magalhães**, © autor, RSSSF e RSSSF Brazil, 2026, [original](https://rsssfbrasil.com/tablesae/br2025l2.htm). Foi mantida sob a autorização expressa de cópia com crédito. A tabela declara a CBF como fonte, por isso a coincidência dos sete campos numéricos não conta como confirmação independente. O [recibo](serie-b-descensos-2025-recibo.json) fixa os fatos extraídos e os hashes das capturas, sem arquivar os conteúdos integrais da CBF.
+
+Incluem-se fichas de consulta para a [Ferroviária de Araraquara](https://ferroviariasaf.com/sobre-a-ferroviaria/) e o [Volta Redonda do RJ](https://www.fferj.com.br/clubes/volta-redonda-fc), sem escudos. A decisão alcança apenas este evento esportivo; não funde registros históricos ou pessoas jurídicas. Ferroviária não é Ferroviário-CE nem Operário Ferroviário-PR.
+
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. Quatro eventos internos, zero aprovações públicas novas e nenhuma pontuação aplicada.
