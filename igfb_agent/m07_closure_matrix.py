@@ -11,6 +11,7 @@ from .sul_americana_final_acceptance import load_accepted_sul_americana_finals
 from .recopa_historical_documentary import build_historical_recopa
 from .scoring import THROUGH_YEAR, WEIGHTS
 from .serie_a_acceptance import load_accepted_champions
+from .serie_a_descent_acceptance import load_accepted_recent_descents
 from .serie_a_modern_placement_acceptance import load_accepted_modern_placements
 from .supercopa_brasil_acceptance import load_accepted_supercopa_brasil
 from .supercopa_brasil_documentary import build_supercopa_brasil
@@ -29,6 +30,7 @@ def build_matrix():
     sudamericana_accepted = load_accepted_sul_americana_finals()
     supercopa = build_supercopa_brasil()["editions"]
     old_cups_accepted = load_accepted_conmebol_mercosul_finals()
+    recent_descents_accepted = load_accepted_recent_descents()
     modern_placements_accepted = load_accepted_modern_placements()
     supercopa_accepted = load_accepted_supercopa_brasil()
     lower = Counter(r["origin"] for y in range(2019, 2026) for r in build_pilot(y))
@@ -60,7 +62,7 @@ def build_matrix():
         "supercopa": (f"{sum(e['year']<=THROUGH_YEAR for e in supercopa)} edições no recorte; 2026 só consulta", f"{len(supercopa_accepted)} resultados da copa doméstica com aceite interno", "1990 preserva as partidas compartilhadas com a Libertadores; 2026 permanece apenas editorial. Sem novos pontos.", "ACEITE_SUPERCOPA_BRASIL.md"),
         "estadual": ("Nove competições no catálogo editorial; sem denominador de ranking", "Consulta editorial não equivale a aceite", "Distinguir candidatas pela jurisdição e pela edição; fechar escopo elegível antes de contar resultados.", "../OBSERVATORY_CATALOG.md"),
         "serie_a_participation": (f"{doc['documentary_presence_coverage']['occurrences']}/{doc['modern_participation_links']} presenças factuais (2003–2025); {doc['crosschecked_participations']['occurrences']} também com tabela completa cruzada (2020–2025); {historical['candidates']} históricas ordinárias", "Presença factual não prova elegibilidade", f"{identity_next}; preservar contextos de 1987 e 2000.", dossier),
-        "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", "Documental", f"Resolver {transitions['primary_rule_unverified']} casos sem regra primária da Série A e auditar o recorte anterior a 2003.", dossier),
+        "relegation_a_b": (f"{transitions['observed']} transições 2003–2025; {transitions['primary_rule_verified']} com regra primária da Série A", f"{len(recent_descents_accepted)} transições de 2024–2025 com aceite interno", f"Conferir os demais desde 2003, os {transitions['primary_rule_unverified']} casos sem REC da Série A e a exceção administrativa de 2013.", "ACEITE_DESCENSOS_A_B_2024_2025.md"),
         "relegation_b_c": (f"{lower['B']} de 28 na Série B de 2019–2025", "Piloto documental; sem vínculo canônico", "Expandir por edição somente após cruzar regra, posição final e presença na divisão seguinte. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", descent),
         "relegation_c_d": (f"{lower['C']} de 28 na Série C de 2019–2025", "Piloto documental; sem vínculo canônico", "Verificar a fase definida no regulamento de cada ano e distinguir descenso de substituição da vaga. [2019](PILOTO_DESCENSOS_B_C_D_2019.md), [2020](PILOTO_DESCENSOS_B_C_D_2020.md), [2021](PILOTO_DESCENSOS_B_C_D_2021.md), [2022](PILOTO_DESCENSOS_B_C_D_2022.md), [2023](PILOTO_DESCENSOS_B_C_D_2023.md), [2024](PILOTO_DESCENSOS_B_C_D_2024.md).", descent),
     }

@@ -15,8 +15,9 @@ Uma execução conjunta reutiliza os carregadores que verificam os lotes histór
 | Recopa: resultados brasileiros com [aceite só interno](ACEITE_FINAIS_RECOPA.md) | 25 |
 | Supercopa do Brasil: resultados com [aceite só interno](ACEITE_SUPERCOPA_BRASIL.md) | 16 |
 | Copas CONMEBOL e Mercosul: resultados brasileiros com [aceite só interno](ACEITE_COPA_CONMEBOL_MERCOSUL.md) | 14 |
-| **Total canônico auditado, em 186 edições** | **346** |
+| Série A → B: descensos de 2024–2025 com [aceite só interno](ACEITE_DESCENSOS_A_B_2024_2025.md) | 8 |
+| **Total canônico auditado, em 188 IDs de edição** | **354** |
 
 As **seis finais históricas restantes da Copa do Brasil** ganharam aceite canônico interno no [lote datado](ACEITE_FINAIS_HISTORICAS_COPA_DO_BRASIL.md), incluídas nas 37 finais. A consulta editorial já vinculava as fichas, mas esse vínculo não substituiu o confronto de datas, placares, fontes e identidade por edição. Os **oito títulos mundiais** agora têm [reprodução canônica interna](ACEITE_CANONICO_MUNDIAIS.md) com acervo íntegro e recibo da confirmação institucional. Os contextos separados de 1987 não entram no lote da Série A.
 
-Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 292 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 300 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.

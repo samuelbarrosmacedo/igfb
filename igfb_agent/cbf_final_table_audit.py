@@ -60,7 +60,8 @@ class _Tables(HTMLParser):
                 self.cell["text"].append(data)
 
 
-def extract_rows(raw, year):
+def extract_table_rows(raw):
+    """Extract CBF classification facts without assuming division or format."""
     parser = _Tables()
     parser.feed(raw.decode("utf-8"))
     parser.close()
@@ -84,8 +85,13 @@ def extract_rows(raw, year):
         if any(not _NUM.fullmatch(v) for v in [pos, *nums]):
             raise ValueError("Classificação contém posição ou estatística não inteira")
         values.append((int(pos), club, *(int(v) for v in nums)))
-    _institutional_rows(year, values)
     return tuple(values)
+
+
+def extract_rows(raw, year):
+    rows = extract_table_rows(raw)
+    _institutional_rows(year, rows)
+    return rows
 
 
 def audit_capture(year, raw):

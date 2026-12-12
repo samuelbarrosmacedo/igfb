@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "status": "observational_receipt_no_approval",
+  "checked_utc_date": "2026-12-12",
+  "scope": "partial_normalized_facts_not_publisher_bytes",
+  "seasons": [
+    {
+      "year": 2024,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024",
+        "capture_sha256": "0c837c7708678532f74dba9c56f862ec8a00c7e72366aeab318635e77a9cb839",
+        "positions": [
+          [
+            17,
+            "Athletico Paranaense",
+            42,
+            38
+          ],
+          [
+            18,
+            "Criciúma",
+            38,
+            38
+          ],
+          [
+            19,
+            "Atlético Goianiense Saf",
+            30,
+            38
+          ],
+          [
+            20,
+            "Cuiabá Saf",
+            30,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2025",
+        "capture_sha256": "800adda4d6261241966b6480a15467380337092d37136952def41ac5b2c87b5b",
+        "positions": [
+          [
+            2,
+            "Athletico Paranaense",
+            65,
+            38
+          ],
+          [
+            5,
+            "Criciúma",
+            61,
+            38
+          ],
+          [
+            10,
+            "Cuiabá Saf",
+            54,
+            38
+          ],
+          [
+            11,
+            "Atlético Goianiense Saf",
+            52,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2024.pdf#page=7",
+        "capture_sha256": "d92db9ada1f15f008def5748e5a438dad73c7db53d9b2cd524bee6f47497a9d9",
+        "page": 7,
+        "article": 8,
+        "last_places": 4,
+        "target_tier": "B",
+        "target_year": 2025
+      }
+    },
+    {
+      "year": 2025,
+      "a": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025",
+        "capture_sha256": "f87057da03fd6432845fe09f9d5ef04417c331978af08ebb67d9d0895c1fbf17",
+        "positions": [
+          [
+            17,
+            "Ceará",
+            43,
+            38
+          ],
+          [
+            18,
+            "Fortaleza Ec Saf",
+            43,
+            38
+          ],
+          [
+            19,
+            "Juventude",
+            35,
+            38
+          ],
+          [
+            20,
+            "Sport Recife",
+            17,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "b": {
+        "source_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026/2009",
+        "capture_sha256": "812f07586dc3e3d2e39a773fff1ed0e3042b9ff893fed38248c857c4cf4a85a4",
+        "positions": [
+          [
+            2,
+            "Juventude",
+            71,
+            38
+          ],
+          [
+            4,
+            "Fortaleza SAF",
+            65,
+            38
+          ],
+          [
+            9,
+            "Sport Recife",
+            58,
+            38
+          ],
+          [
+            16,
+            "Ceará",
+            44,
+            38
+          ]
+        ],
+        "phase": "grupo_unico"
+      },
+      "rule": {
+        "mirror_url": "https://www.spfcpedia.com.br/ebooks/site/regulamento-campeonato-brasileiro-2025.pdf#page=7",
+        "capture_sha256": "e7ae651b98d2ac8b2ede37bff210d21dcbecbd921514db8d5d49969f465001b1",
+        "page": 7,
+        "article": 8,
+        "last_places": 4,
+        "target_tier": "B",
+        "target_year": 2026
+      }
+    }
+  ]
+}
