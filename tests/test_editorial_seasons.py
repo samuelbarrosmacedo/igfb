@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 113)
+        self.assertEqual(len(index), 121)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -86,6 +86,24 @@ class EditorialSeasonsTests(TestCase):
                 self.assertEqual(tuple(r["clubId"] or r["name"] for r in a["rows"]), expected)
                 self.assertEqual(tuple(r["role"] for r in a["rows"]), ("Campeão", "Vice-campeão"))
                 self.assertEqual(urlparse(a["source"]["url"]).hostname, domain)
+
+    def test_nine_state_competitions_show_2024_finals(self):
+        expected = {
+            "carioca": ("flamengo", "Nova Iguaçu"),
+            "paulista": ("palmeiras", "santos"),
+            "mineiro": ("atletico_mg", "cruzeiro"),
+            "gaucho": ("gremio", "juventude"),
+            "baiano": ("vitoria", "bahia"),
+            "pernambucano": ("sport", "nautico"),
+            "cearense": ("ceara", "fortaleza"),
+            "paranaense": ("athletico_pr", "Maringá"),
+            "catarinense": ("criciuma", "brusque"),
+        }
+        editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
+        for cid, clubs in expected.items():
+            with self.subTest(cid=cid):
+                self.assertEqual(tuple(r["clubId"] or r["name"] for r in editions[cid, 2024]["rows"]), clubs)
+                self.assertTrue(all((cid, year) in editions for year in (2024, 2025, 2026)))
 
     def test_editorial_assets_link_to_reviewed_bytes(self):
         assets = json.loads((self.base / "editorial-crests.json").read_text())
