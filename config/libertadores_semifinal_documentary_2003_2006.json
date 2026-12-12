@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "scope": "libertadores_semifinal_documentary_only",
+  "checked_on": "2026-12-11",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "editions": [
+    {
+      "year": 2003,
+      "edition_id": "libertadores:2003",
+      "independent_url": "https://www.rsssf.org/sacups/copa03.html",
+      "independent_sha256": "a7814c8fd609fe34fe6201ff703b24862a6200aa11dab4aa5eedf29fec47cefb",
+      "ties": [
+        {
+          "winner": "santos",
+          "eliminated": {
+            "name": "Independiente Medellín",
+            "country": "CO"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            3,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.santosfc.com.br/para-manter-a-tradicao/",
+            "https://www.santosfc.com.br/renato-e-os-299-jogos-com-a-camisa-do-santos-fc/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "América de Cali",
+            "country": "CO"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            4,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.thedailystar.net/2003/06/21/d30621041236.html"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "edition_id": "libertadores:2004",
+      "independent_url": "https://www.rsssf.org/sacups/copa04.html",
+      "independent_sha256": "2debf9d167b47d09322d83051af8aaa64eaa7bdd93113dc80d35209a15463c3d",
+      "ties": [
+        {
+          "winner": {
+            "name": "Once Caldas",
+            "country": "CO"
+          },
+          "eliminated": "sao_paulo",
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            2,
+            1
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/raio-x-do-rival-once-caldas/"
+          ]
+        },
+        {
+          "winner": {
+            "name": "Boca Juniors",
+            "country": "AR"
+          },
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            1,
+            2
+          ],
+          "penalties": [
+            5,
+            4
+          ],
+          "source_urls": [
+            "https://www.afa.com.ar/es/posts/historial-en-la-libertadores"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "edition_id": "libertadores:2005",
+      "independent_url": "https://www.rsssf.org/sacups/copa05.html",
+      "independent_sha256": "15c5dc4010a61f87ec246e51455fd3993d3d809ce3e4fbf84ebacffe1c0efb66",
+      "ties": [
+        {
+          "winner": "sao_paulo",
+          "eliminated": {
+            "name": "River Plate",
+            "country": "AR"
+          },
+          "first_leg": [
+            2,
+            0
+          ],
+          "return_leg": [
+            3,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/o-tricampeonato-da-copa-libertadores/"
+          ]
+        },
+        {
+          "winner": "athletico_pr",
+          "eliminated": {
+            "name": "Chivas Guadalajara",
+            "country": "MX"
+          },
+          "first_leg": [
+            3,
+            0
+          ],
+          "return_leg": [
+            2,
+            2
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://ge.globo.com/ESP/Noticia/Arquivo/0%2C%2CAA988230-4407%2C00.html"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "edition_id": "libertadores:2006",
+      "independent_url": "https://www.rsssf.org/sacups/copa06.html",
+      "independent_sha256": "6ca152db3fcb2d17025057772bd9a5bb53ccfbd5a055ea5c4b160b97e4e21285",
+      "ties": [
+        {
+          "winner": "sao_paulo",
+          "eliminated": {
+            "name": "Chivas Guadalajara",
+            "country": "MX"
+          },
+          "first_leg": [
+            1,
+            0
+          ],
+          "return_leg": [
+            3,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://www.saopaulofc.net/morumbi-e-decisivo-em-mata-matas/"
+          ]
+        },
+        {
+          "winner": "internacional",
+          "eliminated": {
+            "name": "Libertad",
+            "country": "PY"
+          },
+          "first_leg": [
+            0,
+            0
+          ],
+          "return_leg": [
+            2,
+            0
+          ],
+          "penalties": null,
+          "source_urls": [
+            "https://internacional.com.br/clube/titulos/campeao-da-libertadores-da-america"
+          ]
+        }
+      ]
+    }
+  ]
+}
