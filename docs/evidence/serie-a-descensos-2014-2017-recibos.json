@@ -1,0 +1,457 @@
+{
+  "scope": "factual_transitions_no_points",
+  "editions": [
+    {
+      "year": 2014,
+      "destination_year": 2015,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=23715",
+        "kind": "authority_names_four_descents",
+        "sha256": "f5dff663fe67baf326b9027f36c3835291275695ef2a7e67df03ad09d462695e",
+        "clubs": [
+          "bahia",
+          "botafogo",
+          "criciuma",
+          "vitoria"
+        ]
+      },
+      "rule": {
+        "article": 12,
+        "page": 6,
+        "url": "https://conteudo.cbf.com.br/cdn/201403/48489904.pdf#page=6",
+        "sha256": "546800247c7865727e92f48093721e3643dbe9072ef1315faf1e26f00f0fe0ed",
+        "provenance": "official_original"
+      },
+      "archive_sha256": "f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Vitória",
+          "played": 38,
+          "wins": 10,
+          "draws": 8,
+          "losses": 20,
+          "goals_for": 37,
+          "goals_against": 54,
+          "points": 38,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Bahia",
+          "played": 38,
+          "wins": 9,
+          "draws": 10,
+          "losses": 19,
+          "goals_for": 31,
+          "goals_against": 43,
+          "points": 37,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Botafogo",
+          "played": 38,
+          "wins": 9,
+          "draws": 7,
+          "losses": 22,
+          "goals_for": 31,
+          "goals_against": 48,
+          "points": 34,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Criciúma",
+          "played": 38,
+          "wins": 7,
+          "draws": 11,
+          "losses": 20,
+          "goals_for": 28,
+          "goals_against": 56,
+          "points": 32,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "vitoria",
+          "cbf_id": "20018",
+          "label": "Vitória",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2015/esporte-clube-bahia-x-vitoria/805308",
+          "sha256": "7047abcf5fdd2ee24715d0d3d2b9ae865368031720760a6a974b804e9146c3d6",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "bahia",
+          "cbf_id": "20006",
+          "label": "Esporte Clube Bahia",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2015/esporte-clube-bahia-x-vitoria/805308",
+          "sha256": "7047abcf5fdd2ee24715d0d3d2b9ae865368031720760a6a974b804e9146c3d6",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "botafogo",
+          "cbf_id": "20004",
+          "label": "Botafogo de Futebol E Regatas",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2015/botafogo-de-futebol-e-regatas-x-criciuma/804748",
+          "sha256": "c668d1334f38024f7e66511f0f57c25a37ae244295033cc2878005b0657f7dc8",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "criciuma",
+          "cbf_id": "20019",
+          "label": "Criciúma",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2015/botafogo-de-futebol-e-regatas-x-criciuma/804748",
+          "sha256": "c668d1334f38024f7e66511f0f57c25a37ae244295033cc2878005b0657f7dc8",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "destination_year": 2016,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015",
+        "kind": "authority_names_four_descents",
+        "sha256": "f698c09a3ea9e074a26bf1182b413ea71d89f0552f4ff35dea148908198a907e",
+        "clubs": [
+          "avai",
+          "goias",
+          "joinville",
+          "vasco"
+        ]
+      },
+      "rule": {
+        "article": 12,
+        "page": 11,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1141#page=11",
+        "sha256": "66df391952e6f3067735048d8ce1d6219a6dc52c4aad7c493e47196f38e5d6ab",
+        "provenance": "scan_of_cbf_document_from_mirror"
+      },
+      "archive_sha256": "9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Avaí",
+          "played": 38,
+          "wins": 11,
+          "draws": 9,
+          "losses": 18,
+          "goals_for": 38,
+          "goals_against": 60,
+          "points": 42,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Vasco da Gama",
+          "played": 38,
+          "wins": 10,
+          "draws": 11,
+          "losses": 17,
+          "goals_for": 28,
+          "goals_against": 54,
+          "points": 41,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Goiás",
+          "played": 38,
+          "wins": 10,
+          "draws": 8,
+          "losses": 20,
+          "goals_for": 39,
+          "goals_against": 49,
+          "points": 38,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Joinville",
+          "played": 38,
+          "wins": 7,
+          "draws": 10,
+          "losses": 21,
+          "goals_for": 26,
+          "goals_against": 48,
+          "points": 31,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "avai",
+          "cbf_id": "20058",
+          "label": "Avaí",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2016/londrina-x-avai/806791",
+          "sha256": "67bc9259ddfc3e70c81a3b8447243644558cf4c782e312310d3559dc5cd44a90",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "vasco",
+          "cbf_id": "20012",
+          "label": "Vasco da Gama",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2016/vasco-da-gama-x-criciuma/806598",
+          "sha256": "003cb412e7de0f6edd2e506e0019521fe7f84aca5e00fef024d89a953fdbb93d",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "goias",
+          "cbf_id": "20028",
+          "label": "Goiás",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/goias-x-crb/806747?view=escalacao",
+          "sha256": "5a05dbb566420c26c73a95038de3a599eb12335bfb3c689082f30637416f77ab",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "joinville",
+          "cbf_id": "20076",
+          "label": "Joinville",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2016/criciuma-x-joinville/806632",
+          "sha256": "078dcc51119bafda43b7417f0b28402001c0f648508e46738a58b5c943f2cdbf",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "destination_year": 2017,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=17984",
+        "kind": "authority_names_four_descents",
+        "sha256": "8ec4a3cd2ee70f16692e7f6493e5f9c6adb2406fcda3b0ebcd5d9ecffdf3373c",
+        "clubs": [
+          "america_mg",
+          "figueirense",
+          "internacional",
+          "santa_cruz"
+        ]
+      },
+      "rule": {
+        "article": 12,
+        "page": 11,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1189#page=11",
+        "sha256": "01c8e93ee979dbfb4eb513c6178d106aed2d26bf713ddd40e2c387b22f487c2d",
+        "provenance": "scan_of_cbf_document_from_mirror"
+      },
+      "archive_sha256": "f16bdd0a7cd1e2c8746f71fa5076843aadc1107735a186c8ee1b90c4f8b36f08",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Internacional",
+          "played": 38,
+          "wins": 11,
+          "draws": 10,
+          "losses": 17,
+          "goals_for": 35,
+          "goals_against": 41,
+          "points": 43,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Figueirense",
+          "played": 38,
+          "wins": 8,
+          "draws": 13,
+          "losses": 17,
+          "goals_for": 30,
+          "goals_against": 50,
+          "points": 37,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Santa Cruz",
+          "played": 38,
+          "wins": 8,
+          "draws": 7,
+          "losses": 23,
+          "goals_for": 45,
+          "goals_against": 69,
+          "points": 31,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "América",
+          "played": 38,
+          "wins": 7,
+          "draws": 7,
+          "losses": 24,
+          "goals_for": 23,
+          "goals_against": 58,
+          "points": 28,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "internacional",
+          "cbf_id": "20011",
+          "label": "Internacional",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2017/internacional-x-brasil/809600?view=escalacao",
+          "sha256": "8d26894aa37e85ee5d57b29e1317cb8f65ec6cb8923a9932ef860ada0a7781d6",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "figueirense",
+          "cbf_id": "53853",
+          "label": "Figueirense",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2017/goias-x-figueirense/808627?view=alteracoes",
+          "sha256": "4b49dac5de2e1e7df651a2cf5f5d5185ab58a7999c1ba4c587b7e152e9ba8e95",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "santa_cruz",
+          "cbf_id": "20039",
+          "label": "Santa Cruz",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2017/america-x-santa-cruz/808711",
+          "sha256": "6e8bef73d2c9f2d20cd9ece8c3af536d5b6ba1ce62dcb0e018e160249f34254f",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        },
+        {
+          "id": "america_mg",
+          "cbf_id": "20047",
+          "label": "America",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2017/america-x-santa-cruz/808711",
+          "sha256": "6e8bef73d2c9f2d20cd9ece8c3af536d5b6ba1ce62dcb0e018e160249f34254f",
+          "source_kind": "cbf_fixture",
+          "position_confirmed": null
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "destination_year": 2018,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "CBF",
+        "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2018",
+        "kind": "official_2018_serie_b_table",
+        "sha256": "9eee9c8e9eebbc6e975d0c6ec0beacbff47ef3197d8d50e0c6ca1c354e6072a0",
+        "clubs": [
+          "atletico_go",
+          "avai",
+          "coritiba",
+          "ponte_preta"
+        ]
+      },
+      "rule": {
+        "article": 13,
+        "page": 10,
+        "sha256": "a9a1a210390c871375e86a36ed07edbc3c16086b6c266bc9bbad200e27210fc1",
+        "url": "https://conteudo.cbf.com.br/cdn/201703/20170313175547_0.pdf#page=10",
+        "provenance": "official_original"
+      },
+      "archive_sha256": "a24135ee5e1cde4024662d8e76e713ffc81d556d4a16d8eb2a225958071adc50",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Coritiba/PR",
+          "played": 38,
+          "wins": 11,
+          "draws": 10,
+          "losses": 17,
+          "goals_for": 42,
+          "goals_against": 51,
+          "points": 43,
+          "relegation_label": false
+        },
+        {
+          "position": 18,
+          "source_club": "Avaí/SC",
+          "played": 38,
+          "wins": 10,
+          "draws": 13,
+          "losses": 15,
+          "goals_for": 29,
+          "goals_against": 48,
+          "points": 43,
+          "relegation_label": false
+        },
+        {
+          "position": 19,
+          "source_club": "Ponte Preta/SP",
+          "played": 38,
+          "wins": 10,
+          "draws": 9,
+          "losses": 19,
+          "goals_for": 37,
+          "goals_against": 52,
+          "points": 39,
+          "relegation_label": false
+        },
+        {
+          "position": 20,
+          "source_club": "Atlético/GO",
+          "played": 38,
+          "wins": 9,
+          "draws": 9,
+          "losses": 20,
+          "goals_for": 38,
+          "goals_against": 56,
+          "points": 36,
+          "relegation_label": false
+        }
+      ],
+      "clubs": [
+        {
+          "id": "coritiba",
+          "cbf_id": "20025",
+          "label": "Coritiba",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2018/20025",
+          "sha256": "9eee9c8e9eebbc6e975d0c6ec0beacbff47ef3197d8d50e0c6ca1c354e6072a0",
+          "source_kind": "cbf_table_and_profile",
+          "position_confirmed": null
+        },
+        {
+          "id": "avai",
+          "cbf_id": "20058",
+          "label": "Avaí",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2018/20058",
+          "sha256": "9eee9c8e9eebbc6e975d0c6ec0beacbff47ef3197d8d50e0c6ca1c354e6072a0",
+          "source_kind": "cbf_table_and_profile",
+          "position_confirmed": null
+        },
+        {
+          "id": "ponte_preta",
+          "cbf_id": "20037",
+          "label": "Ponte Preta",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2018/20037",
+          "sha256": "9eee9c8e9eebbc6e975d0c6ec0beacbff47ef3197d8d50e0c6ca1c354e6072a0",
+          "source_kind": "cbf_table_and_profile",
+          "position_confirmed": null
+        },
+        {
+          "id": "atletico_go",
+          "cbf_id": "20093",
+          "label": "Atlético",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-b/2018/20093",
+          "sha256": "9eee9c8e9eebbc6e975d0c6ec0beacbff47ef3197d8d50e0c6ca1c354e6072a0",
+          "source_kind": "cbf_table_and_profile",
+          "position_confirmed": null
+        }
+      ]
+    }
+  ]
+}
