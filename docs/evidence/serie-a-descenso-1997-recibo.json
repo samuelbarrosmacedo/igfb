@@ -1,0 +1,76 @@
+{
+  "status": "observed_not_accepted",
+  "factual_corroboration": "325 fixtures and independent contemporary reporting",
+  "origin_rule_original_recovered": false,
+  "archive_a_sha256": "889fa65d3ca0741d74f08858b671c077feb82f3c1a5419d6af86442b1f176ece",
+  "archive_b_sha256": "8712b2071c1b810b756e02ec2baf44e32ac440143abe66446d024b6b553c0bc2",
+  "cases": [
+    {
+      "club": "Bragantino",
+      "rank_A": 22,
+      "points_A": 26,
+      "wins_A": 7,
+      "draws_A": 5,
+      "losses_A": 13,
+      "goals_for_A": 27,
+      "goals_against_A": 46,
+      "destination_group": null,
+      "destination_classification": null
+    },
+    {
+      "club": "Bahia",
+      "rank_A": 23,
+      "points_A": 26,
+      "wins_A": 6,
+      "draws_A": 8,
+      "losses_A": 11,
+      "goals_for_A": 39,
+      "goals_against_A": 49,
+      "destination_group": "C",
+      "destination_classification": "5.Bahia 10 4 1 5 14-14 13"
+    },
+    {
+      "club": "Criciúma",
+      "rank_A": 24,
+      "points_A": 25,
+      "wins_A": 6,
+      "draws_A": 7,
+      "losses_A": 12,
+      "goals_for_A": 27,
+      "goals_against_A": 35,
+      "destination_group": "B",
+      "destination_classification": "3.Criciúma 10 5 0 5 17-13 15 Qualified"
+    },
+    {
+      "club": "Fluminense",
+      "rank_A": 25,
+      "points_A": 22,
+      "wins_A": 4,
+      "draws_A": 10,
+      "losses_A": 11,
+      "goals_for_A": 26,
+      "goals_against_A": 41,
+      "destination_group": "D",
+      "destination_classification": "5.Fluminense 10 2 5 3 12-12 11 Relegated"
+    },
+    {
+      "club": "União São João",
+      "rank_A": 26,
+      "points_A": 15,
+      "wins_A": 2,
+      "draws_A": 9,
+      "losses_A": 14,
+      "goals_for_A": 18,
+      "goals_against_A": 47,
+      "destination_group": "A",
+      "destination_classification": "4.União São João 10 3 4 3 7-10 13 Qualified"
+    }
+  ],
+  "sources": {
+    "season_a": "https://www.rsssfbrasil.com/tablesae/br1997.htm",
+    "season_b": "https://www.rsssfbrasil.com/tablesae/br1998l2.htm",
+    "printed_rule": "https://www.folhadelondrina.com.br/esporte/classificacao---serie-a-49389.html",
+    "cutoff_confirmation": "https://www1.folha.uol.com.br/fsp/1997/11/27/esporte/13.html",
+    "published_before_start": "https://www1.folha.uol.com.br/fsp/1997/6/26/esporte/19.html"
+  }
+}
