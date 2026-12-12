@@ -1,0 +1,50 @@
+{
+  "status": "candidate_only",
+  "observed": [
+    {
+      "club_id": "bangu",
+      "name": "Bangu",
+      "state": "RJ",
+      "position_as_archived": 21,
+      "points_as_archived": 28,
+      "second_level_group": "L",
+      "member_as_archived": "Bangu Atlético Clube (Rio de Janeiro-RJ)"
+    },
+    {
+      "club_id": "santa_cruz",
+      "name": "Santa Cruz",
+      "state": "PE",
+      "position_as_archived": 22,
+      "points_as_archived": 27,
+      "second_level_group": "F",
+      "member_as_archived": "Santa Cruz Futebol Clube (Recife-PE)"
+    },
+    {
+      "club_id": "criciuma",
+      "name": "Criciúma",
+      "state": "SC",
+      "position_as_archived": 23,
+      "points_as_archived": 14,
+      "second_level_group": "Q",
+      "member_as_archived": "Cricúma Esporte Clube (Cricúma-SC)"
+    },
+    {
+      "club_id": "america_gb",
+      "name": "América-RJ",
+      "state": "RJ",
+      "position_as_archived": 24,
+      "points_as_archived": 13,
+      "second_level_group": "L",
+      "member_as_archived": "América Futebol Clube (Rio de Janeiro-RJ)"
+    }
+  ],
+  "corroboration": {
+    "closing_contemporary": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22191.pdf#page=43",
+    "second_level_roster_contemporary": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22287.pdf#page=12",
+    "america_identity": "https://www.fferj.com.br/clubes/america-fc-rj"
+  },
+  "source_sha256": {
+    "a_1988": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+    "b_1989": "cba1dc161f52e2d94ae9d6b1ca9667b44b8a1ed287fb8b683e49c6d5114e51b7"
+  }
+}
