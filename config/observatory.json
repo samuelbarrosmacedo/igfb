@@ -966,6 +966,84 @@
       "identity_source_ids": [
         "ferroviario-ce-estatuto"
       ]
+    },
+    {
+      "id": "sao_bento_sorocaba",
+      "name": "São Bento",
+      "official_name": "Esporte Clube São Bento",
+      "abbreviation": "SBE",
+      "state": "SP",
+      "city": "Sorocaba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "sao-bento-fpf-consulta"
+      ]
+    },
+    {
+      "id": "vila_nova_go",
+      "name": "Vila Nova",
+      "official_name": "Vila Nova Futebol Clube",
+      "abbreviation": "VIL",
+      "state": "GO",
+      "city": "Goiânia",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "vila-nova-go-consulta"
+      ]
+    },
+    {
+      "id": "botafogo_sp",
+      "name": "Botafogo-SP",
+      "official_name": "Botafogo Futebol Clube",
+      "abbreviation": "BSP",
+      "state": "SP",
+      "city": "Ribeirão Preto",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "botafogo-sp-fpf-consulta"
+      ]
+    },
+    {
+      "id": "oeste_sp",
+      "name": "Oeste",
+      "official_name": "Oeste Futebol Clube",
+      "abbreviation": "OES",
+      "state": "SP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "oeste-sp-fpf-consulta"
+      ]
+    },
+    {
+      "id": "confianca",
+      "name": "Confiança",
+      "official_name": "Associação Desportiva Confiança",
+      "abbreviation": "CON",
+      "state": "SE",
+      "city": "Aracaju",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "confianca-fsf-consulta"
+      ]
+    },
+    {
+      "id": "brasil_pelotas",
+      "name": "Brasil de Pelotas",
+      "official_name": "Grêmio Esportivo Brasil",
+      "abbreviation": "GEB",
+      "state": "RS",
+      "city": "Pelotas",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "brasil-pelotas-estatuto"
+      ]
     }
   ],
   "competitions": [
@@ -1717,6 +1795,48 @@
       "url": "https://www.ferroviario.com.br/estatuto-social/",
       "publisher": "Ferroviário Atlético Clube",
       "note": "Consulta editorial do clube de Fortaleza-CE. Não confundir com Ferroviária-SP ou Operário Ferroviário-PR, nem promover ocorrências históricas.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "sao-bento-fpf-consulta",
+      "url": "https://futebolpaulista.com.br/Repositorio/Institucional/2021/RELAUDI%20S%C3%83O%20BENTO%2031122021.pdf#page=15",
+      "publisher": "Federação Paulista de Futebol",
+      "note": "São Bento de Sorocaba-SP. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "vila-nova-go-consulta",
+      "url": "https://www.vilanovafc.com.br/contato",
+      "publisher": "Vila Nova Futebol Clube",
+      "note": "Vila Nova de Goiânia-GO; não confundir com Villa Nova-MG. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "botafogo-sp-fpf-consulta",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/823/823_637099543894783706.pdf#page=4",
+      "publisher": "Federação Paulista de Futebol",
+      "note": "Identidade esportiva de Ribeirão Preto-SP; não é Botafogo-RJ nem Botafogo-PB. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "oeste-sp-fpf-consulta",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/823/823_637099543894783706.pdf#page=4",
+      "publisher": "Federação Paulista de Futebol",
+      "note": "A FPF indica Barueri no recorte de 2020. A ficha não presume a sede atual. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "confianca-fsf-consulta",
+      "url": "https://fsf-se.com.br/times/confianca/",
+      "publisher": "Federação Sergipana de Futebol",
+      "note": "Identidade esportiva de Aracaju-SE. Sem assumir identidade jurídica ao longo do tempo. Não altera vínculos históricos nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "brasil-pelotas-estatuto",
+      "url": "https://www.gebrasil.com.br/wp-content/uploads/2017/01/estatuto-brasil-registrado-2015.pdf#page=2",
+      "publisher": "Grêmio Esportivo Brasil",
+      "note": "Identidade de Pelotas-RS. Não corresponde a outro clube denominado Brasil. Não altera vínculos históricos nem pontuação.",
       "checked_on": "2026-12-12"
     }
   ],

@@ -1,0 +1,314 @@
+{
+  "status": "observed_not_accepted",
+  "seasons": [
+    {
+      "year": 2019,
+      "author": "RSSSF Brazil",
+      "rsssf_url": "https://rsssf.org/tablesb/braz2019.html",
+      "rsssf_sha256": "e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751",
+      "origin_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2019",
+      "origin_sha256": "8e6c461b82cfe2bbaba215772239bba6566eae7a9ec2288704e0efc2b1f51771",
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2020/1372",
+      "destination_sha256": "4299a0402f2e553677b20d203b806b91a882a7115434b960f81c37969b063433",
+      "rule": {
+        "article": 5,
+        "page": 6,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1328#page=6",
+        "sha256": "70b9c871b63efb1fcf14fe2cd7ccb672eab4e6bf66937260ad36f43dd20e0860"
+      },
+      "rows": [
+        [
+          17,
+          "Londrina",
+          39,
+          38,
+          11,
+          6,
+          21,
+          37,
+          53
+        ],
+        [
+          18,
+          "São Bento",
+          39,
+          38,
+          10,
+          9,
+          19,
+          46,
+          54
+        ],
+        [
+          19,
+          "Criciúma",
+          39,
+          38,
+          8,
+          15,
+          15,
+          30,
+          38
+        ],
+        [
+          20,
+          "Vila Nova",
+          39,
+          38,
+          7,
+          18,
+          13,
+          27,
+          40
+        ]
+      ],
+      "registries": [
+        {
+          "archive_label": "Londrina",
+          "cbf_label": "Londrina",
+          "start": 20069,
+          "end": 20069,
+          "position": 17,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "São Bento",
+          "cbf_label": "São Bento",
+          "start": 20110,
+          "end": 20110,
+          "position": 18,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "Criciúma",
+          "cbf_label": "Criciúma",
+          "start": 20019,
+          "end": 20019,
+          "position": 19,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "Vila Nova",
+          "cbf_label": "Vila Nova",
+          "start": 20079,
+          "end": 20079,
+          "position": 20,
+          "destination_group": "A",
+          "destination_games": 18
+        }
+      ],
+      "primary_named_descents": "https://www.fgf.esp.br/pt/noticias/view.php?q=21758"
+    },
+    {
+      "year": 2020,
+      "author": "RSSSF Brazil",
+      "rsssf_url": "https://rsssf.org/tablesb/braz2020.html",
+      "rsssf_sha256": "e4b9adb4705981421558de9077b95c7a99701ad43fd4caee4df56df0d4b0db22",
+      "origin_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2020",
+      "origin_sha256": "9682ef979e7def4bfc74d72ddf6a53c73e3110a735306a9f99b33e089b4ebf3f",
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2021/1453",
+      "destination_sha256": "081aa0f310c77579b4196a460c39312893d3273aba514dd3d239d42636df482b",
+      "rule": {
+        "article": 5,
+        "page": 6,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1361#page=6",
+        "sha256": "c4fb231bbc351522e308356463adff0f88ad27986e470531ee104006a6df2b1b"
+      },
+      "rows": [
+        [
+          17,
+          "Figueirense",
+          39,
+          38,
+          9,
+          12,
+          17,
+          35,
+          49
+        ],
+        [
+          18,
+          "Paraná",
+          37,
+          38,
+          9,
+          10,
+          19,
+          34,
+          50
+        ],
+        [
+          19,
+          "Botafogo/SP",
+          34,
+          38,
+          8,
+          10,
+          20,
+          26,
+          39
+        ],
+        [
+          20,
+          "Oeste",
+          29,
+          38,
+          7,
+          8,
+          23,
+          28,
+          60
+        ]
+      ],
+      "registries": [
+        {
+          "archive_label": "Figueirense",
+          "cbf_label": "Figueirense",
+          "start": 53853,
+          "end": 20040,
+          "position": 17,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "Paraná",
+          "cbf_label": "Paraná",
+          "start": 20015,
+          "end": 20015,
+          "position": 18,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "Botafogo/SP",
+          "cbf_label": "Botafogo",
+          "start": 56654,
+          "end": 56654,
+          "position": 19,
+          "destination_group": "B",
+          "destination_games": 18
+        },
+        {
+          "archive_label": "Oeste",
+          "cbf_label": "Oeste",
+          "start": 21853,
+          "end": 21853,
+          "position": 20,
+          "destination_group": "B",
+          "destination_games": 18
+        }
+      ],
+      "figueirense_sporting_scope": {
+        "source_named_descents": "https://www.fgf.esp.br/pt/noticias/view.php?q=22746",
+        "association_report": "https://fcf.com.br/wp-content/uploads/2021/04/5544-21-FFC-ASSOCIAA%CC%83_A%CC%83_O-31-12-2020-RELATA%CC%83_RIO-DOS-AUDITORES.pdf",
+        "association_report_sha256": "1dbc6e342108d2ae34610ee5a1759af96b65f39ad19bd5fc7542196cd6c3f76d",
+        "registry_from": 53853,
+        "registry_to": 20040,
+        "legal_equivalence": false
+      }
+    },
+    {
+      "year": 2021,
+      "author": "RSSSF Brazil",
+      "rsssf_url": "https://rsssf.org/tablesb/braz2021.html",
+      "rsssf_sha256": "e358b1201e44a7573b42f0482c982dfbb233e7aa33d517d51a1c552b5a97afb2",
+      "origin_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2021",
+      "origin_sha256": "8a3d87e84768e33664785e59d3d4aafedbb89afeb50d0b90f361d00f830e4236",
+      "destination_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2022/1566?documento=Ouvidoria",
+      "destination_sha256": "5e8338f8e6ef979b5e44653750cad03af16aa18eca7335fcd5abea2886854624",
+      "rule": {
+        "article": 5,
+        "page": 5,
+        "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1394#page=5",
+        "sha256": "3ef90b581c51bec4b406342979b72cd6b960d4d16909df1fe76ff81ed7a42fd7"
+      },
+      "rows": [
+        [
+          17,
+          "Remo",
+          43,
+          38,
+          11,
+          10,
+          17,
+          31,
+          42
+        ],
+        [
+          18,
+          "Vitória",
+          40,
+          38,
+          8,
+          16,
+          14,
+          31,
+          32
+        ],
+        [
+          19,
+          "Confiança",
+          37,
+          38,
+          9,
+          10,
+          19,
+          35,
+          48
+        ],
+        [
+          20,
+          "Brasil de Pelotas",
+          23,
+          38,
+          4,
+          11,
+          23,
+          23,
+          52
+        ]
+      ],
+      "registries": [
+        {
+          "archive_label": "Remo",
+          "cbf_label": "Remo",
+          "start": 20022,
+          "end": 20022,
+          "position": 17,
+          "destination_group": "A",
+          "destination_games": 19
+        },
+        {
+          "archive_label": "Vitória",
+          "cbf_label": "Vitória",
+          "start": 20018,
+          "end": 20018,
+          "position": 18,
+          "destination_group": "A",
+          "destination_games": 19
+        },
+        {
+          "archive_label": "Confiança",
+          "cbf_label": "Confiança",
+          "start": 20067,
+          "end": 20067,
+          "position": 19,
+          "destination_group": "A",
+          "destination_games": 19
+        },
+        {
+          "archive_label": "Brasil de Pelotas",
+          "cbf_label": "Brasil",
+          "start": 20090,
+          "end": 20090,
+          "position": 20,
+          "destination_group": "A",
+          "destination_games": 19
+        }
+      ]
+    }
+  ]
+}
