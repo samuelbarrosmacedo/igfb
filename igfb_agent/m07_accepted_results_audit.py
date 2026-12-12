@@ -44,7 +44,7 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.competition == "relegation_a_b":
-        return row.year in {2024, 2025} and row.outcome == "relegated"
+        return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
         return row.year == 2025 and row.outcome == "relegated"
     return row.outcome in OUTCOMES or (
