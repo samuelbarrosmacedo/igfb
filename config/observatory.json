@@ -711,6 +711,33 @@
       "identity_source_ids": [
         "copa-final-figueirense-identidade"
       ]
+    },
+    {
+      "id": "parana",
+      "name": "Paraná",
+      "official_name": "Paraná Clube",
+      "abbreviation": null,
+      "state": "PR",
+      "city": "Curitiba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-parana-identidade",
+        "cbf-parana-serie-a-2018-ficha"
+      ]
+    },
+    {
+      "id": "csa",
+      "name": "CSA",
+      "official_name": "Centro Sportivo Alagoano",
+      "abbreviation": null,
+      "state": "AL",
+      "city": "Maceió",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-csa-2019"
+      ]
     }
   ],
   "competitions": [
@@ -1309,6 +1336,27 @@
       "publisher": "Figueirense Futebol Clube",
       "note": "História do clube da capital catarinense. A continuidade esportiva não implica identidade jurídica com uma SAF. Cadastro editorial, sem pontos.",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "cbf-parana-identidade",
+      "url": "https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/parana-clube-celebra-35-anos-de-historia",
+      "publisher": "CBF",
+      "note": "Identidade editorial: Paraná Clube, Curitiba-PR; não homologa campanha nem pontuação.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-parana-serie-a-2018-ficha",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2018/20015?tab=estatisticas",
+      "publisher": "CBF",
+      "note": "Ficha da Série A de 2018 para Paraná-PR, ID 20015, distinto do Athletico-PR (20052).",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "cbf-csa-2019",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2019/20045",
+      "publisher": "CBF",
+      "note": "Ficha da Série A de 2019, ID 20045, também confirmado no diretório da FAF. Cadastro editorial sem pontuação.",
+      "checked_on": "2026-12-12"
     }
   ],
   "records": [
