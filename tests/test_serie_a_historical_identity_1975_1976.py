@@ -2,7 +2,9 @@ import unittest
 from zipfile import ZipFile
 
 from igfb_agent.public_export import build_public_data
-from igfb_agent.serie_a_historical_identity_1975_1976 import _overlay, _with_1976_evidence, build_review
+from igfb_agent.serie_a_historical_identity_1975_1976 import (
+    _overlay, _with_1975_evidence, _with_1976_evidence, build_review,
+)
 from igfb_agent.serie_a_historical_identity_completion import build_review as prior_review
 from igfb_agent.serie_a_participation_1975_1976 import build_review as participation_review
 from igfb_agent.serie_a_standings_review import ARCHIVE, ROOT
@@ -25,11 +27,13 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
     def test_continuity_is_exact_and_candidate_only(self):
         report = build_review()
         self.assertEqual((report["canonical_count"], report["base_null_count"],
-                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 45, 9))
-        self.assertEqual(report["proposed_by_year"], {1975: 12, 1976: 33})
+                          report["proposed_count"], report["remaining_unproposed_count"]), (42, 54, 54, 0))
+        self.assertEqual(report["proposed_by_year"], {1975: 21, 1976: 33})
         anchors = {"america_gb", "america_rn", "paysandu", "goias", "csa", "desportiva_es", "figueirense"}
         existing = {"america_mg", "nacional_am", "nautico", "santa_cruz"}
-        expected = {1975: existing | anchors | {"remo"},
+        expected = {1975: existing | anchors | {"remo", "moto_club_ma", "comercial_campo_grande",
+                                                "rio_negro_am", "tiradentes_pi", "americano_campos",
+                                                "campinense", "ceub", "sergipe", "goiania"},
                     1976: existing | anchors | {"abc_rn", "botafogo_sp", "ponte_preta", "avai", "caxias", "londrina",
                                                 "mixto", "volta_redonda", "remo", "operario_campo_grande", "goiania",
                                                 "rio_branco_es", "confianca", "uberaba", "rio_negro_am", "americano_campos",
@@ -57,6 +61,15 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
         self.assertIs(volta["approved"], False)
         self.assertEqual(rows[1975, "América-RJ"]["club_id_candidate"], "america_gb")
         self.assertEqual(rows[1975, "América-RJ"]["source_uf"], "RJ")
+        comercial = rows[1975, "Comercial"]
+        self.assertEqual((comercial["source_location"], comercial["source_uf"], comercial["source_table_name"]),
+                         ("Campo Grande-MT", "MT", "Comercial-MS"))
+        self.assertEqual(comercial["contemporary_fixture_evidence"]["home"], "Atlético-PR")
+        self.assertEqual(comercial["contemporary_fixture_evidence"]["role"], "contemporary_result_no_home_inference")
+        for name in ("Americano", "CEUB"):
+            self.assertEqual(rows[1975, name]["source_group"], "D")
+            self.assertEqual(rows[1975, name]["contemporary_fixture_evidence"]["archive_section"], "Group 6")
+        self.assertEqual(rows[1975, "Goiânia"]["source_location"], "GO")
         self.assertEqual(rows[1975, "Desportiva"]["source_location"], "Cariacica-ES")
         self.assertTrue(rows[1975, "Desportiva"]["identity_anchor_url"].startswith("https://"))
         self.assertEqual(rows[1976, "Botafogo-PB"]["club_id_candidate"], "botafogo_pb")
@@ -92,6 +105,21 @@ class HistoricalIdentity1975And1976Test(unittest.TestCase):
         row["source_location"] = "Vitória-ES"
         with self.assertRaisesRegex(ValueError, "Cobertura"):
             _overlay(prior_review(), report)
+
+    def test_1975_rejects_later_stage_as_first_stage_or_wrong_uf(self):
+        original = _overlay(prior_review(), participation_review())
+        with ZipFile(ROOT / ARCHIVE) as archive:
+            partial = _with_1976_evidence(original, archive.read("br1976.bin"))
+            raw = archive.read("br1975.bin")
+        ceub = next(r for r in partial["rows"] if (r["year"], r["game_label"]) == (1975, "CEUB"))
+        ceub["source_group"] = "6"
+        with self.assertRaisesRegex(ValueError, "divergente"):
+            _with_1975_evidence(partial, raw)
+        ceub["source_group"] = "D"
+        comercial = next(r for r in partial["rows"] if (r["year"], r["game_label"]) == (1975, "Comercial"))
+        comercial["source_uf"] = "MS"
+        with self.assertRaisesRegex(ValueError, "divergente"):
+            _with_1975_evidence(partial, raw)
 
     def test_refuses_ambiguity_and_does_not_change_exports(self):
         prior = prior_review()

@@ -42,7 +42,9 @@ class M07DocumentarySummaryTest(unittest.TestCase):
         h = summary["historical_participations"]
         self.assertEqual(h["years"], list(range(1971, 1987)) + list(range(1988, 2000)) + [2001, 2002])
         self.assertEqual((h["candidates"], h["canonical_links"], h["identity_proposals"], h["unresolved"]),
-                         (1097, 576, 466, 55))
+                         (1097, 576, 475, 46))
+        self.assertEqual(h["by_year"][1975], {"candidates": 42, "canonical_links": 21,
+                                             "identity_proposals": 21, "unresolved": 0})
         self.assertEqual(h["by_year"][1976], {"candidates": 54, "canonical_links": 21,
                                              "identity_proposals": 33, "unresolved": 0})
         self.assertEqual([h["by_year"][year]["unresolved"] for year in (1988, 1989, 1990)], [0, 0, 0])
