@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_presences_2008_2009_and_transitions_2008_2010",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "index_eligibility_decided": false,
+  "resolver_policy_changed": false,
+  "sources": {
+    "a2008_schedule": {
+      "publisher": "CBF",
+      "scope": "contemporaneous_transcription_by_ge",
+      "url": "https://ge.globo.com/ESP/Noticia/Futebol/0,,MUL338645-4274,00.html",
+      "observed_html_sha256": "fd01529eb2b8d87efbfc3a530eb23ebbec7931fa1b2ccda11400396978861c8a"
+    },
+    "a2008_fgf_table": {
+      "publisher": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=8267",
+      "observed_html_sha256": "7dc3a3550cbe381a22914725c06a7437e9a96c914fb18865b8541f1efd513e09"
+    },
+    "a2009_schedule": {
+      "publisher": "CBF",
+      "scope": "original_document_at_clicrbs_mirror",
+      "url": "https://www.clicrbs.com.br/pdf/5880802.pdf#page=1",
+      "page": 1,
+      "sha256": "12eec1a6d2b4786c3acf55cb098239bc999415f11a8b1f41f2349bd91a479d4b"
+    },
+    "b2008_rsssf": {
+      "publisher": "RSSSF",
+      "url": "https://www.rsssf.org/tablesb/braz2-08.html",
+      "observed_html_sha256": "5c599fd0bafeb630ee9518b69a2a757cfa15eaf70d909eb10b9f1a5b9639788c"
+    },
+    "b2008_fgf": {
+      "publisher": "Federação Goiana de Futebol",
+      "scope": "names_of_promoted_clubs",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=9367",
+      "observed_html_sha256": "b16f7eac7e4aa15abe08cf8bdc9773390c25fdbdbf95d47ba522fed5a0706402"
+    },
+    "b2009_rsssf": {
+      "publisher": "RSSSF Brasil",
+      "url": "https://www.rsssfbrasil.com/tablesae/br2009l2.htm",
+      "observed_html_sha256": "23ce59324cb31ae70c3884893739091fa5a62155ed72893472b9de2d293e9f48"
+    },
+    "fpf_barueri": {
+      "publisher": "Federação Paulista de Futebol",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=15175"
+    }
+  },
+  "2008_serie_a_presence": {
+    "edition_id": "brasileirao:2008",
+    "evidence_id": "rsssf-a-2008",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2008.htm",
+    "sha256": "2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62",
+    "club_editions": [
+      {
+        "club_id": "atletico_mg",
+        "schedule_label": "Atlético-MG",
+        "pair_position_in_source": 1,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "schedule_label": "Fluminense",
+        "pair_position_in_source": 1,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "schedule_label": "Botafogo",
+        "pair_position_in_source": 2,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "schedule_label": "Sport",
+        "pair_position_in_source": 2,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "nautico",
+        "schedule_label": "Náutico",
+        "pair_position_in_source": 3,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "schedule_label": "Goiás",
+        "pair_position_in_source": 3,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "schedule_label": "Internacional",
+        "pair_position_in_source": 4,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vasco",
+        "schedule_label": "Vasco",
+        "pair_position_in_source": 4,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "schedule_label": "Coritiba",
+        "pair_position_in_source": 5,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "schedule_label": "Palmeiras",
+        "pair_position_in_source": 5,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "schedule_label": "São Paulo",
+        "pair_position_in_source": 6,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "schedule_label": "Grêmio",
+        "pair_position_in_source": 6,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "ipatinga",
+        "schedule_label": "Ipatinga",
+        "pair_position_in_source": 7,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "schedule_label": "Atlético-PR",
+        "pair_position_in_source": 7,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "schedule_label": "Flamengo",
+        "pair_position_in_source": 8,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "schedule_label": "Santos",
+        "pair_position_in_source": 8,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "schedule_label": "Vitória",
+        "pair_position_in_source": 9,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "schedule_label": "Cruzeiro",
+        "pair_position_in_source": 9,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "portuguesa",
+        "schedule_label": "Portuguesa",
+        "pair_position_in_source": 10,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "figueirense",
+        "schedule_label": "Figueirense",
+        "pair_position_in_source": 10,
+        "played_in_archived_table": 38
+      }
+    ],
+    "identity_candidates_scoped_to_edition": [
+      "figueirense",
+      "ipatinga",
+      "nautico"
+    ]
+  },
+  "2009_serie_a_presence": {
+    "edition_id": "brasileirao:2009",
+    "evidence_id": "rsssf-a-2009",
+    "source_url": "https://www.rsssfbrasil.com/tablesae/br2009.htm",
+    "sha256": "22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed",
+    "club_editions": [
+      {
+        "club_id": "corinthians",
+        "schedule_label": "Corinthians",
+        "pair_position_in_source": 1,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "internacional",
+        "schedule_label": "Internacional",
+        "pair_position_in_source": 1,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "palmeiras",
+        "schedule_label": "Palmeiras",
+        "pair_position_in_source": 2,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "coritiba",
+        "schedule_label": "Coritiba",
+        "pair_position_in_source": 2,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santo_andre",
+        "schedule_label": "Santo André",
+        "pair_position_in_source": 3,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "botafogo",
+        "schedule_label": "Botafogo",
+        "pair_position_in_source": 3,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "athletico_pr",
+        "schedule_label": "Atlético/PR",
+        "pair_position_in_source": 4,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "vitoria",
+        "schedule_label": "Vitória",
+        "pair_position_in_source": 4,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio",
+        "schedule_label": "Grêmio",
+        "pair_position_in_source": 5,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "santos",
+        "schedule_label": "Santos",
+        "pair_position_in_source": 5,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "fluminense",
+        "schedule_label": "Fluminense",
+        "pair_position_in_source": 6,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sao_paulo",
+        "schedule_label": "São Paulo",
+        "pair_position_in_source": 6,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "goias",
+        "schedule_label": "Goiás",
+        "pair_position_in_source": 7,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "nautico",
+        "schedule_label": "Náutico",
+        "pair_position_in_source": 7,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "sport",
+        "schedule_label": "Sport Recife",
+        "pair_position_in_source": 8,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "gremio_barueri",
+        "schedule_label": "Barueri",
+        "pair_position_in_source": 8,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "cruzeiro",
+        "schedule_label": "Cruzeiro",
+        "pair_position_in_source": 9,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "flamengo",
+        "schedule_label": "Flamengo",
+        "pair_position_in_source": 9,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "avai",
+        "schedule_label": "Avaí",
+        "pair_position_in_source": 10,
+        "played_in_archived_table": 38
+      },
+      {
+        "club_id": "atletico_mg",
+        "schedule_label": "Atlético/MG",
+        "pair_position_in_source": 10,
+        "played_in_archived_table": 38
+      }
+    ],
+    "identity_candidates_scoped_to_edition": [
+      "gremio_barueri",
+      "nautico",
+      "santo_andre"
+    ]
+  },
+  "b2008_to_a2009": [
+    {
+      "club_id": "corinthians",
+      "position_in_archive": 1,
+      "points_in_archive": 85,
+      "played": 38
+    },
+    {
+      "club_id": "santo_andre",
+      "position_in_archive": 2,
+      "points_in_archive": 68,
+      "played": 38
+    },
+    {
+      "club_id": "avai",
+      "position_in_archive": 3,
+      "points_in_archive": 67,
+      "played": 38
+    },
+    {
+      "club_id": "gremio_barueri",
+      "position_in_archive": 4,
+      "points_in_archive": 63,
+      "played": 38
+    }
+  ],
+  "b2009_to_a2010": [
+    {
+      "club_id": "vasco",
+      "position_in_archive": 1,
+      "points_in_archive": 76,
+      "played": 38
+    },
+    {
+      "club_id": "guarani",
+      "position_in_archive": 2,
+      "points_in_archive": 69,
+      "played": 38
+    },
+    {
+      "club_id": "ceara",
+      "position_in_archive": 3,
+      "points_in_archive": 68,
+      "played": 38
+    },
+    {
+      "club_id": "atletico_go",
+      "position_in_archive": 4,
+      "points_in_archive": 65,
+      "played": 38
+    }
+  ],
+  "a2008_to_b2009": [
+    {
+      "club_id": "figueirense",
+      "position_in_archive": 17,
+      "points_in_archive": 44
+    },
+    {
+      "club_id": "vasco",
+      "position_in_archive": 18,
+      "points_in_archive": 40
+    },
+    {
+      "club_id": "portuguesa",
+      "position_in_archive": 19,
+      "points_in_archive": 38
+    },
+    {
+      "club_id": "ipatinga",
+      "position_in_archive": 20,
+      "points_in_archive": 35
+    }
+  ],
+  "a2009_to_b2010": [
+    {
+      "club_id": "coritiba",
+      "position_in_archive": 17,
+      "points_in_archive": 45
+    },
+    {
+      "club_id": "santo_andre",
+      "position_in_archive": 18,
+      "points_in_archive": 41
+    },
+    {
+      "club_id": "nautico",
+      "position_in_archive": 19,
+      "points_in_archive": 38
+    },
+    {
+      "club_id": "sport",
+      "position_in_archive": 20,
+      "points_in_archive": 31
+    }
+  ],
+  "source_field_discrepancies": [
+    {
+      "year": 2008,
+      "club_id": "vasco",
+      "field": "played",
+      "fgf_printed": 18,
+      "rsssf_archived": 38,
+      "affects_presence": false,
+      "fgf_printed_wdl_sum": 38
+    }
+  ]
+}
