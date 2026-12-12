@@ -13,13 +13,13 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
     def test_context_separates_foreign_clubs_without_promotion(self):
         data = build_semifinal_review()
         self.assertEqual((data["ties_documented"], data["external_context_ties"],
-                          data["brazilian_eliminations_documented"]), (54, 45, 17))
+                          data["brazilian_eliminations_documented"]), (62, 53, 18))
         self.assertEqual(data["approved_results"], 0)
         self.assertIs(data["ranking_authorized"], False)
         self.assertEqual(
             [(e["year"], [t["eliminated"] for t in e["ties"] if isinstance(t["eliminated"], str)])
              for e in data["editions"]],
-            [(1999, []), (2000, ["corinthians"]), (2001, ["palmeiras"]), (2002, ["gremio"]),
+            [(1995, []), (1996, ["gremio"]), (1997, []), (1998, []), (1999, []), (2000, ["corinthians"]), (2001, ["palmeiras"]), (2002, ["gremio"]),
              (2003, []), (2004, ["sao_paulo"]), (2005, []), (2006, []),
              (2007, ["santos"]), (2008, []), (2009, ["gremio"]), (2010, ["sao_paulo"]),
              (2011, []), (2012, ["santos"]), (2013, []), (2014, []), (2015, ["internacional"]), (2016, ["sao_paulo"]), (2017, []), (2018, ["gremio", "palmeiras"]), (2019, ["gremio"]), (2020, []), (2021, ["atletico_mg"]), (2022, ["palmeiras"]),
@@ -29,7 +29,18 @@ class LibertadoresSemifinalDocumentaryTest(TestCase):
         self.assertEqual(historic[2011][1]["away_goals_tiebreak"]["winner_home_leg"], 1)
         self.assertEqual(historic[2013][0]["penalties"], [3, 2])
         self.assertEqual(historic[2014][1]["winner"], {"name": "Nacional", "country": "PY"})
-        self.assertEqual(data["editions"][24]["ties"][1]["penalties"], [4, 2])
+        self.assertEqual(historic[2023][1]["penalties"], [4, 2])
+
+    def test_1995_1998_finalists_and_shootouts(self):
+        historic = {e["year"]: e["ties"] for e in build_semifinal_review()["editions"]}
+        for year, index, aggregate, penalties in (
+                (1995, 1, [1, 1], [8, 7]), (1997, 0, [3, 3], [4, 1]),
+                (1998, 1, [2, 2], [4, 3])):
+            self.assertEqual(historic[year][index]["aggregate"], aggregate)
+            self.assertEqual(historic[year][index]["penalties"], penalties)
+        self.assertEqual(historic[1998][1]["winner"], {"name": "Barcelona SC", "country": "EC"})
+        self.assertEqual(historic[2017][1]["eliminated"],
+                         {"name": "Barcelona de Guayaquil", "country": "EC"})
 
     def test_rejects_fake_identity_advance_duplicates_and_wrong_penalty(self):
         ledger = json.loads((ROOT / PATH).read_text())
