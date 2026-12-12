@@ -18,6 +18,14 @@ CBF_2014 = {
 }
 STJ_THEME = "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=794&cod_tema_inicial=794&novaConsulta=true&tipo_pesquisa=T"
 STJ_RETROSPECTIVE = "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-06-10_06-57_Dos-campos-aos-tribunais-o-futebol-sob-a-otica-do-STJ.aspx"
+# Fontes primárias conferidas nas páginas indicadas; os PDFs não são redistribuídos.
+STJD_CASES = (
+    ("Portuguesa", "320/2013", "acordao", 1, None,
+     "f474fb9801e6b1cef89871b083cb4981", "fb3e7b22aace60ad3f04ee65f35dcf32743234ac377f7f74cf559cc6061e4abf"),
+    ("Flamengo", "319/2013", "relatorio_e_voto_do_relator", 6, 32,
+     "9e220f2bf43492208cc6f8989c8a7f81", "3575ba9b5bcc8933ae7adddb031bd116e7bcbe29234d84777a96dbca5226294c"),
+)
+CBF_MATCH_372 = "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2013/flamengo-x-cruzeiro-esporte-clube/800688?view=escalacao"
 ROUND = re.compile(r"Round (\d+)")
 MATCH = re.compile(r"^(.+?)\s{2,}(\d+)-(\d+)\s{2,}(.+?)(?:\s{2,}\[.+\])?$")
 CORRECTION_KEY = (13, "Fluminense", "Flamengo")
@@ -109,6 +117,9 @@ def build_administrative_review(root=ROOT):
                    if standings[club].points != p}
     if differences != EXPECTED_DEDUCTIONS:
         raise ValueError("As diferenças de pontos não coincidem com as sanções de 2013")
+    case_match = (38, "Flamengo", "Cruzeiro", 1, 1)
+    if fixtures.count(case_match) != 1:
+        raise ValueError("O jogo 372 não corresponde ao jogo da rodada 38 reconciliado")
     return {
         "year": 2013, "status": "documentary_research_only",
         "archive_member": MEMBER, "archive_sha256": digest,
@@ -125,6 +136,19 @@ def build_administrative_review(root=ROOT):
             "documented_deduction": differences.get(club, 0),
         } for club in ("Flamengo", "Portuguesa", "Fluminense")],
         "sanction_evidence": [STJ_THEME, STJ_RETROSPECTIVE],
+        "primary_sanction_documents": [
+            {"club": club, "process": process, "document_type": document_type,
+             "penalty_page": page, "appeal_vote_page": vote_page,
+             "source_url": f"https://conteudo.cbf.com.br/cdn/stjd/acordao/{file_id}.pdf",
+             "sha256": digest, "deduction": differences[club]}
+            for club, process, document_type, page, vote_page, file_id, digest in STJD_CASES
+        ],
+        "flamengo_case_round_discrepancy": {
+            "process": "319/2013", "complaint_report_page": 2, "mentioned_round": 39,
+            "cbf_round": case_match[0], "cbf_match_number": 372,
+            "cbf_score": list(case_match[3:]), "source_url": CBF_MATCH_372,
+            "calendar_changed": False,
+        },
         "observed_2014_divisions": {club: {"division": division, "source_url": url}
                                     for club, (division, url) in CBF_2014.items()},
         "counterfactual_standings": None, "relegation_decisions": [],
