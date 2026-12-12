@@ -163,35 +163,77 @@ def _overlay(previous, report):
 def build_review(*, root=ROOT):
     prior = _overlay(prior_review(root=root), participation_review(root=root))
     with ZipFile(root / ARCHIVE) as bundle:
-        return _with_group_cd_evidence(prior, bundle.read("br1976.bin"))
+        return _with_1976_evidence(prior, bundle.read("br1976.bin"))
 
 
 _ARCHIVE_1976_HASH = "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e"
-_MATCHES_CD = {
-    "C": ("Aug 29", ("Remo", "2", "0", "Ceará"),
-          "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07465.pdf#page=7",
-          "c8bd49f00836bcbdd1b7a68b36ff8c709e829eff3fc4e1b56178b053092138b4",
-          "contemporary_fixture_city"),
-    "D": ("Sep 16", ("Operário", "5", "3", "Goiânia"),
-          "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07479.pdf#page=9",
-          "4a0187faa37dff6f74180f224a6574665b87f106b8413cc640b46bcd64563d95",
-          "contemporary_result"),
+_OPENING_PAPER = "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07465.pdf#page=7"
+_OPENING_SHA = "c8bd49f00836bcbdd1b7a68b36ff8c709e829eff3fc4e1b56178b053092138b4"
+_SECOND_PAPER = "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07466.pdf#page=7"
+_SECOND_SHA = "3904e5adc1597df00a32365e1dfaf3187af0e34bbf2ce89a8f77f88ae8c59fe4"
+_MATCHES_1976 = {
+    **{
+        fixture[0]: (group, "Aug 29", fixture, _OPENING_PAPER, _OPENING_SHA,
+                     "contemporary_fixture_city" if fixture[0] == "Remo" else "contemporary_fixture_listing")
+        for group, fixture in (
+            ("B", ("Confiança", "2", "1", "Portuguesa")),
+            ("C", ("Rio Negro", "0", "3", "Guarani")),
+            ("C", ("Remo", "2", "0", "Ceará")),
+            ("E", ("Fluminense-BA", "0", "0", "CSA")),
+            ("E", ("Treze", "0", "2", "CRB")),
+            ("E", ("Botafogo-PB", "1", "0", "Vitória")),
+            ("F", ("Sampaio Corrêa", "0", "0", "Flamengo-PI")),
+        )
+    },
+    "Rio Branco": ("A", "Sep 1", ("Rio Branco", "1", "4", "Grêmio"),
+                   _SECOND_PAPER, _SECOND_SHA, "contemporary_fixture_listing"),
+    "Uberaba": ("B", "Sep 1", ("Uberaba", "0", "0", "Atlético-PR"),
+                _SECOND_PAPER, _SECOND_SHA, "contemporary_fixture_listing"),
+    "Americano": ("D", "Sep 5", ("Americano", "3", "2", "Mixto"),
+                  _SECOND_PAPER, _SECOND_SHA, "contemporary_fixture_city"),
+    "Operário": ("D", "Sep 16", ("Operário", "5", "3", "Goiânia"),
+                 "https://hemeroteca-pdf.bn.gov.br/098086/per098086_1976_07479.pdf#page=9",
+                 "4a0187faa37dff6f74180f224a6574665b87f106b8413cc640b46bcd64563d95",
+                 "contemporary_result"),
 }
-_ROWS_CD = {
+_FIXTURE_HOME = {"Goiânia": "Operário", "CRB": "Treze", "Flamengo-PI": "Sampaio Corrêa"}
+_ROWS_1976 = {
     "Remo": ("Clube do Remo", "Belém-SP", "SP", "Remo", "C", "remo",
              "https://clubedoremo.com.br/contato"),
     "Operário": ("Operário FC", "Campo Grande-MT", "MT", "Operário/CG-MT", "D", "operario_campo_grande",
                  "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20041"),
     "Goiânia": ("Goiânia EC", "GO", "GO", "Goiânia", "D", "goiania",
                 "https://www.fgf.esp.br/media/downloads/374345.pdf#page=1"),
+    "Rio Branco": ("Rio Branco AC", "Cariacica-ES", "ES", "Rio Branco-ES", "A", "rio_branco_es",
+                   "https://site.riobrancoes.com.br/historia/"),
+    "Confiança": ("AD Confiança", "Aracaju-SE", "SE", "Confiança", "B", "confianca",
+                  "https://fsf-se.com.br/clubes/confianca/"),
+    "Uberaba": ("Uberaba SC", "MG", "MG", "Uberaba", "B", "uberaba",
+                "https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1"),
+    "Rio Negro": ("A Rio Negro Clube", "Manaus-AM", "AM", "Rio Negro", "C", "rio_negro_am",
+                  "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2013/4511/lei_n_1795_de_13_nov_2013_.pdf#page=1"),
+    "Americano": ("Americano FC", "Campos-RJ", "RJ", "Americano", "D", "americano_campos",
+                  "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053"),
+    "Fluminense-BA": ("Fluminense FC", "Feira de Santana-BA", "BA", "Fluminense-BA", "E", "fluminense_feira",
+                      "https://fbf.org.br/noticias/detalhe/11502"),
+    "Botafogo-PB": ("Botafogo FC", "João Pessoa-PB", "PB", "Botafogo-PB", "E", "botafogo_pb",
+                    "https://sapl3.al.pb.leg.br/media/sapl/public/sessaoplenaria/926/ata/926_ata_sessao.pdf#page=7"),
+    "Treze": ("Treze FC", "Campina Grande-PB", "PB", "Treze", "E", "treze",
+              "https://trezefc.com.br/contato/"),
+    "CRB": ("Clube de Regatas Brasil - CRB", "Maceió-AL", "AL", "CRB", "E", "crb",
+            "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao"),
+    "Sampaio Corrêa": ("Sampaio Corrêa FC", "São Luís-MA", "MA", "Sampaio Corrêa", "F", "sampaio_correa",
+                        "https://www.sampaiocorreafc.com.br/historia/"),
+    "Flamengo-PI": ("EC Flamengo", "Teresina-PI", "PI", "Flamengo-PI", "F", "flamengo_pi",
+                    "https://www.ffp-pi.com.br/noticias/v/956"),
 }
 
 
-def _with_group_cd_evidence(prior, raw):
-    """Vincula só três ocorrências de 1976; não corrige a geografia do acervo."""
+def _with_1976_evidence(prior, raw):
+    """Confronta os últimos 14 candidatos de 1976 sem reescrever o roster."""
     if (prior["proposed_count"], prior["approved_results"], prior["ranking_authorized"],
             sha256(raw).hexdigest()) != (31, 0, False, _ARCHIVE_1976_HASH):
-        raise ValueError("Base do lote C/D de 1976 divergente")
+        raise ValueError("Base do fechamento de 1976 divergente")
     group = date = None
     matches = Counter()
     for line in _archive_lines(raw):
@@ -199,43 +241,49 @@ def _with_group_cd_evidence(prior, raw):
             group, date = line.removeprefix("Group "), None
         elif match := DATE.fullmatch(line):
             date = match[1]
-        elif group in _MATCHES_CD and (match := GAME.fullmatch(line)):
-            if (date, match.groups()) == _MATCHES_CD[group][:2]:
-                matches[group] += 1
-    if matches != {"C": 1, "D": 1}:
-        raise ValueError("Partida C/D divergente ou repetida")
+        elif match := GAME.fullmatch(line):
+            home = match[1]
+            if home in _MATCHES_1976 and (group, date, match.groups()) == _MATCHES_1976[home][:3]:
+                matches[home] += 1
+    if matches != dict.fromkeys(_MATCHES_1976, 1):
+        raise ValueError("Partida de 1976 divergente ou repetida")
 
     rows, seen = [], set()
     fields = ("source_name", "source_location", "source_uf", "source_table_name", "source_group")
     for original in prior["rows"]:
         row = dict(original)
         label = row["game_label"]
-        if row["year"] == 1976 and label in _ROWS_CD:
-            *coordinates, candidate, anchor = _ROWS_CD[label]
+        if row["year"] == 1976 and label in _ROWS_1976:
+            *coordinates, candidate, anchor = _ROWS_1976[label]
             if (tuple(row[k] for k in fields) != tuple(coordinates)
                     or row["edition_id"] != "brasileirao:1976" or row["evidence_id"] != "rsssf-a-1976"
                     or row["archived_sha256"] != _ARCHIVE_1976_HASH
                     or row["club_id"] is not None or row["club_id_candidate"] is not None
                     or row["approved"] is not False or label in seen):
-                raise ValueError("Identidade C/D de 1976 divergente ou ocupada")
+                raise ValueError("Identidade de 1976 divergente ou ocupada")
             if label == "Remo" and (row.get("identity_context_uf"), row.get("identity_context_source_url")) != ("PA", anchor):
                 raise ValueError("Divergência de UF do Remo sem contexto separado")
-            date, fixture, url, digest, kind = _MATCHES_CD[row["source_group"]]
+            group, date, fixture, url, digest, kind = _MATCHES_1976[_FIXTURE_HOME.get(label, label)]
+            if row["source_group"] != group or label not in (fixture[0], fixture[3]):
+                raise ValueError("Partida sem identidade no grupo de 1976")
             row.update(club_id_candidate=candidate, identity_method="exact_edition_group_fixture_corroborated",
                        identity_anchor_url=anchor, contemporary_fixture_evidence={
                            "archive_date": date, "home": fixture[0], "away": fixture[3],
                            "url": url, "sha256": digest, "role": kind})
             if label == "Operário":
                 row["historical_jurisdiction_evidence_url"] = MATO_GROSSO_DIVISION
+            if label == "Rio Branco":
+                row["identity_fixture_corroboration_url"] = (
+                    "https://gremio.net/noticias/detalhes/27696/delegacao-gremista-recebida-com-muita-festa-no-espirito-santo-")
             seen.add(label)
         rows.append(row)
     canonical = {r["club_id"] for r in rows if r["club_id"] is not None}
     candidates = [(r["edition_id"], r["club_id_candidate"]) for r in rows if r["club_id_candidate"] is not None]
-    if (seen != _ROWS_CD.keys() or len(candidates) != 34 or len(set(candidates)) != len(candidates)
+    if (seen != _ROWS_1976.keys() or len(candidates) != 45 or len(set(candidates)) != len(candidates)
             or canonical & {candidate for _, candidate in candidates}):
-        raise ValueError("Cobertura ou segregação C/D de 1976 divergente")
-    return {**prior, "rows": rows, "proposed_count": 34, "remaining_unproposed_count": 20,
-            "proposed_by_year": {1975: 12, 1976: 22}}
+        raise ValueError("Cobertura ou segregação de 1976 divergente")
+    return {**prior, "rows": rows, "proposed_count": 45, "remaining_unproposed_count": 9,
+            "proposed_by_year": {1975: 12, 1976: 33}}
 
 
 if __name__ == "__main__":
