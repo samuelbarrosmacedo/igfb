@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "scope": "serie_a_documentary_presence_2018_2019",
+  "total": 40,
+  "approved_results": 0,
+  "eligibility_decided": false,
+  "ranking_authorized": false,
+  "divergence_note": "CONFRONTO_PRESENCAS_SERIE_A_2018_2019.md",
+  "editions": [
+    {
+      "year": 2018,
+      "edition_id": "brasileirao:2018",
+      "reference_source": {
+        "url": "https://www.rsssfbrasil.com/tablesae/br2018.htm",
+        "evidence_id": "rsssf-a-2018",
+        "sha256": "95c0dcfd08a499091abe1470518f8b3884a4505f01dd1f2fdc2a134523542329",
+        "digest_scope": "archived_original_bytes"
+      },
+      "corroborating_source": {
+        "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2018",
+        "source_kind": "normalized_name_and_games_only",
+        "rows": [
+          [
+            "palmeiras",
+            "Palmeiras",
+            38
+          ],
+          [
+            "flamengo",
+            "Flamengo",
+            38
+          ],
+          [
+            "internacional",
+            "Internacional",
+            38
+          ],
+          [
+            "gremio",
+            "Grêmio",
+            38
+          ],
+          [
+            "sao_paulo",
+            "São Paulo",
+            38
+          ],
+          [
+            "atletico_mg",
+            "Atlético",
+            38
+          ],
+          [
+            "athletico_pr",
+            "Athletico Paranaense",
+            38
+          ],
+          [
+            "cruzeiro",
+            "Cruzeiro",
+            38
+          ],
+          [
+            "botafogo",
+            "Botafogo",
+            38
+          ],
+          [
+            "santos",
+            "Santos",
+            38
+          ],
+          [
+            "bahia",
+            "Bahia",
+            38
+          ],
+          [
+            "fluminense",
+            "Fluminense",
+            38
+          ],
+          [
+            "corinthians",
+            "Corinthians",
+            38
+          ],
+          [
+            "chapecoense",
+            "Chapecoense",
+            38
+          ],
+          [
+            "ceara",
+            "Ceará",
+            38
+          ],
+          [
+            "vasco",
+            "Vasco da Gama",
+            38
+          ],
+          [
+            "america_mg",
+            "America Fc",
+            38
+          ],
+          [
+            "sport",
+            "Sport",
+            38
+          ],
+          [
+            "vitoria",
+            "Vitória",
+            38
+          ],
+          [
+            "parana",
+            "Paraná",
+            38
+          ]
+        ]
+      },
+      "club_ids": [
+        "america_mg",
+        "athletico_pr",
+        "atletico_mg",
+        "bahia",
+        "botafogo",
+        "ceara",
+        "chapecoense",
+        "corinthians",
+        "cruzeiro",
+        "flamengo",
+        "fluminense",
+        "gremio",
+        "internacional",
+        "palmeiras",
+        "parana",
+        "santos",
+        "sao_paulo",
+        "sport",
+        "vasco",
+        "vitoria"
+      ]
+    },
+    {
+      "year": 2019,
+      "edition_id": "brasileirao:2019",
+      "reference_source": {
+        "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2019",
+        "evidence_id": "cbf-a-final-2019",
+        "sha256": "dbe1a1d85ce7a7976234bd0ff9f3bc1527264280178a6c8a424f509762aa9a71",
+        "digest_scope": "normalized_transcription_not_publisher_bytes"
+      },
+      "corroborating_source": {
+        "url": "https://www.rsssf.org/tablesb/braz2019.html",
+        "source_kind": "normalized_name_and_games_only",
+        "observed_source_sha256": "e7fb8c47aec9940215fa0fa37824fe8ffdf3b45ee55eb686309b5e0fd209b751",
+        "rows": [
+          [
+            "flamengo",
+            "Flamengo",
+            38
+          ],
+          [
+            "santos",
+            "Santos",
+            38
+          ],
+          [
+            "palmeiras",
+            "Palmeiras",
+            38
+          ],
+          [
+            "gremio",
+            "Grêmio",
+            38
+          ],
+          [
+            "athletico_pr",
+            "Athletico/PR",
+            38
+          ],
+          [
+            "sao_paulo",
+            "São Paulo",
+            38
+          ],
+          [
+            "internacional",
+            "Internacional",
+            38
+          ],
+          [
+            "corinthians",
+            "Corinthians",
+            38
+          ],
+          [
+            "fortaleza",
+            "Fortaleza",
+            38
+          ],
+          [
+            "goias",
+            "Goiás",
+            38
+          ],
+          [
+            "bahia",
+            "Bahia",
+            38
+          ],
+          [
+            "vasco",
+            "Vasco da Gama",
+            38
+          ],
+          [
+            "atletico_mg",
+            "Atlético/MG",
+            38
+          ],
+          [
+            "fluminense",
+            "Fluminense",
+            38
+          ],
+          [
+            "botafogo",
+            "Botafogo",
+            38
+          ],
+          [
+            "ceara",
+            "Ceará",
+            38
+          ],
+          [
+            "cruzeiro",
+            "Cruzeiro",
+            38
+          ],
+          [
+            "csa",
+            "CSA",
+            38
+          ],
+          [
+            "chapecoense",
+            "Chapecoense",
+            38
+          ],
+          [
+            "avai",
+            "Avaí",
+            38
+          ]
+        ]
+      },
+      "club_ids": [
+        "athletico_pr",
+        "atletico_mg",
+        "avai",
+        "bahia",
+        "botafogo",
+        "ceara",
+        "chapecoense",
+        "corinthians",
+        "cruzeiro",
+        "csa",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "goias",
+        "gremio",
+        "internacional",
+        "palmeiras",
+        "santos",
+        "sao_paulo",
+        "vasco"
+      ]
+    }
+  ]
+}
