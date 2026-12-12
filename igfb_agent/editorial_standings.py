@@ -47,7 +47,8 @@ def build_standings():
             ref = links[year, i]
             assert ref["source_club"] == row["source_club"] and ref["approved"] is False
             cid = ref["club_id_candidate"]
-            # Do not turn a proposed identity into a catalog link.
+            # A ficha deve existir para abrir na consulta. Isso não muda
+            # o estado do candidato usado na revisão esportiva.
             cid = cid if cid in clubs and cid not in COPA_FINAL_CATALOG_ONLY else None
             name = clubs[cid] if cid else row["source_club"]
             items.append([i, name, cid, row["points"], row["played"], row["goals_for"] - row["goals_against"]])

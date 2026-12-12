@@ -5,6 +5,7 @@ from pathlib import Path
 
 from . import m07_documentary_summary as historical
 from .lower_division_descent_pilot import build_pilot
+from .serie_a_identity_review import SERIE_A_EDITORIAL_ONLY
 
 ROOT = Path(__file__).resolve().parents[1]
 OVERLAYS = ("71", "75", "77", "79", "88", "91", "97", "01")
@@ -78,7 +79,7 @@ def build_queue():
         options = EXPECTED.get(key, ())
         if len(options) > 1:
             status = "colisão interna"
-        elif options and options[0] in registered:
+        elif options and options[0] in registered and options[0] not in SERIE_A_EDITORIAL_ONLY:
             status = "ID no catálogo"
             if registered[options[0]].get("state") not in (r["uf"], None):
                 raise ValueError(f"UF incompatível no catálogo: {key!r}")
@@ -93,7 +94,9 @@ def build_queue():
             if card is None or card.get("state") != r["uf"] or not card.get("identity_source_ids"):
                 raise ValueError(f"Ficha editorial incompatível: {key!r}")
             status = "ficha editorial nova"
-        disambiguation = None
+        disambiguation = ("Ficha de consulta publicada à parte; vínculo esportivo permanece candidato."
+                          if len(options) == 1 and options[0] in SERIE_A_EDITORIAL_ONLY
+                          and options[0] in registered else None)
         profile = PROFILE.get(key)
         if profile:
             division, year, cbf_id = profile

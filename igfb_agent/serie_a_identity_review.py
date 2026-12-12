@@ -155,13 +155,17 @@ CATALOG_REGISTERED_FROM_PROPOSAL = frozenset({
 # Clubes admitidos apenas para a consulta editorial não mudam os
 # retratos documentais históricos de identidade ainda não homologada.
 COPA_FINAL_CATALOG_ONLY = frozenset({"brasiliense", "santo_andre", "paulista_jundiai", "figueirense"})
-CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY
+# Estas três fichas podem abrir na consulta moderna, mas não mudam os
+# estados de identidade usados na validação de resultados históricos.
+SERIE_A_EDITORIAL_ONLY = frozenset({"nautico", "paysandu", "santa_cruz"})
+CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = (
+    CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY | SERIE_A_EDITORIAL_ONLY
+)
 
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
-    # These four are published for Copa consultation, not an identity
-    # decision on any particular Série A occurrence.
-    club_ids = set(club_ids) - COPA_FINAL_CATALOG_ONLY
+    # Fichas de consulta não são decisões sobre ocorrências esportivas.
+    club_ids = set(club_ids) - COPA_FINAL_CATALOG_ONLY - SERIE_A_EDITORIAL_ONLY
     index = _alias_index(club_ids, CATALOG_ALIASES)
     proposals = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
     proposal_ids = set(proposals)

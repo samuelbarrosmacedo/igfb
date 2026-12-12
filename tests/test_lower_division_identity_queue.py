@@ -16,6 +16,8 @@ class LowerDivisionIdentityQueueTest(unittest.TestCase):
                           "ficha editorial nova": 7})
         by_name = {r["club"]: r for r in rows}
         self.assertEqual(by_name["Guarani"]["options"], ("guarani",))
+        self.assertEqual(by_name["Paysandu"]["status"], "proposta interna")
+        self.assertIn("vínculo esportivo permanece candidato", by_name["Paysandu"]["note"])
         self.assertEqual(by_name["Sampaio Corrêa"]["options"], ("sampaio_correa", "sampaio_correa_ma"))
         self.assertEqual(by_name["São José"]["uf"], "RS")
         self.assertEqual(by_name["São José"]["options"], ())
