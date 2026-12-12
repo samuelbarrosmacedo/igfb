@@ -1,0 +1,91 @@
+"""Audit the existing final-result acceptance loaders as one inventory, without scoring."""
+from collections import Counter
+from importlib import import_module
+import json
+
+from .copa_do_brasil_documentary_coverage import LOADERS
+from .copa_do_brasil_historical_result_overlay import load_overlay
+from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
+from .m07_documentary_summary import CUP_RANGES
+from .public_export import build_public_data
+from .serie_a_acceptance import ROOT, load_accepted_champions
+from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
+from .world_champion_acceptance import load_accepted_world_titles
+
+SCOPES = {"brasileirao", "libertadores", "copa_do_brasil"}
+OUTCOMES = {"champion", "runner_up"}
+
+
+def _key(row):
+    return row.edition_id, row.club, row.outcome
+
+
+def audit_batch(published, internal, catalogue):
+    published, internal = tuple(published), tuple(internal)
+    all_rows = published + internal
+    for row in all_rows:
+        if (row.approved is not True or row.competition not in SCOPES
+                or row.outcome not in OUTCOMES or not 1971 <= row.year <= 2025
+                or row.edition_id != f"{row.competition}:{row.year}"
+                or row.club not in catalogue or not row.evidence_id
+                or (row.competition == "brasileirao" and row.year == 1987)):
+            raise ValueError("Registro fora do aceite canônico auditado")
+    if any(row.competition != "brasileirao" or row.outcome != "champion" for row in published):
+        raise ValueError("Escopo público deve conter apenas os campeões da Série A")
+    if any(row.competition == "brasileirao" and row.outcome != "runner_up" for row in internal):
+        raise ValueError("A trilha interna da Série A deste inventário deve conter apenas vices")
+    if len({_key(r) for r in all_rows}) != len(all_rows):
+        raise ValueError("Resultado repetido entre lotes, inclusive com evidência diferente")
+    if len({(r.edition_id, r.outcome) for r in all_rows}) != len(all_rows):
+        raise ValueError("Mais de um clube para a mesma colocação da edição")
+    if len({(r.edition_id, r.club) for r in all_rows}) != len(all_rows):
+        raise ValueError("Mesmo clube em colocações incompatíveis na edição")
+    champion_editions = {r.edition_id for r in published}
+    if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
+        raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
+    return {
+        "published_approved": len(published),
+        "internal_approved": len(internal),
+        "unique_canonical_rows": len(all_rows),
+        "unique_edition_ids": len({r.edition_id for r in all_rows}),
+        "internal_by_competition": dict(sorted(Counter(r.competition for r in internal).items())),
+    }
+
+
+def build_audit():
+    root = ROOT
+    clubs = json.loads((root / "config/observatory.json").read_text(encoding="utf-8"))["clubs"]
+    ids = {club["id"] for club in clubs}
+    published = load_accepted_champions(root)
+    internal = list(load_documentary_accepted_runner_ups(root))
+    for a, b in CUP_RANGES:
+        name = f"libertadores_{a}_{b}_final_acceptance"
+        loader = getattr(import_module(f".{name}", __package__),
+                         f"load_documentary_accepted_libertadores_{a}_{b}")
+        internal.extend(loader(root))
+    internal.extend(load_documentary_accepted_libertadores_finals(root))
+    internal.extend(row for load in LOADERS for row in load(root))
+    report = audit_batch(published, internal, ids)
+    overlay = load_overlay(root)
+    worlds = load_accepted_world_titles(root)
+    held = {(r["edition_id"], r["outcome"]) for r in overlay}
+    registered = {(r.edition_id, r.outcome) for r in internal if r.competition == "copa_do_brasil"}
+    if held & registered or len(held) != len(overlay):
+        raise ValueError("Sobreposição entre a trilha histórica isolada e as finais canônicas")
+    # Observa a saída pública existente. Não gera uma saída com o lote interno.
+    public = build_public_data(current_year=2026)
+    observations = {(r["id"], r["champion"]["club_id"], "champion") for r in public["editions.json"]["editions"]
+                    if r["champion"] is not None}
+    if observations != {_key(row) for row in published} or public["manifest.json"]["approved_results"] != len(published):
+        raise ValueError("A publicação diverge dos campeões homologados")
+    rank = public["ranking.json"]
+    if rank["ranking"] or rank["publication_authorized"] is not False:
+        raise ValueError("O ensaio não autoriza ranking")
+    return {**report, "held_historical_cup_rows": len(overlay),
+            "held_historical_cup_editions": len({r["edition_id"] for r in overlay}),
+            "world_documentary_rows_outside_registry_batch": len(worlds),
+            "new_approvals": 0, "ranking_authorized": False}
+
+
+if __name__ == "__main__":
+    print(json.dumps(build_audit(), ensure_ascii=False, indent=2))
