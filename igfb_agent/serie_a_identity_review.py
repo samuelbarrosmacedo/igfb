@@ -159,6 +159,7 @@ COPA_FINAL_CATALOG_ONLY = frozenset({"brasiliense", "santo_andre", "paulista_jun
 # estados de identidade usados na validação de resultados históricos.
 SERIE_A_EDITORIAL_ONLY = frozenset({
     "nautico", "paysandu", "santa_cruz", "america_rn", "gremio_barueri", "ipatinga", "joinville", "abc_rn", "ferroviaria_sp", "volta_redonda",
+    "operario_pr", "sampaio_correa_ma", "londrina",
 })
 CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = (
     CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY | SERIE_A_EDITORIAL_ONLY

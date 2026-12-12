@@ -914,6 +914,45 @@
       "identity_source_ids": [
         "cbf-volta-redonda-consulta"
       ]
+    },
+    {
+      "id": "operario_pr",
+      "name": "Operário Ferroviário",
+      "official_name": "Operário Ferroviário Esporte Clube",
+      "abbreviation": "OPE",
+      "state": "PR",
+      "city": "Ponta Grossa",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "operario-pr-clube"
+      ]
+    },
+    {
+      "id": "sampaio_correa_ma",
+      "name": "Sampaio Corrêa",
+      "official_name": "Sampaio Corrêa Futebol Clube",
+      "abbreviation": "SAM",
+      "state": "MA",
+      "city": "São Luís",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "sampaio-ma-clube"
+      ]
+    },
+    {
+      "id": "londrina",
+      "name": "Londrina",
+      "official_name": "Londrina Esporte Clube SAF",
+      "abbreviation": "LON",
+      "state": "PR",
+      "city": "Londrina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "londrina-fpf-consulta"
+      ]
     }
   ],
   "competitions": [
@@ -1637,6 +1676,27 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/20065",
       "publisher": "CBF",
       "note": "Ficha esportiva de consulta para Volta Redonda/RJ. Identidade e sede: https://www.fferj.com.br/clubes/volta-redonda-fc. Não promove ocorrências históricas nem autoriza pontos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "operario-pr-clube",
+      "url": "https://www.operarioferroviario.com.br/wp-content/uploads/2024/02/Estatuto-OFEC.pdf#page=1",
+      "publisher": "Operário Ferroviário Esporte Clube",
+      "note": "Consulta editorial de Ponta Grossa-PR. Fora de Operário-MS e Ferroviário-CE; não altera vínculos históricos.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "sampaio-ma-clube",
+      "url": "https://www.sampaiocorreafc.com.br/transparencia/",
+      "publisher": "Sampaio Corrêa Futebol Clube",
+      "note": "Consulta editorial para o Sampaio Corrêa de São Luís-MA, não o clube de Saquarema-RJ. Chaves históricas preservadas.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "londrina-fpf-consulta",
+      "url": "https://federacaopr.com.br/noticias/fpf/ato-da-presidencia-no-17-2025/",
+      "publisher": "Federação Paranaense de Futebol",
+      "note": "Consulta editorial da equipe de Londrina-PR; a filiação esportiva não altera vínculos históricos nem funde pessoas jurídicas.",
       "checked_on": "2026-12-12"
     }
   ],

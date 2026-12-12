@@ -1,0 +1,226 @@
+{
+  "status": "observed_not_accepted",
+  "seasons": [
+    {
+      "year": 2022,
+      "scope": "only_sporting_continuity_not_legal_entity",
+      "rsssf_src": "https://rsssf.org/tablesb/braz2022.html",
+      "author": "RSSSF Brazil",
+      "source_sha256": "246c0b8b98eaa570418e87ba70e338208898910d4136206997e047a23e2a3919",
+      "cbf_b": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2022",
+      "cbf_b_sha256": "350a91493fba7fabed5df9356f5ee0768e94bc8d7c6218166712ef74da928971",
+      "cbf_c": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2023/1673",
+      "cbf_c_sha256": "e9dc41afca71c4fdfece5dd9432dd5189222a67f6c9f4a1f2ed389dd9955be1d",
+      "rows": [
+        [
+          17,
+          "CSA",
+          42,
+          38,
+          9,
+          15,
+          14,
+          29,
+          37
+        ],
+        [
+          18,
+          "Brusque",
+          34,
+          38,
+          8,
+          10,
+          20,
+          21,
+          38
+        ],
+        [
+          19,
+          "Operário Ferroviário",
+          34,
+          38,
+          7,
+          13,
+          18,
+          31,
+          53
+        ],
+        [
+          20,
+          "Náutico",
+          30,
+          38,
+          8,
+          6,
+          24,
+          32,
+          65
+        ]
+      ],
+      "registries": [
+        {
+          "source_club": "CSA",
+          "cbf_origin_label": "Csa",
+          "position": 17,
+          "cbf_start": 20045,
+          "cbf_end": 20045,
+          "destination_label": "12-1Csa",
+          "destination_games": 19
+        },
+        {
+          "source_club": "Brusque",
+          "cbf_origin_label": "Brusque",
+          "position": 18,
+          "cbf_start": 20233,
+          "cbf_end": 20233,
+          "destination_label": "4-2Brusque",
+          "destination_games": 19
+        },
+        {
+          "source_club": "Operário Ferroviário",
+          "cbf_origin_label": "Operário",
+          "position": 19,
+          "cbf_start": 20106,
+          "cbf_end": 20106,
+          "destination_label": "10Operário",
+          "destination_games": 19
+        },
+        {
+          "source_club": "Náutico",
+          "cbf_origin_label": "Náutico",
+          "position": 20,
+          "cbf_start": 20023,
+          "cbf_end": 20023,
+          "destination_label": "10-1Náutico",
+          "destination_games": 19
+        }
+      ],
+      "rule": {
+        "article": 5,
+        "page": 5,
+        "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/202202/20220211103838_651.pdf#page=5",
+        "sha256": "e8e13eec82b2c46a49a166bb23d19b04a4fbc88080eff9b256338403d79962d3"
+      }
+    },
+    {
+      "year": 2023,
+      "scope": "only_sporting_continuity_not_legal_entity",
+      "rsssf_src": "https://rsssf.org/tablesb/braz2023.html",
+      "author": "RSSSF Brazil",
+      "source_sha256": "65531757b58b5be41300320e381029146bd774eef3a211582a1a30743f9fa123",
+      "cbf_b": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2023",
+      "cbf_b_sha256": "82fd7c719924a4b631e76321eb8fc6da7ff66568411834b755fa0cac614fe7eb",
+      "cbf_c": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2024/1783",
+      "cbf_c_sha256": "a16d657f7617e8351deadb7c0847e609821b56ac3148f1e2f370b79cb88443e1",
+      "rows": [
+        [
+          17,
+          "Sampaio Corrêa",
+          39,
+          38,
+          8,
+          15,
+          15,
+          31,
+          43
+        ],
+        [
+          18,
+          "Tombense",
+          37,
+          38,
+          9,
+          10,
+          19,
+          37,
+          50
+        ],
+        [
+          19,
+          "Londrina",
+          31,
+          38,
+          7,
+          10,
+          21,
+          31,
+          58
+        ],
+        [
+          20,
+          "ABC",
+          28,
+          38,
+          5,
+          13,
+          20,
+          28,
+          51
+        ]
+      ],
+      "registries": [
+        {
+          "source_club": "Sampaio Corrêa",
+          "cbf_origin_label": "Sampaio Corrêa",
+          "position": 17,
+          "cbf_start": 20056,
+          "cbf_end": 20056,
+          "destination_label": "170Sampaio Corrêa",
+          "destination_games": 19
+        },
+        {
+          "source_club": "Tombense",
+          "cbf_origin_label": "Tombense",
+          "position": 18,
+          "cbf_start": 34027,
+          "cbf_end": 34027,
+          "destination_label": "120Tombense",
+          "destination_games": 19
+        },
+        {
+          "source_club": "Londrina",
+          "cbf_origin_label": "Londrina",
+          "position": 19,
+          "cbf_start": 20069,
+          "cbf_end": 62726,
+          "destination_label": "70Londrina Esporte Clube S.a.f.",
+          "destination_games": 19
+        },
+        {
+          "source_club": "ABC",
+          "cbf_origin_label": "Abc",
+          "position": 20,
+          "cbf_start": 20042,
+          "cbf_end": 20042,
+          "destination_label": "14+2Abc",
+          "destination_games": 19
+        }
+      ],
+      "rule": {
+        "article": 5,
+        "page": 5,
+        "url": "https://conteudo.cbf.com.br/cdn/202302/20230215213731_66.pdf#page=5",
+        "sha256": "51d38fc205638906365202661c6aff943eed3bd4b1f225aa3608e5a080e5c3f3"
+      },
+      "londrina_continuity": {
+        "club_report_url": "https://www.londrinaesporteclube.com.br/materiais/transparencia/Auditoria-Demonstracoes%20Financeiras%202024.pdf#page=16",
+        "club_report_sha256": "56e7cb23eafdf102431345ea755efdd8df7d136104f80496a0437e1e2f22bc33",
+        "state_federation_url": "https://federacaopr.com.br/noticias/fpf/ato-da-presidencia-no-17-2025/",
+        "observed_cbf_certification_date": "2024-07-24",
+        "from_cbf": 20069,
+        "to_cbf": 62726,
+        "same_legal_entity_claim": false
+      },
+      "sampaio_distinction": {
+        "legacy_proposals_preserved": [
+          "sampaio_correa",
+          "sampaio_correa_ma"
+        ],
+        "chosen_current_editorial_id": "sampaio_correa_ma",
+        "source": "https://www.sampaiocorreafc.com.br/transparencia/",
+        "other_club": "https://servicos.fferj.com.br/ClubesLigas/ViewTeam?alias=171",
+        "historical_merge": false
+      }
+    }
+  ]
+}
