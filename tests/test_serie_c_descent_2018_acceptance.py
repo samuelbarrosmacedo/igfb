@@ -45,6 +45,10 @@ class SerieCDescent2018Tests(unittest.TestCase):
             c = cards[club]
             self.assertEqual((c["state"], c["city"], c["score"], c["crest"], c["relegations"]),
                              (uf, city, None, None, None))
+        authored = {"cbf-juazeirense-ba-serie-d-2019", "cbf-salgueiro-pe-serie-d-2019", "cbf-tupi-mg-serie-d-2019"}
+        catalogue = json.loads((ROOT / "config/observatory.json").read_text())
+        refs = {x["id"]: x["checked_on"] for x in catalogue["sources"] if x["id"] in authored}
+        self.assertEqual(refs, dict.fromkeys(authored, "2026-12-12"))
         self.assertEqual(data["manifest.json"]["approved_results"], 54)
         self.assertFalse(data["ranking.json"]["publication_authorized"])
         self.assertEqual(data["ranking.json"]["ranking"], [])
