@@ -17,6 +17,7 @@ from .sul_americana_exceptional_finals import build_exceptional_finals
 from .recopa_finals_documentary import build_recopa_finals
 from .serie_a_descent_pilot import build_descent_pilot
 from .serie_a_documentary_crosscheck import summarize_crosschecked_m07
+from .serie_a_documentary_presence_coverage import summarize_documentary_presence_coverage
 from .serie_a_historical_identity_2001_2002 import build_review as overlay_01
 from .serie_a_historical_identity_1975_1976 import build_review as overlay_75
 from .serie_a_historical_identity_1977_1978 import build_review as overlay_77
@@ -245,6 +246,7 @@ def build_summary():
         "schema_version": 1, "scope": "m07_documentary_only",
         "historical_participations": history, "modern_participation_links": identities["mapped_candidates"],
         "crosschecked_participations": participation_batch,
+        "documentary_presence_coverage": summarize_documentary_presence_coverage(),
         "crosschecked_placements": placement_batch,
         "crosschecked_placements_2003_2011": build_placement_2003_2011(),
         "crosschecked_placements_2012_2014": build_placement_2012_2014(),
