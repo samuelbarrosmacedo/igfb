@@ -17,8 +17,13 @@ SOURCES = (
     "https://1891.uy/campeonatos/11/1987/partidos?order=A&search=",
 )
 BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo", "Guarani": "guarani", "Internacional": "internacional",
-            "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg"}
+            "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg",
+            "Palmeiras": "palmeiras", "São Paulo": "sao_paulo", "Botafogo": "botafogo"}
 CLUBS = {
+    "Universitario": ("PE", "Universitario"), "Unión Española": ("CL", "Unión Española"),
+    "Millonarios": ("CO", "Millonarios"), "San Lorenzo": ("AR", "San Lorenzo"),
+    "Colo Colo": ("CL", "Colo-Colo"), "Huracán": ("AR", "Huracán"),
+    "Defensor": ("PE", "Defensor Lima"), "Rosario Central": ("AR", "Rosario Central"),
     "LDU Quito": ("EC", "LDU Quito"), "Alianza": ("PE", "Alianza Lima"),
     "Libertad": ("PY", "Libertad"), "Portuguesa": ("VE", "Portuguesa FC (Acarigua)"),
     "Cerro Porteño": ("PY", "Cerro Porteño"),
@@ -26,7 +31,7 @@ CLUBS = {
     "Vélez Sarsfield": ("AR", "Vélez Sarsfield"), "O'Higgins": ("CL", "O'Higgins"),
     "Deportivo Cali": ("CO", "Deportivo Cali"), "Jorge Wilstermann": ("BO", "Jorge Wilstermann"),
     "Tolima": ("CO", "Deportes Tolima"), "Nacional": ("UY", "Nacional"),
-    "Atlético": ("VE", "Atlético San Cristóbal"), "Estudiantes": ("AR", "Estudiantes"),
+    "Atlético": ("VE", "Atlético San Cristóbal"), "Estudiantes": ("AR", "Estudiantes de La Plata"),
     "Universidad Católica": ("CL", "Universidad Católica"),
     "Univ. Los Andes": ("VE", "Universidad de Los Andes"),
     "América": ("CO", "América de Cali"), "Cobreloa": ("CL", "Cobreloa"),
@@ -44,6 +49,87 @@ TABLES = (
      "Independiente": (4, 1, 1, 2, 4, 7, 3)},
 )
 EARLIER = {
+    1971: {
+        "sha256": "054b05be75e19fa4802d2a3b41177ed37e0bd6b6dd99dc285300d69b22f08c9e",
+        "credit": "Pablo Ciullini, José Luis Pierrend e Karel Stokkermans / RSSSF",
+        "tables": (
+            {"Nacional": (4, 3, 1, 0, 9, 1, 7), "Palmeiras": (4, 2, 0, 2, 6, 7, 4),
+             "Universitario": (4, 0, 1, 3, 1, 8, 1)},
+            {"Estudiantes": (4, 3, 0, 1, 4, 2, 6), "Barcelona": (4, 2, 0, 2, 3, 4, 4),
+             "Unión Española": (4, 1, 0, 3, 4, 5, 2)},
+        ),
+        "sources": (
+            ("https://www.auf.org.uy/nacional-campeon-de-la-copa-libertadores-1971/",),
+            ("https://gol.conmebol.com/libertadores/es/news/juan-manuel-basurco-el-sacerdote-que-hizo-historia-en-la-conmebol-libertadores",
+             "https://estudiantesdelaplata.com/nuestra-historia-con-los-equipos-chilenos/"),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1972: {
+        "sha256": "171a255f1b24f0b7d720536c2c149eeffb9e84e39d967c99454959cc91d9de9d",
+        "credit": "Pablo Ciullini e Karel Stokkermans / RSSSF",
+        "tables": (
+            {"Universitario": (4, 1, 2, 1, 9, 7, 4), "Nacional": (4, 1, 2, 1, 7, 7, 4),
+             "Peñarol": (4, 1, 2, 1, 5, 7, 4)},
+            {"Independiente": (4, 2, 1, 1, 4, 2, 5), "São Paulo": (4, 1, 2, 1, 2, 3, 4),
+             "Barcelona": (4, 0, 3, 1, 2, 3, 3)},
+        ),
+        "sources": (
+            ("https://universitario.pe/noticias/a-48-anos-de-la-primera-final-de-la-copa-libertadores",
+             "https://www.1891.uy/partidos?official=S&order=A&year=1972"),
+            ("https://cuantovan.com/edicion/copa-libertadores-1972",
+             "https://www.spfcpedia.com.br/ebooks/site/guia-historico-da-conmebol-libertadores-2025.pdf#page=44"),
+        ),
+        "criteria": ("goal_difference", "points"),
+        "interrupted_score_upheld": {2: ("Independiente", "Barcelona", 1, 0)},
+    },
+    1973: {
+        "sha256": "20dd443bed918995460679f33d90f08b3a7225f8ac5868c3f5f69609e41c6d05",
+        "credit": "Pablo Ciullini e Martin Harris / RSSSF",
+        "tables": (
+            {"Independiente": (4, 2, 1, 1, 5, 3, 5), "San Lorenzo": (4, 1, 2, 1, 4, 3, 4),
+             "Millonarios": (4, 1, 1, 2, 1, 4, 3)},
+            {"Colo Colo": (4, 2, 1, 1, 10, 9, 5), "Cerro Porteño": (4, 2, 0, 2, 8, 9, 4),
+             "Botafogo": (4, 1, 1, 2, 8, 8, 3)},
+        ),
+        "sources": (
+            ("https://clubaindependiente.com.ar/futbol/titulos/libertadores1973",),
+            ("https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037377.pdf#page=191",),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1974: {
+        "sha256": "3e372e1aeb0f5be532406ca16b42917aaeadfd4c111789a69ea8e1c434ce40c1",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Independiente": (4, 2, 2, 0, 8, 4, 6), "Peñarol": (4, 1, 2, 1, 7, 5, 4),
+             "Huracán": (4, 0, 2, 2, 2, 8, 2)},
+            {"São Paulo": (4, 3, 1, 0, 9, 0, 7), "Millonarios": (4, 2, 1, 1, 5, 5, 5),
+             "Defensor": (4, 0, 0, 4, 1, 10, 0)},
+        ),
+        "sources": (
+            ("https://1891.uy/campeonatos/11/1974/partidos",),
+            ("https://www.saopaulofc.net/almanaque-relacao-de-jogos-do-masculino/",
+             "https://www.spfcpedia.com.br/ebooks/site/jogos-e-gols_chicao.pdf#page=2"),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1975: {
+        "sha256": "73358a02395e0ec8eed21fd737540a6b42f8c40a596aa9aad0d2261ae5a93d76",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Unión Española": (4, 2, 1, 1, 7, 6, 5), "Universitario": (4, 1, 2, 1, 4, 4, 4),
+             "LDU Quito": (4, 1, 1, 2, 5, 6, 3)},
+            {"Independiente": (4, 2, 0, 2, 5, 4, 4), "Rosario Central": (4, 2, 0, 2, 5, 5, 4),
+             "Cruzeiro": (4, 2, 0, 2, 5, 6, 4)},
+        ),
+        "sources": (
+            ("https://unionespanola.cl/a-50-anos-de-una-noche-historica-el-triunfo-de-union-espanola-en-la-primera-final-de-la-copa-libertadores-1975/",
+             "https://www.daleucampeon.com/Libertadores1975.htm"),
+            ("https://clubaindependiente.com.ar/futbol/noticias/1591484386_a-45-anos-de-una-gran-hazana-copera",),
+        ),
+        "criteria": ("points", "goal_difference"),
+    },
     1976: {
         "sha256": "06fbfebc4da1c096fc938f9048c965fdf6dd4176adb6ccd30f2f78ec8b92bf56",
         "credit": "John Beuker e Pablo Ciullini / RSSSF",
@@ -325,8 +411,21 @@ def validate_earlier(year, raw, finalists):
             ordinary, count = re.subn(pattern, r"\1", ordinary)
             if count != 1:
                 raise ValueError("Anotação de local não confirmada")
+        interruption = record.get("interrupted_score_upheld", {}).get(i)
+        if interruption:
+            home, away, hg, ag = interruption
+            token = (rf"({re.escape(home)} - {re.escape(away)})[ \t]+abd[ \t]+"
+                     rf"\[{re.escape(away)} abandoned at {hg}-{ag}; result stood\][ \t]*$")
+            ordinary, count = re.subn(token, rf"\g<1> {hg}-{ag}", ordinary, flags=re.MULTILINE)
+            if count != 1:
+                raise ValueError("Resultado mantido da partida interrompida não confirmado")
         playoff_config = record.get("playoffs", {}).get(i)
         group = _replay(ordinary, table, rule, unplayed, playoff_config[:2] if playoff_config else None)
+        if interruption:
+            affected = [g for g in group["matches"] if g["home"] == _identity(home) and g["away"] == _identity(away)]
+            if len(affected) != 1 or affected[0]["score"] != [hg, ag]:
+                raise ValueError("Partida interrompida não reconciliada com a tabela")
+            affected[0]["status"] = "interrupted_score_upheld"
         if unplayed:
             group["unplayed"] = {"home": _identity(unplayed[0]), "away": _identity(unplayed[1])}
         if marker and rule == "won_playoff":
@@ -370,5 +469,8 @@ def build_semifinal_group_review(root=ROOT):
     groups = [g for e in report["editions"] for g in e["groups"]]
     report["groups_documented"] = len(groups)
     report["matches_documented"] = sum(len(g["matches"]) for g in groups)
+    report["interrupted_scores_upheld"] = sum(
+        match.get("status") == "interrupted_score_upheld" for g in groups for match in g["matches"]
+    )
     report["playoffs_documented"] = sum("playoff" in g for g in groups)
     return report
