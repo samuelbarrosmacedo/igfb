@@ -1,0 +1,241 @@
+{
+  "scope": "factual_transitions_no_points",
+  "editions": [
+    {
+      "year": 2008,
+      "destination_year": 2009,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=17213",
+        "clubs": [
+          "figueirense",
+          "ipatinga",
+          "portuguesa",
+          "vasco"
+        ],
+        "sha256": null,
+        "observed_by": "web_text_primary",
+        "kind": "authority_names_four_descents"
+      },
+      "rule": {
+        "article": 14,
+        "page": 5,
+        "url": "https://web.archive.org/web/20090206000607id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2008.pdf#page=5",
+        "extraction": "ocr_p5_cbffacsimile",
+        "sha256": "6edc92609389b82e700901d80cd6f4bdd667414f505c7a36f624974dff7c5314"
+      },
+      "archive_sha256": "2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Figueirense",
+          "played": 38,
+          "wins": 11,
+          "draws": 11,
+          "losses": 16,
+          "goals_for": 49,
+          "goals_against": 73,
+          "points": 44,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Vasco da Gama",
+          "played": 38,
+          "wins": 11,
+          "draws": 7,
+          "losses": 20,
+          "goals_for": 56,
+          "goals_against": 72,
+          "points": 40,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Portuguesa",
+          "played": 38,
+          "wins": 9,
+          "draws": 11,
+          "losses": 18,
+          "goals_for": 48,
+          "goals_against": 70,
+          "points": 38,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Ipatinga",
+          "played": 38,
+          "wins": 9,
+          "draws": 8,
+          "losses": 21,
+          "goals_for": 37,
+          "goals_against": 67,
+          "points": 35,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "figueirense",
+          "cbf_id": "20040",
+          "label": "Figueirense",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2009/ipatinga-x-figueirense/764885?view=documentos",
+          "sha256": "789849bc07b9bd97d75716a78a893a9ccc7f03a9f4c7e6cbe24f9d945905e3a5",
+          "source_kind": "cbf_fixture",
+          "page_title": "IPA X FIG ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2009 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "vasco",
+          "cbf_id": "20012",
+          "label": "Vasco da Gama",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2009/vasco-da-gama-x-guarani/764936?view=documentos",
+          "sha256": "22742c29fbf15dc0a6bc9f822045756860bcfe6036dd8a3c4fc787ba8981f802",
+          "source_kind": "cbf_fixture",
+          "page_title": "VAS X GUA ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2009 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "portuguesa",
+          "cbf_id": "20009",
+          "label": "Portuguesa",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2009/portuguesa-x-figueirense/764902?view=documentos",
+          "sha256": "957c99d5c2438ab6ddf36c94a9f29f7cf1bbdabf3b5eece7c95ab17fb4012616",
+          "source_kind": "cbf_fixture",
+          "page_title": "POR X FIG ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2009 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "ipatinga",
+          "cbf_id": "20266",
+          "label": "Ipatinga",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2009/ipatinga-x-figueirense/764885?view=documentos",
+          "sha256": "789849bc07b9bd97d75716a78a893a9ccc7f03a9f4c7e6cbe24f9d945905e3a5",
+          "source_kind": "cbf_fixture",
+          "page_title": "IPA X FIG ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2009 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "destination_year": 2010,
+      "mode": "same_clubs_not_destination_rank",
+      "corroboration": {
+        "publisher": "FGF",
+        "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=13226",
+        "clubs": [
+          "coritiba",
+          "nautico",
+          "santo_andre",
+          "sport"
+        ],
+        "sha256": null,
+        "observed_by": "web_text_primary",
+        "kind": "authority_names_four_descents"
+      },
+      "rule": {
+        "article": 14,
+        "page": 5,
+        "url": "https://web.archive.org/web/20090611172121id_/http://www.cbf.com.br:80/regulamento/regulamento_sa2009.pdf#page=5",
+        "extraction": "ocr_p5_cbffacsimile",
+        "sha256": "be74d10b98a69519d3109955bd415ce9660af92d54432b7b16625cbf79a6b0c5"
+      },
+      "archive_sha256": "22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed",
+      "original_rows": [
+        {
+          "position": 17,
+          "source_club": "Coritiba",
+          "played": 38,
+          "wins": 12,
+          "draws": 9,
+          "losses": 17,
+          "goals_for": 48,
+          "goals_against": 60,
+          "points": 45,
+          "relegation_label": true
+        },
+        {
+          "position": 18,
+          "source_club": "Santo André",
+          "played": 38,
+          "wins": 11,
+          "draws": 8,
+          "losses": 19,
+          "goals_for": 46,
+          "goals_against": 61,
+          "points": 41,
+          "relegation_label": true
+        },
+        {
+          "position": 19,
+          "source_club": "Náutico",
+          "played": 38,
+          "wins": 10,
+          "draws": 8,
+          "losses": 20,
+          "goals_for": 48,
+          "goals_against": 71,
+          "points": 38,
+          "relegation_label": true
+        },
+        {
+          "position": 20,
+          "source_club": "Sport",
+          "played": 38,
+          "wins": 7,
+          "draws": 10,
+          "losses": 21,
+          "goals_for": 48,
+          "goals_against": 71,
+          "points": 31,
+          "relegation_label": true
+        }
+      ],
+      "clubs": [
+        {
+          "id": "coritiba",
+          "cbf_id": "20025",
+          "label": "Coritiba",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2010/coritiba-x-parana/765378?view=escala-de-arbitros",
+          "sha256": "c1f85403fe6df3337c53730575f24823d78fd57e7fa9f160b25b498b48549358",
+          "source_kind": "cbf_fixture",
+          "page_title": "COR X PAR ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2010 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "santo_andre",
+          "cbf_id": "20121",
+          "label": "Santo André",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/santo-andre-x-nautico/765443",
+          "sha256": "6f0cfa73e022f6745bb0fc71d4b5463544f5ce6c244cbf7b8922f86533277d57",
+          "source_kind": "cbf_fixture",
+          "page_title": "SAN X NÁU ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2010 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "nautico",
+          "cbf_id": "20023",
+          "label": "Náutico",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/santo-andre-x-nautico/765443",
+          "sha256": "6f0cfa73e022f6745bb0fc71d4b5463544f5ce6c244cbf7b8922f86533277d57",
+          "source_kind": "cbf_fixture",
+          "page_title": "SAN X NÁU ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2010 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        },
+        {
+          "id": "sport",
+          "cbf_id": "20010",
+          "label": "Sport Recife",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2010/santo-andre-x-sport-recife/765237?view=escalacao",
+          "sha256": "4307a560b72dc8e7650cb77511690b24eba333dc956a85231c839a93cfb386c1",
+          "source_kind": "cbf_fixture",
+          "page_title": "SAN X SPO ㆍ Campeonato Brasileiro ㆍ Série B ㆍ 2010 | Confederação Brasileira de Futebol",
+          "position_confirmed": null
+        }
+      ]
+    }
+  ]
+}
