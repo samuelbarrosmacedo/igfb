@@ -16,8 +16,12 @@ SOURCES = (
     "https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21",
     "https://1891.uy/campeonatos/11/1987/partidos?order=A&search=",
 )
-BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo", "Guarani": "guarani", "Internacional": "internacional"}
+BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo", "Guarani": "guarani", "Internacional": "internacional",
+            "Cruzeiro": "cruzeiro", "Atlético Mineiro": "atletico_mg"}
 CLUBS = {
+    "LDU Quito": ("EC", "LDU Quito"), "Alianza": ("PE", "Alianza Lima"),
+    "Libertad": ("PY", "Libertad"), "Portuguesa": ("VE", "Portuguesa FC (Acarigua)"),
+    "Cerro Porteño": ("PY", "Cerro Porteño"),
     "Boca Juniors": ("AR", "Boca Juniors"), "Palestino": ("CL", "Palestino"),
     "Vélez Sarsfield": ("AR", "Vélez Sarsfield"), "O'Higgins": ("CL", "O'Higgins"),
     "Deportivo Cali": ("CO", "Deportivo Cali"), "Jorge Wilstermann": ("BO", "Jorge Wilstermann"),
@@ -40,6 +44,57 @@ TABLES = (
      "Independiente": (4, 1, 1, 2, 4, 7, 3)},
 )
 EARLIER = {
+    1976: {
+        "sha256": "06fbfebc4da1c096fc938f9048c965fdf6dd4176adb6ccd30f2f78ec8b92bf56",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Cruzeiro": (4, 4, 0, 0, 18, 3, 8), "LDU Quito": (4, 1, 0, 3, 4, 10, 2),
+             "Alianza": (4, 1, 0, 3, 4, 13, 2)},
+            {"River Plate": (4, 2, 1, 1, 4, 1, 5), "Independiente": (4, 2, 1, 1, 2, 1, 5),
+             "Peñarol": (4, 1, 0, 3, 1, 5, 2)},
+        ),
+        "sources": (
+            ("https://hemeroteca-pdf.bn.gov.br/030678/per030678_1976_07077.pdf#page=8",
+             "https://historialblanquiazul.com/1976/05/20/cruzeiro-7-alianza-lima-1/"),
+            ("https://todoriver.com.ar/partidos/?tr_match=3354",
+             "https://historia.orgullorojo.com/competicion/copa-libertadores-1976"),
+        ),
+        "criteria": ("points", "won_playoff"),
+        "playoffs": {2: ("River Plate", "Independiente", False)},
+    },
+    1977: {
+        "sha256": "936b958b47e8608d1b06341a0f7cf1425a418958c0fba0b4f4d23a79f06ef827",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Boca Juniors": (4, 2, 2, 0, 4, 2, 6), "Deportivo Cali": (4, 0, 3, 1, 3, 4, 3),
+             "Libertad": (4, 1, 1, 2, 2, 3, 3)},
+            {"Cruzeiro": (4, 3, 1, 0, 7, 1, 7), "Internacional": (4, 1, 1, 2, 2, 5, 3),
+             "Portuguesa": (4, 1, 0, 3, 5, 8, 2)},
+        ),
+        "sources": (
+            ("https://mail.historiadeboca.com.ar/copa-libertadores-1977/1977/105.html",),
+            ("https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718754.pdf#page=13",
+             "https://bibdig.biblioteca.unesp.br/server/api/core/bitstreams/b6c744d9-4f9e-4729-bf24-fdecf3f76a5a/content#page=12"),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1978: {
+        "sha256": "d947d8b0896184a423b6590e6598f30665995d67d87885fff0d417e1b94ca506",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Boca Juniors": (4, 3, 1, 0, 7, 2, 7), "River Plate": (4, 1, 1, 2, 1, 3, 3),
+             "Atlético Mineiro": (4, 1, 0, 3, 3, 6, 2)},
+            {"Deportivo Cali": (4, 3, 1, 0, 12, 4, 7), "Cerro Porteño": (4, 1, 1, 2, 4, 9, 3),
+             "Alianza": (4, 1, 0, 3, 7, 10, 2)},
+        ),
+        "sources": (
+            ("https://atletico.com.br/galo-ira-enfrentar-o-river-plate-na-libertadores/",
+             "https://mail.historiadeboca.com.ar/copa-libertadores-1978/1978/104.html"),
+            ("https://www.abc.com.py/deportes/futbol/la-vergonzosa-eliminacion-del-78-1751115.html",
+             "https://historialblanquiazul.com/temporada-1978/"),
+        ),
+        "criteria": ("points", "points"),
+    },
     1979: {
         "sha256": "8a2df8105a8d0725fa85498fcdce3c36abf837402d63dd942ca39c3c9f13cca5",
         "credit": "John Beuker e Pablo Ciullini / RSSSF",
@@ -275,12 +330,14 @@ def validate_earlier(year, raw, finalists):
         if unplayed:
             group["unplayed"] = {"home": _identity(unplayed[0]), "away": _identity(unplayed[1])}
         if marker and rule == "won_playoff":
-            a, b, _ = playoff_config
-            pattern = rf"{re.escape(a)} - {re.escape(b)}[ \t]+1-0[ \t]+aet"
-            if not re.search(pattern, playoff) or group["qualifier"] != _identity(a):
-                raise ValueError("Vitória após prorrogação no jogo extra não confirmada")
+            a, b, after_extra_time = playoff_config
+            extra = r"[ \t]+aet" if after_extra_time else ""
+            pattern = rf"{re.escape(a)} - {re.escape(b)}[ \t]+1-0{extra}[ \t]*$"
+            if not re.search(pattern, playoff, re.MULTILINE) or group["qualifier"] != _identity(a):
+                raise ValueError("Vitória no jogo extra não confirmada")
+            key = "score_after_extra_time" if after_extra_time else "score"
             group["playoff"] = {"teams": [_identity(a), _identity(b)],
-                                "score_after_extra_time": [1, 0], "qualifier": _identity(a)}
+                                key: [1, 0], "qualifier": _identity(a)}
         elif marker:
             a, b, after_extra_time = playoff_config
             extra = r" \(aet\)" if after_extra_time else ""

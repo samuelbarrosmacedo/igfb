@@ -9,7 +9,7 @@ class LibertadoresSemifinalGroupsTest(TestCase):
     def test_replays_exact_1987_scope_and_distinguishes_tiebreaks(self):
         report = build_semifinal_group_review()
         self.assertEqual((report["groups_documented"], report["groups_expected"],
-                          report["matches_documented"]), (18, 34, 107))
+                          report["matches_documented"]), (24, 34, 143))
         self.assertEqual(report["approved_results"], 0)
         self.assertIs(report["ranking_authorized"], False)
         one, two = report["editions"][-1]["groups"]
@@ -22,8 +22,8 @@ class LibertadoresSemifinalGroupsTest(TestCase):
 
     def test_1986_playoff_is_not_a_seventh_group_game(self):
         report = build_semifinal_group_review()
-        self.assertEqual([e["year"] for e in report["editions"]], list(range(1979, 1988)))
-        self.assertEqual(report["playoffs_documented"], 3)
+        self.assertEqual([e["year"] for e in report["editions"]], list(range(1976, 1988)))
+        self.assertEqual(report["playoffs_documented"], 4)
         group = report["editions"][-2]["groups"][0]
         self.assertEqual(len(group["matches"]), 6)
         self.assertEqual([x["points"] for x in group["standings"]], [5, 5, 2])
@@ -58,7 +58,7 @@ class LibertadoresSemifinalGroupsTest(TestCase):
             _replay("  Cobreloa - Barcelona n/p", TABLES[0], "goal_difference")
 
     def test_1979_group_winner_is_decided_by_playoff_not_goal_difference(self):
-        group = build_semifinal_group_review()["editions"][0]["groups"][0]
+        group = build_semifinal_group_review()["editions"][-9]["groups"][0]
         self.assertEqual(len(group["matches"]), 6)
         self.assertEqual(group["qualification"], "won_playoff")
         self.assertEqual([x["points"] for x in group["standings"]], [5, 5, 2])
@@ -66,7 +66,20 @@ class LibertadoresSemifinalGroupsTest(TestCase):
         self.assertEqual(group["qualifier"]["name"], "Boca Juniors")
 
     def test_1980_annotated_venue_does_not_omit_matches(self):
-        group = build_semifinal_group_review()["editions"][1]["groups"][1]
+        group = build_semifinal_group_review()["editions"][-8]["groups"][1]
         self.assertEqual(len(group["matches"]), 6)
         self.assertEqual([x["points"] for x in group["standings"]], [7, 5, 0])
         self.assertEqual(group["qualifier"]["name"], "Nacional")
+
+    def test_1976_playoff_does_not_infer_extra_time(self):
+        group = build_semifinal_group_review()["editions"][0]["groups"][1]
+        self.assertEqual(len(group["matches"]), 6)
+        self.assertEqual(group["qualification"], "won_playoff")
+        self.assertEqual(group["playoff"]["score"], [1, 0])
+        self.assertNotIn("score_after_extra_time", group["playoff"])
+        self.assertEqual(group["qualifier"]["name"], "River Plate")
+
+    def test_1977_portuguesa_is_the_venezuelan_club(self):
+        group = build_semifinal_group_review()["editions"][1]["groups"][1]
+        self.assertIn({"country": "VE", "name": "Portuguesa FC (Acarigua)"},
+                      [x["club"] for x in group["standings"]])
