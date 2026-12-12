@@ -30,6 +30,7 @@ from .serie_a_participation_1991_1992 import build_review as review_91_92
 from .serie_a_participation_1995_1996 import build_review as review_95_96
 from .serie_a_participation_1997_1998 import build_review as review_97_98
 from .serie_a_participation_2001_2002 import build_review as review_01_02
+from .serie_a_placement_2015_2017 import build_placement_review as build_placement_2015_2017
 from .serie_a_placement_2018_2019 import build_placement_review
 from .serie_a_runner_up_packet import load_documentary_accepted_runner_ups
 from .serie_a_runner_up_review import compare_candidates
@@ -243,6 +244,7 @@ def build_summary():
         "historical_participations": history, "modern_participation_links": identities["mapped_candidates"],
         "crosschecked_participations": participation_batch,
         "crosschecked_placements": placement_batch,
+        "crosschecked_placements_2015_2017": build_placement_2015_2017(),
         "crosschecked_placements_2018_2019": build_placement_review(),
         "separate_1987_module_context": {name: {"played_clubs": module["played_club_count"],
                                                    "first_stage_matches": module["numeric_fixtures"]}
