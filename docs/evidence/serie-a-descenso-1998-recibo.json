@@ -1,0 +1,98 @@
+{
+  "year": 1998,
+  "destination_year": 1999,
+  "status": "observed_not_accepted",
+  "phase": "primeira_fase",
+  "rule": {
+    "article": 9,
+    "sha256": "1e5bda1671a5c90f5d6e8f12efed02a427973b76d032d316ea5e309903f02c8c",
+    "url": "https://www.uol.com.br/esporte/futebol/bras98reg.htm"
+  },
+  "origin": {
+    "file": "br1998.bin",
+    "sha256": "8eca7b274694553701d50473792f5e26a248c2faad04bd75dfce8df249fb0cb1",
+    "url": "https://www.rsssfbrasil.com/tablesae/br1998.htm"
+  },
+  "destination": {
+    "file": "rsssf-br1999l2.html",
+    "sha256": "2a15f7232eb68fb6f68a6f4f0433c8c7b09eba3aa6249a08f1651fc7b41f8d8d",
+    "url": "https://www.rsssfbrasil.com/tablesae/br1999l2.htm"
+  },
+  "crosscheck": {
+    "origin_press": "https://www1.folha.uol.com.br/fsp/campinas/cm13119814.htm",
+    "destination_press": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1999/08/DIARIO_DA_MANHA_1999_08_16.pdf#page=14",
+    "bragantino_sporting_identity": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/red-bull-bragantino-completa-97-anos",
+    "same_legal_entity": false,
+    "id_labels_preserved": true
+  },
+  "rows": [
+    {
+      "id": "america_mg",
+      "state": "MG",
+      "cbf_archive_label": "América/MG",
+      "division_b_label": "América-MG",
+      "position_A": 21,
+      "games_A": 23,
+      "wins": 6,
+      "draws": 5,
+      "losses": 12,
+      "goals_for": 26,
+      "goals_against": 39,
+      "points": 23,
+      "position_B": 5,
+      "games_B": 21,
+      "points_B": 33
+    },
+    {
+      "id": "goias",
+      "state": "GO",
+      "cbf_archive_label": "Goiás",
+      "division_b_label": "Goiás",
+      "position_A": 22,
+      "games_A": 23,
+      "wins": 5,
+      "draws": 7,
+      "losses": 11,
+      "goals_for": 29,
+      "goals_against": 37,
+      "points": 22,
+      "position_B": 3,
+      "games_B": 21,
+      "points_B": 36
+    },
+    {
+      "id": "bragantino",
+      "state": "SP",
+      "cbf_archive_label": "Bragantino",
+      "division_b_label": "Bragantino",
+      "position_A": 23,
+      "games_A": 23,
+      "wins": 5,
+      "draws": 6,
+      "losses": 12,
+      "goals_for": 20,
+      "goals_against": 37,
+      "points": 21,
+      "position_B": 12,
+      "games_B": 21,
+      "points_B": 29
+    },
+    {
+      "id": "america_rn",
+      "state": "RN",
+      "cbf_archive_label": "América/RN",
+      "division_b_label": "América-RN",
+      "position_A": 24,
+      "games_A": 23,
+      "wins": 3,
+      "draws": 6,
+      "losses": 14,
+      "goals_for": 24,
+      "goals_against": 47,
+      "points": 15,
+      "position_B": 21,
+      "games_B": 21,
+      "points_B": 22
+    }
+  ]
+}
