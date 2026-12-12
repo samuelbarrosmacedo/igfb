@@ -128,6 +128,15 @@ def render_packet(summary):
         f"{score(t['penalties'])} | {lib_sources(e, t)} |"
         for e in lib_semis["editions"] for t in e["ties"]
     )
+    groups = summary["libertadores_semifinal_groups"]
+    if groups["approved_results"] != 0 or groups["ranking_authorized"] is not False:
+        raise ValueError("Grupos semifinais têm escopo apenas documental")
+    group_rows = "\n".join(
+        f"| {edition['year']} / {g['group']} | {label(g['qualifier'])} | " +
+        "; ".join(f"{label(x['club'])}: {x['points']} pts, saldo {x['gf'] - x['ga']:+d}"
+                  for x in g["standings"]) + f" | [Corroboração]({g['source_url']}) |"
+        for edition in groups["editions"] for g in edition["groups"]
+    )
     sul = summary["sul_americana_finals"]
     if sul["approved_results"] != 0 or sul["ranking_authorized"] is not False:
         raise ValueError("Finais da Sul-Americana têm escopo somente documental")
@@ -230,6 +239,14 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 {lib_semifinal_rows}
 
 O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
+
+### Grupos semifinais da Libertadores (1971–1987)
+
+{groups["groups_documented"]} de {groups["groups_expected"]} grupos conferidos em trilha separada, com {groups["matches_documented"]} jogos recontados e os classificados reconciliados com a final de 1987. Não são chaves de mata-mata. A recontagem usa o [original histórico](rsssf-libertadores-grupos-semifinais-1987.bin) de Pablo Ciullini e Karel Stokkermans ([RSSSF](https://www.rsssf.org/sacups/copa87.html)). Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
+
+| Edição / grupo | Classificado | Tabela recontada | Fonte complementar |
+| --- | --- | --- | --- |
+{group_rows}
 
 ## Finais da Copa Sul-Americana
 

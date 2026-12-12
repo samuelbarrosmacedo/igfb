@@ -1,0 +1,33 @@
+from unittest import TestCase
+
+from igfb_agent.libertadores_semifinal_groups import (
+    ARCHIVE, ROOT, TABLES, _replay, build_semifinal_group_review, validate_1987,
+)
+
+
+class LibertadoresSemifinalGroupsTest(TestCase):
+    def test_replays_exact_1987_scope_and_distinguishes_tiebreaks(self):
+        report = build_semifinal_group_review()
+        self.assertEqual((report["groups_documented"], report["groups_expected"],
+                          report["matches_documented"]), (2, 34, 12))
+        self.assertEqual(report["approved_results"], 0)
+        self.assertIs(report["ranking_authorized"], False)
+        one, two = report["editions"][0]["groups"]
+        self.assertEqual([one["qualification"], two["qualification"]], ["goal_difference", "points"])
+        self.assertEqual([x["club"]["country"] for x in one["standings"]], ["CO", "CL", "EC"])
+        self.assertEqual([x["points"] for x in one["standings"]], [6, 6, 0])
+        self.assertEqual([x["gf"] - x["ga"] for x in one["standings"]], [6, 5, -11])
+        self.assertEqual([x["points"] for x in two["standings"]], [5, 4, 3])
+        self.assertEqual([x["qualifier"]["name"] for x in (one, two)], ["América de Cali", "Peñarol"])
+
+    def test_rejects_changed_archive_wrong_finalists_and_incomplete_games(self):
+        raw = (ROOT / ARCHIVE).read_bytes()
+        with self.assertRaisesRegex(ValueError, "RSSSF"):
+            validate_1987(raw + b".", [])
+        with self.assertRaisesRegex(ValueError, "final documental"):
+            validate_1987(raw, [{"country": "CL", "name": "Cobreloa"}])
+        with self.assertRaisesRegex(ValueError, "incompleto"):
+            _replay("1 Sep: Cobreloa - Barcelona 3-0", TABLES[0], "points")
+        with self.assertRaisesRegex(ValueError, "duplicada"):
+            _replay("1 Sep: Cobreloa - Barcelona 3-0\n2 Sep: Cobreloa - Barcelona 3-0",
+                    TABLES[0], "goal_difference")
