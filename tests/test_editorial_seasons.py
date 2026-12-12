@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 105)
+        self.assertEqual(len(index), 113)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -65,6 +65,27 @@ class EditorialSeasonsTests(TestCase):
                              [(winner, "Campeão"), (runner, "Vice-campeão")])
             self.assertEqual(urlparse(entry["source"]["url"]).hostname, domain)
         self.assertTrue(all(states[x]["scoring_category"] is None for x in states if x != "carioca"))
+
+    def test_nine_state_competitions_show_both_recent_editions(self):
+        state_finals = {
+            "carioca": (("flamengo", "fluminense"), "www.fferj.com.br"),
+            "paulista": (("corinthians", "palmeiras"), "www.futebolpaulista.com.br"),
+            "mineiro": (("atletico_mg", "america_mg"), "esumula.fmf.com.br"),
+            "gaucho": (("internacional", "gremio"), "fgf.com.br"),
+            "baiano": (("bahia", "vitoria"), "www.fbf.org.br"),
+            "pernambucano": (("sport", "retro_pe"), "www.fpf-pe.com.br"),
+            "cearense": (("ceara", "fortaleza"), "futebolcearense.com.br"),
+            "paranaense": (("Operário Ferroviário", "Maringá"), "federacaopr.com.br"),
+            "catarinense": (("avai", "chapecoense"), "fcf.com.br"),
+        }
+        editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
+        for cid, (expected, domain) in state_finals.items():
+            with self.subTest(cid=cid):
+                a = editions[cid, 2025]
+                self.assertIn((cid, 2026), editions)
+                self.assertEqual(tuple(r["clubId"] or r["name"] for r in a["rows"]), expected)
+                self.assertEqual(tuple(r["role"] for r in a["rows"]), ("Campeão", "Vice-campeão"))
+                self.assertEqual(urlparse(a["source"]["url"]).hostname, domain)
 
     def test_editorial_assets_link_to_reviewed_bytes(self):
         assets = json.loads((self.base / "editorial-crests.json").read_text())
