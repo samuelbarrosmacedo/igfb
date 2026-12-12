@@ -342,7 +342,7 @@ Fontes do lote de 2018–2019:
 
 Em 2019, a análise do arquivo RSSSF fica restrita à tabela final da Série A: o mesmo documento também inclui Série B e tabelas parciais.
 
-O denominador cobre as 23 edições de 2003 a 2025. O recorte de 1971 a 2002 fica fora deste lote, com formatos e situações administrativas a examinar por edição. As auditorias de [1997 a 1999](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1997_1999.md) e [2000 a 2002](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_2000_2002.md) distinguem fase alcançada, classificação para a Libertadores e ordem final da edição. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
+O denominador cobre as 23 edições de 2003 a 2025. O recorte de 1971 a 2002 fica fora deste lote, com formatos e situações administrativas a examinar por edição. As auditorias de [1994 a 1996](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1994_1996.md), [1997 a 1999](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_1997_1999.md) e [2000 a 2002](AUDITORIA_TERCEIRO_QUARTO_SERIE_A_2000_2002.md) distinguem fase alcançada, classificação para a Libertadores e ordem final da edição. Contextos especiais e decisões administrativas devem ser tratados antes de estender o lote. Nenhuma colocação desta tabela entrou na pontuação.
 
 ## Fila finita de participação ordinária: 2020–2025
 
