@@ -3,6 +3,8 @@ from collections import Counter
 from importlib import import_module
 import json
 
+from .conmebol_mercosul_documentary import CONMEBOL, MERCOSUL
+from .conmebol_mercosul_final_acceptance import load_accepted_conmebol_mercosul_finals
 from .copa_do_brasil_documentary_coverage import LOADERS
 from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
@@ -25,14 +27,24 @@ def _key(row):
     return row.edition_id, row.club, row.outcome
 
 
+def _recognized_edition(row):
+    if row.competition == "conmebol_mercosul":
+        eligible = set()
+        if 1992 <= row.year <= 1999:
+            eligible.add(f"{CONMEBOL}:{row.year}")
+        if 1998 <= row.year <= 2001:
+            eligible.add(f"{MERCOSUL}:{row.year}")
+        return row.edition_id in eligible
+    return row.competition in PREFIXES and row.edition_id == f"{PREFIXES[row.competition]}:{row.year}"
+
+
 def audit_batch(published, internal, catalogue):
     published, internal = tuple(published), tuple(internal)
     all_rows = published + internal
     for row in all_rows:
-        if (row.approved is not True or row.competition not in PREFIXES
+        if (row.approved is not True or not _recognized_edition(row)
                 or row.outcome not in OUTCOMES
                 or (row.competition.startswith("world_") and row.outcome != "champion") or not 1971 <= row.year <= 2025
-                or row.edition_id != f"{PREFIXES[row.competition]}:{row.year}"
                 or row.club not in catalogue or not row.evidence_id
                 or (row.competition == "brasileirao" and row.year == 1987)):
             raise ValueError("Registro fora do aceite canônico auditado")
@@ -88,6 +100,8 @@ def build_audit():
     internal.extend(recopa)
     supercopa = tuple(load_accepted_supercopa_brasil(root))
     internal.extend(supercopa)
+    continental = tuple(load_accepted_conmebol_mercosul_finals(root))
+    internal.extend(continental)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -104,6 +118,7 @@ def build_audit():
             "sul_americana_documentary_rows_replayed": len(sudamericana),
             "recopa_documentary_rows_replayed": len(recopa),
             "supercopa_documentary_rows_replayed": len(supercopa),
+            "conmebol_mercosul_documentary_rows_replayed": len(continental),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 

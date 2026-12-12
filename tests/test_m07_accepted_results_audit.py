@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 232,
-            "unique_canonical_rows": 286,
-            "unique_edition_ids": 175,
-            "internal_by_competition": {"brasileirao": 54, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25,
+            "internal_approved": 246,
+            "unique_canonical_rows": 300,
+            "unique_edition_ids": 186,
+            "internal_by_competition": {"brasileirao": 54, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -20,6 +20,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "sul_americana_documentary_rows_replayed": 14,
             "recopa_documentary_rows_replayed": 25,
             "supercopa_documentary_rows_replayed": 16,
+            "conmebol_mercosul_documentary_rows_replayed": 14,
             "new_public_approvals": 0,
             "ranking_authorized": False,
         })
@@ -46,3 +47,12 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
         reserved = replace(vice, year=1987, edition_id="brasileirao:1987")
         with self.assertRaisesRegex(ValueError, "fora do aceite"):
             audit_batch([], [reserved], {"b"})
+
+    def test_two_continental_editions_in_one_year_remain_distinct(self):
+        left = Result("a", 1998, "conmebol_mercosul", "champion", "ev-a", True, "copa_conmebol:1998")
+        right = Result("b", 1998, "conmebol_mercosul", "champion", "ev-b", True, "copa_mercosul:1998")
+        self.assertEqual(audit_batch([], [left, right], {"a", "b"})["unique_edition_ids"], 2)
+        with self.assertRaisesRegex(ValueError, "fora do aceite"):
+            audit_batch([], [replace(right, edition_id="conmebol_mercosul:1998")], {"a", "b"})
+        with self.assertRaisesRegex(ValueError, "fora do aceite"):
+            audit_batch([], [replace(right, year=1997, edition_id="copa_mercosul:1997")], {"a", "b"})
