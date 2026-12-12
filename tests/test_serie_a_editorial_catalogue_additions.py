@@ -20,7 +20,7 @@ class SerieAEditorialCatalogueAdditionsTest(unittest.TestCase):
         public = {c["id"]: c for c in output["clubs.json"]["clubs"]}
         identity = build_identity_review()
         standings = build_standings()
-        self.assertEqual(len(public), 56)
+        self.assertEqual(len(public), 57)
         self.assertEqual(len({r["club_id_candidate"] for r in identity["rows"]} & public.keys()), 45)
         for cid, (state, city, seasons) in ids.items():
             with self.subTest(club=cid):

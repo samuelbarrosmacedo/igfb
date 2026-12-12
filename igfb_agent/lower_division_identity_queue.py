@@ -29,6 +29,7 @@ PROFILE = {
     ("São José", "RS"): ("d", 2025, "20319"),
     ("Amazonas SAF", "AM"): ("c", 2026, "64052"),
     ("Retrô", "PE"): ("d", 2026, "55531"),
+    ("ABC", "RN"): ("d", 2026, "20042"),
     ("Tombense", "MG"): ("d", 2026, "34027"),
     ("Sampaio Corrêa", "MA"): ("d", 2025, "20056"),
 }
@@ -39,6 +40,7 @@ EDITORIAL_IDS = {
     ("São José", "RS"): "sao_jose_rs",
     ("Amazonas SAF", "AM"): "amazonas_saf",
     ("Retrô", "PE"): "retro_pe",
+    ("ABC", "RN"): "abc_rn",
     ("Tombense", "MG"): "tombense",
 }
 SAMPAIO_MA = "https://www.sampaiocorreafc.com.br/transparencia/"
@@ -131,7 +133,7 @@ def render_queue(rows):
         f"{counts['proposta interna']} propostas internas, {counts['colisão interna']} colisão e "
         f"{counts['ficha editorial nova']} novas fichas de consulta.",
         "O catálogo de consulta não homologa rebaixamentos nem altera pontuação.",
-        "As sete fichas novas citam a CBF. A chave de fonte não foi reutilizada como ID do IGFB.",
+        "As fichas novas citam a CBF. A chave de fonte não foi reutilizada como ID do IGFB.",
         "A equivalência documental das duas chaves maranhenses não altera os registros históricos nem o catálogo.",
         "",
         "| Ano | Clube | Situação | Chaves existentes | Ficha CBF | Evidência | Observação |",
