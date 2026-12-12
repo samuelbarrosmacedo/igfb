@@ -151,12 +151,28 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ingresso"):
             build_overlay(reports, self.archives, self.catalog)
 
+    def test_1980_group_coordinates_do_not_merge_homonyms(self):
+        rows = {x["club_id_candidate"]: x for x in build_review()["proposals"] if x["year"] == 1980}
+        self.assertEqual(rows["historical:colorado_curitiba"]["source_uf"], "PR")
+        self.assertEqual(rows["historical:operario_campo_grande"]["source_uf"], "MS")
+        self.assertEqual(rows["historical:crb"]["source_city"], "Maceió")
+        self.assertEqual(rows["historical:desportiva_es"]["source_city"], "Cariacica")
+        self.assertEqual(rows["historical:flamengo_pi"]["source_city"], "Teresina")
+        self.assertTrue(all(rows["historical:" + slot]["approved"] is False
+                            for slot in ("crb", "flamengo_pi", "desportiva_es")))
+        wrong = deepcopy(self.reports)
+        year = next(r for r in wrong if r["year"] == 1980)
+        next(r for r in year["participants"] if r["group_match_label"] == "Flamengo-PI")["entry_group"] = "A"
+        with self.assertRaisesRegex(ValueError, "ingresso de 1980"):
+            build_overlay(wrong, self.archives, self.catalog)
+
     def test_coverage_and_preservation(self):
         r = build_review()
-        self.assertEqual(r["proposed_count"], 207)
+        self.assertEqual(r["proposed_count"], 212)
         self.assertEqual(r["coverage"], {
             "historical:itabuna_ec": 1, "historical:rio_branco_es": 3,
-            "historical:colorado_curitiba": 3,
+            "historical:colorado_curitiba": 4,
+            "historical:flamengo_pi": 1,
             "historical:gremio_maringa": 1,
             "historical:aa_colatina": 1,
             "historical:fluminense_feira": 1,
@@ -203,8 +219,8 @@ class HistoricalIdentity19791986Test(unittest.TestCase):
             "historical:comercial_campo_grande": 2, "historical:mixto": 4, "historical:vila_nova_go": 4,
             "historical:uberaba": 3, "historical:americano_campos": 2, "historical:botafogo_ribeirao": 1,
             "historical:inter_limeira": 2, "historical:londrina": 2,
-            "historical:operario_campo_grande": 4, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 2, "historical:pinheiros_curitiba": 2,
-            "historical:campinense": 2, "historical:crb": 3, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
+            "historical:operario_campo_grande": 5, "historical:operario_varzea_grande": 2, "historical:desportiva_es": 3, "historical:pinheiros_curitiba": 2,
+            "historical:campinense": 2, "historical:crb": 4, "historical:itabaiana": 2, "historical:sampaio_correa": 3,
             "historical:abc": 2, "historical:confianca": 2,
             "historical:sao_jose_sp": 1, "historical:sobradinho_df": 1, "historical:sergipe": 4, "historical:moto_club": 3,
         })
