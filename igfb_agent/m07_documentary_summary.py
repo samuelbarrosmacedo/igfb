@@ -10,6 +10,7 @@ from .copa_do_brasil_semifinal_documentary import build_semifinal_review
 from .copa_joao_havelange_2000_review import build_review as context_2000
 from .public_export import build_public_data
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
+from .libertadores_semifinal_groups import build_semifinal_group_review
 from .libertadores_semifinal_documentary import build_semifinal_review as build_libertadores_semifinal_review
 from .sul_americana_finals_documentary import build_documentary_finals as build_sul_americana_finals
 from .sul_americana_exceptional_finals import build_exceptional_finals
@@ -266,6 +267,7 @@ def build_summary():
         "copa_do_brasil_semifinals": build_semifinal_review(),
         "libertadores": summarize_libertadores(),
         "libertadores_semifinals": build_libertadores_semifinal_review(),
+        "libertadores_semifinal_groups": build_semifinal_group_review(),
         "sul_americana_finals": build_sul_americana_finals(),
         "sul_americana_exceptional_finals": build_exceptional_finals(),
         "recopa_finals": build_recopa_finals(),

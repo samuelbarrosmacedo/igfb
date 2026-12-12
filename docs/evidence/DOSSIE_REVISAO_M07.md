@@ -187,6 +187,15 @@ As dez eliminações não duplicam os finalistas nem atribuem pontos. As fontes 
 
 O placar segue a ordem classificado × eliminado. Em 2021, o Palmeiras avançou pelo gol fora: venceu o desempate por 1–0 após 1–1 no agregado, sem pênaltis. Esse critério pertence ao manual daquela edição, não à pontuação do IGFB. Não confundir o Boca–Palmeiras de 2023 com 2000 ou 2001; o relato da CONMEBOL identifica a competição e a edição. Não há novos pontos, homologação esportiva nem cobertura de edições anteriores neste lote.
 
+### Grupos semifinais da Libertadores (1971–1987)
+
+2 de 34 grupos conferidos em trilha separada, com 12 jogos recontados e os classificados reconciliados com a final de 1987. Não são chaves de mata-mata. A recontagem usa o [original histórico](rsssf-libertadores-grupos-semifinais-1987.bin) de Pablo Ciullini e Karel Stokkermans ([RSSSF](https://www.rsssf.org/sacups/copa87.html)). Em 1987, América de Cali passou pelo saldo (+6 contra +5 do Cobreloa), e Peñarol pelos pontos. Não se aplica essa regra aos outros anos sem conferir a documentação da edição.
+
+| Edição / grupo | Classificado | Tabela recontada | Fonte complementar |
+| --- | --- | --- | --- |
+| 1987 / 1 | América de Cali (CO) | América de Cali (CO): 6 pts, saldo +6; Cobreloa (CL): 6 pts, saldo +5; Barcelona SC (EC): 0 pts, saldo -11 | [Corroboração](https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21) |
+| 1987 / 2 | Peñarol (UY) | Peñarol (UY): 5 pts, saldo +4; River Plate (AR): 4 pts, saldo -1; Independiente (AR): 3 pts, saldo -3 | [Corroboração](https://1891.uy/campeonatos/11/1987/partidos?order=A&search=) |
+
 ## Finais da Copa Sul-Americana
 
 Cobertura documental de 24/24 edições de 2002 a 2025: 22 finais disputadas até o fim e dois casos excepcionais abaixo. São 12 resultados de clubes brasileiros; Ponte Preta ainda tem apenas identificação documental, fora do catálogo público. A fonte histórica é o [acervo da RSSSF](https://rsssf.org/sacups/sudamcup.html), preparado por Karel Stokkermans e [preservado com atribuição](rsssf-sul-americana-finais.bin). O placar da partida única ou o agregado da ida e volta fica separado dos pênaltis, sempre orientado campeão × vice. A final da edição de 2020 foi disputada em janeiro de 2021. Clubes estrangeiros aparecem apenas como contexto.
