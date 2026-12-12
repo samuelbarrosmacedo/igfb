@@ -1,0 +1,76 @@
+{
+  "status": "documental_candidate",
+  "scope": "effective_relegation_only",
+  "seasons": [
+    {
+      "year": 1990,
+      "archive_a": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+      "archive_b": "89cddbf9862db22db036c73cfb487b04ffa85cbdd0e6a67c8e748124adb4b87a",
+      "corroboration": {
+        "https://www.meon.com.br/noticias/meon/esporte/regional/derrota-na-ultima-rodada-e-rebaixamento-do-tapetao-fecham-especial-sobre-o-sao-jose": "1124470bd2ee634ab5c24f01c044a36531fa44dc8da6e1af060c7be27da22e34",
+        "https://www1.folha.uol.com.br/fsp/esporte/fk1412200305.htm": "66ab9438b0fbc98f43f2131467c9f4453590e937e0f28547003a8d5c4629946a"
+      },
+      "observed": [
+        {
+          "source_name": "São José",
+          "next_group": "Group 7",
+          "next_participant": "SÃO JOSÉ Esporte Clube (São José dos Campos-SP)",
+          "points": 15,
+          "matches": 19,
+          "wins": 3,
+          "draws": 9,
+          "losses": 7,
+          "club_id": "sao_jose_sp"
+        },
+        {
+          "source_name": "Internacional-SP",
+          "next_group": "Group 6",
+          "next_participant": "Associação Atlética INTERNACIONAL (Limeira-SP)",
+          "points": 10,
+          "matches": 19,
+          "wins": 4,
+          "draws": 2,
+          "losses": 13,
+          "club_id": "inter_limeira"
+        }
+      ],
+      "archive_a_url": "https://www.rsssfbrasil.com/tablesae/br1990.htm",
+      "archive_b_url": "https://www.rsssfbrasil.com/tablesae/br1991l2.htm"
+    },
+    {
+      "year": 1991,
+      "archive_a": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+      "archive_b": "f13df70788adccad9ed9819cea798e9c4e08bd066d404e6bbcf90928b16aae03",
+      "corroboration": {
+        "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1991/05/DIARIO_DA_MANHA_1991_05_26.pdf#page=11": "1fb879b0850d1e7170f515ca977ca34ebf8d70fe5b8133b620ff65db511793ec",
+        "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1991/05/DIARIO_DA_MANHA_1991_05_14.pdf#page=11": "62b87ff203771bc37bf963bdf2209e79d9c7536df2ea1bbdb6430498645d8233"
+      },
+      "observed": [
+        {
+          "source_name": "Grêmio",
+          "next_group": "Group IV",
+          "next_participant": "GRÊMIO Foot-ball Porto Alegrense (Porto Alegre-RS)",
+          "points": 12,
+          "matches": 19,
+          "wins": 3,
+          "draws": 6,
+          "losses": 10,
+          "club_id": "gremio"
+        },
+        {
+          "source_name": "Vitória",
+          "next_group": "Group II",
+          "next_participant": "Esporte Clube VITÓRIA (Salvador-BA)",
+          "points": 12,
+          "matches": 19,
+          "wins": 3,
+          "draws": 6,
+          "losses": 10,
+          "club_id": "vitoria"
+        }
+      ],
+      "archive_a_url": "https://www.rsssfbrasil.com/tablesae/br1991.htm",
+      "archive_b_url": "https://rsssfbrasil.com/tablesae/br1992l2.htm"
+    }
+  ]
+}

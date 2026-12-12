@@ -1226,6 +1226,32 @@
       "identity_source_ids": [
         "ffdf-gama-ficha"
       ]
+    },
+    {
+      "id": "sao_jose_sp",
+      "name": "São José-SP",
+      "official_name": "São José Esporte Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "São José dos Campos",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-sao-jose-sp-inter-limeira-2026"
+      ]
+    },
+    {
+      "id": "inter_limeira",
+      "name": "Inter de Limeira",
+      "official_name": "Associação Atlética Internacional",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Limeira",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-sao-jose-sp-inter-limeira-2026"
+      ]
     }
   ],
   "competitions": [
@@ -2117,6 +2143,13 @@
       "url": "https://ffdf.com.br/pt/clubes/view.php?q=324",
       "publisher": "Federação de Futebol do Distrito Federal",
       "note": "Ficha da Sociedade Esportiva do Gama, Distrito Federal. Não equipara campeonatos ou resolve o caso jurídico de 1999.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "fpf-sao-jose-sp-inter-limeira-2026",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/1549/1549_639017689014382005.pdf#page=3",
+      "publisher": "Federação Paulista de Futebol",
+      "note": "Art. 3º, identificação do clube e município. A forma societária atual do São José não é atribuída ao time de 1990.",
       "checked_on": "2026-12-12"
     }
   ],
