@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 348,
-            "unique_canonical_rows": 402,
-            "unique_edition_ids": 200,
-            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 48, "relegation_b_c": 4, "relegation_c_d": 4,
+            "internal_approved": 360,
+            "unique_canonical_rows": 414,
+            "unique_edition_ids": 203,
+            "internal_by_competition": {"brasileirao": 100, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 60, "relegation_b_c": 4, "relegation_c_d": 4,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -25,6 +25,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "recent_a_b_descent_rows_replayed": 28,
             "a_b_2018_descent_rows_replayed": 4,
             "a_b_2014_2017_descent_rows_replayed": 16,
+            "a_b_2010_2012_descent_rows_replayed": 12,
             "b_c_2025_descent_rows_replayed": 4,
             "c_d_2025_descent_rows_replayed": 4,
             "new_public_approvals": 0,
@@ -108,3 +109,8 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             audit_batch([], bc[:3]+cd, set("abcdefgh"))
         with self.assertRaisesRegex(ValueError, "dois descensos"):
             audit_batch([], bc+cd[:3]+[replace(cd[3], club="a")], set("abcdefgh"))
+
+    def test_a_b_2013_cannot_be_promoted_by_year_range(self):
+        out = Result("club", 2013, "relegation_a_b", "relegated", "ev", True, "relegation_a_b:2013")
+        with self.assertRaisesRegex(ValueError, "fora do aceite"):
+            audit_batch([], [out], {"club"})
