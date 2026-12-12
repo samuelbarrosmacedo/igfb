@@ -15,7 +15,12 @@ SOURCES = (
     "https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21",
     "https://1891.uy/campeonatos/11/1987/partidos?order=A&search=",
 )
+BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo"}
 CLUBS = {
+    "Tolima": ("CO", "Deportes Tolima"), "Nacional": ("UY", "Nacional"),
+    "Atlético": ("VE", "Atlético San Cristóbal"), "Estudiantes": ("AR", "Estudiantes"),
+    "Universidad Católica": ("CL", "Universidad Católica"),
+    "Univ. Los Andes": ("VE", "Universidad de Los Andes"),
     "América": ("CO", "América de Cali"), "Cobreloa": ("CL", "Cobreloa"),
     "Barcelona": ("EC", "Barcelona SC"), "Peñarol": ("UY", "Peñarol"),
     "River Plate": ("AR", "River Plate"), "Independiente": ("AR", "Independiente"),
@@ -31,6 +36,55 @@ TABLES = (
      "Independiente": (4, 1, 1, 2, 4, 7, 3)},
 )
 EARLIER = {
+    1982: {
+        "sha256": "e51e0eb0d35c9f8b5876b68ce96f0572ad1e70019a6ab1809b40a06f35e81987",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Peñarol": (4, 4, 0, 0, 8, 3, 8), "Flamengo": (4, 2, 0, 2, 7, 4, 4),
+             "River Plate": (4, 0, 0, 4, 5, 13, 0)},
+            {"Cobreloa": (4, 2, 1, 1, 5, 2, 5), "Olimpia": (4, 1, 2, 1, 4, 3, 4),
+             "Tolima": (4, 1, 1, 2, 2, 6, 3)},
+        ),
+        "sources": (
+            ("https://1891.uy/partidos?order=A&type=I&win=G&year=1982",),
+            ("https://repositorio.uchile.cl/bitstream/handle/2250/112755/FI-Vidal%20Joaqu%C3%ADn.pdf%3Bsequence%3D1#page=152",
+             "https://museocobreloa.blogspot.com/1982/11/1982-copa-libertadores-cobreloa-1.html"),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1983: {
+        "sha256": "105f3c01e5aed43f47f86c28abe15a1be403d7042a335d0b9ea6d1c89367e504",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Peñarol": (4, 3, 1, 0, 5, 1, 7), "Nacional": (4, 2, 0, 2, 8, 6, 4),
+             "Atlético": (4, 0, 1, 3, 2, 8, 1)},
+            {"Grêmio": (4, 2, 1, 1, 7, 6, 5), "Estudiantes": (4, 1, 2, 1, 6, 5, 4),
+             "América": (4, 1, 1, 2, 2, 4, 3)},
+        ),
+        "sources": (
+            ("https://1891.uy/campeonatos/11/1983/partidos", "https://deportivotachira.com/nuestra-historia/"),
+            ("https://gremio.net/titulos/titulo/41", "https://1891.uy/campeonatos/11/1983/partidos"),
+        ),
+        "criteria": ("points", "points"),
+    },
+    1984: {
+        "sha256": "b194b8c6f1f05b426462f71ed23f9c87f7cfc2294a8774e80d1b62f7ada5572f",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Independiente": (4, 2, 2, 0, 4, 2, 6), "Nacional": (3, 1, 1, 1, 3, 2, 3),
+             "Universidad Católica": (3, 0, 1, 2, 1, 4, 1)},
+            {"Grêmio": (4, 3, 0, 1, 14, 5, 6), "Flamengo": (4, 3, 0, 1, 9, 7, 6),
+             "Univ. Los Andes": (4, 0, 0, 4, 2, 13, 0)},
+        ),
+        "sources": (
+            ("https://clubaindependiente.com.ar/futbol/noticias/1564275044_35-anos-de-la-septima",
+             "https://www.chilenosentorneosconmebol.cl/1980/01/partidos-en-competencias-conmebol-1980.html"),
+            ("https://gremiopedia.com.br/wiki/Ficha_T%C3%A9cnica%3AGr%C3%AAmio_0_x_0_Flamengo_-_19/07/1984",),
+        ),
+        "criteria": ("points", "drawn_playoff_then_goal_difference"),
+        "unplayed": {1: ("Universidad Católica", "Nacional")},
+        "playoffs": {2: ("Grêmio", "Flamengo", False)},
+    },
     1985: {
         "sha256": "e9da32cf1fa4451fdc401d1486b5e572e1bb0a1f134b96d025447f2a91e90816",
         "credit": "Pablo Ciullini e Karel Stokkermans / RSSSF",
@@ -48,6 +102,7 @@ EARLIER = {
         "criteria": ("points", "points"),
     },
     1986: {
+        "playoffs": {1: ("River Plate", "Argentinos Jrs.", True)},
         "sha256": "e693df19ccfcc0cb7d5bed732815e176a8aa75658ffd73074a2b515f96519be0",
         "credit": "Pablo Ciullini, Karel Stokkermans e John Beuker / RSSSF",
         "tables": (
@@ -69,11 +124,13 @@ MATCH = r"^\s*(?:\d{1,2} [A-Za-z]{3}|[A-Za-z]{3}\s+\d{1,2}): (.+?) - (.+?)\s+(\d
 
 
 def _identity(club):
+    if club in BR_CLUBS:
+        return {"country": "BR", "club_id": BR_CLUBS[club]}
     country, name = CLUBS[club]
     return {"country": country, "name": name}
 
 
-def _replay(block, expected, tiebreak):
+def _replay(block, expected, tiebreak, unplayed=None):
     games, seen, tally = [], set(), {c: Counter() for c in expected}
     for a, b, s, t in re.findall(MATCH, block, flags=re.MULTILINE):
         if a not in tally or b not in tally or a == b or (a, b) in seen:
@@ -88,8 +145,10 @@ def _replay(block, expected, tiebreak):
             k["wins" if own > opp else "draws" if own == opp else "losses"] += 1
             k["points"] += 2 if own > opp else 1 if own == opp else 0
         games.append({"home": _identity(a), "away": _identity(b), "score": [s, t]})
-    if seen != {(a, b) for a in expected for b in expected if a != b}:
-        raise ValueError("Grupo incompleto: seis confrontos de turno e returno")
+    scheduled = {(a, b) for a in expected for b in expected if a != b}
+    omitted = re.findall(r"^[ \t]*(.+?) - (.+?)[ \t]+n/p[ \t]*$", block, flags=re.MULTILINE)
+    if omitted != ([unplayed] if unplayed else []) or seen != scheduled.difference(omitted):
+        raise ValueError("Grupo incompleto ou partida não disputada sem documentação")
     keys = ("played", "wins", "draws", "losses", "gf", "ga", "points")
     if any(tuple(tally[c][k] for k in keys) != row for c, row in expected.items()):
         raise ValueError("Os jogos não reproduzem a tabela histórica")
@@ -146,13 +205,20 @@ def validate_earlier(year, raw, finalists):
         ordinary, marker, playoff = block.partition("First Place Playoff")
         if bool(marker) != (rule == "drawn_playoff_then_goal_difference"):
             raise ValueError("Jogo extra não corresponde ao formato conferido")
-        group = _replay(ordinary, table, rule)
+        unplayed = record.get("unplayed", {}).get(i)
+        group = _replay(ordinary, table, rule, unplayed)
+        if unplayed:
+            group["unplayed"] = {"home": _identity(unplayed[0]), "away": _identity(unplayed[1])}
         if marker:
-            pattern = r"River Plate - Argentinos Jrs\.\s+0-0 \(aet\)\s*River Plate qualify due to better goal difference in group"
-            if not re.search(pattern, playoff):
-                raise ValueError("Desempate após prorrogação não confirmado")
-            group["playoff"] = {"teams": [_identity("River Plate"), _identity("Argentinos Jrs.")],
-                                "score_after_extra_time": [0, 0], "qualifier": _identity("River Plate")}
+            a, b, after_extra_time = record["playoffs"][i]
+            extra = r" \(aet\)" if after_extra_time else ""
+            pattern = (rf"{re.escape(a)} - {re.escape(b)}[ \t]+0-0{extra}\s*"
+                       rf"{re.escape(a)} qualify due to better goal difference in group")
+            if not re.search(pattern, playoff) or group["qualifier"] != _identity(a):
+                raise ValueError("Desempate ou classificado não confirmado")
+            score_key = "score_after_extra_time" if after_extra_time else "score"
+            group["playoff"] = {"teams": [_identity(a), _identity(b)],
+                                score_key: [0, 0], "qualifier": _identity(a)}
         groups.append({"group": i, "source_urls": list(sources), **group})
     if {tuple(sorted(c.items())) for c in finalists} != {
             tuple(sorted(g["qualifier"].items())) for g in groups}:
