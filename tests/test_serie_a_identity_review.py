@@ -16,7 +16,7 @@ class SerieAIdentityReviewTests(unittest.TestCase):
     def test_real_coverage_never_homologates(self):
         self.assertEqual(self.report["total_rows"], 470)
         self.assertEqual(self.report["status_counts"], {
-            "catalog_candidate": 426, "proposed_identity_candidate": 44,
+            "catalog_candidate": 433, "proposed_identity_candidate": 37,
         })
         self.assertTrue(all(r["approved"] is False for r in self.report["rows"]))
         self.assertEqual(self.report["approved_results"], 0)
@@ -96,18 +96,36 @@ class SerieAIdentityReviewTests(unittest.TestCase):
         self.assertEqual(report["mapped_candidates"], 470)
         self.assertEqual(Counter(r["club_id_candidate"] for r in report["rows"]
                                  if r["status"] == "proposed_identity_candidate"),
-                         {"figueirense": 11, "ponte_preta": 9, "parana": 6, "nautico": 5,
+                         {"figueirense": 11, "ponte_preta": 9, "nautico": 5,
                           "paysandu": 3, "santa_cruz": 2, "gremio_barueri": 2, "america_rn": 1,
-                          "brasiliense": 1, "csa": 1, "ipatinga": 1, "joinville": 1, "santo_andre": 1})
+                          "brasiliense": 1, "ipatinga": 1, "joinville": 1, "santo_andre": 1})
         self.assertTrue(all(c["crest"] is None for c in report["proposed_catalog_clubs"]))
         public_ids = {c["id"] for c in after["observatory.json"]["clubs"]}
         self.assertFalse(public_ids & {c["id"] for c in report["proposed_catalog_clubs"]})
-        self.assertEqual(len(report["catalog_registered_from_proposals"]), 7)
+        self.assertEqual(len(report["catalog_registered_from_proposals"]), 9)
         registered = {c["id"]: c for c in after["observatory.json"]["clubs"]
                       if c["id"] in report["catalog_registered_from_proposals"]}
         self.assertEqual(set(registered), set(report["catalog_registered_from_proposals"]))
         self.assertTrue(all(c["crest"]["source_url"].startswith("https://commons.wikimedia.org/wiki/File:")
-                            and "PD-textlogo" in c["crest"]["license"] for c in registered.values()))
+                            and "PD-textlogo" in c["crest"]["license"] for cid, c in registered.items() if cid not in {"parana", "csa"}))
+
+    def test_parana_and_csa_catalog_cards_are_not_sporting_approvals(self):
+        records = self.report["rows"]
+        data = build_public_data(current_year=2026)
+        clubs = {c["id"]: c for c in data["clubs.json"]["clubs"]}
+        for cid, state, city, year, position, occurrences in (
+            ("parana", "PR", "Curitiba", 2018, 20, 6),
+            ("csa", "AL", "Maceió", 2019, 18, 1),
+        ):
+            rows = [r for r in records if r["club_id_candidate"] == cid]
+            self.assertEqual(len(rows), occurrences)
+            self.assertTrue(all(r["status"] == "catalog_candidate" and r["approved"] is False for r in rows))
+            self.assertTrue(any(r["year"] == year and r["position"] == position for r in rows))
+            card = clubs[cid]
+            self.assertEqual((card["state"], card["city"]), (state, city))
+            self.assertTrue(all(card[k] is None for k in ("crest","titles","score","relegations","participations")))
+        self.assertEqual(data["manifest.json"]["approved_results"], 54)
+        self.assertFalse(data["ranking.json"]["publication_authorized"])
 
     def test_alias_cannot_repeat_same_club_in_an_edition(self):
         ids = {r["club_id_candidate"] for r in self.report["rows"] if r["status"] == "catalog_candidate"}

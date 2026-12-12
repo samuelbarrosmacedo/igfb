@@ -1,6 +1,6 @@
 # IGFB | Identidades no piloto de rebaixamentos de 2024–2025
 
-16 registros: 1 com ID anterior no catálogo, 7 propostas internas, 1 colisão e 7 novas fichas de consulta.
+16 registros: 2 com ID anterior no catálogo, 6 propostas internas, 1 colisão e 7 novas fichas de consulta.
 O catálogo de consulta não homologa rebaixamentos nem altera pontuação.
 As sete fichas novas citam a CBF. A chave de fonte não foi reutilizada como ID do IGFB.
 A equivalência documental das duas chaves maranhenses não altera os registros históricos nem o catálogo.
@@ -19,7 +19,7 @@ A equivalência documental das duas chaves maranhenses não altera os registros 
 | 2025 | Amazonas SAF-AM | ficha editorial nova | `amazonas_saf` | 64052 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2026/64052) | — |
 | 2025 | Volta Redonda-RJ | proposta interna | `volta_redonda` | — | [Fonte 1](https://www.rsssfbrasil.com/tablesae/br1976.htm) | — |
 | 2025 | Paysandu-PA | proposta interna | `paysandu` | — | [Fonte 1](https://www.paysandu.com.br/clube/historia) | — |
-| 2025 | CSA-AL | proposta interna | `csa` | — | [Fonte 1](https://www.futeboldealagoas.net/novo/clube/csa) | — |
+| 2025 | CSA-AL | ID no catálogo | `csa` | — | [Fonte 1](https://www.futeboldealagoas.net/novo/clube/csa) | — |
 | 2025 | ABC-RN | proposta interna | `abc_rn` | — | [Fonte 1](https://novo.abcfc.com.br/historia) | — |
 | 2025 | Retrô-PE | ficha editorial nova | `retro_pe` | 55531 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/55531) | — |
 | 2025 | Tombense-MG | ficha editorial nova | `tombense` | 34027 | [Fonte 1](https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/34027) | — |
