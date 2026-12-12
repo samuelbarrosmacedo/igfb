@@ -6,6 +6,7 @@ from html import unescape
 from pathlib import Path
 
 from .candidates import ROOT
+from .libertadores_1971_1980_final_review import build_review as build_earlier_final_review
 from .libertadores_1981_1990_final_review import build_review as build_final_review
 
 ARCHIVE = "docs/evidence/rsssf-libertadores-grupos-semifinais-1987.bin"
@@ -15,8 +16,11 @@ SOURCES = (
     "https://arpa.udp.cl/uploads/r/cenfoto-udp/d/7/6/d76c6d8ed00c05b063cbdfb4f1eac5256583da2e458493ccea701a2d5f2d923f/LN_1987_09_24_flat.pdf#page=21",
     "https://1891.uy/campeonatos/11/1987/partidos?order=A&search=",
 )
-BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo"}
+BR_CLUBS = {"Grêmio": "gremio", "Flamengo": "flamengo", "Guarani": "guarani", "Internacional": "internacional"}
 CLUBS = {
+    "Boca Juniors": ("AR", "Boca Juniors"), "Palestino": ("CL", "Palestino"),
+    "Vélez Sarsfield": ("AR", "Vélez Sarsfield"), "O'Higgins": ("CL", "O'Higgins"),
+    "Deportivo Cali": ("CO", "Deportivo Cali"), "Jorge Wilstermann": ("BO", "Jorge Wilstermann"),
     "Tolima": ("CO", "Deportes Tolima"), "Nacional": ("UY", "Nacional"),
     "Atlético": ("VE", "Atlético San Cristóbal"), "Estudiantes": ("AR", "Estudiantes"),
     "Universidad Católica": ("CL", "Universidad Católica"),
@@ -36,6 +40,56 @@ TABLES = (
      "Independiente": (4, 1, 1, 2, 4, 7, 3)},
 )
 EARLIER = {
+    1979: {
+        "sha256": "8a2df8105a8d0725fa85498fcdce3c36abf837402d63dd942ca39c3c9f13cca5",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Boca Juniors": (4, 2, 1, 1, 3, 1, 5), "Independiente": (4, 2, 1, 1, 2, 2, 5),
+             "Peñarol": (4, 0, 2, 2, 0, 2, 2)},
+            {"Olimpia": (4, 3, 1, 0, 8, 2, 7), "Guarani": (4, 0, 3, 1, 4, 5, 3),
+             "Palestino": (4, 0, 2, 2, 2, 7, 2)},
+        ),
+        "sources": (
+            ("https://historiadeboca.com.ar/partido/boca-1-independiente-0-copa-libertadores-1979/1815.html",),
+            ("https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919410A.pdf#page=9",
+             "https://repositorio.uchile.cl/bitstream/handle/2250/193479/Tesis%20-%20las-venas-abiertas-de-la-copa-libertadores.pdf?isAllowed=y&sequence=1#page=46"),
+        ),
+        "criteria": ("won_playoff", "points"),
+        "playoffs": {1: ("Boca Juniors", "Independiente", True)},
+    },
+    1980: {
+        "sha256": "c0d908721c3a32531f408432a66eb73dd3c6f11acdb208caa9b35a4e4aeb5141",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Internacional": (4, 2, 2, 0, 4, 1, 6), "América": (4, 0, 4, 0, 0, 0, 4),
+             "Vélez Sarsfield": (4, 0, 2, 2, 1, 4, 2)},
+            {"Nacional": (4, 3, 1, 0, 5, 1, 7), "Olimpia": (4, 2, 1, 1, 4, 2, 5),
+             "O'Higgins": (4, 0, 0, 4, 0, 6, 0)},
+        ),
+        "sources": (
+            ("https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1980/07/DIARIO_DA_MANHA_1980_07_02.pdf#page=21",
+             "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1980/06/DIARIO_DA_MANHA_1980_06_26.pdf#page=8"),
+            ("https://www.auf.org.uy/nacional-campeon-de-la-copa-libertadores-1980/",),
+        ),
+        "criteria": ("points", "points"),
+        "annotated_venues": {2: (("O'Higgins", "Nacional"), ("O'Higgins", "Olimpia"))},
+    },
+    1981: {
+        "sha256": "f0c3bb4747e663fd0df4bc479c6e5011b7be7d305cb21b3261105218b0d22553",
+        "credit": "John Beuker e Pablo Ciullini / RSSSF",
+        "tables": (
+            {"Flamengo": (4, 4, 0, 0, 10, 2, 8), "Deportivo Cali": (4, 1, 1, 2, 2, 5, 3),
+             "Jorge Wilstermann": (4, 0, 1, 3, 3, 8, 1)},
+            {"Cobreloa": (4, 3, 1, 0, 9, 5, 7), "Nacional": (4, 0, 3, 1, 5, 6, 3),
+             "Peñarol": (4, 0, 2, 2, 4, 7, 2)},
+        ),
+        "sources": (
+            ("https://gol.conmebol.com/libertadores/pt-br/news/la-conmebol-libertadores-1981-el-flamengo-de-zico-rumbo-la-gloria",),
+            ("https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/10/DIARIO_DA_MANHA_1981_10_02.pdf#page=19",
+             "https://1891.uy/partidos?type=I&year=1981"),
+        ),
+        "criteria": ("points", "points"),
+    },
     1982: {
         "sha256": "e51e0eb0d35c9f8b5876b68ce96f0572ad1e70019a6ab1809b40a06f35e81987",
         "credit": "John Beuker e Pablo Ciullini / RSSSF",
@@ -130,7 +184,7 @@ def _identity(club):
     return {"country": country, "name": name}
 
 
-def _replay(block, expected, tiebreak, unplayed=None):
+def _replay(block, expected, tiebreak, unplayed=None, playoff_teams=None):
     games, seen, tally = [], set(), {c: Counter() for c in expected}
     for a, b, s, t in re.findall(MATCH, block, flags=re.MULTILINE):
         if a not in tally or b not in tally or a == b or (a, b) in seen:
@@ -155,11 +209,16 @@ def _replay(block, expected, tiebreak, unplayed=None):
     # Only use standings criteria substantiated for these specific groups.
     order = sorted(tally, key=lambda c: (tally[c]["points"], tally[c]["gf"] - tally[c]["ga"]),
                    reverse=True)
+    if tiebreak == "won_playoff":
+        if not playoff_teams or set(playoff_teams) != set(order[:2]):
+            raise ValueError("Equipes do jogo extra divergem das líderes do grupo")
+        order[:2] = playoff_teams
     a, b = (tally[c] for c in order[:2])
     by_diff = a["points"] == b["points"] and a["gf"] - a["ga"] > b["gf"] - b["ga"]
     by_points = a["points"] > b["points"]
     if not ((tiebreak in {"goal_difference", "drawn_playoff_then_goal_difference"} and by_diff)
-            or (tiebreak == "points" and by_points)):
+            or (tiebreak == "points" and by_points)
+            or (tiebreak == "won_playoff" and a["points"] == b["points"] > tally[order[2]]["points"])):
         raise ValueError("Classificado não confirmado pela evidência do grupo")
     return {"qualifier": _identity(order[0]), "qualification": tiebreak,
             "matches": games, "standings": [{"club": _identity(c), **dict(zip(keys, expected[c]))}
@@ -203,14 +262,27 @@ def validate_earlier(year, raw, finalists):
     for i, (block, table, rule, sources) in enumerate(zip(
             blocks[1:], record["tables"], record["criteria"], record["sources"], strict=True), 1):
         ordinary, marker, playoff = block.partition("First Place Playoff")
-        if bool(marker) != (rule == "drawn_playoff_then_goal_difference"):
+        if bool(marker) != (rule in {"drawn_playoff_then_goal_difference", "won_playoff"}):
             raise ValueError("Jogo extra não corresponde ao formato conferido")
         unplayed = record.get("unplayed", {}).get(i)
-        group = _replay(ordinary, table, rule, unplayed)
+        for home, away in record.get("annotated_venues", {}).get(i, ()):
+            pattern = rf"({re.escape(home)} - {re.escape(away)}[ \t]+\d+-\d+)[ \t]+\[in Santiago\]"
+            ordinary, count = re.subn(pattern, r"\1", ordinary)
+            if count != 1:
+                raise ValueError("Anotação de local não confirmada")
+        playoff_config = record.get("playoffs", {}).get(i)
+        group = _replay(ordinary, table, rule, unplayed, playoff_config[:2] if playoff_config else None)
         if unplayed:
             group["unplayed"] = {"home": _identity(unplayed[0]), "away": _identity(unplayed[1])}
-        if marker:
-            a, b, after_extra_time = record["playoffs"][i]
+        if marker and rule == "won_playoff":
+            a, b, _ = playoff_config
+            pattern = rf"{re.escape(a)} - {re.escape(b)}[ \t]+1-0[ \t]+aet"
+            if not re.search(pattern, playoff) or group["qualifier"] != _identity(a):
+                raise ValueError("Vitória após prorrogação no jogo extra não confirmada")
+            group["playoff"] = {"teams": [_identity(a), _identity(b)],
+                                "score_after_extra_time": [1, 0], "qualifier": _identity(a)}
+        elif marker:
+            a, b, after_extra_time = playoff_config
             extra = r" \(aet\)" if after_extra_time else ""
             pattern = (rf"{re.escape(a)} - {re.escape(b)}[ \t]+0-0{extra}\s*"
                        rf"{re.escape(a)} qualify due to better goal difference in group")
@@ -231,7 +303,8 @@ def validate_earlier(year, raw, finalists):
 def build_semifinal_group_review(root=ROOT):
     root = Path(root)
     finals = {e["year"]: [e["final"][role] for role in ("champion", "runner_up")]
-              for e in build_final_review(root=root)["editions"]}
+              for review in (build_earlier_final_review, build_final_review)
+              for e in review(root=root)["editions"]}
     report = validate_1987((root / ARCHIVE).read_bytes(), finals[1987])
     report["editions"][:0] = [
         validate_earlier(year, (root / ARCHIVE.replace("1987", str(year))).read_bytes(), finals[year])
