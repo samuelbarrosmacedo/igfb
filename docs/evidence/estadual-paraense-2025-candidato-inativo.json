@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "scope": "candidato_documental_interno_sem_pontos",
+  "approved": false,
+  "publication_authorized": false,
+  "competition_candidate": {
+    "id": "paraense",
+    "name": "Campeonato Paraense",
+    "state": "PA",
+    "jurisdiction": "state",
+    "organizer": "Federação Paraense de Futebol",
+    "scoring_category": null
+  },
+  "edition_candidate": {
+    "competition_id": "paraense",
+    "year": 2025,
+    "tier": "Série A profissional masculina"
+  },
+  "final": {
+    "games": [
+      {
+        "number": 55,
+        "date": "2025-05-07",
+        "home": "paysandu",
+        "away": "remo",
+        "score": [
+          2,
+          3
+        ],
+        "penalties": null,
+        "source": "ida"
+      },
+      {
+        "number": 56,
+        "date": "2025-05-11",
+        "home": "remo",
+        "away": "paysandu",
+        "score": [
+          0,
+          1
+        ],
+        "penalties": [
+          6,
+          5
+        ],
+        "source": "volta"
+      }
+    ],
+    "aggregate_order": [
+      "remo",
+      "paysandu"
+    ],
+    "aggregate": [
+      3,
+      3
+    ],
+    "winner": "remo",
+    "runner_up": "paysandu",
+    "decision": "penalties"
+  },
+  "sources": {
+    "ida": {
+      "type": "sumula_fpf",
+      "url": "https://www.fpfpara.com.br/files/sumulas/PAYSANDU%20X%20REMO%20FINAL.pdf#page=1",
+      "sha256": "635290e081bdf8912ca627bada9626df0ce54bde896c62a38f62f34785cf9d7c"
+    },
+    "volta": {
+      "type": "sumula_fpf",
+      "url": "https://www.fpfpara.com.br/files/sumulas/43099.pdf#page=1",
+      "sha256": "3b40a62886ac5812efdb8e619c553b5c05e4f421a3e30f99304b26ec4b6d5043"
+    },
+    "regulation": {
+      "type": "rec_fpf",
+      "article": "26-II",
+      "page": 14,
+      "url": "https://www.fpfpara.com.br/images/blog/REC%202025_Versa%CC%83o%2003.12.24...pdf#page=14",
+      "sha256": "ac03e75f443e3baa1a90bd7712af24fc58ab53c6d25b9c80bf7323597c029ed6"
+    },
+    "title_corroboration": {
+      "type": "rec_supercopa_fpf",
+      "article": "2(a)",
+      "page": 3,
+      "url": "https://www.fpfpara.com.br/images/blog/REC%20SUPER%20COPA%20GRA%CC%83O%20PARA%CC%81_2026..pdf#page=3"
+    },
+    "vice_corroboration": {
+      "type": "congresso_fpf",
+      "url": "https://www.fpfpara.com.br/noticia/4200"
+    },
+    "independent_match_report": {
+      "type": "imprensa_independente",
+      "publisher": "ge Pará",
+      "publication_date": "2025-05-11",
+      "checked_date": "2026-12-31",
+      "url": "https://ge.globo.com/pa/futebol/times/remo/noticia/2025/05/11/tecnico-do-remo-daniel-paulista-dedica-titulo-do-parazao-para-a-mae.ghtml",
+      "corroborates": [
+        "ida",
+        "volta",
+        "penalties",
+        "winner"
+      ]
+    }
+  },
+  "revalidation": {
+    "date": "2026-12-31",
+    "volta_sha256_matches": true,
+    "ida": "timeout; hash preservado do dossiê anterior",
+    "regulation": "timeout; hash preservado do dossiê anterior",
+    "independent_result_agrees": true
+  }
+}
