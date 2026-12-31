@@ -1,0 +1,66 @@
+{
+  "status": "documentation_only",
+  "origin_year": 1992,
+  "destination_year": 1993,
+  "archive_sha256": {
+    "1992": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+    "1993": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06"
+  },
+  "sources": {
+    "contemporary_expansion": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1991/12/DIARIO_DA_MANHA_1991_12_19.pdf#page=14",
+    "contemporary_no_relegation": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1992/01/DIARIO_DA_MANHA_1992_01_20.pdf#page=16",
+    "contemporary_independent": "https://static-storage.dnoticias.pt/www-assets.dnoticias.pt/documents/Diario.25.01.1992.pdf#page=21",
+    "institutional_retrospective": "https://centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro_1993"
+  },
+  "added_to_a": [
+    [
+      "América",
+      "MG"
+    ],
+    [
+      "Ceará",
+      "CE"
+    ],
+    [
+      "Coritiba",
+      "PR"
+    ],
+    [
+      "Criciúma",
+      "SC"
+    ],
+    [
+      "Desportiva",
+      "ES"
+    ],
+    [
+      "Fortaleza",
+      "CE"
+    ],
+    [
+      "Grêmio",
+      "RS"
+    ],
+    [
+      "Paraná",
+      "PR"
+    ],
+    [
+      "Remo",
+      "PA"
+    ],
+    [
+      "Santa Cruz",
+      "PE"
+    ],
+    [
+      "União São João",
+      "SP"
+    ],
+    [
+      "Vitória",
+      "BA"
+    ]
+  ],
+  "effective_descents": 0
+}
