@@ -1,0 +1,38 @@
+{
+  "year": 1989,
+  "scope": "candidate_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "source_sha256": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+  "sources": [
+    "https://www.rsssfbrasil.com/tablesae/br1989.htm",
+    "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22443.pdf#page=42",
+    "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22520.pdf#page=45",
+    "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22527.pdf#page=43",
+    "https://www.botafogo.com.br/noticias/tu-s-o-glorioso-17"
+  ],
+  "candidates": [
+    {
+      "position": 3,
+      "club_id": "cruzeiro",
+      "state": "MG",
+      "points": 23,
+      "wins": 9
+    },
+    {
+      "position": 4,
+      "club_id": "botafogo",
+      "state": "RJ",
+      "points": 22,
+      "wins": 9
+    }
+  ],
+  "tie_break_control": {
+    "position": 5,
+    "club_id": "palmeiras",
+    "state": "SP",
+    "points": 22,
+    "wins": 8
+  },
+  "limitations": "OCR de republicação regulamentar e tabelas sem conferência visual do PDF; sem tabela original CBF. Não homologa as demais posições ou colunas."
+}
