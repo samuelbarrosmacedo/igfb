@@ -1512,6 +1512,32 @@
       "identity_source_ids": [
         "identidade-descenso-c2012-guarany_sobral"
       ]
+    },
+    {
+      "id": "araguaina_to",
+      "name": "Araguaína",
+      "official_name": "Araguaína Futebol e Regatas",
+      "abbreviation": null,
+      "state": "TO",
+      "city": "Araguaína",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2011-araguaina_to"
+      ]
+    },
+    {
+      "id": "marilia_sp",
+      "name": "Marília",
+      "official_name": "Marília Atlético Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Marília",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2011-marilia_sp"
+      ]
     }
   ],
   "competitions": [
@@ -2551,6 +2577,20 @@
       "publisher": "FCF",
       "checked_on": "2027-01-01",
       "note": "Identidade distinta de Guarani de Juazeiro/SP, anexo D2013 e CBF registro 20412; sem pontuação, escudo ou fusão histórica."
+    },
+    {
+      "id": "identidade-descenso-c2011-araguaina_to",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2026/araguaina-futebol-e-regatas-x-nacional/834889",
+      "publisher": "CBF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade oficial, ID CBF 21745 coincidente em C2011 e D2012; ficha sem pontuação ou escudo."
+    },
+    {
+      "id": "identidade-descenso-c2011-marilia_sp",
+      "url": "https://www.cbf.com.br/a-cbf/drt/clubes-formadores",
+      "publisher": "CBF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade oficial, ID CBF 20383 coincidente em C2011 e D2012; ficha sem pontuação ou escudo."
     }
   ],
   "records": [

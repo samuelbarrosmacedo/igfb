@@ -10,6 +10,7 @@ from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
+from .serie_c_descent_2011_acceptance import AID as EVIDENCE_C_D_2011, IDS as CD_2011_IDS, load_accepted_c_d_2011
 from .serie_c_descent_2012_acceptance import AID as EVIDENCE_C_D_2012, IDS as CD_2012_IDS, load_accepted_c_d_2012
 from .serie_b_descent_2011_acceptance import AID as EVIDENCE_B_C_2011, IDS as BC_2011_IDS, load_accepted_b_c_2011
 from .serie_b_descent_2012_acceptance import AID as EVIDENCE_B_C_2012, IDS as BC_2012_IDS, load_accepted_b_c_2012
@@ -111,6 +112,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
+        if row.year == 2011:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2011 and row.club in CD_2011_IDS
         if row.year == 2012:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2012 and row.club in CD_2012_IDS
         if row.year == 2013:
@@ -290,6 +293,8 @@ def build_audit():
     internal.extend(b_c_2011)
     b_c_2012=load_accepted_b_c_2012(root)
     internal.extend(b_c_2012)
+    c_d_2011=load_accepted_c_d_2011(root)
+    internal.extend(c_d_2011)
     c_d_2012=load_accepted_c_d_2012(root)
     internal.extend(c_d_2012)
     report = audit_batch(published, internal, ids)
@@ -345,6 +350,7 @@ def build_audit():
             "c_d_2013_descent_rows_replayed": len(c_d_2013),
             "b_c_2011_descent_rows_replayed": len(b_c_2011),
             "b_c_2012_descent_rows_replayed": len(b_c_2012),
+            "c_d_2011_descent_rows_replayed": len(c_d_2011),
             "c_d_2012_descent_rows_replayed": len(c_d_2012),
             "new_public_approvals": 0, "ranking_authorized": False}
 
