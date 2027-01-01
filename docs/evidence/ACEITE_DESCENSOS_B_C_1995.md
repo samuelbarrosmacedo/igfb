@@ -1,0 +1,12 @@
+# Série B 1995 — descenso esportivo efetivo
+
+Aceite interno factual, não homologação oficial de regulamento, pontuação ou publicação de ranking.
+
+- [RSSSF B1995](https://www.rsssfbrasil.com/tablesae/br1995l2.htm): 4 grupos de 6, 120 pares dirigidos completos, 24 campanhas sem divergência dos totais publicados. Democrata-GV e Ponte Preta, ambos 5 pontos, marcados como rebaixados; últimos dos respectivos grupos. Náutico 11 e Barra 8 nos demais grupos.
+- [Diário da Manhã, 26/11/1995, p. 15](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1995/11/DIARIO_DA_MANHA_1995_11_26.pdf#page=15): cobertura contemporânea identifica os dois clubes. [História do Joinville, p. 63](https://www.clicrbs.com.br/sites/swf/an_jec40anos/assets/40-historias-gloriosas.pdf#page=63), trecho indexado, também confirma a situação original. O REC original não foi recuperado.
+- [RSSSF B1996](https://www.rsssfbrasil.com/tablesae/br1996l2.htm): Ponte disputou a B1996; Democrata ausente. América-SP, Ferroviária, Novorizontino e Bangu desistiram por motivos financeiros; Barra do Garças excluído por dívida. Substitutos: Ponte, Atlético-GO, Gama, ABC e Joinville. Readmissão América-MG é contexto distinto. [ge](https://ge.globo.com/mt/noticia/2013/10/barra-do-garcas-foi-ultimo-time-de-mato-grosso-na-serie-b-em-1995.html) corrobora que Barra não sofreu descenso esportivo.
+- [RSSSF C1996](https://www.rsssfbrasil.com/tablesae/br1996l3.htm): nenhum dos dois inicialmente marcados aparece no destino. Motivo da ausência do Democrata não afirmado. [Museu do Futebol](https://acervo.museudofutebol.org.br/pessoas-e-instituicoes/democrata-de-governador-valadares/) documenta suas edições B1994/95 e C2007.
+- [Bola na Área](https://www.bolanaarea.com/serie_b_1995.htm) nega descenso, embora apresente Ponte e Democrata nas duas últimas colocações. A cobertura de novembro de 1995 e a distinção documental das retenções/substituições prevalecem, sem inferir regra exata de um REC não localizado.
+- Identidade [FMF](https://fmf.com.br/Competicoes/DetalheEquipe.aspx?e=910DF45E1763D42789265F94815F9853): Esporte Clube Democrata, Governador Valadares/MG, não o de Sete Lagoas.
+
+Resultado aceito: apenas `democrata_gv`, um descenso efetivo. Ponte manteve vaga; os cinco afastamentos administrativos não são resultados esportivos. Arquivos RSSSF originais preservados com atribuição; imprensa referenciada sem cópia integral. Recibo verificável: [descenso-b1995-recibo.json](descenso-b1995-recibo.json).
