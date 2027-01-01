@@ -1863,6 +1863,20 @@
       "identity_source_ids": [
         "identidade-descenso-b1989-colatina_aa"
       ]
+    },
+    {
+      "id": "operario_campo_grande",
+      "name": "Operário-MS",
+      "official_name": "Operário Futebol Clube",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Campo Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffms-operario-campo-grande-filiacao",
+        "crfb-operario-campo-grande-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -3091,6 +3105,20 @@
       "publisher": "Assembleia Legislativa do Espírito Santo",
       "checked_on": "2027-01-01",
       "note": "Relação legal de entidades de utilidade pública, item 321; nome e sede. Não equiparar outros clubes de Colatina."
+    },
+    {
+      "id": "ffms-operario-campo-grande-filiacao",
+      "url": "https://www.futebolms.com.br/sites/default/files/arquivospdf/Lista%20de%20filiados%20Aptos%20a%20votar.pdf#page=1",
+      "publisher": "Federação de Futebol de Mato Grosso do Sul",
+      "checked_on": "2027-01-01",
+      "note": "Lista de filiados de 06/08/2024, item 15: identificação do clube de Campo Grande, separado do Operário de Caarapó."
+    },
+    {
+      "id": "crfb-operario-campo-grande-identidade",
+      "url": "https://acervo.museudofutebol.org.br/pessoas-e-instituicoes/operario-de-campo-grande/",
+      "publisher": "Centro de Referência do Futebol Brasileiro — Museu do Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Consulta de identidade e continuidade histórica do clube; a unidade federativa de origem nos registros anteriores a 1979 permanece MT. Não admite colocação ou resultado."
     }
   ],
   "records": [
