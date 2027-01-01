@@ -1,0 +1,2912 @@
+{
+  "scope": "documented_fact_not_origin_regulation",
+  "origin_rec_recovered": false,
+  "sources": {
+    "destination_rec": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried2010.pdf",
+      "sha256": "eca4dba7d4703c182d7c2d9e82cf896c6b20a75ab29182eeaf1ec0c8be56d7d3"
+    },
+    "fgf_participants": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=9216",
+      "sha256": "f0dc412e697b2ea561de266f87986b8e3be688af304801a3aec9cc61e4a45690"
+    },
+    "origin_rule_press": {
+      "url": "https://www.zecasoares.com/2009/06/29/o-que-diz-o-regulamento-da-serie-c/",
+      "sha256": "d23ff68fbd629aefbec1c22bb122c5a3c06b15d7f152b96fe7a6321366d34d49"
+    },
+    "origin_format_press": {
+      "url": "https://www.gazetadopovo.com.br/esportes/cbf-divulga-tabela-completa-e-regulamento-da-serie-c-2009-bhr5pw6t9e84amhnhs7ktwyfi/",
+      "sha256": "84de815b07016b3cea6329dec36e7aa20fdd8fee049304cfb6af1a050568d4c5"
+    },
+    "bola_origin": {
+      "url": "https://www.bolanaarea.com/serie_c_2009.htm",
+      "sha256": "3328bab7395a8bfd0952f92ed9d997b4d982c6b4698c4e7fd78890af444687c7"
+    },
+    "bola_d_a": {
+      "url": "https://www.bolanaarea.com/serie_d_2010_fase1-a.htm",
+      "sha256": "f052e3b81a92511ebaed02095718d65ec808e98dff29276ef169d35f89a9f313"
+    },
+    "bola_d_b": {
+      "url": "https://www.bolanaarea.com/serie_d_2010_fase1-b.htm",
+      "sha256": "c498d6ecbd7751c26092ce0ff5d738ca4587bd78795df33c7e1ab7843b213919"
+    },
+    "mixto_identity": {
+      "url": "https://www.fmfmt.com.br/assets/uploads/176461945683.pdf?v=17790363987#page=22",
+      "sha256": "e348039ae01ea0ec195e847ccb68cb800db8fe02764f446171ea23d5900891f9"
+    },
+    "marcilio_identity": {
+      "url": "https://fcf.com.br/marcilio-dias-celebra-aniversario-de-107-anos/",
+      "sha256": "f2cf8e551c5489532546563817570ee08ad015c0a52865d3f48cc6cf1b5e87f6"
+    }
+  },
+  "destination_rule": {
+    "article": 2,
+    "page": 2,
+    "criterion_article": 3,
+    "criterion_page": 3,
+    "criterion_clause": "c",
+    "origin": "Série C 2009",
+    "visual_review": true,
+    "rows": [
+      [
+        13,
+        "MA",
+        "Sampaio Corrêa Futebol Clube"
+      ],
+      [
+        17,
+        "MT",
+        "Mixto Esporte Clube"
+      ],
+      [
+        35,
+        "SC",
+        "Clube Náutico Marcílio Dias"
+      ],
+      [
+        36,
+        "SE",
+        "Associação Desportiva Confiança"
+      ]
+    ]
+  },
+  "origin_rule_press": {
+    "article_reported": 20,
+    "groups": "ABCD",
+    "per_group": 1,
+    "primary_text_recovered": false,
+    "tiebreak": [
+      "wins",
+      "goal_difference",
+      "goals_for"
+    ]
+  },
+  "origin_matches": [
+    {
+      "number": 1,
+      "match_id": 768676,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768676",
+      "sha256": "ab6898d746cc761fe54d9b00e628795b249140fb4557c23f7e1b5b9ced5f0f0e",
+      "group": "A",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 2,
+      "match_id": 768677,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768677",
+      "sha256": "b58dc302348cd584a4b3e1d70c7e5daa90bf4fc507401e9477e5366b873293c0",
+      "group": "A",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 3,
+      "match_id": 768678,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768678",
+      "sha256": "3177d9c510a1eb01a64e080e58c11a9d38f753a6b7473a43e60c7ed93a7fd2a4",
+      "group": "A",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        3
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 4,
+      "match_id": 768679,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768679",
+      "sha256": "885827f02c10ab5652e1650ac683adbe73f3b7fdecc715e61142a305ee92411d",
+      "group": "A",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 5,
+      "match_id": 768680,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768680",
+      "sha256": "1257c607aea589790313a7de288b7ff65f8e73bcc087620175514cef0a305ef1",
+      "group": "A",
+      "mandante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 6,
+      "match_id": 768681,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768681",
+      "sha256": "84d7d0441f84b10ce791f7b154943826cc864c6b4290dd0bdaef8548a705ed8e",
+      "group": "A",
+      "mandante": [
+        20017,
+        "Paysandu",
+        3
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 7,
+      "match_id": 768682,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768682",
+      "sha256": "5268ccf7fb1508f41157ddf7c55760c0b84bc444a6b1b504ec851921250afea4",
+      "group": "A",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 8,
+      "match_id": 768683,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768683",
+      "sha256": "c59dc566de0ec5be65c096353eda6cefe856d7f8c45fe154dda06a0bb5e1b883",
+      "group": "A",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 9,
+      "match_id": 768684,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768684",
+      "sha256": "2622ebba80dcfc71f3c48892d4035700cb05daf6084eb78f9347f2932d5bab21",
+      "group": "A",
+      "mandante": [
+        21725,
+        "Luverdense",
+        3
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 10,
+      "match_id": 768685,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768685",
+      "sha256": "71ff76683e636e965c9d77decbd089796abb11c356a0d8f299292895ab9b9d6b",
+      "group": "A",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        3
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 11,
+      "match_id": 768686,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "04/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768686",
+      "sha256": "c55919a9434e98e5f745e35db72123dd01364f360429fd4762126265101a5de9",
+      "group": "A",
+      "mandante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 12,
+      "match_id": 768687,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768687",
+      "sha256": "1766a90611b29fc0958dbd0b490aacd48ac9ebf8655f25fc7b10e49b3dd3b2a6",
+      "group": "A",
+      "mandante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 13,
+      "match_id": 768688,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768688",
+      "sha256": "cf86afed1fdb3f308cecd246c0b7d8d5b86c051c90a8a6794eb40bc2adea54a9",
+      "group": "A",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        4
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 14,
+      "match_id": 768689,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768689",
+      "sha256": "26705b241a28a5eb228373c5ced082ade7ced05ca07fad10c528707b5ea950f5",
+      "group": "A",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 15,
+      "match_id": 768690,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "16/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768690",
+      "sha256": "62fc0f68593f60a2b8198c6c2aaa7bfdf6595263515ba10debb772bed0da7fa6",
+      "group": "A",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 16,
+      "match_id": 768691,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "18/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768691",
+      "sha256": "4f6bcd23df4ef4cc0aace810543ec8f30274c608a0179d4a1ec8c6d3368fe9db",
+      "group": "A",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        4
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 17,
+      "match_id": 768692,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768692",
+      "sha256": "c6a8a96fc3f68c35699ab46c646d13798ca584eb39636c4c968c6e41e02719ed",
+      "group": "A",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 18,
+      "match_id": 768693,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "25/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768693",
+      "sha256": "c8aa808419287861e677977fca30cf0c2bc1eba17df62b7febf97dd48276e4ff",
+      "group": "A",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 19,
+      "match_id": 768694,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768694",
+      "sha256": "5b029d486202665a3ad8937aa242e90b326099b9ac640d6eae90c3d016ac0054",
+      "group": "A",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 20,
+      "match_id": 768695,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768695",
+      "sha256": "b9a9188a2d7652f2b880ba1306b69c00341124310db922c6a827007676a6e1c2",
+      "group": "A",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 21,
+      "match_id": 768696,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768696",
+      "sha256": "fef4b04fea5182ddac8fc420653573791f0868b1086c5a073dde19e946aa6883",
+      "group": "B",
+      "mandante": [
+        20067,
+        "Confiança",
+        0
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 768697,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768697",
+      "sha256": "36243624f5a07a5954ca4cc38c959461edef039c320c238b87bbeb0249e63c36",
+      "group": "B",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 768698,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "07/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768698",
+      "sha256": "28fea5e6a4ce36b59d343b26189b09de9e6c7e8e6155e1936d885a2d35f16b28",
+      "group": "B",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20108,
+        "Asa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 768699,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "30/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768699",
+      "sha256": "c6484321f2dbc49211d6993bf7327e9930851ec16544987e29202e21ad32730e",
+      "group": "B",
+      "mandante": [
+        20253,
+        "Icasa",
+        3
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 768700,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768700",
+      "sha256": "68a31b69e02263aba3c6f6cb69550b65e0b51f3fd933fc36e5faa5d4790e23b2",
+      "group": "B",
+      "mandante": [
+        20108,
+        "Asa",
+        3
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 768701,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768701",
+      "sha256": "c9dbf38efa2532e9ee2b39007df829870cac4717b69ce4b231b7c09dd0594c0f",
+      "group": "B",
+      "mandante": [
+        20067,
+        "Confiança",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 768702,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768702",
+      "sha256": "12f34597db77cab752d2f5d2bc7dc593e1eab1dca3b4f8463f957c91439a1aad",
+      "group": "B",
+      "mandante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "visitante": [
+        20108,
+        "Asa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 768703,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768703",
+      "sha256": "889475935eca31720e9ba6a464523470ac67041018c1629b08764123b5bb2954",
+      "group": "B",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 768704,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768704",
+      "sha256": "de47063e5c2f7eb0e18f4cf15cabb30044bb16f5dede353b0d9e7d44991110c2",
+      "group": "B",
+      "mandante": [
+        20108,
+        "Asa",
+        5
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 768705,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768705",
+      "sha256": "6dacd115a9e916c077a82312eee5af17108efffdfaf044b232d842e85cad52bf",
+      "group": "B",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 768706,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768706",
+      "sha256": "27e99d529f3b9bdd7e260ada30485298fb2f3e5df61503d18a1524285a4946af",
+      "group": "B",
+      "mandante": [
+        20108,
+        "Asa",
+        2
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 768707,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768707",
+      "sha256": "cf167f4253d7fce7e8ccbb9db14dd8b2a36bb2eabe32c25bb2beec81f37b07b6",
+      "group": "B",
+      "mandante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 768708,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768708",
+      "sha256": "c475d39ad9d8e58b11145b7ac20ac282191ed37db9a2f375e37fa665800f863b",
+      "group": "B",
+      "mandante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 768709,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768709",
+      "sha256": "0cb8a7334f835d39917dc0ebe887a191cdd57196318da71b1f9baa32bfb13cf9",
+      "group": "B",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "visitante": [
+        20108,
+        "Asa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 768710,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "19/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768710",
+      "sha256": "0ae718f03d17bb1b2d14daa2a250d8bf3a97b85a8bda58fe8c94685f40985ba5",
+      "group": "B",
+      "mandante": [
+        20067,
+        "Confiança",
+        2
+      ],
+      "visitante": [
+        20108,
+        "Asa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 768711,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "22/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768711",
+      "sha256": "7b589c0f1958a1bd58fcc51cec30bce48cd55b19c249d8902233f6913071c487",
+      "group": "B",
+      "mandante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 768712,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "29/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768712",
+      "sha256": "64432af7b34655d7932cc264562dc6e4d6b9dfe8c77c93cc8f990f8d8414719f",
+      "group": "B",
+      "mandante": [
+        20108,
+        "Asa",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 768713,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768713",
+      "sha256": "0271d15b4c321eca18ea9eba55ca3563a34fca2cc62ccfc3cd3f65984807cd6e",
+      "group": "B",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 768714,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768714",
+      "sha256": "35e950af9240f623b37af8703904073b3ad97797a06b3b8874d930e0f7ad44e6",
+      "group": "B",
+      "mandante": [
+        20253,
+        "Icasa",
+        4
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 768715,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768715",
+      "sha256": "b4339897d85a3c7e9469601b554886e2c3b0183a2ed970298f72c3dfcd6ac734",
+      "group": "B",
+      "mandante": [
+        20032,
+        "CRB",
+        3
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 768716,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768716",
+      "sha256": "12929dc2f4af22616f12036050e61f9b3d219cbba6e3fc19e2d836f5bc2c7b0a",
+      "group": "C",
+      "mandante": [
+        20047,
+        "America",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 768717,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768717",
+      "sha256": "3c6639353feb7abfcefc49fd856db6a0638322b97e56d772fe3faf0d9407d66f",
+      "group": "C",
+      "mandante": [
+        20803,
+        "Boa",
+        3
+      ],
+      "visitante": [
+        21791,
+        "Guaratinguetá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 768718,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768718",
+      "sha256": "01e5211c0840cd2cf296889dc55d7cba2b7b8381b586c71cfb56d100da5ce670",
+      "group": "C",
+      "mandante": [
+        21791,
+        "Guaratinguetá",
+        4
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 768719,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768719",
+      "sha256": "cdb51b5be9927501a1e68463289a411a9b82fc9ddafdffb5ccbc2d42c1c05766",
+      "group": "C",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 768720,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768720",
+      "sha256": "fe3dfbc5a95e9baf19900e83ab7a97c69ffa70545bcd7e55ce9d97c7c7fa28e1",
+      "group": "C",
+      "mandante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 768721,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768721",
+      "sha256": "cb3410ee9c08a25908e7e843a40ac1aa43cbfa64d4a772948136b5c260b7dd52",
+      "group": "C",
+      "mandante": [
+        20047,
+        "America",
+        2
+      ],
+      "visitante": [
+        21791,
+        "Guaratinguetá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 768722,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768722",
+      "sha256": "55f48becfd0b4fe78708b21e1405908564a64bb2c609b43e4e81af5ceff95526",
+      "group": "C",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 768723,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768723",
+      "sha256": "707866f988d78f308c3cb6d38c77bfaa71e59b2db19ebe2de5db38f06c090def",
+      "group": "C",
+      "mandante": [
+        20803,
+        "Boa",
+        0
+      ],
+      "visitante": [
+        20047,
+        "America",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 49,
+      "match_id": 768724,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768724",
+      "sha256": "d4ca54441a14926984e0e0389e5690247a961a7c041374eb4786d3e7464ef8ff",
+      "group": "C",
+      "mandante": [
+        20064,
+        "Mixto",
+        0
+      ],
+      "visitante": [
+        20047,
+        "America",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 50,
+      "match_id": 768725,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768725",
+      "sha256": "27ef3b120b4dd6135926cead362772b89c40057b6537fdbff88d65b3614e4ba1",
+      "group": "C",
+      "mandante": [
+        21791,
+        "Guaratinguetá",
+        5
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 51,
+      "match_id": 768726,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768726",
+      "sha256": "13434ebd302589737126beede08667d23ca4941c6dafbf545028b2675d2ab451",
+      "group": "C",
+      "mandante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 52,
+      "match_id": 768727,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768727",
+      "sha256": "1f5d5c920def779165cbf88b30a7c9e60e724f508c2359663819a1544508d4c1",
+      "group": "C",
+      "mandante": [
+        20047,
+        "America",
+        2
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 53,
+      "match_id": 768728,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "11/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768728",
+      "sha256": "4a72d25f97c65cd6bef9f483e43728d2639dbbb68cae0958063e6efd8d2ad165",
+      "group": "C",
+      "mandante": [
+        21791,
+        "Guaratinguetá",
+        2
+      ],
+      "visitante": [
+        20047,
+        "America",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 54,
+      "match_id": 768729,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768729",
+      "sha256": "5470c019d4930085a0e8ab7a762a0eb9dad84659eb60bf8d27d1f5c155c098a7",
+      "group": "C",
+      "mandante": [
+        20803,
+        "Boa",
+        5
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 55,
+      "match_id": 768730,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "19/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768730",
+      "sha256": "d247ead8aa014388e7dc83045ebfad412f8c51fbc8b53fd958626cb5d2b81310",
+      "group": "C",
+      "mandante": [
+        20047,
+        "America",
+        5
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 56,
+      "match_id": 768731,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "19/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768731",
+      "sha256": "e6ff4fd7843c4e5dfac0766eaac27700cbd5851f4aa3552f75f77d2327f332f8",
+      "group": "C",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        21791,
+        "Guaratinguetá",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 57,
+      "match_id": 768732,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768732",
+      "sha256": "bbc57b845c333f1a3a4c57b8c7a5a311300fe5299f9f38cd3ff41d16f6d14eb0",
+      "group": "C",
+      "mandante": [
+        20803,
+        "Boa",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 58,
+      "match_id": 768733,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768733",
+      "sha256": "54a26e038d1dd851c3a825510e35484f1134dcbb83386cf0b3813ab5e9eceb00",
+      "group": "C",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20047,
+        "America",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 59,
+      "match_id": 768734,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768734",
+      "sha256": "6bbc619770aed5a531cf611f7fdb4754950659d55a4be64047de56a11db8a1f7",
+      "group": "C",
+      "mandante": [
+        21791,
+        "Guaratinguetá",
+        2
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 60,
+      "match_id": 768735,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768735",
+      "sha256": "034257a246c4fe471555c7d74211d311bc281596d97e2180690814e25b7f2231",
+      "group": "C",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 61,
+      "match_id": 768736,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768736",
+      "sha256": "91c7ab5483b3693c3e661d8a0b8bc13257cfa0520535b036e648299fa20dab91",
+      "group": "D",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 62,
+      "match_id": 768737,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "31/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768737",
+      "sha256": "c6fc0cd6e1b5e6f32c92d54bbf05f140c7980535f09281dafae2bd695312bbc1",
+      "group": "D",
+      "mandante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 63,
+      "match_id": 768738,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768738",
+      "sha256": "6952ec8be652b71f937ed8dab81c834046351329c360f4d857198fad9c258170",
+      "group": "D",
+      "mandante": [
+        20090,
+        "Brasil",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 64,
+      "match_id": 768739,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "14/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768739",
+      "sha256": "cc87b3910c879af1b9a76cc2def48f5d6038ad67542967b6ec4c2b35f1b1f754",
+      "group": "D",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 65,
+      "match_id": 768740,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768740",
+      "sha256": "281abbe945e3e2794ed4edb7f235b83788336794d7be53a3e66605d408bb3a14",
+      "group": "D",
+      "mandante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 66,
+      "match_id": 768741,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "20/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768741",
+      "sha256": "d3b610e204ab0def196fdae5339ca865cceb879ddb185f3b9cc4ff3f62d80df1",
+      "group": "D",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 67,
+      "match_id": 768742,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768742",
+      "sha256": "fb3cf02a2fee194cf52a35f5a1a78d5b1151ecb3a4642b6e3670a66059434bb2",
+      "group": "D",
+      "mandante": [
+        20090,
+        "Brasil",
+        2
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 68,
+      "match_id": 768743,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "27/06/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768743",
+      "sha256": "2c731d890d6fe5ffabdcbc443188c393850675f5e555d1cbd706a581e29ad996",
+      "group": "D",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 69,
+      "match_id": 768744,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768744",
+      "sha256": "58870a7729c87403545f1f93ca45bf4b454af7bb505b0930a582e0f290f33c75",
+      "group": "D",
+      "mandante": [
+        20090,
+        "Brasil",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 70,
+      "match_id": 768745,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "05/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768745",
+      "sha256": "b58245bb37505fcee4c3eacc3de7b0d3eec27c44a51862d87a931e47582ec2bc",
+      "group": "D",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 71,
+      "match_id": 768746,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "11/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768746",
+      "sha256": "8a6dce0f6ff1ba7abe3f46a7793c81116ce3889373a648f3afdb7223521729bd",
+      "group": "D",
+      "mandante": [
+        20383,
+        "Marilia",
+        3
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 72,
+      "match_id": 768747,
+      "round": 7,
+      "stage": "1a Fase",
+      "date": "12/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768747",
+      "sha256": "ed0f2d8c787dd445e86227b2990a7e3866c1f7f3f5840d15890ac1d06bf8cf51",
+      "group": "D",
+      "mandante": [
+        20019,
+        "Criciúma",
+        3
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 73,
+      "match_id": 768748,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "21/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768748",
+      "sha256": "87560796687aaafb2ad2b896584be0bc2f7e30071858b93558d97fa681c296cd",
+      "group": "D",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        2
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 74,
+      "match_id": 768749,
+      "round": 8,
+      "stage": "1a Fase",
+      "date": "19/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768749",
+      "sha256": "df03456a4efb38101bfa0644b2e86686bea6ea16c18edb1bd48f5eb33f1d2bec",
+      "group": "D",
+      "mandante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 75,
+      "match_id": 768750,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768750",
+      "sha256": "adf618be8c746b1955200a7706843cd7e172288726ee0bca200a08a90758f183",
+      "group": "D",
+      "mandante": [
+        20090,
+        "Brasil",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 76,
+      "match_id": 768751,
+      "round": 9,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768751",
+      "sha256": "272c1a620f638925225e1cfeb642fc701e473522e4ddcf378c1f0486f809c05a",
+      "group": "D",
+      "mandante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 77,
+      "match_id": 768752,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768752",
+      "sha256": "12ab4873af2475f61f9d5dea1968900c99dd96bb0ffc4581900a62d8fb7ed6b3",
+      "group": "D",
+      "mandante": [
+        20062,
+        "Caxias",
+        4
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 78,
+      "match_id": 768753,
+      "round": 10,
+      "stage": "1a Fase",
+      "date": "02/08/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768753",
+      "sha256": "e34e803d674bd5c37d3e82ee2ec3cf4bbba023d7e6242a517c678b742b7a833a",
+      "group": "D",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 79,
+      "match_id": 768754,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "26/07/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768754",
+      "sha256": "f1cedf7a76b6406fa3e86f2c2332fc7c56193d74a2cfe61fb6b51dcebe327e27",
+      "group": "D",
+      "mandante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "visitante": [
+        21791,
+        "Guaratinguetá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 80,
+      "match_id": 768755,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "24/05/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768755",
+      "sha256": "7e1e78371e2b9c289c586d14904198fe902214085c2ce238a94beb6e1c49301c",
+      "group": "D",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "destination_matches": [
+    {
+      "number": 13,
+      "match_id": 771744,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771744",
+      "sha256": "e7bb34f732412b3bee062bad50b53d6df60c9c7a8f5a5f0244a34d5db9c1b7b4",
+      "group": "A2",
+      "mandante": [
+        21857,
+        "Náuas",
+        0
+      ],
+      "visitante": [
+        21736,
+        "Vec",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 14,
+      "match_id": 771745,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771745",
+      "sha256": "cda89afbcc2e174189e03d3bfcd484fd1b29304d0a51b517aaeab1f6fafc6cf6",
+      "group": "A2",
+      "mandante": [
+        20064,
+        "Mixto",
+        1
+      ],
+      "visitante": [
+        21733,
+        "Vila Aurora",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 15,
+      "match_id": 771746,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771746",
+      "sha256": "2318283fc8aeb5508c5d3b8d9d90105729060d5a2776d3fe8b2048fbb0123ad2",
+      "group": "A2",
+      "mandante": [
+        21733,
+        "Vila Aurora",
+        2
+      ],
+      "visitante": [
+        21857,
+        "Náuas",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 16,
+      "match_id": 771747,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771747",
+      "sha256": "2278f90969fa9e381a86d2c43ee5e544d830bb03f84a7ddfaed88e8ab4b6fa7a",
+      "group": "A2",
+      "mandante": [
+        21736,
+        "Vec",
+        1
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 17,
+      "match_id": 771748,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771748",
+      "sha256": "9ceb812737b30e600cb133fc61253ca553d266817ead24b34ea7fffe46e8a5f0",
+      "group": "A2",
+      "mandante": [
+        21857,
+        "Náuas",
+        0
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 18,
+      "match_id": 771749,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771749",
+      "sha256": "96f60e65ad99c1a8fce02769d11e1f63e2b9cbf47744b23e8ff0fdbc7a70eac8",
+      "group": "A2",
+      "mandante": [
+        21733,
+        "Vila Aurora",
+        2
+      ],
+      "visitante": [
+        21736,
+        "Vec",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 19,
+      "match_id": 771750,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771750",
+      "sha256": "ea33a454a90e47198baeb8f8162df25e96d96eab0a0c2042f6cbd7e4b0e3f75b",
+      "group": "A2",
+      "mandante": [
+        21736,
+        "Vec",
+        0
+      ],
+      "visitante": [
+        21733,
+        "Vila Aurora",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 20,
+      "match_id": 771751,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771751",
+      "sha256": "711676ca4da92828319e486afe68c8074c72f3653836a134de9c50ba219f4046",
+      "group": "A2",
+      "mandante": [
+        20064,
+        "Mixto",
+        5
+      ],
+      "visitante": [
+        21857,
+        "Náuas",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 21,
+      "match_id": 771752,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771752",
+      "sha256": "355b5c9b20cb92260ed4924b77d210fce34d7c6b591f7f48797d6ae36d3d2e03",
+      "group": "A2",
+      "mandante": [
+        21857,
+        "Náuas",
+        0
+      ],
+      "visitante": [
+        21733,
+        "Vila Aurora",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 771753,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771753",
+      "sha256": "a5b8ce00b913a989369f2b7519f4052e989c08e6e381729b25d43d25e71df2ef",
+      "group": "A2",
+      "mandante": [
+        20064,
+        "Mixto",
+        1
+      ],
+      "visitante": [
+        21736,
+        "Vec",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 771754,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771754",
+      "sha256": "70df311cfb074f7b48701d2c17686311162303f558af24b45ec23796727971ea",
+      "group": "A2",
+      "mandante": [
+        21736,
+        "Vec",
+        3
+      ],
+      "visitante": [
+        21857,
+        "Náuas",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 771755,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771755",
+      "sha256": "34bc51ef029dc5281f87604c46f925e85d7b6eeb9854fb0c6722843a5dee68ae",
+      "group": "A2",
+      "mandante": [
+        21733,
+        "Vila Aurora",
+        1
+      ],
+      "visitante": [
+        20064,
+        "Mixto",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 771756,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771756",
+      "sha256": "1a1a039bd1d55f46339c7f0764f3a74f5904be9b21fd5aebcaa9a498b04ee657",
+      "group": "A3",
+      "mandante": [
+        21844,
+        "Jv Lideral",
+        0
+      ],
+      "visitante": [
+        20044,
+        "Flamengo",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 771757,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771757",
+      "sha256": "4f2c8ab6ce4e95265ebe7fd2bd5a3dfc6819cffb3d6ab97ddf5c61efea00afb8",
+      "group": "A3",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        0
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 771758,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771758",
+      "sha256": "16fd44a7121b586366ff4e73597490a01b08f3f65838d9063a9a88d0cff52a9c",
+      "group": "A3",
+      "mandante": [
+        20044,
+        "Flamengo",
+        2
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 771759,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771759",
+      "sha256": "dc6194c8424bf32705bc8e60d274588d80b27603dba4dca49c6b61161d9812bd",
+      "group": "A3",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "visitante": [
+        21844,
+        "Jv Lideral",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 771760,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "31/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771760",
+      "sha256": "03522a04b13b93b080d4f807b87a2b1992ad4d400c7348a23b4380700fd6fdd5",
+      "group": "A3",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        4
+      ],
+      "visitante": [
+        21844,
+        "Jv Lideral",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 771761,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771761",
+      "sha256": "43c06777810bec5eaa649dcfd711354683d92a52e7b38b2d0811e0e3e93d6a99",
+      "group": "A3",
+      "mandante": [
+        20044,
+        "Flamengo",
+        0
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 771762,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "07/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771762",
+      "sha256": "82050115df0fa4395137445b57225e67b1b86e71f094c0bca125a3e63c9799ca",
+      "group": "A3",
+      "mandante": [
+        21844,
+        "Jv Lideral",
+        3
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 771763,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771763",
+      "sha256": "475c16a83f262212447998290869954f31cfae7a75f70b2868f6a4a17ee53442",
+      "group": "A3",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        5
+      ],
+      "visitante": [
+        20044,
+        "Flamengo",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 771764,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "14/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771764",
+      "sha256": "645852fc48b64a14ff9ae51a30b549259c01e3fa45d88f92d7afcb32f6173fbe",
+      "group": "A3",
+      "mandante": [
+        21844,
+        "Jv Lideral",
+        0
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 771765,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771765",
+      "sha256": "417a7e97602803e7a25094567d5179230bf52d0090ccd4881da71293d8a89d70",
+      "group": "A3",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        5
+      ],
+      "visitante": [
+        20044,
+        "Flamengo",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 771766,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771766",
+      "sha256": "1a5e41f5c57dd4dc359b8267306d83a8af4c5d1fa9b01e6320820d01bb04c0e1",
+      "group": "A3",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        2
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 771767,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771767",
+      "sha256": "8bc5541446a5fa40c609dc1bdd44ed678e20318522a8e6625e4cfa753ee912bf",
+      "group": "A3",
+      "mandante": [
+        20044,
+        "Flamengo",
+        1
+      ],
+      "visitante": [
+        21844,
+        "Jv Lideral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 771768,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771768",
+      "sha256": "12e02fecb4c3768b3c9380175fecac20023f8161168156133ce94b378859727c",
+      "group": "A4",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "visitante": [
+        20045,
+        "Csa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 771769,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771769",
+      "sha256": "6c597c187c8019cb2e17673d33cf0af2ae40dd36d35d1025ccb4c6b86e1fc1e7",
+      "group": "A4",
+      "mandante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "visitante": [
+        21836,
+        "Potiguar",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 771770,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771770",
+      "sha256": "85da5a817a59714669474836cb8874a8ae1d0af182d23818e4fcebb30b1cf66b",
+      "group": "A4",
+      "mandante": [
+        21836,
+        "Potiguar",
+        0
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 771771,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771771",
+      "sha256": "4927daacb5f40e6f05431e47ff8aef91ea3238c85f23adca7caec85874148a14",
+      "group": "A4",
+      "mandante": [
+        20045,
+        "Csa",
+        3
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 771772,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771772",
+      "sha256": "c2807ea065282f2fa2b2f541d0312d071950c79b9e6e45edc9d879939759d7c9",
+      "group": "A4",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 771773,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771773",
+      "sha256": "c3b34c2e78964bf951a743b1fcb7f459378d7dcfe5c3f465a9b0dc4906e85964",
+      "group": "A4",
+      "mandante": [
+        21836,
+        "Potiguar",
+        3
+      ],
+      "visitante": [
+        20045,
+        "Csa",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 771774,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771774",
+      "sha256": "5a43f9338b7ef5fd363c14c1500cd1139967050a95caf50dd7875aa5d51dd4e4",
+      "group": "A4",
+      "mandante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 771775,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771775",
+      "sha256": "885a521afb3f142b0f0481a18ff87692193bdfd5a1cc58bda38a0d0de50fab0e",
+      "group": "A4",
+      "mandante": [
+        20045,
+        "Csa",
+        2
+      ],
+      "visitante": [
+        21836,
+        "Potiguar",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 771776,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771776",
+      "sha256": "8e299646f8c487a7a0f104a2594c5471541c2e7cc216836b3fbd6c12d613f46d",
+      "group": "A4",
+      "mandante": [
+        20067,
+        "Confiança",
+        1
+      ],
+      "visitante": [
+        20045,
+        "Csa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 771777,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771777",
+      "sha256": "c31309cf25e54ceacc11e961c760241ec1733d5a5cc496f5f0b6fc9481e84f57",
+      "group": "A4",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "visitante": [
+        21836,
+        "Potiguar",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 771778,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771778",
+      "sha256": "fa2ab10e8ab7a554ff9e403d9395f5134421d42a3577ef6e4807072089fc35bd",
+      "group": "A4",
+      "mandante": [
+        20045,
+        "Csa",
+        1
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 771779,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771779",
+      "sha256": "44a732aba4f19fcb7eae29f3c0e1e96885bd73e5994e457bb0787bb056f385d2",
+      "group": "A4",
+      "mandante": [
+        21836,
+        "Potiguar",
+        0
+      ],
+      "visitante": [
+        20067,
+        "Confiança",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 109,
+      "match_id": 771840,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771840",
+      "sha256": "01aa9496783678f93507ade056de7fddf96b3e166e3d010adc246b43956d7eed",
+      "group": "A10",
+      "mandante": [
+        20780,
+        "Iraty Sc",
+        2
+      ],
+      "visitante": [
+        20325,
+        "Pelotas",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 110,
+      "match_id": 771841,
+      "round": 1,
+      "stage": "1a Fase",
+      "date": "17/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771841",
+      "sha256": "962f36f2301bf080d2668b28953810ddf4f78464c59a0f7bd9b7a636e74ae8d4",
+      "group": "A10",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        0
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 111,
+      "match_id": 771842,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771842",
+      "sha256": "71cab953bae9f041c58db69524e04404132de5482a972125fa2dceb30f10449c",
+      "group": "A10",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "visitante": [
+        20780,
+        "Iraty Sc",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 112,
+      "match_id": 771843,
+      "round": 2,
+      "stage": "1a Fase",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771843",
+      "sha256": "70c71deb1444435e3a59475615a046ff539eb6625b11495df7ec012cf8f8080d",
+      "group": "A10",
+      "mandante": [
+        20325,
+        "Pelotas",
+        4
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 113,
+      "match_id": 771844,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771844",
+      "sha256": "9a4a5f01d2314c9b8622dc8753df4e97674ea99525ac388a37743a285182fd32",
+      "group": "A10",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        1
+      ],
+      "visitante": [
+        20325,
+        "Pelotas",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 114,
+      "match_id": 771845,
+      "round": 3,
+      "stage": "1a Fase",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771845",
+      "sha256": "82485b55eb986f3c8981c0334436ca940ffc3ec7355d240643992093f2221f37",
+      "group": "A10",
+      "mandante": [
+        20780,
+        "Iraty Sc",
+        1
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 115,
+      "match_id": 771846,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771846",
+      "sha256": "467b547dc3e3dca7b5342f288ba93e2e68f366fbefdad829432765741550cafb",
+      "group": "A10",
+      "mandante": [
+        20325,
+        "Pelotas",
+        1
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 116,
+      "match_id": 771847,
+      "round": 4,
+      "stage": "1a Fase",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771847",
+      "sha256": "63d4ffdc98441f874559b9f8f32c9cab5271a4bc6bfff65191ec9c5f6c0eb377",
+      "group": "A10",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        0
+      ],
+      "visitante": [
+        20780,
+        "Iraty Sc",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 117,
+      "match_id": 771848,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771848",
+      "sha256": "b5cc8933f95810086a481927a32b0474bad3fa5a246184de84c997fac340e8f3",
+      "group": "A10",
+      "mandante": [
+        20780,
+        "Iraty Sc",
+        3
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 118,
+      "match_id": 771849,
+      "round": 5,
+      "stage": "1a Fase",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771849",
+      "sha256": "0ec7ae98217637cdd0cca6a727b5cbf373123b77fc3083e8cd6f948cd90d43c5",
+      "group": "A10",
+      "mandante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "visitante": [
+        20325,
+        "Pelotas",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 119,
+      "match_id": 771850,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771850",
+      "sha256": "add6a574082343aa6ae309e37336bd7746d54554e8d42c8e0515e02ba3ac8ae9",
+      "group": "A10",
+      "mandante": [
+        20325,
+        "Pelotas",
+        2
+      ],
+      "visitante": [
+        20780,
+        "Iraty Sc",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 120,
+      "match_id": 771851,
+      "round": 6,
+      "stage": "1a Fase",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771851",
+      "sha256": "699240f3be8c94237db927405a3b01d057a4087ab36663483289e98050ea9003",
+      "group": "A10",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        1
+      ],
+      "visitante": [
+        20207,
+        "Marcílio Dias",
+        1
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "origin_group_corrections": {
+    "60": "D",
+    "79": "C"
+  },
+  "destination_exceptions": {
+    "a2_wo": {
+      "number": 23,
+      "cbf_score": [
+        3,
+        0
+      ],
+      "rsssf_label": "WO-0 awarded 3-0"
+    },
+    "flamengo_a3": {
+      "cbf_reconstructed_points": 3,
+      "rsssf_printed_points": 2,
+      "bola_points": 3,
+      "affects_candidate": false
+    }
+  },
+  "scoped_name": {
+    "id": 20803,
+    "historical_label": "Ituiutaba",
+    "source_current_label": "Boa",
+    "no_global_alias": true
+  },
+  "identity": {
+    "mixto": {
+      "name": "Mixto Esporte Clube",
+      "city": "Cuiabá",
+      "state": "MT",
+      "cbf_id": 20064
+    },
+    "marcilio_dias_sc": {
+      "name": "Clube Náutico Marcílio Dias",
+      "city": "Itajaí",
+      "state": "SC",
+      "cbf_id": 20207
+    }
+  },
+  "secondary_origin": {
+    "sampaio_correa_ma": [
+      17,
+      9,
+      8,
+      2,
+      3,
+      3,
+      10,
+      11
+    ],
+    "mixto": [
+      18,
+      7,
+      8,
+      2,
+      1,
+      5,
+      8,
+      19
+    ],
+    "confianca": [
+      19,
+      6,
+      8,
+      2,
+      0,
+      6,
+      9,
+      18
+    ],
+    "marcilio_dias_sc": [
+      20,
+      3,
+      8,
+      1,
+      0,
+      7,
+      12,
+      19
+    ]
+  },
+  "secondary_destination": {
+    "sampaio_correa_ma": [
+      2,
+      9,
+      6,
+      2,
+      3,
+      1,
+      9,
+      5
+    ],
+    "mixto": [
+      1,
+      16,
+      6,
+      5,
+      1,
+      0,
+      13,
+      4
+    ],
+    "confianca": [
+      3,
+      8,
+      6,
+      2,
+      2,
+      2,
+      6,
+      6
+    ],
+    "marcilio_dias_sc": [
+      4,
+      3,
+      6,
+      0,
+      3,
+      3,
+      2,
+      9
+    ]
+  },
+  "origin_round_corrections": {
+    "6": {
+      "cbf": 6,
+      "rsssf": 3,
+      "group": "A"
+    },
+    "79": {
+      "cbf": 6,
+      "rsssf": 9,
+      "group": "C"
+    }
+  }
+}
