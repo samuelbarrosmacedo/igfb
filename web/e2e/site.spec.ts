@@ -7,7 +7,7 @@ const convention = JSON.parse(
   readFileSync("public/data/methodology.json", "utf8"),
 ).flamengo_1987;
 import AxeBuilder from "@axe-core/playwright";
-test("home, rotas, integridade visual e acessibilidade", async ({ page }) => {
+test("home e navegação mobile", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("./");
@@ -28,17 +28,27 @@ test("home, rotas, integridade visual e acessibilidade", async ({ page }) => {
     );
     await expect(menu).toHaveCount(0);
   }
-  for (const [route, heading] of [
-    ["/temporada", `Temporada ${exportedSeason}`],
-    ["/competicoes", "Cada disputa tem seu lugar."],
-    ["/ranking", "A posição vem depois da prova."],
-    ["/clubes", "Cada camisa, uma história."],
-    ["/comparador", "Compare o que sabemos."],
-    ["/linha-do-tempo", "Linha do tempo"],
-    ["/pesquisa", "Transparência em campo."],
-    ["/metodologia", "O método precisa jogar aberto."],
-    ["/laboratorio", "Mude o peso. Questione o resultado."],
-  ]) {
+  expect(errors).toEqual([]);
+});
+// Cada rota tem seu próprio orçamento de 30 s: a varredura integral de nove
+// páginas em um único teste atingia o limite do runner mobile. As verificações
+// de overflow, screenshots, erros de página e axe permanecem em todas as rotas.
+for (const [route, heading] of [
+  ["/temporada", `Temporada ${exportedSeason}`],
+  ["/competicoes", "Cada disputa tem seu lugar."],
+  ["/ranking", "A posição vem depois da prova."],
+  ["/clubes", "Cada camisa, uma história."],
+  ["/comparador", "Compare o que sabemos."],
+  ["/linha-do-tempo", "Linha do tempo"],
+  ["/pesquisa", "Transparência em campo."],
+  ["/metodologia", "O método precisa jogar aberto."],
+  ["/laboratorio", "Mude o peso. Questione o resultado."],
+]) {
+  test(`rota ${route}: integridade visual e acessibilidade`, async ({
+    page,
+  }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (error) => errors.push(error.message));
     await page.goto(`./#${route}`);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
     await page.screenshot({
@@ -54,9 +64,9 @@ test("home, rotas, integridade visual e acessibilidade", async ({ page }) => {
       .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
       .analyze();
     expect(axe.violations).toEqual([]);
-  }
-  expect(errors).toEqual([]);
-});
+    expect(errors).toEqual([]);
+  });
+}
 test("clubes, comparação e filtros do almanaque", async ({ page }) => {
   await page.goto("./#/clubes");
   await page.getByRole("textbox", { name: "Buscar clube" }).fill("gremio");

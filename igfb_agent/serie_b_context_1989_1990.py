@@ -152,7 +152,38 @@ B_URL='https://www.rsssfbrasil.com/tablesae/br1989l2.htm'
 C_URL='https://rsssfbrasil.com/tablesae/br1990l3.htm'
 AID='rsssf-serie-b-1989-original'
 DEST_AID='rsssf-serie-c-1990-original'
-IDS=frozenset({'america_gb','bangu','paysandu','csa'})
+BASE_IDS=frozenset({'america_gb','bangu','paysandu','csa'})
+ADDITIONAL={
+ 'america_pe':('América-PE','América Futebol Clube','Recife','PE','F','B',[1,10,0,1,9,2,19],[2,4,0,2,2,0,2]),
+ 'america_sp':('América-SP','América Futebol Clube','São José do Rio Preto','SP','I','F',[8,10,1,6,3,3,5],[2,4,1,0,3,1,4]),
+ 'esportivo_passos':('Esportivo-MG','Clube Esportivo de Futebol','Passos','MG','J','E',[7,10,2,3,5,2,7],[4,4,1,2,1,5,5]),
+}
+IDS=BASE_IDS|frozenset(ADDITIONAL)
+ADD_RECEIPT='descenso-b1989-adendo-identidades.json'
+ADD_DIGEST='5a3ad4f01a0b350ed8a98136bef0f1ec460b6f262013d325372ecf218d7ae76e'
+ADD_SOURCES={
+ 'nominal_24_oct':{'url':'https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22467.pdf#page=12','scope':'O Liberal, 24/10/1989; grupos F, I e J: América-PE, América-SP e Esportivo-MG expressamente destinados à divisão C; texto indexado.'},
+ 'america_pe_10_oct':{'url':'https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22453.pdf#page=10','scope':'O Liberal, 10/10/1989; América-PE expressamente rebaixado, um ponto.'},
+ 'america_pe_17_oct':{'url':'https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22460.pdf#page=12','scope':'O Liberal, 17/10/1989; reitera o descenso. Mesmo periódico, não fonte independente.'},
+ 'america_pe':{'url':'https://www.fpf-pe.com.br/pt/noticias/view.php?q=6162','scope':'FPF-PE: história e nome do América em Recife; não equipara SAF.'},
+ 'america_sp':{'url':'https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=22710','scope':'FPF-SP: América Futebol Clube de São José do Rio Preto.'},
+ 'esportivo_passos':{'url':'https://www.almg.gov.br/projetos-de-lei/MSG/1777/1990','scope':'ALMG, mensagem 1777 de 1990: Clube Esportivo de Futebol de Passos.'},
+ 'seletiva_mg':{'url':'https://historiadofutebol.com/blog/?p=72260','scope':'Compilação menciona seletiva mineira para a C1990. Não inferir vaga automática; descenso nominal de 1989 e presença efetiva são fatos distintos.'}
+}
+
+def expected_addendum(r,cat,sources):
+ out=[]
+ for cid,(tag,name,city,state,og,dg,ov,dv) in ADDITIONAL.items():
+  club=cat.get(cid,{})
+  sid='identidade-descenso-b1989-'+cid
+  require((club.get('name'),club.get('official_name'),club.get('city'),club.get('state'))==(tag,name,city,state),'Identidade adicional B1989 divergente')
+  require(club.get('identity_source_ids')==[sid] and sources.get(sid,{}).get('url')==ADD_SOURCES[cid]['url'],'Fonte de identidade adicional divergente')
+  matches=[x for x in r['origin']['c1990_matches']['matched'] if x['b1989_table_name']==tag]
+  require(len(matches)==1 and (matches[0]['b1989_group'],matches[0]['c1990_group'])==(og,dg) and matches[0]['b1989_final_rank'] is None,'Vínculo histórico adicional divergente')
+  require(r['origin']['first_phase'][og]['campaigns'][tag]==ov and r['destination']['groups'][dg]['campaigns'][tag]==dv,'Campanha adicional divergente')
+  out.append({'club_id':cid,'identity':[name,city,state],'origin_group':og,'origin_campaign':ov,'destination_group':dg,'destination_campaign':dv,'match':matches[0],'identity_source_id':sid})
+ return {'status':'documentary_addendum','base_receipt_sha256':RECEIPT_DIGEST,'sources':ADD_SOURCES,'additional_named_candidates':out}
+
 
 def build_context(root=ROOT):
  root=Path(root);e=root/'docs/evidence';raw=(e/RECEIPT).read_bytes()
@@ -169,10 +200,15 @@ def load_accepted_b_c_1989(root=ROOT):
  require(all(cat.get(cid,{}).get('state')=='RJ' and cat[cid].get('city')=='Rio de Janeiro' for cid in ('america_gb','bangu')),'Identidade carioca divergente')
  require((cat['paysandu']['official_name'],cat['paysandu']['city'],cat['paysandu']['state'])==('Paysandu Sport Club','Belém','PA') and (cat['csa']['official_name'],cat['csa']['city'],cat['csa']['state'])==('Centro Sportivo Alagoano','Maceió','AL'),'Identidades PA/AL divergentes')
  require(cat['america_gb']['official_name']=='America Football Club' and cat['bangu']['official_name']=='Bangu Atlético Clube','Identidade histórica divergente')
- require({x['club_id'] for x in r['explicit_named_candidates']}==IDS,'Conjunto explicitamente nomeado divergente')
+ require({x['club_id'] for x in r['explicit_named_candidates']}==BASE_IDS,'Conjunto explicitamente nomeado divergente')
  require(r['origin']['first_phase']['L']['campaigns']['Bangu']==[10,10,4,2,4,12,12] and r['origin']['top32'][22][1:3]==['América-RJ',[14,12,5,4,3,15,11]],'Campanhas cariocas divergentes')
  require(r['origin']['first_phase']['C']['campaigns']['Paysandu']==[12,10,4,4,2,10,6] and r['origin']['first_phase']['F']['campaigns']['CSA']==[7,10,3,1,6,5,14],'Campanhas PA/AL divergentes')
  require(all(x['destination_campaign'][1]==4 for x in r['explicit_named_candidates']),'Participação no destino incompleta')
+ sources={x['id']:x for x in cfg['sources']}
+ add=(root/'docs/evidence'/ADD_RECEIPT).read_bytes()
+ require(sha256(add).hexdigest()==ADD_DIGEST,'Adendo B1989 alterado')
+ require(json.loads(add)==expected_addendum(r,cat,sources),'Adendo B1989 divergente')
  eid='relegation_b_c:1989'
- ds=[Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T13:10:00Z','Recorte parcial: cobertura nominal O Liberal em 24/10, 31/10 e 14/11 de 1989; reconstituição da origem e presença no destino; sem inferir demais descensos.') for cid in sorted(IDS)]
+ ds=[Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T13:10:00Z','Recorte parcial: cobertura nominal O Liberal em 24/10, 31/10 e 14/11 de 1989; reconstituição da origem e presença no destino; sem inferir demais descensos.') for cid in sorted(BASE_IDS)]
+ ds.extend(Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T14:10:00Z','Adendo: cobertura nominal O Liberal 24/10/1989, identidade institucional e presença efetiva C1990; sem inferir vaga automática.') for cid in sorted(ADDITIONAL))
  return tuple(materialize_approved(ds,[Edition(eid,'relegation_b_c',1989,'CBF','BR')],[Evidence(AID,B_URL,B_DIGEST,'historical_archive'),Evidence(DEST_AID,C_URL,C_DIGEST,'historical_archive')],archive_root=root/'docs/evidence'))

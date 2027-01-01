@@ -1798,6 +1798,45 @@
       "identity_source_ids": [
         "identidade-descenso-b1994-tiradentes_df"
       ]
+    },
+    {
+      "id": "america_pe",
+      "name": "América-PE",
+      "official_name": "América Futebol Clube",
+      "abbreviation": null,
+      "state": "PE",
+      "city": "Recife",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1989-america_pe"
+      ]
+    },
+    {
+      "id": "america_sp",
+      "name": "América-SP",
+      "official_name": "América Futebol Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "São José do Rio Preto",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1989-america_sp"
+      ]
+    },
+    {
+      "id": "esportivo_passos",
+      "name": "Esportivo-MG",
+      "official_name": "Clube Esportivo de Futebol",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Passos",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1989-esportivo_passos"
+      ]
     }
   ],
   "competitions": [
@@ -2991,6 +3030,27 @@
       "publisher": "Diário Oficial do Distrito Federal",
       "checked_on": "2027-01-01",
       "note": "Extrato indexado 07/04/1989, p. 55; identidade histórica territorial, sede específica não afirmada."
+    },
+    {
+      "id": "identidade-descenso-b1989-america_pe",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=6162",
+      "publisher": "Federação Pernambucana de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "História institucional do clube recifense e mudança de nome em 1915; identidade histórica, sem equivalência jurídica com SAF."
+    },
+    {
+      "id": "identidade-descenso-b1989-america_sp",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=22710",
+      "publisher": "Federação Paulista de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identificação do América Futebol Clube de São José do Rio Preto."
+    },
+    {
+      "id": "identidade-descenso-b1989-esportivo_passos",
+      "url": "https://www.almg.gov.br/projetos-de-lei/MSG/1777/1990",
+      "publisher": "Assembleia Legislativa de Minas Gerais",
+      "checked_on": "2027-01-01",
+      "note": "Identidade contemporânea em mensagem 1777/1990; sem equivalência com associação posterior."
     }
   ],
   "records": [
