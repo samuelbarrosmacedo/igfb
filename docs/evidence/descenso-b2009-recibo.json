@@ -1,0 +1,352 @@
+{
+  "scope": "documented_fact_not_origin_regulation",
+  "origin_rec_recovered": false,
+  "destination_rule": {
+    "article": 2,
+    "pages": [
+      1,
+      2
+    ],
+    "criterion_article": 3,
+    "criterion_clause": "b",
+    "origin": "Série B 2009",
+    "visual_review": true,
+    "rows": [
+      [
+        1,
+        "RN",
+        "ABC Futebol Clube"
+      ],
+      [
+        5,
+        "PB",
+        "Campinense Clube"
+      ],
+      [
+        10,
+        "CE",
+        "Fortaleza Esporte Clube"
+      ],
+      [
+        13,
+        "RS",
+        "Esporte Clube Juventude"
+      ]
+    ]
+  },
+  "sources": {
+    "destination_rec": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/07/regulamento_seriec2010-1.pdf",
+      "sha256": "b5a3c1cc256e6d457ff416c6d213918f60f8a45cca5bc669b0579cdd52a0618f"
+    },
+    "bola": {
+      "url": "https://www.bolanaarea.com/serie_b_2009.htm",
+      "sha256": "134fd1c263244b57d3fab45f64163586c602720f67497df331e752111a0e754f"
+    },
+    "juventude_audit": {
+      "url": "https://r2.juventude.com.br/Juventude/multimedia/notices/01JBW3BXB8R2EZ5JSTAQCR3843.pdf",
+      "sha256": "71fc2f0addf3236cc3605bf9958b0f4d1971de10597f7ad6b74418deaedf6da4"
+    }
+  },
+  "institutional": {
+    "fnf_round37": {
+      "url": "https://fnf.org.br/detalhes-da-trigesima-setima-rodada-da-serie-b",
+      "confirmed": [
+        "abc_rn",
+        "campinense_pb",
+        "fortaleza"
+      ],
+      "indexed": true,
+      "direct_status": 404
+    },
+    "fnf_juventude": {
+      "url": "https://fnf.org.br/selecao-brasileira-tem-convocacao-com-passagem-pelo-futebol-potiguar",
+      "confirmed": [
+        "juventude"
+      ],
+      "indexed": true,
+      "direct_status": 404
+    },
+    "juventude_audit": {
+      "page": 2,
+      "accounting_year": 2017,
+      "visual_review": true,
+      "descended_2009": "C",
+      "descended_2010": "D"
+    }
+  },
+  "origin_final_round": [
+    {
+      "number": 371,
+      "match_id": 765062,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765062",
+      "sha256": "2057d9d872da04c21c32e2b395f7b8e45f1e1c2bc99bd2985209d8a6fac65e37",
+      "group": "único",
+      "mandante": [
+        20024,
+        "Guarani",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 372,
+      "match_id": 765063,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765063",
+      "sha256": "5cac7694556218b8ebad91da2bb79811beebb05c1169f5b514ebf3699a37caab",
+      "group": "único",
+      "mandante": [
+        20009,
+        "Portuguesa",
+        1
+      ],
+      "visitante": [
+        20060,
+        "Campinense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 373,
+      "match_id": 765064,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765064",
+      "sha256": "193cea34f1e5957662995e62e577c8e9ca7c2ea63cf96f68d0a99404ba62f765",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 374,
+      "match_id": 765065,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765065",
+      "sha256": "8162c1de87727780e9f52b6275dc576d5d76cc80536c233bfa1f96799edb9d55",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 375,
+      "match_id": 765066,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765066",
+      "sha256": "69fdd184a5470d9b8c13a78051d6a388bbd43fe0a9eebf3640e6fd31004c08a2",
+      "group": "único",
+      "mandante": [
+        20266,
+        "Ipatinga",
+        2
+      ],
+      "visitante": [
+        20012,
+        "Vasco da Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 376,
+      "match_id": 765067,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765067",
+      "sha256": "092e154838f7f1e78535589d3ab55cd33e44ada2445d0c5814cd45a2fc5b1112",
+      "group": "único",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        4
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 377,
+      "match_id": 765068,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765068",
+      "sha256": "6d197dba4aa83c75da929c0902fa8438716ff997f605f0fd83df7dbe3d9d0f7e",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "visitante": [
+        20040,
+        "Figueirense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 378,
+      "match_id": 765069,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765069",
+      "sha256": "287fb9fd359d468a3b380299d498c2e247a277f6f1eb36afe1e92f5d48556d35",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 379,
+      "match_id": 765070,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "27/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765070",
+      "sha256": "fab252bbf9ae868df31b9b58f3c1099de9e9d0a89d939a38c80b8d2accd1f6bd",
+      "group": "único",
+      "mandante": [
+        20093,
+        "Atlético",
+        0
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 380,
+      "match_id": 765071,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2009",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/765071",
+      "sha256": "0180100436e4c95afdd2c454e21007d3ef9899e78d206c086b2d9893230e1195",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "archive_discrepancies": {
+    "juventude_printed_position": 16,
+    "juventude_printed_points": 47,
+    "correct_position": 17,
+    "correct_points": 44,
+    "reconstructed": true,
+    "duque_printed_goals_against": 53,
+    "correct_goals_against": 55,
+    "verified_bola": true
+  },
+  "secondary": {
+    "juventude": [
+      17,
+      44,
+      38,
+      12,
+      8,
+      18,
+      46,
+      50
+    ],
+    "fortaleza": [
+      18,
+      38,
+      38,
+      10,
+      8,
+      20,
+      56,
+      64
+    ],
+    "campinense_pb": [
+      19,
+      37,
+      38,
+      11,
+      4,
+      23,
+      54,
+      79
+    ],
+    "abc_rn": [
+      20,
+      35,
+      38,
+      10,
+      5,
+      23,
+      40,
+      66
+    ],
+    "america_rn": [
+      16,
+      46,
+      38,
+      13,
+      7,
+      18,
+      49,
+      61
+    ]
+  }
+}
