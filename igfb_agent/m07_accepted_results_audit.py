@@ -9,6 +9,7 @@ from .copa_do_brasil_semifinal_acceptance import load_accepted_copa_semifinals, 
 from .copa_do_brasil_documentary_coverage import LOADERS
 from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
+from .libertadores_semifinal_groups_acceptance import load_accepted_libertadores_group_eliminations, recognized_group_elimination
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
 from .serie_c_descent_2009_acceptance import AID as EVIDENCE_C_D_2009, IDS as CD_2009_IDS, load_accepted_c_d_2009
@@ -82,7 +83,7 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.outcome == "semifinal":
-        return recognized_semifinal(row)
+        return recognized_semifinal(row) or recognized_group_elimination(row)
     if row.competition == "relegation_a_b":
         if row.year == 1988:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1988
@@ -245,6 +246,8 @@ def build_audit():
     if held != {(r.edition_id, r.outcome) for r in recovered} or len(held) != len(recovered):
         raise ValueError("A trilha datada não cobre exatamente os resultados mantidos fora do primeiro lote")
     internal.extend(recovered)
+    lib_group_semis=load_accepted_libertadores_group_eliminations(root)
+    internal.extend(lib_group_semis)
     copa_semis=load_accepted_copa_semifinals(root)
     internal.extend(copa_semis)
     worlds = tuple(load_canonical_world_titles(root))
@@ -350,6 +353,7 @@ def build_audit():
     return {**report, "recovered_historical_cup_rows": len(recovered),
             "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
             "copa_do_brasil_semifinal_rows_replayed": len(copa_semis),
+            "libertadores_group_semifinal_rows_replayed": len(lib_group_semis),
             "world_documentary_rows_replayed": len(worlds),
             "sul_americana_documentary_rows_replayed": len(sudamericana),
             "recopa_documentary_rows_replayed": len(recopa),
