@@ -1,0 +1,896 @@
+{
+  "scope": "C2013 only: five effective descents, no global rule change",
+  "sources": {
+    "origin": {
+      "url": "https://web.archive.org/web/20150822040047id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2013?fase=796",
+      "sha256": "a47ea0ac94b7b5b9c8ed16233e66750e6418e5a0e0399be38029a584d79726d9"
+    },
+    "destination": {
+      "url": "https://web.archive.org/web/20141027143629id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-d/tabela/2014",
+      "sha256": "b36df6a113cbb199db407a5414fbdca889a420a11dca3a520581c7d81c5c06b7"
+    },
+    "rec_c2013": {
+      "url": "https://conteudo.cbf.com.br/cdn/201308/493490645.pdf",
+      "sha256": "4c0f2a029794c797b521a816c5dfe38468d04d2edda6ba1d4fd0ea53564e92b8"
+    },
+    "rec_d2014": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1095",
+      "sha256": "7f42eb355e2562968232277d28618048bc2ed115bd4000ec589030cc6da27ae6"
+    },
+    "rec_d2014_rev": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1100",
+      "sha256": "5443e759eb5ebc5a9436c28f861970e11ad00acb8d61480673e95e0b92d20a94"
+    },
+    "tjce": {
+      "url": "https://www.tjce.jus.br/noticias/suspensa-decisao-que-determinava-inclusao-do-tiradentes-na-serie-c-do-campeonato-brasileiro/",
+      "sha256": "77efcd73367666e7105644889077461d37dbd2ca805ace2ddf52ebbc230cbe51"
+    },
+    "ge": {
+      "url": "https://ge.globo.com/mg/grande-minas-vales/noticia/2014/02/cbf-confirma-rebaixamento-do-ipatinga-para-serie-d-do-brasileiro.html",
+      "sha256": "0f34e3dfb3d6691e6f7144c216593433aa038bd2f1339fdfd0834899c8e0edc5"
+    },
+    "cbf_2013": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2013/santa-cruz-x-ipatinga/801769?view=alteracoes",
+      "sha256": "f19bf679856684f979daa98b0124bc4f2d78aefaaf5af2f981e75b09d8e7bd1d"
+    },
+    "cbf_2014": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-c/2014/globo-x-ipatinga/803317",
+      "sha256": "712ec28bfdbfd14321a2d88736fb4e1e72a4a4275e2219ba7fb058b2be4a6a67"
+    },
+    "rio_branco_ac": {
+      "url": "https://ffac.com.br/equipe/rio-branco-fc",
+      "sha256": "8cbdb48849e96a049f6092d1d120c2c74f87ba11b1837956c1725e97c25bff65"
+    },
+    "baraunas_rn": {
+      "url": "https://dom.mossoro.rn.gov.br/dom/ato/13685",
+      "sha256": "00828cbb34b54af6ff782602872d8a48cd6ab7985a745f7207a7875fa6cce96d"
+    }
+  },
+  "origin": [
+    {
+      "group": "A",
+      "position": 1,
+      "label": "Santa Cruz - PE",
+      "values": [
+        34,
+        20,
+        10,
+        4,
+        6,
+        31,
+        19
+      ]
+    },
+    {
+      "group": "A",
+      "position": 2,
+      "label": "Luverdense - MT",
+      "values": [
+        34,
+        20,
+        10,
+        4,
+        6,
+        30,
+        20
+      ]
+    },
+    {
+      "group": "A",
+      "position": 3,
+      "label": "Treze - PB",
+      "values": [
+        33,
+        20,
+        10,
+        3,
+        7,
+        27,
+        33
+      ]
+    },
+    {
+      "group": "A",
+      "position": 4,
+      "label": "Sampaio Correa - MA",
+      "values": [
+        33,
+        20,
+        9,
+        6,
+        5,
+        34,
+        19
+      ]
+    },
+    {
+      "group": "A",
+      "position": 5,
+      "label": "Fortaleza - CE",
+      "values": [
+        32,
+        20,
+        9,
+        5,
+        6,
+        38,
+        23
+      ]
+    },
+    {
+      "group": "A",
+      "position": 6,
+      "label": "Crb - AL",
+      "values": [
+        32,
+        20,
+        9,
+        5,
+        6,
+        24,
+        17
+      ]
+    },
+    {
+      "group": "A",
+      "position": 7,
+      "label": "Águia de Marabá - PA",
+      "values": [
+        31,
+        20,
+        9,
+        4,
+        7,
+        30,
+        27
+      ]
+    },
+    {
+      "group": "A",
+      "position": 8,
+      "label": "Cuiabá - MT",
+      "values": [
+        30,
+        20,
+        8,
+        6,
+        6,
+        31,
+        21
+      ]
+    },
+    {
+      "group": "A",
+      "position": 9,
+      "label": "Brasiliense - DF",
+      "values": [
+        30,
+        20,
+        8,
+        6,
+        6,
+        20,
+        21
+      ]
+    },
+    {
+      "group": "A",
+      "position": 10,
+      "label": "Baraúnas - RN",
+      "values": [
+        13,
+        20,
+        4,
+        1,
+        15,
+        17,
+        44
+      ]
+    },
+    {
+      "group": "A",
+      "position": 11,
+      "label": "Rio Branco - AC",
+      "values": [
+        6,
+        20,
+        2,
+        0,
+        18,
+        8,
+        46
+      ]
+    },
+    {
+      "group": "B",
+      "position": 1,
+      "label": "Macaé - RJ",
+      "values": [
+        31,
+        18,
+        9,
+        4,
+        5,
+        27,
+        20
+      ]
+    },
+    {
+      "group": "B",
+      "position": 2,
+      "label": "Vila Nova - GO",
+      "values": [
+        29,
+        18,
+        8,
+        5,
+        5,
+        20,
+        13
+      ]
+    },
+    {
+      "group": "B",
+      "position": 3,
+      "label": "Caxias - RS",
+      "values": [
+        29,
+        18,
+        8,
+        5,
+        5,
+        17,
+        15
+      ]
+    },
+    {
+      "group": "B",
+      "position": 4,
+      "label": "Ipatinga Futebol Clube - MG",
+      "values": [
+        28,
+        18,
+        7,
+        7,
+        4,
+        21,
+        17
+      ]
+    },
+    {
+      "group": "B",
+      "position": 5,
+      "label": "Mogi Mirim - SP",
+      "values": [
+        27,
+        18,
+        8,
+        3,
+        7,
+        23,
+        18
+      ]
+    },
+    {
+      "group": "B",
+      "position": 6,
+      "label": "Guarani - SP",
+      "values": [
+        24,
+        18,
+        5,
+        9,
+        4,
+        15,
+        13
+      ]
+    },
+    {
+      "group": "B",
+      "position": 7,
+      "label": "Duque de Caxias - RJ",
+      "values": [
+        19,
+        18,
+        4,
+        7,
+        7,
+        19,
+        22
+      ]
+    },
+    {
+      "group": "B",
+      "position": 8,
+      "label": "Madureira - RJ",
+      "values": [
+        19,
+        18,
+        3,
+        10,
+        5,
+        17,
+        17
+      ]
+    },
+    {
+      "group": "B",
+      "position": 9,
+      "label": "C.r.a.c. - GO",
+      "values": [
+        17,
+        18,
+        4,
+        5,
+        9,
+        12,
+        20
+      ]
+    },
+    {
+      "group": "B",
+      "position": 10,
+      "label": "Grêmio Barueri - SP",
+      "values": [
+        17,
+        18,
+        4,
+        5,
+        9,
+        20,
+        36
+      ]
+    }
+  ],
+  "original_rule": {
+    "article": 15,
+    "pdf_page": 5,
+    "ordinary_descents": 4
+  },
+  "exception": {
+    "article": 2,
+    "paragraph": 1,
+    "pdf_page": 1,
+    "origin_clubs": 21,
+    "effective_descents": 5,
+    "destination_clubs": 41,
+    "annex_pages": [
+      10,
+      11
+    ],
+    "annex": [
+      {
+        "uf": "AC",
+        "label": "Rio Branco",
+        "name": "Rio Branco Football Club",
+        "origin": "Série C"
+      },
+      {
+        "uf": "DF",
+        "label": "Brasiliense",
+        "name": "Brasiliense Futebol Clube",
+        "origin": "Série C"
+      },
+      {
+        "uf": "MG",
+        "label": "Betim",
+        "name": "Betim Esporte Clube",
+        "origin": "Série C"
+      },
+      {
+        "uf": "RN",
+        "label": "Baraúnas",
+        "name": "Ass. Cultural Esporte Clube Baraúnas",
+        "origin": "Série C"
+      },
+      {
+        "uf": "SP",
+        "label": "Grêmio Barueri",
+        "name": "Grêmio Barueri Futebol Ltda",
+        "origin": "Série C"
+      }
+    ],
+    "extra_club": "Rio Branco - AC"
+  },
+  "administrative": {
+    "judicial_case": "0623894-26.2014.8.06.0000",
+    "relegated": "ipatinga",
+    "retained": "crac",
+    "not_promoted": "Tiradentes",
+    "origin_label": "Ipatinga Futebol Clube - MG",
+    "destination_label": "Betim - MG",
+    "cbf_registry_id": 20266,
+    "source_match_ids": [
+      801769,
+      803317
+    ],
+    "destination_match": 127
+  },
+  "identities": {
+    "baraunas_rn": {
+      "name": "Associação Cultural Esporte Clube Baraúnas",
+      "state": "RN",
+      "city": "Mossoró"
+    },
+    "rio_branco_ac": {
+      "name": "Rio Branco Football Club",
+      "state": "AC",
+      "city": "Rio Branco"
+    }
+  },
+  "destination": {
+    "brasiliense": [
+      {
+        "number": 10,
+        "group": "GRUPO A5",
+        "round": 1,
+        "home": "Villa Nova - MG",
+        "away": "Brasiliense - DF",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "number": 27,
+        "group": "GRUPO A5",
+        "round": 2,
+        "home": "Brasiliense - DF",
+        "away": "Estrela do Norte - ES",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "number": 61,
+        "group": "GRUPO A5",
+        "round": 4,
+        "home": "Brasiliense - DF",
+        "away": "Itaporã - MS",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "number": 79,
+        "group": "GRUPO A5",
+        "round": 5,
+        "home": "Anapolina - GO",
+        "away": "Brasiliense - DF",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 95,
+        "group": "GRUPO A5",
+        "round": 6,
+        "home": "Itaporã - MS",
+        "away": "Brasiliense - DF",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "number": 112,
+        "group": "GRUPO A5",
+        "round": 7,
+        "home": "Brasiliense - DF",
+        "away": "Anapolina - GO",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 146,
+        "group": "GRUPO A5",
+        "round": 9,
+        "home": "Estrela do Norte - ES",
+        "away": "Brasiliense - DF",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 163,
+        "group": "GRUPO A5",
+        "round": 10,
+        "home": "Brasiliense - DF",
+        "away": "Villa Nova - MG",
+        "score": [
+          2,
+          1
+        ]
+      }
+    ],
+    "baraunas_rn": [
+      {
+        "number": 6,
+        "group": "GRUPO A3",
+        "round": 1,
+        "home": "Baraúnas - RN",
+        "away": "Central - PE",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 24,
+        "group": "GRUPO A3",
+        "round": 2,
+        "home": "Jacuipense - BA",
+        "away": "Baraúnas - RN",
+        "score": [
+          4,
+          1
+        ]
+      },
+      {
+        "number": 40,
+        "group": "GRUPO A3",
+        "round": 3,
+        "home": "Baraúnas - RN",
+        "away": "Coruripe - AL",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 58,
+        "group": "GRUPO A3",
+        "round": 4,
+        "home": "Campinense - PB",
+        "away": "Baraúnas - RN",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "number": 92,
+        "group": "GRUPO A3",
+        "round": 6,
+        "home": "Baraúnas - RN",
+        "away": "Campinense - PB",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "number": 125,
+        "group": "GRUPO A3",
+        "round": 8,
+        "home": "Coruripe - AL",
+        "away": "Baraúnas - RN",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "number": 143,
+        "group": "GRUPO A3",
+        "round": 9,
+        "home": "Baraúnas - RN",
+        "away": "Jacuipense - BA",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "number": 159,
+        "group": "GRUPO A3",
+        "round": 10,
+        "home": "Central - PE",
+        "away": "Baraúnas - RN",
+        "score": [
+          5,
+          0
+        ]
+      }
+    ],
+    "rio_branco_ac": [
+      {
+        "number": 1,
+        "group": "GRUPO A1",
+        "round": 1,
+        "home": "Rio Branco - AC",
+        "away": "São Raimundo - RR",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "number": 18,
+        "group": "GRUPO A1",
+        "round": 2,
+        "home": "Princesa do Solimões - AM",
+        "away": "Rio Branco - AC",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "number": 36,
+        "group": "GRUPO A1",
+        "round": 3,
+        "home": "Santos - AP",
+        "away": "Rio Branco - AC",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "number": 54,
+        "group": "GRUPO A1",
+        "round": 4,
+        "home": "Rio Branco - AC",
+        "away": "Genus - RO",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "number": 69,
+        "group": "GRUPO A1",
+        "round": 5,
+        "home": "Rio Branco - AC",
+        "away": "Atlético - AC",
+        "score": [
+          2,
+          2
+        ]
+      },
+      {
+        "number": 86,
+        "group": "GRUPO A1",
+        "round": 6,
+        "home": "Atlético - AC",
+        "away": "Rio Branco - AC",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "number": 103,
+        "group": "GRUPO A1",
+        "round": 7,
+        "home": "Rio Branco - AC",
+        "away": "Santos - AP",
+        "score": [
+          3,
+          2
+        ]
+      },
+      {
+        "number": 122,
+        "group": "GRUPO A1",
+        "round": 8,
+        "home": "Genus - RO",
+        "away": "Rio Branco - AC",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "number": 137,
+        "group": "GRUPO A1",
+        "round": 9,
+        "home": "Rio Branco - AC",
+        "away": "Princesa do Solimões - AM",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "number": 154,
+        "group": "GRUPO A1",
+        "round": 10,
+        "home": "São Raimundo - RR",
+        "away": "Rio Branco - AC",
+        "score": [
+          0,
+          6
+        ]
+      }
+    ],
+    "gremio_barueri": [
+      {
+        "number": 29,
+        "group": "GRUPO A6",
+        "round": 2,
+        "home": "Grêmio Barueri - SP",
+        "away": "Luziania - DF",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "number": 47,
+        "group": "GRUPO A6",
+        "round": 3,
+        "home": "Goianesia - GO",
+        "away": "Grêmio Barueri - SP",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "number": 64,
+        "group": "GRUPO A6",
+        "round": 4,
+        "home": "Tombense - MG",
+        "away": "Grêmio Barueri - SP",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "number": 80,
+        "group": "GRUPO A6",
+        "round": 5,
+        "home": "Grêmio Barueri - SP",
+        "away": "Operário - MT",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "number": 98,
+        "group": "GRUPO A6",
+        "round": 6,
+        "home": "Grêmio Barueri - SP",
+        "away": "Tombense - MG",
+        "score": [
+          3,
+          1
+        ]
+      },
+      {
+        "number": 115,
+        "group": "GRUPO A6",
+        "round": 7,
+        "home": "Operário - MT",
+        "away": "Grêmio Barueri - SP",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "number": 132,
+        "group": "GRUPO A6",
+        "round": 8,
+        "home": "Grêmio Barueri - SP",
+        "away": "Goianesia - GO",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "number": 148,
+        "group": "GRUPO A6",
+        "round": 9,
+        "home": "Luziania - DF",
+        "away": "Grêmio Barueri - SP",
+        "score": [
+          4,
+          0
+        ]
+      }
+    ],
+    "ipatinga": [
+      {
+        "number": 9,
+        "group": "GRUPO A4",
+        "round": 1,
+        "home": "Vitória da Conquista - BA",
+        "away": "Betim - MG",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "number": 42,
+        "group": "GRUPO A4",
+        "round": 3,
+        "home": "Betim - MG",
+        "away": "Globo - RN",
+        "score": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 59,
+        "group": "GRUPO A4",
+        "round": 4,
+        "home": "Betim - MG",
+        "away": "Porto - PE",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "number": 76,
+        "group": "GRUPO A4",
+        "round": 5,
+        "home": "Confiança - SE",
+        "away": "Betim - MG",
+        "score": [
+          5,
+          1
+        ]
+      },
+      {
+        "number": 93,
+        "group": "GRUPO A4",
+        "round": 6,
+        "home": "Porto - PE",
+        "away": "Betim - MG",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "number": 111,
+        "group": "GRUPO A4",
+        "round": 7,
+        "home": "Betim - MG",
+        "away": "Confiança - SE",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "number": 127,
+        "group": "GRUPO A4",
+        "round": 8,
+        "home": "Globo - RN",
+        "away": "Betim - MG",
+        "score": [
+          4,
+          2
+        ]
+      },
+      {
+        "number": 162,
+        "group": "GRUPO A4",
+        "round": 10,
+        "home": "Betim - MG",
+        "away": "Vitória da Conquista - BA",
+        "score": [
+          1,
+          1
+        ]
+      }
+    ],
+    "crac": []
+  }
+}
