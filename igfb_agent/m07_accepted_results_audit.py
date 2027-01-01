@@ -10,6 +10,7 @@ from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
+from .lower_descents_2013_2014_acceptance import ARCHIVE as LOWER_1314_ARCHIVES, IDS as LOWER_1314_IDS, load_accepted_lower_2013_2014
 from .lower_descents_2016_2017_acceptance import ARCHIVE as LOWER_1617_ARCHIVES, IDS as LOWER_1617_IDS, load_accepted_lower_2016_2017
 from .lower_descents_2015_acceptance import AID_B as EVIDENCE_B_C_2015, AID_C as EVIDENCE_C_D_2015, BC_2015_IDS, CD_2015_IDS, load_accepted_lower_2015
 from .public_export import build_public_data
@@ -90,6 +91,9 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
     if row.competition == "relegation_b_c":
+        if row.year in {2013, 2014}:
+            key=f"b{row.year}"
+            return row.outcome == "relegated" and row.evidence_id == LOWER_1314_ARCHIVES[key][0] and row.club in LOWER_1314_IDS[key]
         if row.year in {2016, 2017}:
             key = f"b{row.year}"
             return row.outcome == "relegated" and row.evidence_id == LOWER_1617_ARCHIVES[key][0] and row.club in LOWER_1617_IDS[key]
@@ -99,6 +103,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
+        if row.year == 2014:
+            return row.outcome == "relegated" and row.evidence_id == LOWER_1314_ARCHIVES["c2014"][0] and row.club in LOWER_1314_IDS["c2014"]
         if row.year in {2016, 2017}:
             key = f"c{row.year}"
             return row.outcome == "relegated" and row.evidence_id == LOWER_1617_ARCHIVES[key][0] and row.club in LOWER_1617_IDS[key]
@@ -262,6 +268,8 @@ def build_audit():
     internal.extend(lower_2015)
     lower_1617 = load_accepted_lower_2016_2017(root)
     internal.extend(lower_1617)
+    lower_1314 = load_accepted_lower_2013_2014(root)
+    internal.extend(lower_1314)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -310,6 +318,8 @@ def build_audit():
             "c_d_2015_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_2015),
             "b_c_2016_2017_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_1617),
             "c_d_2016_2017_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1617),
+            "b_c_2013_2014_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_1314),
+            "c_d_2014_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1314),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 

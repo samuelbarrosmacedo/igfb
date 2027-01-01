@@ -1,0 +1,1300 @@
+{
+  "scope": "Facts from 3 original CBF tables and D2015 schedule; no public approval",
+  "official": {
+    "b2013": {
+      "url": "https://web.archive.org/web/20140810061948id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-b/classificacao/2013",
+      "sha256": "a2fde0c45f4e7f8d0a143792739fb40016de1b88c83d13be20d2657fefb1e109",
+      "rows": [
+        {
+          "group": null,
+          "position": 1,
+          "club_uf": "Palmeiras - SP",
+          "values": [
+            79,
+            38,
+            24,
+            7,
+            7,
+            71,
+            28
+          ]
+        },
+        {
+          "group": null,
+          "position": 2,
+          "club_uf": "Chapecoense - SC",
+          "values": [
+            72,
+            38,
+            20,
+            12,
+            6,
+            60,
+            31
+          ]
+        },
+        {
+          "group": null,
+          "position": 3,
+          "club_uf": "Sport - PE",
+          "values": [
+            63,
+            38,
+            20,
+            3,
+            15,
+            64,
+            56
+          ]
+        },
+        {
+          "group": null,
+          "position": 4,
+          "club_uf": "Figueirense - SC",
+          "values": [
+            60,
+            38,
+            18,
+            6,
+            14,
+            63,
+            52
+          ]
+        },
+        {
+          "group": null,
+          "position": 5,
+          "club_uf": "Icasa - CE",
+          "values": [
+            59,
+            38,
+            18,
+            5,
+            15,
+            50,
+            54
+          ]
+        },
+        {
+          "group": null,
+          "position": 6,
+          "club_uf": "Joinville - SC",
+          "values": [
+            59,
+            38,
+            17,
+            8,
+            13,
+            58,
+            44
+          ]
+        },
+        {
+          "group": null,
+          "position": 7,
+          "club_uf": "Ceará - CE",
+          "values": [
+            59,
+            38,
+            16,
+            11,
+            11,
+            60,
+            50
+          ]
+        },
+        {
+          "group": null,
+          "position": 8,
+          "club_uf": "Paraná - PR",
+          "values": [
+            57,
+            38,
+            16,
+            9,
+            13,
+            55,
+            39
+          ]
+        },
+        {
+          "group": null,
+          "position": 9,
+          "club_uf": "América - MG",
+          "values": [
+            57,
+            38,
+            14,
+            15,
+            9,
+            51,
+            42
+          ]
+        },
+        {
+          "group": null,
+          "position": 10,
+          "club_uf": "Avaí - SC",
+          "values": [
+            56,
+            38,
+            16,
+            8,
+            14,
+            49,
+            46
+          ]
+        },
+        {
+          "group": null,
+          "position": 11,
+          "club_uf": "Boa - MG",
+          "values": [
+            50,
+            38,
+            13,
+            11,
+            14,
+            33,
+            46
+          ]
+        },
+        {
+          "group": null,
+          "position": 12,
+          "club_uf": "Bragantino - SP",
+          "values": [
+            47,
+            38,
+            13,
+            8,
+            17,
+            37,
+            43
+          ]
+        },
+        {
+          "group": null,
+          "position": 13,
+          "club_uf": "América - RN",
+          "values": [
+            47,
+            38,
+            11,
+            14,
+            13,
+            48,
+            56
+          ]
+        },
+        {
+          "group": null,
+          "position": 14,
+          "club_uf": "Abc - RN",
+          "values": [
+            46,
+            38,
+            13,
+            7,
+            18,
+            45,
+            58
+          ]
+        },
+        {
+          "group": null,
+          "position": 15,
+          "club_uf": "Oeste - SP",
+          "values": [
+            46,
+            38,
+            11,
+            13,
+            14,
+            44,
+            58
+          ]
+        },
+        {
+          "group": null,
+          "position": 16,
+          "club_uf": "Atlético - GO",
+          "values": [
+            44,
+            38,
+            12,
+            8,
+            18,
+            42,
+            51
+          ]
+        },
+        {
+          "group": null,
+          "position": 17,
+          "club_uf": "Guaratinguetá - SP",
+          "values": [
+            41,
+            38,
+            11,
+            8,
+            19,
+            42,
+            54
+          ]
+        },
+        {
+          "group": null,
+          "position": 18,
+          "club_uf": "Paysandu - PA",
+          "values": [
+            40,
+            38,
+            10,
+            10,
+            18,
+            40,
+            56
+          ]
+        },
+        {
+          "group": null,
+          "position": 19,
+          "club_uf": "São Caetano - SP",
+          "values": [
+            36,
+            38,
+            9,
+            9,
+            20,
+            45,
+            59
+          ]
+        },
+        {
+          "group": null,
+          "position": 20,
+          "club_uf": "A.s.a. - AL",
+          "values": [
+            35,
+            38,
+            11,
+            2,
+            25,
+            41,
+            75
+          ]
+        }
+      ]
+    },
+    "b2014": {
+      "url": "https://web.archive.org/web/20141229132221id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-b/classificacao/2014",
+      "sha256": "60629f24c4cd1d05a48f905af331ff8f4de7cea2b379110e52ee00f67c073f3e",
+      "rows": [
+        {
+          "group": null,
+          "position": 1,
+          "club_uf": "Joinville - SC",
+          "values": [
+            70,
+            38,
+            21,
+            7,
+            10,
+            54,
+            33
+          ]
+        },
+        {
+          "group": null,
+          "position": 2,
+          "club_uf": "Ponte Preta - SP",
+          "values": [
+            69,
+            38,
+            19,
+            12,
+            7,
+            61,
+            38
+          ]
+        },
+        {
+          "group": null,
+          "position": 3,
+          "club_uf": "Vasco da Gama - RJ",
+          "values": [
+            63,
+            38,
+            16,
+            15,
+            7,
+            50,
+            36
+          ]
+        },
+        {
+          "group": null,
+          "position": 4,
+          "club_uf": "Avaí - SC",
+          "values": [
+            62,
+            38,
+            18,
+            8,
+            12,
+            47,
+            40
+          ]
+        },
+        {
+          "group": null,
+          "position": 5,
+          "club_uf": "América - MG *",
+          "values": [
+            61,
+            38,
+            20,
+            7,
+            11,
+            59,
+            39
+          ]
+        },
+        {
+          "group": null,
+          "position": 6,
+          "club_uf": "Boa - MG",
+          "values": [
+            59,
+            38,
+            18,
+            5,
+            15,
+            51,
+            48
+          ]
+        },
+        {
+          "group": null,
+          "position": 7,
+          "club_uf": "Atlético - GO",
+          "values": [
+            59,
+            38,
+            17,
+            8,
+            13,
+            54,
+            49
+          ]
+        },
+        {
+          "group": null,
+          "position": 8,
+          "club_uf": "Ceará - CE",
+          "values": [
+            57,
+            38,
+            16,
+            9,
+            13,
+            58,
+            53
+          ]
+        },
+        {
+          "group": null,
+          "position": 9,
+          "club_uf": "Santa Cruz - PE",
+          "values": [
+            55,
+            38,
+            14,
+            13,
+            11,
+            51,
+            38
+          ]
+        },
+        {
+          "group": null,
+          "position": 10,
+          "club_uf": "Sampaio Correa - MA",
+          "values": [
+            53,
+            38,
+            13,
+            14,
+            11,
+            54,
+            46
+          ]
+        },
+        {
+          "group": null,
+          "position": 11,
+          "club_uf": "Paraná - PR",
+          "values": [
+            51,
+            38,
+            13,
+            12,
+            13,
+            45,
+            43
+          ]
+        },
+        {
+          "group": null,
+          "position": 12,
+          "club_uf": "Luverdense - MT",
+          "values": [
+            50,
+            38,
+            15,
+            5,
+            18,
+            40,
+            46
+          ]
+        },
+        {
+          "group": null,
+          "position": 13,
+          "club_uf": "Náutico - PE",
+          "values": [
+            50,
+            38,
+            14,
+            8,
+            16,
+            40,
+            47
+          ]
+        },
+        {
+          "group": null,
+          "position": 14,
+          "club_uf": "Abc - RN",
+          "values": [
+            48,
+            38,
+            14,
+            6,
+            18,
+            34,
+            40
+          ]
+        },
+        {
+          "group": null,
+          "position": 15,
+          "club_uf": "Oeste - SP",
+          "values": [
+            48,
+            38,
+            12,
+            12,
+            14,
+            39,
+            48
+          ]
+        },
+        {
+          "group": null,
+          "position": 16,
+          "club_uf": "Bragantino - SP",
+          "values": [
+            46,
+            38,
+            13,
+            7,
+            18,
+            45,
+            55
+          ]
+        },
+        {
+          "group": null,
+          "position": 17,
+          "club_uf": "América - RN",
+          "values": [
+            43,
+            38,
+            12,
+            7,
+            19,
+            44,
+            53
+          ]
+        },
+        {
+          "group": null,
+          "position": 18,
+          "club_uf": "Icasa - CE",
+          "values": [
+            43,
+            38,
+            11,
+            10,
+            17,
+            34,
+            43
+          ]
+        },
+        {
+          "group": null,
+          "position": 19,
+          "club_uf": "Vila Nova - GO",
+          "values": [
+            32,
+            38,
+            10,
+            2,
+            26,
+            35,
+            70
+          ]
+        },
+        {
+          "group": null,
+          "position": 20,
+          "club_uf": "Portuguesa - SP",
+          "values": [
+            25,
+            38,
+            4,
+            13,
+            21,
+            29,
+            59
+          ]
+        }
+      ]
+    },
+    "c2014": {
+      "url": "https://web.archive.org/web/20150822040108id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2014?fase=975",
+      "sha256": "27a9aba5f340cad0e607f5a6ff127fbd5ae7069ec2517d096bb7aa75cda728d2",
+      "rows": [
+        {
+          "group": "A",
+          "position": 1,
+          "club_uf": "Fortaleza - CE",
+          "values": [
+            35,
+            18,
+            9,
+            8,
+            1,
+            23,
+            11
+          ]
+        },
+        {
+          "group": "A",
+          "position": 2,
+          "club_uf": "Crb - AL",
+          "values": [
+            27,
+            18,
+            7,
+            6,
+            5,
+            23,
+            17
+          ]
+        },
+        {
+          "group": "A",
+          "position": 3,
+          "club_uf": "Salgueiro - PE",
+          "values": [
+            27,
+            18,
+            7,
+            6,
+            5,
+            20,
+            22
+          ]
+        },
+        {
+          "group": "A",
+          "position": 4,
+          "club_uf": "Paysandu - PA",
+          "values": [
+            26,
+            18,
+            7,
+            5,
+            6,
+            21,
+            17
+          ]
+        },
+        {
+          "group": "A",
+          "position": 5,
+          "club_uf": "Asa - AL",
+          "values": [
+            25,
+            18,
+            7,
+            4,
+            7,
+            23,
+            22
+          ]
+        },
+        {
+          "group": "A",
+          "position": 6,
+          "club_uf": "Botafogo - PB",
+          "values": [
+            25,
+            18,
+            6,
+            7,
+            5,
+            20,
+            19
+          ]
+        },
+        {
+          "group": "A",
+          "position": 7,
+          "club_uf": "Cuiabá - MT",
+          "values": [
+            23,
+            18,
+            6,
+            5,
+            7,
+            19,
+            19
+          ]
+        },
+        {
+          "group": "A",
+          "position": 8,
+          "club_uf": "Águia de Marabá - PA",
+          "values": [
+            20,
+            18,
+            5,
+            5,
+            8,
+            21,
+            25
+          ]
+        },
+        {
+          "group": "A",
+          "position": 9,
+          "club_uf": "Treze - PB",
+          "values": [
+            19,
+            18,
+            4,
+            7,
+            7,
+            19,
+            25
+          ]
+        },
+        {
+          "group": "A",
+          "position": 10,
+          "club_uf": "C.r.a.c. - GO *",
+          "values": [
+            10,
+            18,
+            2,
+            7,
+            9,
+            14,
+            26
+          ]
+        },
+        {
+          "group": "B",
+          "position": 1,
+          "club_uf": "Tupi - MG",
+          "values": [
+            34,
+            18,
+            9,
+            7,
+            2,
+            30,
+            13
+          ]
+        },
+        {
+          "group": "B",
+          "position": 2,
+          "club_uf": "Mogi Mirim - SP",
+          "values": [
+            31,
+            18,
+            9,
+            4,
+            5,
+            22,
+            24
+          ]
+        },
+        {
+          "group": "B",
+          "position": 3,
+          "club_uf": "Madureira - RJ",
+          "values": [
+            26,
+            18,
+            7,
+            5,
+            6,
+            20,
+            17
+          ]
+        },
+        {
+          "group": "B",
+          "position": 4,
+          "club_uf": "Macaé - RJ",
+          "values": [
+            26,
+            18,
+            7,
+            5,
+            6,
+            15,
+            17
+          ]
+        },
+        {
+          "group": "B",
+          "position": 5,
+          "club_uf": "Guaratinguetá - SP",
+          "values": [
+            25,
+            18,
+            6,
+            7,
+            5,
+            32,
+            18
+          ]
+        },
+        {
+          "group": "B",
+          "position": 6,
+          "club_uf": "Juventude - RS",
+          "values": [
+            25,
+            18,
+            6,
+            7,
+            5,
+            16,
+            14
+          ]
+        },
+        {
+          "group": "B",
+          "position": 7,
+          "club_uf": "Guarani - SP",
+          "values": [
+            24,
+            18,
+            5,
+            9,
+            4,
+            14,
+            15
+          ]
+        },
+        {
+          "group": "B",
+          "position": 8,
+          "club_uf": "Caxias - RS",
+          "values": [
+            22,
+            18,
+            5,
+            7,
+            6,
+            17,
+            20
+          ]
+        },
+        {
+          "group": "B",
+          "position": 9,
+          "club_uf": "São Caetano - SP",
+          "values": [
+            21,
+            18,
+            6,
+            3,
+            9,
+            13,
+            19
+          ]
+        },
+        {
+          "group": "B",
+          "position": 10,
+          "club_uf": "Duque de Caxias - RJ",
+          "values": [
+            7,
+            18,
+            1,
+            4,
+            13,
+            10,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "rules": {
+    "b2013": {
+      "url": "https://conteudo.cbf.com.br/cdn/201308/1871864512.pdf",
+      "sha256": "9f32f83b9830fb3545f439cca6e9d76b6356d72a4b0aa360e6cdf5dd4d3fb4bd",
+      "article": 10,
+      "page": 4,
+      "count": 4,
+      "origin_year": 2013,
+      "destination_year": 2014
+    },
+    "b2014": {
+      "url": "https://conteudo.cbf.com.br/cdn/201403/1538829508.pdf",
+      "sha256": "9baa598d0974e4de57b1e4528d807210e247e9d85c3c7523d3bbaaf880893ad0",
+      "article": 10,
+      "page": 4,
+      "count": 4,
+      "origin_year": 2014,
+      "destination_year": 2015
+    },
+    "c2014": {
+      "url": "https://conteudo.cbf.com.br/cdn/201407/20140723114502_0.pdf",
+      "sha256": "d0d548f3d6a71da6cdb17c8801d71b61dcd69bf0524a1228e7d941723a1632a1",
+      "article": 15,
+      "page": 5,
+      "count": 4,
+      "origin_year": 2014,
+      "destination_year": 2015
+    }
+  },
+  "d2015": {
+    "url": "https://web.archive.org/web/20151113083849id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-d/tabela/2015",
+    "sha256": "f5e9b43b87ad6c808e4cd7d06b96d3b6fd5b6ec8b527b2d5f00f8515bb2af4ce",
+    "games": {
+      "treze_pb": [
+        {
+          "number": 8,
+          "group": "GRUPO A4",
+          "round": 1,
+          "home": "Estanciano - SE",
+          "away": "Treze - PB",
+          "score": [
+            0,
+            2
+          ]
+        },
+        {
+          "number": 24,
+          "group": "GRUPO A4",
+          "round": 2,
+          "home": "Treze - PB",
+          "away": "Serrano - BA",
+          "score": [
+            1,
+            1
+          ]
+        },
+        {
+          "number": 40,
+          "group": "GRUPO A4",
+          "round": 3,
+          "home": "Goianesia - GO",
+          "away": "Treze - PB",
+          "score": [
+            1,
+            1
+          ]
+        },
+        {
+          "number": 72,
+          "group": "GRUPO A4",
+          "round": 5,
+          "home": "Treze - PB",
+          "away": "Central - PE",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 103,
+          "group": "GRUPO A4",
+          "round": 7,
+          "home": "Central - PE",
+          "away": "Treze - PB",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "number": 120,
+          "group": "GRUPO A4",
+          "round": 8,
+          "home": "Treze - PB",
+          "away": "Goianesia - GO",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 136,
+          "group": "GRUPO A4",
+          "round": 9,
+          "home": "Serrano - BA",
+          "away": "Treze - PB",
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "number": 152,
+          "group": "GRUPO A4",
+          "round": 10,
+          "home": "Treze - PB",
+          "away": "Estanciano - SE",
+          "score": [
+            4,
+            0
+          ]
+        }
+      ],
+      "crac": [
+        {
+          "number": 11,
+          "group": "GRUPO A6",
+          "round": 1,
+          "home": "Crac - GO",
+          "away": "Villa Nova - MG",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 28,
+          "group": "GRUPO A6",
+          "round": 2,
+          "home": "Botafogo - SP",
+          "away": "Crac - GO",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "number": 43,
+          "group": "GRUPO A6",
+          "round": 3,
+          "home": "Crac - GO",
+          "away": "Gama - DF",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 60,
+          "group": "GRUPO A6",
+          "round": 4,
+          "home": "Duque de Caxias - RJ",
+          "away": "Crac - GO",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "number": 92,
+          "group": "GRUPO A6",
+          "round": 6,
+          "home": "Crac - GO",
+          "away": "Duque de Caxias - RJ",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 123,
+          "group": "GRUPO A6",
+          "round": 8,
+          "home": "Gama - DF",
+          "away": "Crac - GO",
+          "score": [
+            1,
+            1
+          ]
+        },
+        {
+          "number": 140,
+          "group": "GRUPO A6",
+          "round": 9,
+          "home": "Crac - GO",
+          "away": "Botafogo - SP",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 155,
+          "group": "GRUPO A6",
+          "round": 10,
+          "home": "Villa Nova - MG",
+          "away": "Crac - GO",
+          "score": [
+            0,
+            2
+          ]
+        }
+      ],
+      "sao_caetano": [
+        {
+          "number": 15,
+          "group": "GRUPO A8",
+          "round": 1,
+          "home": "São Caetano - SP",
+          "away": "Lajeadense - RS",
+          "score": [
+            5,
+            0
+          ]
+        },
+        {
+          "number": 32,
+          "group": "GRUPO A8",
+          "round": 2,
+          "home": "Volta Redonda - RJ",
+          "away": "São Caetano - SP",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 47,
+          "group": "GRUPO A8",
+          "round": 3,
+          "home": "São Caetano - SP",
+          "away": "Foz do Iguaçu - PR",
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "number": 64,
+          "group": "GRUPO A8",
+          "round": 4,
+          "home": "Metropolitano - SC",
+          "away": "São Caetano - SP",
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "number": 96,
+          "group": "GRUPO A8",
+          "round": 6,
+          "home": "São Caetano - SP",
+          "away": "Metropolitano - SC",
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "number": 127,
+          "group": "GRUPO A8",
+          "round": 8,
+          "home": "Foz do Iguaçu - PR",
+          "away": "São Caetano - SP",
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "number": 144,
+          "group": "GRUPO A8",
+          "round": 9,
+          "home": "São Caetano - SP",
+          "away": "Volta Redonda - RJ",
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "number": 159,
+          "group": "GRUPO A8",
+          "round": 10,
+          "home": "Lajeadense - RS",
+          "away": "São Caetano - SP",
+          "score": [
+            1,
+            1
+          ]
+        }
+      ],
+      "duque_de_caxias": [
+        {
+          "number": 27,
+          "group": "GRUPO A6",
+          "round": 2,
+          "home": "Villa Nova - MG",
+          "away": "Duque de Caxias - RJ",
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "number": 44,
+          "group": "GRUPO A6",
+          "round": 3,
+          "home": "Duque de Caxias - RJ",
+          "away": "Botafogo - SP",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 60,
+          "group": "GRUPO A6",
+          "round": 4,
+          "home": "Duque de Caxias - RJ",
+          "away": "Crac - GO",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "number": 75,
+          "group": "GRUPO A6",
+          "round": 5,
+          "home": "Gama - DF",
+          "away": "Duque de Caxias - RJ",
+          "score": [
+            2,
+            0
+          ]
+        },
+        {
+          "number": 92,
+          "group": "GRUPO A6",
+          "round": 6,
+          "home": "Crac - GO",
+          "away": "Duque de Caxias - RJ",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 108,
+          "group": "GRUPO A6",
+          "round": 7,
+          "home": "Duque de Caxias - RJ",
+          "away": "Gama - DF",
+          "score": [
+            1,
+            2
+          ]
+        },
+        {
+          "number": 124,
+          "group": "GRUPO A6",
+          "round": 8,
+          "home": "Botafogo - SP",
+          "away": "Duque de Caxias - RJ",
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "number": 139,
+          "group": "GRUPO A6",
+          "round": 9,
+          "home": "Duque de Caxias - RJ",
+          "away": "Villa Nova - MG",
+          "score": [
+            5,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "crac_sanction": {
+    "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=16238",
+    "sha256": "a8f4a800fa60733d72f01ae093681e1c400032fe71ff873f44a243b8bedc3cf1",
+    "points": -3,
+    "process": "055/14",
+    "initial": "2014-06-03",
+    "plenary": "2014-07-17"
+  },
+  "icasa_interim_exclusion": {
+    "decision_date": "2014-12-18",
+    "final": "prescription; 43 points and placement retained",
+    "sources": [
+      {
+        "url": "https://ge.globo.com/futebol/brasileirao-serie-b/noticia/2014/12/stjd-absolve-icasa-e-tabela-da-serie-b-do-brasileirao-nao-sera-modificada.html",
+        "sha256": "73c73339fcadd5f3e838fca021f272b47f216aa7618bd1a5619073121431ab67"
+      },
+      {
+        "url": "https://diariodonordeste.verdesmares.com.br/jogada/icasa-e-absolvido-pelo-stjd-em-caso-de-exclusao-da-serie-b-1.1177888",
+        "sha256": "9328e61d29685b19e725992a135244045ef0fb62828422e383300be42020edfa"
+      }
+    ]
+  },
+  "identities": {
+    "crac": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=12739",
+      "sha256": "247ff6a3b31d2199205802404c2445e377a61f8e19c24fb8399405cd81f34f3f",
+      "name": "Clube Recreativo e Atlético Catalano",
+      "city": "Catalão",
+      "uf": "GO"
+    },
+    "duque_de_caxias": {
+      "url": "https://www.fferj.com.br/noticias/duque-de-caxias-comemora-sete-anos",
+      "sha256": "c0c7f2af3e3f44283233e6989ec6c6c4d08cf6c5009a7eda6d59729df49bcfcc",
+      "city_source": {
+        "url": "https://www.fferj.com.br/clubes/duque-de-caxias-fc",
+        "sha256": "1bf518fb27026e8fe504608756f3d8703ef5a180c9938694469edca0362f384a"
+      },
+      "name": "Duque de Caxias Futebol Clube",
+      "city": "Duque de Caxias",
+      "uf": "RJ"
+    }
+  }
+}
