@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 722,
-            "unique_canonical_rows": 776,
+            "internal_approved": 724,
+            "unique_canonical_rows": 778,
             "unique_edition_ids": 280,
-            "internal_by_competition": {"brasileirao": 102, "conmebol_mercosul": 14, "copa_do_brasil": 148, "libertadores": 69, "recopa": 25, "relegation_a_b": 126, "relegation_b_c": 131, "relegation_c_d": 69,
+            "internal_by_competition": {"brasileirao": 104, "conmebol_mercosul": 14, "copa_do_brasil": 148, "libertadores": 69, "recopa": 25, "relegation_a_b": 126, "relegation_b_c": 131, "relegation_c_d": 69,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -25,6 +25,7 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "supercopa_documentary_rows_replayed": 16,
             "conmebol_mercosul_documentary_rows_replayed": 14,
             "serie_a_modern_placement_rows_replayed": 46,
+            "serie_a_1989_placement_rows_replayed": 2,
             "serie_a_1998_placement_rows_replayed": 2,
             "recent_a_b_descent_rows_replayed": 28,
             "a_b_2018_descent_rows_replayed": 4,

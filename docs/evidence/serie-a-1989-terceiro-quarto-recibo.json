@@ -1,0 +1,7 @@
+{
+  "year": 1989,
+  "rule": {"organizer": "CBF", "source": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22443.pdf#page=42", "articles": ["69 §4", "69 §5", "72"], "article_57": "not_located"},
+  "contemporary": {"source": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22527.pdf#page=43", "positions": ["Cruzeiro", "Botafogo", "Palmeiras"], "points": [23, 22, 22], "votes": [18, 17, 16], "note": "OCR da linha Botafogo indica cinco empates; replay e tabela de grupos sustentam quatro. Não homologar esse campo da imprensa."},
+  "institutional": {"source": "https://botafogo.com.br/noticias/1381", "date": "2015-05-26", "club": "Botafogo", "position": 4},
+  "scope": "internal_pair_only"
+}
