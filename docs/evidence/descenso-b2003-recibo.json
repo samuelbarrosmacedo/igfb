@@ -1,0 +1,581 @@
+{
+  "scope": "two factual descents, first stage only",
+  "original_rec_recovered": false,
+  "sources": {
+    "folha": {
+      "url": "https://www1.folha.uol.com.br/folha/especial/2003/campeonatobrasileiro/serie_b-classificacao.shtml",
+      "sha256": "3b2a1c31dfe1ffd54591a20889308e6c2f618f29b00775b0b42a1b8e15bd911d",
+      "cut": [
+        [
+          "América-MG",
+          24
+        ],
+        [
+          "Gama",
+          19
+        ],
+        [
+          "União São João",
+          16
+        ]
+      ],
+      "nautico_joinville_points_transfer": true,
+      "anapolina_america_rn_points_transfer_shown": false
+    },
+    "uol": {
+      "url": "https://www.uol.com.br/esporte/futebol/brasileiro/serieb/class.jhtm",
+      "sha256": "34fe911a68e2f60ce854ef8e47f871eacfe5c291ff801a22ccbbb4d000b01d8f",
+      "cut": [
+        [
+          "América-MG",
+          24
+        ],
+        [
+          "Gama",
+          19
+        ],
+        [
+          "União São João",
+          16
+        ]
+      ],
+      "nautico_joinville_points_transfer": true,
+      "anapolina_america_rn_points_transfer_shown": false,
+      "administrative_match_note": "1-0 Joinville; printed campaign retains field score"
+    },
+    "imirante": {
+      "url": "https://imirante.com/esporte/brasil/2004/05/14/serie-c-fmf-vai-indicar-moto-e-sampaio",
+      "sha256": "d1c87e97edece815c0f7355cdb2640542fe4b0352d45843e29f2198698dcc30c",
+      "confirmed_descents": [
+        "gama_df",
+        "uniao_sao_joao_araras"
+      ],
+      "scope": "CBF destination criteria reproduced in contemporaneous press, not original regulation"
+    },
+    "uol_destination": {
+      "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/2004/seriec/regulamento.jhtm",
+      "sha256": "4f28dc8a5df7facc8dd5459a240218e1143bf7c24c4c85f06897484e8c54e73b",
+      "includes_2003_descents": true,
+      "not_original_rec": true
+    },
+    "bola": {
+      "url": "https://www.bolanaarea.com/serie_b_2003.htm",
+      "access": "indexed_text_only_HTTP_406",
+      "two_bottom_first_stage": true
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2003l2.htm",
+    "sha256": "b37025e38df56e5c5b53dd898edafa5cd7f7b6871c18ac7630162aa7db3f74aa",
+    "teams": 24,
+    "matches": 276,
+    "labeled_rounds": 23,
+    "moved_without_round": [
+      [
+        "Botafogo",
+        "Caxias-RS"
+      ],
+      [
+        "Gama",
+        "Botafogo"
+      ],
+      [
+        "Gama",
+        "Londrina"
+      ],
+      [
+        "Marília",
+        "Palmeiras"
+      ],
+      [
+        "Paulista",
+        "América-RN"
+      ],
+      [
+        "Santa Cruz",
+        "CRB"
+      ],
+      [
+        "Sport Recife",
+        "Anapolina"
+      ],
+      [
+        "São Raimundo-AM",
+        "Marília"
+      ],
+      [
+        "Vila Nova",
+        "Brasiliense"
+      ]
+    ],
+    "aliases": {
+      "Sport": "Sport Recife",
+      "São Raimundo": "São Raimundo-AM",
+      "Caxias": "Caxias-RS"
+    },
+    "points_adjustments_from_rsssf": {
+      "Náutico": -3,
+      "Joinville": 3,
+      "Anapolina": -3,
+      "América-RN": 3
+    },
+    "administrative_differences_not_applied_to_other_editions": true,
+    "cut_invariant": true,
+    "table": [
+      {
+        "position": 1,
+        "name": "Palmeiras",
+        "campaign": [
+          47,
+          23,
+          13,
+          8,
+          2,
+          54,
+          25
+        ],
+        "on_pitch_points": 47
+      },
+      {
+        "position": 2,
+        "name": "Botafogo",
+        "campaign": [
+          41,
+          23,
+          11,
+          8,
+          4,
+          45,
+          26
+        ],
+        "on_pitch_points": 41
+      },
+      {
+        "position": 3,
+        "name": "Remo",
+        "campaign": [
+          39,
+          23,
+          11,
+          6,
+          6,
+          42,
+          33
+        ],
+        "on_pitch_points": 39
+      },
+      {
+        "position": 4,
+        "name": "Sport Recife",
+        "campaign": [
+          37,
+          23,
+          9,
+          10,
+          4,
+          34,
+          22
+        ],
+        "on_pitch_points": 37
+      },
+      {
+        "position": 5,
+        "name": "Brasiliense",
+        "campaign": [
+          37,
+          23,
+          9,
+          10,
+          4,
+          33,
+          24
+        ],
+        "on_pitch_points": 37
+      },
+      {
+        "position": 6,
+        "name": "Marília",
+        "campaign": [
+          36,
+          23,
+          9,
+          9,
+          5,
+          32,
+          24
+        ],
+        "on_pitch_points": 36
+      },
+      {
+        "position": 7,
+        "name": "Náutico",
+        "campaign": [
+          35,
+          23,
+          11,
+          5,
+          7,
+          41,
+          27
+        ],
+        "on_pitch_points": 38
+      },
+      {
+        "position": 8,
+        "name": "Santa Cruz",
+        "campaign": [
+          35,
+          23,
+          10,
+          5,
+          8,
+          35,
+          38
+        ],
+        "on_pitch_points": 35
+      },
+      {
+        "position": 9,
+        "name": "Paulista",
+        "campaign": [
+          35,
+          23,
+          9,
+          8,
+          6,
+          37,
+          28
+        ],
+        "on_pitch_points": 35
+      },
+      {
+        "position": 10,
+        "name": "Londrina",
+        "campaign": [
+          31,
+          23,
+          8,
+          7,
+          8,
+          39,
+          42
+        ],
+        "on_pitch_points": 31
+      },
+      {
+        "position": 11,
+        "name": "América-RN",
+        "campaign": [
+          31,
+          23,
+          6,
+          10,
+          7,
+          36,
+          38
+        ],
+        "on_pitch_points": 28
+      },
+      {
+        "position": 12,
+        "name": "Avaí",
+        "campaign": [
+          30,
+          23,
+          8,
+          6,
+          9,
+          23,
+          30
+        ],
+        "on_pitch_points": 30
+      },
+      {
+        "position": 13,
+        "name": "Portuguesa",
+        "campaign": [
+          30,
+          23,
+          7,
+          9,
+          7,
+          39,
+          33
+        ],
+        "on_pitch_points": 30
+      },
+      {
+        "position": 14,
+        "name": "Ceará",
+        "campaign": [
+          30,
+          23,
+          7,
+          9,
+          7,
+          36,
+          30
+        ],
+        "on_pitch_points": 30
+      },
+      {
+        "position": 15,
+        "name": "Joinville",
+        "campaign": [
+          30,
+          23,
+          7,
+          6,
+          10,
+          33,
+          41
+        ],
+        "on_pitch_points": 27
+      },
+      {
+        "position": 16,
+        "name": "CRB",
+        "campaign": [
+          27,
+          23,
+          7,
+          6,
+          10,
+          28,
+          37
+        ],
+        "on_pitch_points": 27
+      },
+      {
+        "position": 17,
+        "name": "Mogi Mirim",
+        "campaign": [
+          26,
+          23,
+          7,
+          5,
+          11,
+          28,
+          43
+        ],
+        "on_pitch_points": 26
+      },
+      {
+        "position": 18,
+        "name": "São Raimundo-AM",
+        "campaign": [
+          26,
+          23,
+          6,
+          8,
+          9,
+          27,
+          31
+        ],
+        "on_pitch_points": 26
+      },
+      {
+        "position": 19,
+        "name": "Vila Nova",
+        "campaign": [
+          26,
+          23,
+          6,
+          8,
+          9,
+          32,
+          39
+        ],
+        "on_pitch_points": 26
+      },
+      {
+        "position": 20,
+        "name": "Anapolina",
+        "campaign": [
+          24,
+          23,
+          7,
+          6,
+          10,
+          30,
+          43
+        ],
+        "on_pitch_points": 27
+      },
+      {
+        "position": 21,
+        "name": "Caxias-RS",
+        "campaign": [
+          24,
+          23,
+          5,
+          9,
+          9,
+          27,
+          39
+        ],
+        "on_pitch_points": 24
+      },
+      {
+        "position": 22,
+        "name": "América-MG",
+        "campaign": [
+          24,
+          23,
+          4,
+          12,
+          7,
+          35,
+          38
+        ],
+        "on_pitch_points": 24
+      },
+      {
+        "position": 23,
+        "name": "Gama",
+        "campaign": [
+          19,
+          23,
+          3,
+          10,
+          10,
+          28,
+          41
+        ],
+        "on_pitch_points": 19
+      },
+      {
+        "position": 24,
+        "name": "União São João",
+        "campaign": [
+          16,
+          23,
+          4,
+          4,
+          15,
+          22,
+          44
+        ],
+        "on_pitch_points": 16
+      }
+    ]
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2004l3.htm",
+    "sha256": "fff2a89c0f8e5a1e814ae113aca9521449120442fd99afc41cdf89175a239b76",
+    "scope": "only two first-stage groups",
+    "matches": 24,
+    "group_campaigns": {
+      "4": {
+        "Gama": [
+          9,
+          6,
+          2,
+          3,
+          1,
+          11,
+          6
+        ],
+        "Palmas": [
+          9,
+          6,
+          2,
+          3,
+          1,
+          8,
+          9
+        ],
+        "Gurupi": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          4,
+          8
+        ],
+        "CFZ de Brasília": [
+          6,
+          6,
+          1,
+          3,
+          2,
+          7,
+          7
+        ]
+      },
+      "14": {
+        "União Agrícola Barbarense": [
+          14,
+          6,
+          4,
+          2,
+          0,
+          7,
+          3
+        ],
+        "Rio Branco-SP": [
+          7,
+          6,
+          1,
+          4,
+          1,
+          5,
+          4
+        ],
+        "América-SP": [
+          5,
+          6,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "União São João": [
+          4,
+          6,
+          0,
+          4,
+          2,
+          3,
+          5
+        ]
+      }
+    }
+  },
+  "accepted": [
+    {
+      "position": 23,
+      "name": "Gama",
+      "uf": "DF",
+      "club_id": "gama_df",
+      "group": 4,
+      "destination_campaign": [
+        9,
+        6,
+        2,
+        3,
+        1,
+        11,
+        6
+      ]
+    },
+    {
+      "position": 24,
+      "name": "União São João",
+      "uf": "SP",
+      "club_id": "uniao_sao_joao_araras",
+      "group": 14,
+      "destination_campaign": [
+        4,
+        6,
+        0,
+        4,
+        2,
+        3,
+        5
+      ]
+    }
+  ]
+}
