@@ -1,0 +1,7396 @@
+{
+  "scope": "factual_transition_not_original_regulation_or_complete_official_table",
+  "origin_rec_original_recovered": false,
+  "destination_rec_original_recovered": false,
+  "sources": {
+    "rule_transcription": {
+      "url": "https://www.campeoesdofutebol.com.br/regulamento_serieb08.html",
+      "sha256": "8ebec0f6a0ba9468dcff8f4e833264699591c8ac02ddad08ba7bf716d24849ab"
+    },
+    "bola": {
+      "url": "https://www.bolanaarea.com/serie_b_2008.htm",
+      "sha256": "64183e3c17393274b5c6a1dc8ba38731a738349b3a9c7370edc155ebde170ad9"
+    },
+    "fgf_destination": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=9216",
+      "sha256": "f0dc412e697b2ea561de266f87986b8e3be688af304801a3aec9cc61e4a45690"
+    }
+  },
+  "corroboration": {
+    "contemporary_press": {
+      "url": "https://diariodonordeste.verdesmares.com.br/jogada/serie-b-termina-com-marilia-e-criciuma-rebaixados-1.875250",
+      "publisher": "Agência Estado",
+      "date": "2008-11-29",
+      "clubs": [
+        "marilia_sp",
+        "criciuma",
+        "gama_df",
+        "crb"
+      ],
+      "consultation": "web_index"
+    },
+    "independent_press": {
+      "url": "https://www.dgabc.com.br/Noticia/905676/marilia-e-criciuma-estao-rebaixados-para-a-serie-c",
+      "date": "2008-11-29",
+      "clubs": [
+        "marilia_sp",
+        "criciuma",
+        "gama_df",
+        "crb"
+      ],
+      "consultation": "web_index",
+      "not_counted_independent_if_syndicated": true
+    },
+    "crb": {
+      "url": "https://www.crb.esp.br/jogadores/crb-atinge-33-aparicoes-e-se-torna-o-maior-da-serie-b/",
+      "publisher": "Clube de Regatas Brasil",
+      "confirmed_year": 2008,
+      "consultation": "web_index"
+    },
+    "gama": {
+      "url": "https://www.ffdf.com.br/pt/clubes/view.php?q=324",
+      "publisher": "Federação de Futebol do Distrito Federal",
+      "b_through": 2008,
+      "c_from": 2009,
+      "consultation": "web_index"
+    },
+    "marilia": {
+      "url": "https://www.macoficial.com/hist%C3%B3ria",
+      "publisher": "Marília Atlético Clube",
+      "b_through": 2008,
+      "consultation": "web_index"
+    },
+    "criciuma": {
+      "url": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2014/12/criciuma-sofre-o-pior-rebaixamento-desde-adocao-dos-pontos-corridos.html",
+      "publisher": "ge",
+      "campaign_2008": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        40,
+        54
+      ],
+      "consultation": "web_index"
+    }
+  },
+  "rule_transcription": {
+    "dated": "2008-03-10",
+    "relegation_article": 12,
+    "tiebreak_article": 11,
+    "four_bottom": true,
+    "tiebreak_first": "wins",
+    "not_original_pdf": true
+  },
+  "destination_institutional": {
+    "publisher": "FGF",
+    "date": "2008-12-05",
+    "participating_names": [
+      "Marília",
+      "Criciúma",
+      "Gama",
+      "CRB"
+    ],
+    "preliminary_format_not_used": true
+  },
+  "origin_cbf_partial": [
+    {
+      "number": 1,
+      "match_id": 764312,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764312",
+      "sha256": "36a8b7d22bba9064eac107d835d79b5d205ac01fadc82f28ea175865f0e16f3e",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 2,
+      "match_id": 764313,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764313",
+      "sha256": "4a2b8f6408e890a94efd7383e377a736c56fb2567ba66421211957ed40efb8ef",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 3,
+      "match_id": 764314,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "09/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764314",
+      "sha256": "8f11cec83c53c8e3d0124cdf19d892b244c29fd5a42e92040eee4c3fdb96f03a",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 4,
+      "match_id": 764315,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "09/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764315",
+      "sha256": "c87f715a5b63d5eeb7b720870145eeedcd80e9cbab067a79cfe74c15558e07af",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 5,
+      "match_id": 764316,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764316",
+      "sha256": "c04f6336e71c6b5bfc994bb14d734aad0648ac8839dd0de08d519d34cb808663",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 6,
+      "match_id": 764317,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764317",
+      "sha256": "eb40de9a96c6f988c455cb7e19db9593506d347685ca79ee92d17053b015da21",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 7,
+      "match_id": 764318,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764318",
+      "sha256": "4c9743493347148ce83deee50726b997f31a618174f12a8b1e8a1842e9d35b6e",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 8,
+      "match_id": 764319,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "09/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764319",
+      "sha256": "d1ae7dae2fe1db7975eaec17e90cf687d5a491e689b09d9c2e9d52411ef0c223",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 9,
+      "match_id": 764320,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "09/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764320",
+      "sha256": "fb53d4ad513a5b0ae0b7c6c5cd88fd867757d162c1319e91cd33c52280a408fe",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 10,
+      "match_id": 764321,
+      "round": 1,
+      "stage": "Fase Única",
+      "date": "10/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764321",
+      "sha256": "f79c85254d7d41ba24655819e08f3cd7a19c28b47547abbc51cc69306923e9d3",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 11,
+      "match_id": 764322,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "17/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764322",
+      "sha256": "67d5a4bc449bacce9cd9a7ef2869a004026f04634a1f0843bf6d2d7f204d107c",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 12,
+      "match_id": 764323,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "13/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764323",
+      "sha256": "4bfaac486b8015518e0683744768c1b4e8ba115e064a2ee2b91686908ed3494a",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 13,
+      "match_id": 764324,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "13/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764324",
+      "sha256": "60bd52b95f0a3d92a6e0b3ebcd83f45158f76ebe492bac57e52bc850e7f80ed5",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 14,
+      "match_id": 764325,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "16/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764325",
+      "sha256": "c819d702c8e4d38a6b8b29571df300478b3bacab92c1369a25b6118fc4bb8bd2",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 15,
+      "match_id": 764326,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "16/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764326",
+      "sha256": "deb21ae2bd184bb3bd8c05b64bbd223e9d510cf1b01069dedd888bbe136383a2",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 16,
+      "match_id": 764327,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "16/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764327",
+      "sha256": "4b9ce4bfc700583bab4d57d55459e88259410c961e88fe5de289e479fd7f71a9",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 17,
+      "match_id": 764328,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "17/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764328",
+      "sha256": "22c207a0ccafdac08ee235c6c95be4893d3e7f2d33106f797d61c21cbde67301",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        0
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 18,
+      "match_id": 764329,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "17/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764329",
+      "sha256": "b67464194983c1e41b51bc76f87e35e58d0a1dbb0ecc73502504b45c7d517208",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        4
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 19,
+      "match_id": 764330,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "17/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764330",
+      "sha256": "c8526707a7ef8f26810fca50299480a1a5e228de6a74e6889992867c22a700e9",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 20,
+      "match_id": 764331,
+      "round": 2,
+      "stage": "Fase Única",
+      "date": "17/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764331",
+      "sha256": "49b448d1c1ac1a3ef4368aa679c5793c98ffe08413a16398cf5c58ba322fb435",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        0
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 21,
+      "match_id": 764332,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "20/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764332",
+      "sha256": "80c8802253f53468fda7e5f3814cbddabc13a5659fec0a4b935ed2739385f199",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 764333,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "20/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764333",
+      "sha256": "75f8fb52ebc264cc15ed2841d5a7456400b69b2502bbc873ad3d0d492e09f512",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 764334,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "20/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764334",
+      "sha256": "368255bce7608e70ed3580bb9432b90afe387bbc4347548b67236c882a4225b5",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 764335,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "23/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764335",
+      "sha256": "18b377f67459928ba8df4e2c579c4432fcca4a009f40122b86cde9719b5aad65",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 764336,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "23/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764336",
+      "sha256": "420a57d740d1ad419e4e8e592872843e4a285f04ed6b7967071a3f8048572e22",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        5
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 764337,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "23/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764337",
+      "sha256": "bc97878a998e73b491481149fb1424b25c31f9823f6fa23d15c05d56250276a7",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 764338,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "24/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764338",
+      "sha256": "29780061c16bc8f6eb925a57b019a15f6a5b3a95afc9181e6c72632a63937abc",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 764339,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "24/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764339",
+      "sha256": "fd09bf6dd48c4e5ff299b0274874eb4562fc523680f8f9da215816827e911fa0",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 764340,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "24/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764340",
+      "sha256": "e93228aa43678f53ee8ae4309e1f724705a3a26203d30a52e3fc6efecfbd1252",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 764341,
+      "round": 3,
+      "stage": "Fase Única",
+      "date": "24/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764341",
+      "sha256": "34d83d3dda7174fa25d9c7b6a97bb6b902e9e68fc5cb520d7f943a2f308f7931",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 764342,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "27/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764342",
+      "sha256": "6e21d521c277f415eb6cf6424331476c5d93398b5c991befd21adcaed7254ddc",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 764343,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "27/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764343",
+      "sha256": "13b99ed0e1a1c4d903454db7fbcd62975a99da161ac3944c78a7cdf9232c6b1b",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 764344,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "27/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764344",
+      "sha256": "ad9cc76a392d1e6ea00dffa3428ae5b7210501978df3715a837ba392cb3b6668",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 764345,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "30/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764345",
+      "sha256": "744a4329d62d99d7ff5f70a39861de681393a76f40309cee433696c82170a547",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 764346,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "30/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764346",
+      "sha256": "1ba96cc47ed4bde958c0d56efd11e2a30cb5dc4fd4729e436bf959123c4577bb",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 764347,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "30/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764347",
+      "sha256": "f63b8fb416ea523b59d7ba6551e52e88f0db3d8f872572009eae5a35efa5d57e",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 764348,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "31/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764348",
+      "sha256": "c882b5357db388f3184bb5ae02889d44f780018eee7f617f3159e8aebf483002",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 764349,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "31/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764349",
+      "sha256": "932e4b2e9b2b1c7535f727793e4feb0852964710f56b0eb9fcddd3652b348af7",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 764350,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "31/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764350",
+      "sha256": "f332adea89249def425f9a544988df687f04ad1b49d17272c08085fa4d2a13a9",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 764351,
+      "round": 4,
+      "stage": "Fase Única",
+      "date": "31/05/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764351",
+      "sha256": "c7ea92f3db74a941388717908547d8ed4036d527d5d34e2fdeed29e562c39c26",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 764352,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "03/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764352",
+      "sha256": "0ca554d7e4a623001c02251facb01d50fecf514e8476e6f39b3a003b35c9b04a",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 764353,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "03/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764353",
+      "sha256": "032da61720f4d125cfd313c64ce093da07b8b7cf5c7813eed3ee31e04dbd726c",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 764354,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "03/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764354",
+      "sha256": "66b29b16437c4aea8120b1efd3462b1cb46019dfa4033e295c27d1d8e2805092",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 764355,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "06/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764355",
+      "sha256": "317257ec6fc3363fca21cd4d736ae88f320da94317c9365acf5f6a017563e5ec",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 764356,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "06/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764356",
+      "sha256": "f809fc01a79318601aa609ceb1dcae45336525d9fa7efac6376e59f98c059c6b",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 764357,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "06/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764357",
+      "sha256": "9b4bf98b9592fdfc59b59f9f9b7e0c54bda52ad930ee1079007e6742a0e834d4",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 764358,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "07/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764358",
+      "sha256": "6b5bd764bf92cd7e313a9a877104839ffcb445126177d55a9a3ca874800d6028",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 764359,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "07/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764359",
+      "sha256": "8d45c853f0dbce0335bab1ee10445fca33207a48208646042a3aa82982dc2bdd",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 49,
+      "match_id": 764360,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "07/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764360",
+      "sha256": "fcc366cc9d34805293627a9403d53afdf47c349f32b2a2727d070aff03729593",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 50,
+      "match_id": 764361,
+      "round": 5,
+      "stage": "Fase Única",
+      "date": "07/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764361",
+      "sha256": "a6fb1afce82767351a0dd07f533c94b30031536467d33ed00298958824a713e7",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        3
+      ],
+      "visitante": [
+        20030,
+        "América",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 51,
+      "match_id": 764362,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "10/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764362",
+      "sha256": "95fa047f69f877403f9bbb0417ce79b598bb9c60d4c87633d6a2024866d4337c",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        3
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 52,
+      "match_id": 764363,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "10/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764363",
+      "sha256": "568d363b9b31985e0932452931e8500e28f98054d1a00160d5b64482d8900305",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 53,
+      "match_id": 764364,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "10/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764364",
+      "sha256": "caa0716987067026c0d49f541772c67344bb9ad550e6b66d18d3adde4327b722",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 54,
+      "match_id": 764365,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "14/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764365",
+      "sha256": "68c51705eacfb7c906207eb2b2476595a82a07c66209a09aee0d400586b735c0",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 55,
+      "match_id": 764366,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "13/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764366",
+      "sha256": "2443aefd48d892b3be4163fa31d8b6ffbb135dc4064c93a7864890b7a8f609d9",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        4
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 56,
+      "match_id": 764367,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "13/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764367",
+      "sha256": "153663238e470d4bcbeb7750bee7e847a5ed4275d99f4e6ca744f4f5521333de",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        5
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 57,
+      "match_id": 764368,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "14/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764368",
+      "sha256": "d3e6198173e6a64a08959858afbc3198fbcab51b3ebda7513d01e4023068a5c4",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 58,
+      "match_id": 764369,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "13/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764369",
+      "sha256": "dbf759dc3257dfbe21391f15696e1085f82bf7094b0ee2990247a956db68b5ed",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 59,
+      "match_id": 764370,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "14/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764370",
+      "sha256": "c22e8ecbc51349376c19fd6f4013e51d1f8bf56076be473946986db60058f8c8",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        4
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 60,
+      "match_id": 764371,
+      "round": 6,
+      "stage": "Fase Única",
+      "date": "14/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764371",
+      "sha256": "85ed2d2c784b5a6d2301c3b11ca07dc0f40601cdb64592210b12fa65f895e1ad",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 61,
+      "match_id": 764372,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "17/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764372",
+      "sha256": "52e60f146e58e09ceecb6b2c9f0ab364d1c671ff03a68f0355e83711aacb33d2",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 62,
+      "match_id": 764373,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "17/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764373",
+      "sha256": "a2020fb88ecd75d4fabf43ec8d6299fc1b8f72880d31253eb5cb9e8a7838c7ef",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 63,
+      "match_id": 764374,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "17/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764374",
+      "sha256": "9dfa7b3a55a38ea8b4e308110fe28686d62114ba38870f20e9accbeb6ebcec4b",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 64,
+      "match_id": 764375,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "20/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764375",
+      "sha256": "7b33c7c02b7b6c04a4f3daeaac1001a3e2cedaa5568f890d13aab8e2086ba091",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 65,
+      "match_id": 764376,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "20/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764376",
+      "sha256": "9e992bec798c44e2a88f19232b9200eadefdb12e169290cc0e0cbca41fc94652",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 66,
+      "match_id": 764377,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "20/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764377",
+      "sha256": "cc5027d2e367f275c100098ce869f871910a91468ac76a37d1d5928a25040530",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 67,
+      "match_id": 764378,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "21/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764378",
+      "sha256": "fcdc7913a37f5b92e51b0e086db73bca390a36c41654e09466bca3c9ab329c71",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        5
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 68,
+      "match_id": 764379,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "21/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764379",
+      "sha256": "b59b2452d7dbd3e2918a872ce3a9d6baca9576d5500c5ab47684c029c6ccc564",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 69,
+      "match_id": 764380,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "21/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764380",
+      "sha256": "446aee305d499e975c01e1e66f5c7fea11375aa48ec0310e07421bf10d164bde",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 70,
+      "match_id": 764381,
+      "round": 7,
+      "stage": "Fase Única",
+      "date": "21/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764381",
+      "sha256": "ee045a753e49c6f3828f449532e31bb6c56b4b3ddb6288fdb65a134481a2bd4f",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 71,
+      "match_id": 764382,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "24/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764382",
+      "sha256": "45973e3cf9063e1a54a9b4847d5a13f9adbae0862394ecbca430b86fdf8eab66",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 72,
+      "match_id": 764383,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "24/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764383",
+      "sha256": "54626d8bb462b62f2b10bb859a88397304212cd163774e81c5c0207c986c6de7",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 73,
+      "match_id": 764384,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "24/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764384",
+      "sha256": "d7f39f0f7c6d497a9911aab7342046e86cf4cf7f74edade36d906501785cdc88",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 74,
+      "match_id": 764385,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "27/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764385",
+      "sha256": "7a642098bd39b5ca54ac358c33833ab65643d6ce2e30217ebf20831332fc1913",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 75,
+      "match_id": 764386,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "28/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764386",
+      "sha256": "126642d7de82fa170157d72a7e398fbef617fa4924c89a8fc995782c95be72d6",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 76,
+      "match_id": 764387,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "27/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764387",
+      "sha256": "2d82f5d74622e1769b2e8afe5f47621894291637c27c2b1aaac8d0c2e817f356",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 77,
+      "match_id": 764388,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "25/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764388",
+      "sha256": "1c17613150abcab70a0b827abba7159097770ac324dd47dae7fef96e44f40a9e",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 78,
+      "match_id": 764389,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "28/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764389",
+      "sha256": "ef348e9476034dc0488c504573766553ce937d9ca56bffdd8f87c8d754571a2f",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 79,
+      "match_id": 764390,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "28/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764390",
+      "sha256": "475ec244eec9932b9c051224ea7c74cacf80ff7504334180c2e2655067a00fab",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 80,
+      "match_id": 764391,
+      "round": 8,
+      "stage": "Fase Única",
+      "date": "28/06/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764391",
+      "sha256": "8d936835c1ead5a9d64abae16400d20dd4f38d4515453a83e54b66df8a0e907d",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 81,
+      "match_id": 764392,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "01/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764392",
+      "sha256": "20b3bee8a03e856e3695b58919250d8ec81eaa7ad41a539c2770dad1bbbb84aa",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 82,
+      "match_id": 764393,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "01/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764393",
+      "sha256": "874d731f699aa30b71d7ce6df5ab2be1f8030532cdaedda2acd834d5806e72bd",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 83,
+      "match_id": 764394,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "01/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764394",
+      "sha256": "f570c594cf13b0abd1d9d1dbcb01a537b75ad50c8b17e4a858fa7eb896dff588",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 84,
+      "match_id": 764395,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "04/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764395",
+      "sha256": "9a0c13bb47e08a13aeb9854685f47be6b1642aa49456566b49328f110e955414",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 85,
+      "match_id": 764396,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "04/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764396",
+      "sha256": "2b0b5dbb9440b7f6bbf634287c28ee8b268c117464d196a4f0451a896157e180",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 86,
+      "match_id": 764397,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "04/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764397",
+      "sha256": "95e952d173c79efb67b59311a213076135ad7dde8da8dee81e6f0e3ae5d910d5",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 87,
+      "match_id": 764398,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "05/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764398",
+      "sha256": "ec56588eaea4bfe62238e61b5847de06ea735ff0e6d6a292cc5e41c1e09aaff1",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 88,
+      "match_id": 764399,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "05/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764399",
+      "sha256": "3d9a13060bcccec8c9a7ff8539af3a5ff0fc11ec237068c3e04244537caf1b0d",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 89,
+      "match_id": 764400,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "05/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764400",
+      "sha256": "8515557da0ee606bee9b64a504bfea7702b14af29865f2a5cc77a0e162d22adf",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 90,
+      "match_id": 764401,
+      "round": 9,
+      "stage": "Fase Única",
+      "date": "05/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764401",
+      "sha256": "ade172d464813577b1029e03105b03e6f96ed0c5ba884e37b69a7b5f4b98ee6d",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 91,
+      "match_id": 764402,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764402",
+      "sha256": "1d921b0d9f993b56fbd5802bc25d2c76c132deb9311ee5c525ff4b05b27a871f",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 92,
+      "match_id": 764403,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764403",
+      "sha256": "0fd3287d10c10c7bd2c67793ada785b29f11caeed4223d5e8998a5c0232ebefa",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 93,
+      "match_id": 764404,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764404",
+      "sha256": "2d428a88952ab6f1a87f8fd8320ae4af4d98456f3fdbccffc693300a02f5a4bf",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 94,
+      "match_id": 764405,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764405",
+      "sha256": "3b2c3bea8d0e4f94dc472694f0d315a1ed166c80000aa2e5d3389aa4df308090",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 95,
+      "match_id": 764406,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764406",
+      "sha256": "d401ea138a60fb73a7d369b1f7aeea9da7a4898830a8898782b6398691d2603c",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        5
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 96,
+      "match_id": 764407,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764407",
+      "sha256": "0df67e6cd2167875bba46cbe8d07510e204c529266642337c15f5b73f04632bc",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 97,
+      "match_id": 764408,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764408",
+      "sha256": "913b1d05056cef7891e58e87a84e3ebd299e2f14c974ed49d3b9306f4fbe574c",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 98,
+      "match_id": 764409,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764409",
+      "sha256": "498caff51c645dfc6d691c9b611f2b01e4c0632493a8f63f62c840d99896a633",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 99,
+      "match_id": 764410,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764410",
+      "sha256": "45fda240a113ce92f58fa80dfa0febc334af061dccdaf902d68edc42741a1345",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 100,
+      "match_id": 764411,
+      "round": 10,
+      "stage": "Fase Única",
+      "date": "08/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764411",
+      "sha256": "2759f70b7fa52fcb370708cd8c7ab937677478a8831837abcd1ca60f105b5841",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 101,
+      "match_id": 764412,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "11/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764412",
+      "sha256": "fc6c64671a395797c5d921af309ff84f00c413f1445dc841ab607f14d171cb7a",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 102,
+      "match_id": 764413,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "11/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764413",
+      "sha256": "228963ee2d95e08c9e7f9b9c7e39d74b62e868c72ae392baf8cea79be02abdae",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 103,
+      "match_id": 764414,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "11/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764414",
+      "sha256": "4e881c7aa670bb765fa44be9c41d17681e5e25253915d53b9519aec7086a850f",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 104,
+      "match_id": 764415,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "11/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764415",
+      "sha256": "0c10531f4bec40ce3db76088992fa6a3e93e3e38039c3278bc09324c64ad70d8",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 105,
+      "match_id": 764416,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764416",
+      "sha256": "71a0ec60db1f772e4e8859febfed5fdc45c15e087d9097687d9f5743391202cf",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 106,
+      "match_id": 764417,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764417",
+      "sha256": "e66c8f3ce4c5debd01a23a3c7396acec1ea40a8b31a1fa976f91369b04535e76",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 107,
+      "match_id": 764418,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764418",
+      "sha256": "4b9eda0dbac3d5adf3dc5e588a3f496d438d29d4f75322f83317dc3624367130",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 108,
+      "match_id": 764419,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764419",
+      "sha256": "d5e5d8fcc398c582fbd9b8d36f381e7b8fb6fb865e6dc3da14cf5a19f4e51144",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 109,
+      "match_id": 764420,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764420",
+      "sha256": "704d7ed2d323c5572dc3bbf98ee20d85bd47ee2cd6e14f758dea72b9ae9ec98f",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 110,
+      "match_id": 764421,
+      "round": 11,
+      "stage": "Fase Única",
+      "date": "12/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764421",
+      "sha256": "81f9c05291d6d22168b5da3bf83506344dbbaa690d2b591acc3df6f8894b2ba8",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 111,
+      "match_id": 764422,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "15/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764422",
+      "sha256": "dcaf177edbd41e2f39eae9d379895efe67baa135b31ff6014146bdb24c60c42b",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        0
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 112,
+      "match_id": 764423,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "15/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764423",
+      "sha256": "1fafe53af694540d7b63fdb08131d67c215d63e2a05900fa826a68ca74f723cb",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 113,
+      "match_id": 764424,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "15/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764424",
+      "sha256": "5771200d5c5b0c8a7697af2f604b2a520f27e7816add0fc993d35b8696369b6c",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        4
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 114,
+      "match_id": 764425,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "18/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764425",
+      "sha256": "ba15a5e6cac247ee6d237977323c771634ec128a3ba81d7395a7ec8f461d5b9f",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 115,
+      "match_id": 764426,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "18/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764426",
+      "sha256": "e2608e71f454938c2eecaf7c9f7be709c598d17bda41172c65f7e0383bb4d8d6",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 116,
+      "match_id": 764427,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "18/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764427",
+      "sha256": "1101e5fa9c07d81f9302a639b1d15e725ee2231a210ffbf09ef1117c9cd1d61d",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 117,
+      "match_id": 764428,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "19/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764428",
+      "sha256": "6890102fc6203b45c98ada89bab4aebec986d1903775a3cf1354890b7fd8ec2e",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 118,
+      "match_id": 764429,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "19/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764429",
+      "sha256": "7444908a9c9f272f36b5b8df22c8e9d848a93703e4916c7235ddae2b0286c093",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        0
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 119,
+      "match_id": 764430,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "19/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764430",
+      "sha256": "5137341e19d4511b20450de4eb251c3772add0f06181b9442a6dfc9db999799f",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        3
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 120,
+      "match_id": 764431,
+      "round": 12,
+      "stage": "Fase Única",
+      "date": "19/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764431",
+      "sha256": "b85b13020d469a9c30540d529f8f00d79c90c7f0174e5cd07af536fe1a9db6bb",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 121,
+      "match_id": 764432,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764432",
+      "sha256": "f40e7cf8f79ff212dd5e1ff5926065334b75e280c90044d552f5c1b16b84146e",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 122,
+      "match_id": 764433,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764433",
+      "sha256": "ee345b886d83b42e20ad9c8d0f4cbe4ab086bbe7e3fd0568b257cfa3b354e4b0",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 123,
+      "match_id": 764434,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764434",
+      "sha256": "99795a18829188bf8a4972cd13fbc9d750003a47460f1c5b8b238ef8b348bb3a",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 124,
+      "match_id": 764435,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764435",
+      "sha256": "40cd52f8d4dce1a761eb3a2cfe8930a56a5d8ab5feb786e3a927c2ff9abb7d35",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 125,
+      "match_id": 764436,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764436",
+      "sha256": "26e7c9d6890e3d76be13fedcc4e40d5e5267b2f6760f454d13dd2249dd38342c",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 126,
+      "match_id": 764437,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764437",
+      "sha256": "cab1962dad821a19bcc7f1b1ed2fda15ebd4f3210a50478c5c20d9e1ac80342d",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 127,
+      "match_id": 764438,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764438",
+      "sha256": "f4e68e4ba14a3f5324b4c7d6662d371f76abcec678293052a6ccaa23b756953f",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 128,
+      "match_id": 764439,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764439",
+      "sha256": "b3d3b0d0835f610b1d6ada89baac9dc679ed7484fead872206e122306406cb2c",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 129,
+      "match_id": 764440,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764440",
+      "sha256": "6590df2753b84c0d8f7951354d3962cce7228b39f2c2a668c4f2a777a4f7863a",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 130,
+      "match_id": 764441,
+      "round": 13,
+      "stage": "Fase Única",
+      "date": "22/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764441",
+      "sha256": "f1638434d3727caa0b24fe38d1ea650dbbd6291b71f6135902c51c9e3960ec05",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 131,
+      "match_id": 764442,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "25/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764442",
+      "sha256": "5b6b80e11ba8377a55ed5525b86bc1ef59b8e4475e7367e1ea3e457f0118d54d",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        4
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 132,
+      "match_id": 764443,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "25/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764443",
+      "sha256": "4b9fcbf723143ebfd6a6d46faadd6dce1917bf56d880dae1a2d21fae7d676529",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 133,
+      "match_id": 764444,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "25/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764444",
+      "sha256": "3ca8ab2f52f69939423c9af146fbba4f94fcfc681964c3365e1bda99bbb9ed5d",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        4
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 134,
+      "match_id": 764445,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "25/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764445",
+      "sha256": "4d5a4f82819921e70602c1d94e32af81b7dbc126e42f56268390309a3a12d25e",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 135,
+      "match_id": 764446,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764446",
+      "sha256": "eb81294ab5fc4adfade1a899299d198719e897c2fcf91a31aa94986ef110e239",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 136,
+      "match_id": 764447,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764447",
+      "sha256": "d8cac0817e74305c6200cffd80e6279f843dd58185b4b75f899c4f489b75a5da",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 137,
+      "match_id": 764448,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764448",
+      "sha256": "be728754c574c8a7e6b5d968ef8ce080a4e6582bf55cdb1782bd4ce12d94d800",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 138,
+      "match_id": 764449,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764449",
+      "sha256": "f33991e77d4e97d721c16ffc51bf346818dec75da423be15b7c7f0f761a740c3",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 139,
+      "match_id": 764450,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764450",
+      "sha256": "5c06f100acd05ca3b01ad0535ca355add6fde5ada9313730ec5f675284f76f19",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 140,
+      "match_id": 764451,
+      "round": 14,
+      "stage": "Fase Única",
+      "date": "26/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764451",
+      "sha256": "62106333645e3efdbf5c6b657a8610954ac7de2269f7ec87624c5a866ed52b16",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 141,
+      "match_id": 764452,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "29/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764452",
+      "sha256": "80d839cbffcaf73b05422512b02a37fdcd9e8841e393f7a5d31da131a02429d1",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 142,
+      "match_id": 764453,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "29/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764453",
+      "sha256": "572e4720761442d522306f4647e77d61b7180df2ef46c14c449864397fc008ad",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 143,
+      "match_id": 764454,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "29/07/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764454",
+      "sha256": "b3fc2ac935e93c61e32ee180dd895e892bc039a941242fa32b06cf9e9f80f0cd",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        3
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 144,
+      "match_id": 764455,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "01/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764455",
+      "sha256": "9eb9e0a56433134db4fc68d40027669df09081c740eea831404b938e449b2257",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 145,
+      "match_id": 764456,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "01/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764456",
+      "sha256": "febe80ca0583ca77055bc7ee29b7cf17ea138916056aec36d28b5256685d181a",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 146,
+      "match_id": 764457,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "01/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764457",
+      "sha256": "bfc876588e31c3e47f51689ecb72d3d4e67f3f8552f1d8136fa9f535345d6937",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        4
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 147,
+      "match_id": 764458,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "02/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764458",
+      "sha256": "d35305716e14d73971425fffc8b34a190e22fcc36a3edcdb647deed5313609ff",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 148,
+      "match_id": 764459,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "02/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764459",
+      "sha256": "d7a4f6c72c57791b63024a7897a0cf5c5ef31fbdcd709b019da701273a98840f",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 149,
+      "match_id": 764460,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "02/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764460",
+      "sha256": "a5d3d203f713b3a81121e62b1e549bcd8e4a93ccc6db9cbce75aa665d7fcfd84",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 150,
+      "match_id": 764461,
+      "round": 15,
+      "stage": "Fase Única",
+      "date": "02/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764461",
+      "sha256": "4250348ed4d3a3aafc69f97b42fa24bd51886d1a821184d5bb86f38aeb2fd07e",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        5
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 151,
+      "match_id": 764462,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764462",
+      "sha256": "5db53201a854b82d9fd49005b0e20d7ecb67cf18f24776da12405cc569265732",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 152,
+      "match_id": 764463,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764463",
+      "sha256": "6c9d05bfb273621c21e375abfa0b10132ec79573171f9a489c14b132e7922b5d",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 153,
+      "match_id": 764464,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764464",
+      "sha256": "9ddbdd1478e16be2fe7e4b042aea3f799274ff4060acda9f5bfa263fd03eeb60",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 154,
+      "match_id": 764465,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764465",
+      "sha256": "0f111668e1174e4b829d7bdd6bed7ad15f69fec9d1d1744428e16845be7f78f6",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        3
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 155,
+      "match_id": 764466,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764466",
+      "sha256": "908ff0484da748fce5f26290ba2465b0540363e8b95c5fd987f6ec916b0558dc",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 156,
+      "match_id": 764467,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764467",
+      "sha256": "1903ca428cd99747c593c3734c378f839c402040b3e0b5b24db7a7f5414d4855",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 157,
+      "match_id": 764468,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764468",
+      "sha256": "6aad58dd67b135783817e957d222456109d8047d54a88d1213922e79665d2ff5",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 158,
+      "match_id": 764469,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764469",
+      "sha256": "03e9abf0375cf2bb8b9987d6e653c689057a4c10cb08fef53aff982c3508e617",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 159,
+      "match_id": 764470,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764470",
+      "sha256": "8fab1d6fc6134c882bd7578c76c1aa229dceadc1d47f7e0b5f15f92905d8a63d",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 160,
+      "match_id": 764471,
+      "round": 16,
+      "stage": "Fase Única",
+      "date": "05/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764471",
+      "sha256": "fd66e2470b966288552f6113ccc548b801297d5139a26e42575cea7831230ec8",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 161,
+      "match_id": 764472,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "08/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764472",
+      "sha256": "63a95f36b3886938a94b1c630046b976b467eecb229a276ade493f9008ced0aa",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 162,
+      "match_id": 764473,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "08/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764473",
+      "sha256": "988dcc22bbc86246a60061219b02ca67e7dd8742aa1a8e06436cb592fe8bdb9c",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 163,
+      "match_id": 764474,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "08/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764474",
+      "sha256": "77c4e44114619475d05c9e40bca481b03bb07cc3a2c5752834b5403b27cd222a",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 164,
+      "match_id": 764475,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "08/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764475",
+      "sha256": "5cfaf90a552997f9195fc1a2e5c9d35e38b895ab781c37b0be92b3f562d40236",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        3
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 165,
+      "match_id": 764476,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764476",
+      "sha256": "e6448955107d433f7aba257063678399dbbcfa25261ccb3f15111dd9346b06b4",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 166,
+      "match_id": 764477,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764477",
+      "sha256": "9be8e6e5bb4060cef3f4905b098c7bfe8a6ae69bad52cff3f017301ef4b33263",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 167,
+      "match_id": 764478,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764478",
+      "sha256": "477c2b6ac3bc29ca28e63afa1674b81cf45c1fa5784e1cddb554d0c5b58b49f8",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 168,
+      "match_id": 764479,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764479",
+      "sha256": "5d8852695c76fb20a774ccda40d379b2b0403c9b226a64b1b06ab470938a71ba",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 169,
+      "match_id": 764480,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764480",
+      "sha256": "4e4da5e29ac643e252a4f5dd8f89fa38c4c629430ceea1a5bc076ba2ddee8f02",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 170,
+      "match_id": 764481,
+      "round": 17,
+      "stage": "Fase Única",
+      "date": "09/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764481",
+      "sha256": "252e0f617285c2f0f9e2a31e1c4fef4666250c399912284f43c5d064ae1f9a58",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 171,
+      "match_id": 764482,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764482",
+      "sha256": "53b4ee5fb3fd049e309ee3e1a7b4566f7fcc83c7a51658890ec649d16569d348",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        3
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 172,
+      "match_id": 764483,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764483",
+      "sha256": "8cce97a1dbee82b594cb115ccb91c499f39775a446cf8cee41a01e2db81d8140",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 173,
+      "match_id": 764484,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764484",
+      "sha256": "989c64a817abf3767d734b21c8f891dafa55e4ec9227e7bde6cf9f837ed44593",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        3
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 174,
+      "match_id": 764485,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764485",
+      "sha256": "9491bcea3dbbb35e80246dd4c4e0af4d0e7650f05daf1953d6e25bc4d975fbe2",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 175,
+      "match_id": 764486,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764486",
+      "sha256": "a7654356c28e9848938f03b57710ff3e63d2cb209183556fe1906579d9923f1c",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        3
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 176,
+      "match_id": 764487,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764487",
+      "sha256": "5512afe4c248834cec79db3823f2c93c0a9f7c21db5be394783f6740eb4f0d66",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 177,
+      "match_id": 764488,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764488",
+      "sha256": "e19cd14d4bb33d9d28c75842d0c8d142c351605f3657d3a3db7f982d45b5133a",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 178,
+      "match_id": 764489,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764489",
+      "sha256": "d84739b0f06c68f0d25e82a52d992d2bb69b07ce729febcec0da98cae12c460a",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 179,
+      "match_id": 764490,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764490",
+      "sha256": "8680bb49d2d6866e8f43a886f7f8a1ac7b38722294d721fdc780d716116a181d",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 180,
+      "match_id": 764491,
+      "round": 18,
+      "stage": "Fase Única",
+      "date": "12/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764491",
+      "sha256": "1fb2b9d357d7d0cde0077c0d76ba2b557f5169e3d307b37169dc6b0020ab1a7e",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 181,
+      "match_id": 764492,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "15/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764492",
+      "sha256": "29d1aae95c240cf30155d0d478abb56bf6c62b498bb18f8cfb5c48a324eea643",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 182,
+      "match_id": 764493,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "15/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764493",
+      "sha256": "3fe221b6ea17aba0d99333bb5229dfe392ffc0bf9cb21c1785a1407c1d80c2a5",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 183,
+      "match_id": 764494,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "15/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764494",
+      "sha256": "198c8e188ba5f3b78060e067ed2792f245d87c4fc60f4dea1d7893c5b216d458",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 184,
+      "match_id": 764495,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "15/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764495",
+      "sha256": "68defcf35e86c84586624a1d92049cf865943225dcd24050b957938a10413d8b",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 185,
+      "match_id": 764496,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764496",
+      "sha256": "8db023451d8448ef1ef0e22fbaf5d48d92fc5027782f265cfb4d64c04bc81d46",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 186,
+      "match_id": 764497,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764497",
+      "sha256": "dfba2ab8b7b0863daac7c5ad45c409caa61e98116b8a84e908a715edab18a01e",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 187,
+      "match_id": 764498,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764498",
+      "sha256": "6eda3aaecc5029372dd7e22835a69a53c19187b0a6bcf0752873bb2d65e8b97c",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 188,
+      "match_id": 764499,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764499",
+      "sha256": "0d09b90212b8838dccdf4f69edea4a2a45e9fc1f9172ef608e8a10a8db11becf",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 189,
+      "match_id": 764500,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764500",
+      "sha256": "c6540ace5bdb09dbe4c2db94eb0b45eaccc7b7516ee8960b6759e8b9f28b85a3",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        4
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 190,
+      "match_id": 764501,
+      "round": 19,
+      "stage": "Fase Única",
+      "date": "16/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764501",
+      "sha256": "30913e3bfdd8e5abbe6ab3643e7a501c84c44e4fccaebadbde23e2c9845c2906",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 191,
+      "match_id": 764502,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "19/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764502",
+      "sha256": "0dffd9ff9f2f7cab091bc27522929c8c3246d623fd99ad80da9ca179087c9d0f",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 192,
+      "match_id": 764503,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "22/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764503",
+      "sha256": "03b73e4bd921cca6e8805c541e9f54c76ce81ce970294ac74841a33277ed9d2f",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 193,
+      "match_id": 764504,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "19/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764504",
+      "sha256": "20e56737c0d8f16bcdec64bacc2d5fad92b250d2642c254e07c8c195a55c8a95",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 194,
+      "match_id": 764505,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "23/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764505",
+      "sha256": "ceb60c97589366562ea3e06d2c3fa4816054da1b1480c6e5db34e8bcdcc07c9a",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 195,
+      "match_id": 764506,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "19/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764506",
+      "sha256": "578d1cc68b9a85acfbeedf567d9c36f6067e33275e24d81130fe61260e0a4ca5",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 196,
+      "match_id": 764507,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "23/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764507",
+      "sha256": "d1a2e8e291808043b19defcaf9c6b7ce13dd648bfb06523555381bf8d75f50a2",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        5
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 197,
+      "match_id": 764508,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "23/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764508",
+      "sha256": "13542ab91f770bfaba13b423e7ba19c91f62de5701d48beed65ce6a3cae01dc6",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 198,
+      "match_id": 764509,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "23/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764509",
+      "sha256": "67980a1712f81d7a34979555c8d8e82339cec92f1c9f403c0fbd5d95c4d0ee6f",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 199,
+      "match_id": 764510,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "22/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764510",
+      "sha256": "db7d64869bbcddcbe322864678954fb642231681b4c3ea03836b588c7df0c97c",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        3
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 200,
+      "match_id": 764511,
+      "round": 20,
+      "stage": "Fase Única",
+      "date": "22/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764511",
+      "sha256": "aae5898af21a1954f25ad1e4bb38b5dc4209462c10ed4d76fb37a8969e67861c",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 201,
+      "match_id": 764512,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764512",
+      "sha256": "59961a77b26c4ac7171b356b3bfc7f1805ad4f83279c80c574d35ced5addb020",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 202,
+      "match_id": 764513,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764513",
+      "sha256": "1ad2ccc5c98c8812d155477210480bb64475aeaa12a49cbf770ac9b78b21b6c2",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        5
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 203,
+      "match_id": 764514,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764514",
+      "sha256": "278e20f204691904e19796700d7be93d423c434c1785315530407a22b2cc74d3",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 204,
+      "match_id": 764515,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764515",
+      "sha256": "335dfe3c74d9ba850344a782e844201ab9595dc887c6d874cb92c9bc317ece5f",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 205,
+      "match_id": 764516,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764516",
+      "sha256": "226cbab98f36892e6d9bcdc777bf87d5ab8f5d44838b6791d39ffa593101bd77",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 206,
+      "match_id": 764517,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764517",
+      "sha256": "e42cb99085f7659f6008a657ca1e9c146a423d1800c6f1260aa06b306eed763e",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 207,
+      "match_id": 764518,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764518",
+      "sha256": "b544150cd8d53e77bb46db58246d518e817baa12477576e68889e1dc01e5de92",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 208,
+      "match_id": 764519,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764519",
+      "sha256": "d9cb6d44463fd4539ed283b1daaae665621f614489e9c955f8966108314323ff",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        3
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 209,
+      "match_id": 764520,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764520",
+      "sha256": "7dfaeda1a04b293ca1be55a712073367cde4bf2a7b612dd13b6189dca92f097d",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        3
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 210,
+      "match_id": 764521,
+      "round": 21,
+      "stage": "Fase Única",
+      "date": "26/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764521",
+      "sha256": "8749cabe2461fb3678d1a9c79d8abaabcf617e52246b704d2c6cef67436c8a4c",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 211,
+      "match_id": 764522,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764522",
+      "sha256": "0c9646dab2411921e59b148727e72b1f8348134e395d8d265a03e41d3adc6f1d",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 212,
+      "match_id": 764523,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764523",
+      "sha256": "6891512da605a24bf116b9489d45dc716e67cf0673a81c35c3e7958f398b3143",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        4
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 213,
+      "match_id": 764524,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764524",
+      "sha256": "cf0f3bb9196a9a0082a112dd2cb72a78a83b39bf86da01bae81b5ebf872ce530",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 214,
+      "match_id": 764525,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "29/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764525",
+      "sha256": "f2ee8552b5927fff9dbcb9b7423961e9c0553d7de1ace5583fabb68194c14607",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 215,
+      "match_id": 764526,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "29/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764526",
+      "sha256": "861df23e4bc5399929b0b8b8ccb495075414c1bf53cd409f3459bb8a98a89867",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 216,
+      "match_id": 764527,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764527",
+      "sha256": "ebd2303b38ace16d14a21b1d920b0ee5de0bc2d7f6dabe6fd59f365cf1df8c06",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 217,
+      "match_id": 764528,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "29/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764528",
+      "sha256": "3726a44d11ab6d7d00653f0fab7c7a4f53c9aae738f9b8f5505ca649ec38af23",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 218,
+      "match_id": 764529,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764529",
+      "sha256": "5b6a5057e0619d7b80d6cdadc555d7966efd452f3901b11bc2788088d694793f",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 219,
+      "match_id": 764530,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "29/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764530",
+      "sha256": "890c764339242a10c4c32234e62ab878b7d76f4086fdd54c4bc1faf09979b9d2",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 220,
+      "match_id": 764531,
+      "round": 22,
+      "stage": "Fase Única",
+      "date": "30/08/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764531",
+      "sha256": "3ed18d0619eaa0b533e2518b73b2cf766c88997492f1d1d92483bff2add9d864",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 221,
+      "match_id": 764532,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "05/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764532",
+      "sha256": "81877b236f0e6fc5102e61cf4af9b34ee3214eaef8392571f8d5b49b69af6821",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 222,
+      "match_id": 764533,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "05/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764533",
+      "sha256": "ab1724e1885299d5bcf564ac8deae2279a027a984f0813196d9d25fabe31d70f",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 223,
+      "match_id": 764534,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "02/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764534",
+      "sha256": "68fc8252eb2efe9a93ee10c384c8b5aab75508fc10c8125c0131cc452821f8df",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 224,
+      "match_id": 764535,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "06/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764535",
+      "sha256": "d695d64febff64686315bede4f597267e8a160bf3f1f48591dcd769119730736",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        3
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 225,
+      "match_id": 764536,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "06/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764536",
+      "sha256": "3f2ca1015ca60d5d40f5e5f8b0cf09f7863661a93c999848b16e6f8a139b78be",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 226,
+      "match_id": 764537,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "06/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764537",
+      "sha256": "04a2b4b5f0135a1554cfb759df9a21bc12e557e15647371fd5b808404b0cc077",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 227,
+      "match_id": 764538,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "02/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764538",
+      "sha256": "1ed3d593458d66877950980a3eda2c02ca43cf10a82367969c09ce31b5d6e342",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        4
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 228,
+      "match_id": 764539,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "02/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764539",
+      "sha256": "783949e96a0785e5c3fb05200a699446fa72fa0a5b558c2badb87f5851c03298",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 229,
+      "match_id": 764540,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "06/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764540",
+      "sha256": "42f5c9b6cc121774fd99de0c4494267e657e03a28f8fe462b342a20c0ee18da9",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 230,
+      "match_id": 764541,
+      "round": 23,
+      "stage": "Fase Única",
+      "date": "05/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764541",
+      "sha256": "3e7371222c410396a45bbf77aa8523034ff9ea31e618db94c5952e914a32a7b2",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 231,
+      "match_id": 764542,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "13/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764542",
+      "sha256": "a7d51af8c08d1fe10c562ea710fbe650d3226813a12249a33dfa258332aac50e",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 232,
+      "match_id": 764543,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "13/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764543",
+      "sha256": "e662663ddbef503b48014756f33efb461c63b02ba1233429c40f069902e57818",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 233,
+      "match_id": 764544,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "09/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764544",
+      "sha256": "0311f2fad75f8f8482fc6dcf04371989e6f3cb1d412a9e755650c1244456677c",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 234,
+      "match_id": 764545,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "09/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764545",
+      "sha256": "93d359e1124bf627cb42c7def241c196b7eb335cd6f2cd35fc9cbd363ee556ee",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 235,
+      "match_id": 764546,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "13/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764546",
+      "sha256": "caa258f0d96c5526974e6d3bb809cc0af8d5523726a067551eb113232e7a73b2",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        4
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 236,
+      "match_id": 764547,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "09/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764547",
+      "sha256": "d4a1925f8dc59bf80f1bf941028c8f95b0ecdafcd958cf0d0daed8d244a2d830",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 237,
+      "match_id": 764548,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "12/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764548",
+      "sha256": "b9a7145dffc119c4cb1316cc08cd72c3e42b7a964023640ac1e7e23da49664d2",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        5
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 238,
+      "match_id": 764549,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "12/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764549",
+      "sha256": "1eda8578caa6a9eae6d4edf3e00c6f8077d826d3c9792892738aba113ef89df5",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        3
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 239,
+      "match_id": 764550,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "13/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764550",
+      "sha256": "48084e8cea40bd1abe3b71b04c72ddecc189bd606b6f02f12abbbf027b5a2d77",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 240,
+      "match_id": 764551,
+      "round": 24,
+      "stage": "Fase Única",
+      "date": "12/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764551",
+      "sha256": "d989843544490f5d4942eb368fb03bbfb9622ba31274224fc0dafd61be6cc052",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 241,
+      "match_id": 764552,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764552",
+      "sha256": "1b533bffa7870e3b6d44d32bb75e40d646e88db80210c76ed6092a8d4328252e",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 242,
+      "match_id": 764553,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764553",
+      "sha256": "e3f1b6886a46368897d6135c0e61f06d1e4ea986f0ab2bdf1f44d666dc594adc",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 243,
+      "match_id": 764554,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764554",
+      "sha256": "ae4ddd66524f551ffe126eff8e96b2689a75d7fc656fa43f599c61766fae4f82",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 244,
+      "match_id": 764555,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764555",
+      "sha256": "162723db31611b84c4702a735aa5f4626045f5a26d2a5d31669c213a7df9c615",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 245,
+      "match_id": 764556,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764556",
+      "sha256": "e5ea053fd47889d4b30b3eb26102dea9001800feff4b80523863e4c4b581fc08",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 246,
+      "match_id": 764557,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764557",
+      "sha256": "5b08df5cca045afd51658537eda6053867c0721ae777c85d97cf17777534d7f7",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 247,
+      "match_id": 764558,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764558",
+      "sha256": "0fc048a10b49f3c120f96c42282369c500620ffafef5ad3dffdd0fddb3dae722",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        0
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 248,
+      "match_id": 764559,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764559",
+      "sha256": "8ab67a3c6cb45a2a0a24a2ad2b5d445ea3336f92db3ef20c63ba5a0b3cce4277",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        3
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 249,
+      "match_id": 764560,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764560",
+      "sha256": "cf283489b9dcfbe64d279d42f0dd2c6af824a472c5c1cf885f089a31e76da864",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 250,
+      "match_id": 764561,
+      "round": 25,
+      "stage": "Fase Única",
+      "date": "16/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764561",
+      "sha256": "b16f5537b8cbcb77cbf74f0195462a108037fbbc1b30d59eebc4bcb528af761d",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 251,
+      "match_id": 764562,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764562",
+      "sha256": "48af8f54c4284403bbbbe46bdae1b7f917ba1db4478a28577e95980347816ce5",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 252,
+      "match_id": 764563,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764563",
+      "sha256": "c288903bed17b54194dc4f5488f58a4308f8b5337c3d47986274d384bcaccb27",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        3
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 253,
+      "match_id": 764564,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764564",
+      "sha256": "9ac6d4bd6ce338232216b6550e5bf52a984dee2c18b262ba0df37f614df844ee",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 254,
+      "match_id": 764565,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764565",
+      "sha256": "52c13e8dac6a26d1cc0cce5a646483feea3f20714b6798a174281d87467d3b46",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 255,
+      "match_id": 764566,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "19/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764566",
+      "sha256": "fe84c949a0a617b1785104ceb61968dcec2e2fc930002129adedf034599c7078",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 256,
+      "match_id": 764567,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764567",
+      "sha256": "533468e82276838886123ddb2717c0c7fcb4339eac727ab01501c5a6d6d40819",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 257,
+      "match_id": 764568,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "20/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764568",
+      "sha256": "5fe9e017616f04b6b95e094adbd3faf2559daf445c6df6fab92f1907d6465802",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 258,
+      "match_id": 764569,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "19/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764569",
+      "sha256": "59ec67c107a6c2880b455ea083504c65b521bc3f96b5e537b889278a9ecdc171",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 259,
+      "match_id": 764570,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "19/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764570",
+      "sha256": "5041e4d5b4ebd3f547cc37a73ec7a7e898b593aa88272a1483c8bde7ad3e4fa1",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 260,
+      "match_id": 764571,
+      "round": 26,
+      "stage": "Fase Única",
+      "date": "19/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764571",
+      "sha256": "fe6c90fe43f910cf4e0a5bdf470f0c695c962b1b57e2de0532fb5457aea001c1",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        1
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 261,
+      "match_id": 764572,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764572",
+      "sha256": "87a51515ed68c1d0f58350f23026b77f44ebd33075827f027c5da062ffbc4a69",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 262,
+      "match_id": 764573,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "24/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764573",
+      "sha256": "9462cc48a5209754beb2647cf6856153e4d1cd44456387ae5440c95823557e98",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 263,
+      "match_id": 764574,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764574",
+      "sha256": "44a1b0bf30a78348f3deaf967299b0a31d120a00147c3afc3309f7ddd6bc8529",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 264,
+      "match_id": 764575,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764575",
+      "sha256": "bd135e52c6d9fd9433413f09d452e862b26a4232eeace655ad6aeb8a715eafdc",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 265,
+      "match_id": 764576,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764576",
+      "sha256": "bb79bbf53f0701a7346b8ad6b580480651a0d577a538eaa842925ffc815a789f",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 266,
+      "match_id": 764577,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764577",
+      "sha256": "fc1f72ccd2d835c3abad726d3cbf95a4a73a80fbeee1e8b2bfa08399c028d461",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 267,
+      "match_id": 764578,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764578",
+      "sha256": "7c0fe6b7cdc7cf9f8b5a756e8956ecd60cf9a5ceebabe14fd7815bf48cc024fc",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 268,
+      "match_id": 764579,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764579",
+      "sha256": "91f1097312a7ef5da80e6d601e3e15489fc50055058fe9f5761fe4a616f80f97",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 269,
+      "match_id": 764580,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764580",
+      "sha256": "4e1b4bb64510816040b0282aa2e94728235d28cf67d3ae41450b8fa691f0563a",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 270,
+      "match_id": 764581,
+      "round": 27,
+      "stage": "Fase Única",
+      "date": "23/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764581",
+      "sha256": "adfd7398990f4960bf269a1f8af4321ee02ae12867577bec99b8c2e42e83939b",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 271,
+      "match_id": 764582,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764582",
+      "sha256": "bfcdebb3ee18d53f3860d3bd332525d7fffe3339448a94c8c5221d72aa4b43c6",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 272,
+      "match_id": 764583,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "26/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764583",
+      "sha256": "985898a91060fcdc528fe27fc7050bfb3dde0e3e6914997a357aaec2cff7e16a",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 273,
+      "match_id": 764584,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764584",
+      "sha256": "59bfea15373046ce0ced5ef68be60be3467a71332d4592483b6a4b8da04c3985",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 274,
+      "match_id": 764585,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "26/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764585",
+      "sha256": "3875448d406f9f6e61edd3e6bf9469a301b67661d4cd1011dc68bb856be0a230",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 275,
+      "match_id": 764586,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764586",
+      "sha256": "de0dfbc83b6a8a8339ac3c9b94dd3707d741d238639e79d509259091cead8cb4",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 276,
+      "match_id": 764587,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764587",
+      "sha256": "2dac086279f3dcfe5bb31d2579e2df2ed27a84d82adb71aa8ec19a3e35d74b37",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        3
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 277,
+      "match_id": 764588,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764588",
+      "sha256": "5f083037f569167e9bcc8030a30a79220d4d3cbd0f3e0127406701154699a90b",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 278,
+      "match_id": 764589,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "26/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764589",
+      "sha256": "e8528a80d4c1a74d5e7cd94eec8ed6b1b8ca4dca9cb4d25b0a02be8c6cd897a7",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        3
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 279,
+      "match_id": 764590,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "26/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764590",
+      "sha256": "b59b93deb9c681f7cc6ce2a5e8fecac9bacd06877448eab36a87a4d75e64b730",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 280,
+      "match_id": 764591,
+      "round": 28,
+      "stage": "Fase Única",
+      "date": "27/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764591",
+      "sha256": "98c86a4e0e8291fa3ca6467fce1d66ae1137a06ef81b51678932b9bf4f98d036",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        4
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 281,
+      "match_id": 764592,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "30/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764592",
+      "sha256": "bd6b84f7faa896229a89294af7ea1b24664382e5bcf846068b6f68f7b7f98ee8",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 282,
+      "match_id": 764593,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "03/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764593",
+      "sha256": "b4ade9eed2814f4f8c9ecf35f4874a1166b34f19fa6a4917470d185df91218da",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 283,
+      "match_id": 764594,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "04/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764594",
+      "sha256": "fe1c0c081972f116dc6ab88dec0b0980e15af8ea813276a56ed05589bba87fc6",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 284,
+      "match_id": 764595,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "30/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764595",
+      "sha256": "c4f893088e5ae1ee4a92afcb0a01f7a0592c8173955b57cbecdfa0d03271aae7",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 285,
+      "match_id": 764596,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "03/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764596",
+      "sha256": "e2c1bba47f76638e7f71a43be29e9b22caaf6e35eaac9e3fe8634332ced41f80",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 286,
+      "match_id": 764597,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "04/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764597",
+      "sha256": "e30afca5a6ac7722efaed51ea1842a2b75acd6ec2c719787a59aed85d719b167",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 287,
+      "match_id": 764598,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "03/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764598",
+      "sha256": "c8420df872a5e1623887fedd6131cc217153543bfd1a123317c6f89ca0beb28f",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        5
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 288,
+      "match_id": 764599,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "04/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764599",
+      "sha256": "bf88f84d0967a804d4040dc4f8af5fd7f0728195d742cbd39b58b98656c2e167",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 289,
+      "match_id": 764600,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "30/09/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764600",
+      "sha256": "92c6c4d19c9e53c3123b8448759feb24432d0716fd42338149f9e560d646cb9d",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 290,
+      "match_id": 764601,
+      "round": 29,
+      "stage": "Fase Única",
+      "date": "04/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764601",
+      "sha256": "9fd93af8a4b448a25b86104393f8669ec90b23fc93d1b2568b63e81fabc013f3",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 291,
+      "match_id": 764602,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "10/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764602",
+      "sha256": "1d87c51bbfaf027889e4df4a29d73123a1a65f3384cf311ff76c1de96c5759ee",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        6
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 292,
+      "match_id": 764603,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "11/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764603",
+      "sha256": "8561c8542bd504e1ac849545189b0d4378260860a8d83b99fc98d1d3380bab1c",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 293,
+      "match_id": 764604,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "10/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764604",
+      "sha256": "134acfae19d127adf09d01252402f5adcef524833aac392c8f0a260ce302c29f",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        4
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 294,
+      "match_id": 764605,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "11/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764605",
+      "sha256": "905dd9dd75a0d6bced00d76a5ec0479a53b33ae8e3be7e3f5875b5ea3fd070c4",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 295,
+      "match_id": 764606,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "07/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764606",
+      "sha256": "ad3f2401e9e9f3a4323208122fc0f2da0363cf97bbf05828d101a44a25cd38db",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 296,
+      "match_id": 764607,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "11/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764607",
+      "sha256": "9b5018e1c408e99f52caf2617da5f72f1302c03eb01ea5ff96b329d75a50af3e",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 297,
+      "match_id": 764608,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "11/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764608",
+      "sha256": "23a574614386b83762fb5c7cecbe7140e3367bc9eda8d37ecce10c9749e97946",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        3
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 298,
+      "match_id": 764609,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "11/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764609",
+      "sha256": "4224f00632af6a6f6ff34e343138aa5bd25eb6e0369d5a9d2091fe425053dd3f",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 299,
+      "match_id": 764610,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "07/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764610",
+      "sha256": "354f97273e03858340a9a9e92fcac7f1a901cf72e270af98a2a3abbd3c724df2",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 300,
+      "match_id": 764611,
+      "round": 30,
+      "stage": "Fase Única",
+      "date": "10/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764611",
+      "sha256": "a030f6193a9915c4ec11022a901902785bd43679852376f549fb7b083a121630",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 301,
+      "match_id": 764612,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "17/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764612",
+      "sha256": "d46ef40cb8e64c2fceb940410f0265e25900a71222673a9085412b0034024449",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20058,
+        "Avaí",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 302,
+      "match_id": 764613,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "18/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764613",
+      "sha256": "04ae44c6eb2844b682a77751a8368030a6a93f9f82842db7a798fd1bd983dbf9",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 303,
+      "match_id": 764614,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "17/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764614",
+      "sha256": "eae93e56c6f0d7303776bc1daaaf3e257638f17c6f52e0d00e07eb0e178eb939",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20030,
+        "América",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 304,
+      "match_id": 764615,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "18/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764615",
+      "sha256": "db0e1cf62f9a5391d71d70e044ef7832ee1c90862969f738f85311d517a4b6be",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 305,
+      "match_id": 764616,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "14/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764616",
+      "sha256": "8f0e0621ed185891ad7db5b2c85151e7769500fa646d0d53ce358819b9044228",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 306,
+      "match_id": 764617,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "14/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764617",
+      "sha256": "26289338007a2f295ee10e84088a7dd13e12e6e052f7d33a13336a0235156266",
+      "group": "único",
+      "mandante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 307,
+      "match_id": 764618,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "18/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764618",
+      "sha256": "2c743901ec81853a8e19bbf7ea3636253e5912bba3db0e1a69d0fcca373a137c",
+      "group": "único",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 308,
+      "match_id": 764619,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "14/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764619",
+      "sha256": "4d6e53bba4c981dd587496758b8c2458a6fba2e844d91153301819a9b38ee6d5",
+      "group": "único",
+      "mandante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 309,
+      "match_id": 764620,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "18/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764620",
+      "sha256": "697f81215938e51ed3cfc35bf982914d912f9331cbdace0e8b6d443c1fc24fa8",
+      "group": "único",
+      "mandante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 310,
+      "match_id": 764621,
+      "round": 31,
+      "stage": "Fase Única",
+      "date": "17/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764621",
+      "sha256": "83444c2f5183ca9c4b8547c85d3c602cfae8943c345c87da6925b9c494c5c167",
+      "group": "único",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 311,
+      "match_id": 764622,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "21/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764622",
+      "sha256": "6fcabd5cafcfd57d4bc32bd643f14e1caf15f70d48b82fb2c73afa1260925882",
+      "group": "único",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 312,
+      "match_id": 764623,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "25/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764623",
+      "sha256": "dca3727d7d6edbc608ec7d8114156bbe258a112dd1eef39c903e05f925ba7ab4",
+      "group": "único",
+      "mandante": [
+        20001,
+        "Corinthians",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 313,
+      "match_id": 764624,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "21/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764624",
+      "sha256": "fd4711a36bf618c2c4541b2255cacb2d468067c988db5c1b04b6ef6a4016860b",
+      "group": "único",
+      "mandante": [
+        20007,
+        "Red Bull Bragantino",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 314,
+      "match_id": 764625,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "25/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764625",
+      "sha256": "765ef99c6bbcb9f71261e254ca2b3bafc1cb24a867b057738cdbcbbc60c506a5",
+      "group": "único",
+      "mandante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        1
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 315,
+      "match_id": 764626,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "25/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764626",
+      "sha256": "9b30201f15b6c67160c128fe3f0570bb12d0830d25d017884ba9cb225f74b5f2",
+      "group": "único",
+      "mandante": [
+        20127,
+        "São Caetano",
+        3
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 316,
+      "match_id": 764627,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "24/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764627",
+      "sha256": "1afe64a21898fcf155e56c2b2eeb1acdefd4b7912af3f2ef06c166ab49f1036f",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 317,
+      "match_id": 764628,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "21/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764628",
+      "sha256": "61067ba7318f5e42c0e990036c39cfa2ada4c17ff0854d09a60b0e8a086fe8a6",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 318,
+      "match_id": 764629,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "24/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764629",
+      "sha256": "28ceb060835a93325af399e289c43a32a27488a9ecd3bcd8b90afd4d6a187ebd",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        3
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 319,
+      "match_id": 764630,
+      "round": 32,
+      "stage": "Fase Única",
+      "date": "24/10/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764630",
+      "sha256": "e35c5045a071b123ae14aab58c32bee807e16c6dcefad55a0ca3bb7bef2bf7ba",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20037,
+        "Ponte Preta",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 371,
+      "match_id": 764682,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764682",
+      "sha256": "780f728fb50f5be48fa8220d675414c060dadb2941743784a6d855f4f76aeddf",
+      "group": "único",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20006,
+        "Esporte Clube Bahia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 372,
+      "match_id": 764683,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764683",
+      "sha256": "34d17278ff98af0e4c248c06351dc2c51b47d84a64ce99034501629b221af78d",
+      "group": "único",
+      "mandante": [
+        20037,
+        "Ponte Preta",
+        3
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 373,
+      "match_id": 764684,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764684",
+      "sha256": "2cddecbad22ccef142de008f21ccb5f3e3303bfc63ad2b2bbac860acd26979db",
+      "group": "único",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20031,
+        "Ceará",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 374,
+      "match_id": 764685,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764685",
+      "sha256": "dd75f490bfcff9e0280d257ae02d82576d30541daa9085a67928f09075bfe927",
+      "group": "único",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 375,
+      "match_id": 764686,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "28/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764686",
+      "sha256": "f05c8be80e0d1888ac88f3db96587abad01d448253d0c51b10ec56ff207b25a9",
+      "group": "único",
+      "mandante": [
+        20121,
+        "Santo André",
+        3
+      ],
+      "visitante": [
+        20015,
+        "Parana",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 376,
+      "match_id": 764687,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764687",
+      "sha256": "327c3d8ea50cbb1e64da37a8921115f04c1cf606f6804ec437311bfea92ab0e4",
+      "group": "único",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 377,
+      "match_id": 764688,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764688",
+      "sha256": "ec7d360a1667d7de1968140ec38d1c2bbc49151a8218dec07a1348003bd5c106",
+      "group": "único",
+      "mandante": [
+        20030,
+        "América",
+        2
+      ],
+      "visitante": [
+        20001,
+        "Corinthians",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 378,
+      "match_id": 764689,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764689",
+      "sha256": "939b8df364307b2104ee19e5f0ca976d4945f002ce11c40633597df064551246",
+      "group": "único",
+      "mandante": [
+        20027,
+        "Juventude",
+        3
+      ],
+      "visitante": [
+        21747,
+        "Grêmio Barueri Futebol Ltda",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 379,
+      "match_id": 764690,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764690",
+      "sha256": "88417433b804153575f9fe132e35c7178bad224f57b363df2340086f5385e2ae",
+      "group": "único",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20007,
+        "Red Bull Bragantino",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 380,
+      "match_id": 764691,
+      "round": 38,
+      "stage": "Fase Única",
+      "date": "29/11/2008",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/764691",
+      "sha256": "6d75ddb3370910a06396b7917659e83b6d8c094e826b7a7d7e8026c7a7d683c1",
+      "group": "único",
+      "mandante": [
+        20058,
+        "Avaí",
+        2
+      ],
+      "visitante": [
+        20127,
+        "São Caetano",
+        2
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "origin_missing_numbers": [
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370
+  ],
+  "origin_acquisition_stopped": "403 access limitation; no retry or claim of completed collection",
+  "discrepancy_resolution": {
+    "game_256": {
+      "rsssf": [
+        1,
+        0
+      ],
+      "cbf": [
+        2,
+        1
+      ],
+      "home": "Fortaleza",
+      "away": "Criciúma",
+      "round": 26,
+      "source": "CBF official match and Bola standings; no changes to W/D/L or points"
+    },
+    "rsssf_table_printed_issues": {
+      "Bragantino_points": 57,
+      "Bola_printed_points": 58,
+      "Juventude_printed": [
+        55,
+        38,
+        16,
+        8,
+        14,
+        49,
+        46
+      ],
+      "Juventude_reconstructed": [
+        56,
+        38,
+        16,
+        8,
+        14,
+        51,
+        48
+      ],
+      "America_reconstructed_goals": [
+        46,
+        51
+      ],
+      "America_bola_goals": [
+        47,
+        52
+      ],
+      "not_in_descent_cut_or_points": true
+    }
+  },
+  "scoped_alias": {
+    "raw_archive": "Santo André-SP",
+    "normalized": "Santo André",
+    "no_global_alias": true
+  },
+  "secondary_table": [
+    {
+      "position": 1,
+      "label": "Corinthians",
+      "uf": "SP",
+      "values": [
+        85,
+        38,
+        25,
+        10,
+        3,
+        79,
+        29
+      ]
+    },
+    {
+      "position": 2,
+      "label": "Santo André",
+      "uf": "SP",
+      "values": [
+        68,
+        38,
+        19,
+        11,
+        8,
+        71,
+        45
+      ]
+    },
+    {
+      "position": 3,
+      "label": "Avaí",
+      "uf": "SC",
+      "values": [
+        67,
+        38,
+        18,
+        13,
+        7,
+        71,
+        40
+      ]
+    },
+    {
+      "position": 4,
+      "label": "Barueri",
+      "uf": "SP",
+      "values": [
+        63,
+        38,
+        20,
+        3,
+        15,
+        58,
+        55
+      ]
+    },
+    {
+      "position": 5,
+      "label": "Ponte Preta",
+      "uf": "SP",
+      "values": [
+        58,
+        38,
+        17,
+        7,
+        14,
+        54,
+        46
+      ]
+    },
+    {
+      "position": 6,
+      "label": "Vila Nova",
+      "uf": "GO",
+      "values": [
+        58,
+        38,
+        17,
+        7,
+        14,
+        57,
+        55
+      ]
+    },
+    {
+      "position": 7,
+      "label": "Bragantino",
+      "uf": "SP",
+      "values": [
+        58,
+        38,
+        16,
+        9,
+        13,
+        47,
+        41
+      ]
+    },
+    {
+      "position": 8,
+      "label": "Juventude",
+      "uf": "RS",
+      "values": [
+        56,
+        38,
+        16,
+        8,
+        14,
+        51,
+        48
+      ]
+    },
+    {
+      "position": 9,
+      "label": "São Caetano",
+      "uf": "SP",
+      "values": [
+        54,
+        38,
+        14,
+        12,
+        12,
+        61,
+        55
+      ]
+    },
+    {
+      "position": 10,
+      "label": "Bahia",
+      "uf": "BA",
+      "values": [
+        52,
+        38,
+        14,
+        10,
+        14,
+        47,
+        65
+      ]
+    },
+    {
+      "position": 11,
+      "label": "Paraná",
+      "uf": "PR",
+      "values": [
+        49,
+        38,
+        14,
+        7,
+        17,
+        49,
+        54
+      ]
+    },
+    {
+      "position": 12,
+      "label": "Ceará",
+      "uf": "CE",
+      "values": [
+        49,
+        38,
+        12,
+        13,
+        13,
+        52,
+        50
+      ]
+    },
+    {
+      "position": 13,
+      "label": "ABC",
+      "uf": "RN",
+      "values": [
+        48,
+        38,
+        12,
+        12,
+        14,
+        55,
+        57
+      ]
+    },
+    {
+      "position": 14,
+      "label": "Brasiliense",
+      "uf": "DF",
+      "values": [
+        47,
+        38,
+        13,
+        8,
+        17,
+        56,
+        64
+      ]
+    },
+    {
+      "position": 15,
+      "label": "América",
+      "uf": "RN",
+      "values": [
+        46,
+        38,
+        12,
+        10,
+        16,
+        47,
+        52
+      ]
+    },
+    {
+      "position": 16,
+      "label": "Fortaleza",
+      "uf": "CE",
+      "values": [
+        45,
+        38,
+        12,
+        9,
+        17,
+        56,
+        56
+      ]
+    },
+    {
+      "position": 17,
+      "label": "Marília",
+      "uf": "SP",
+      "values": [
+        45,
+        38,
+        11,
+        12,
+        15,
+        47,
+        60
+      ]
+    },
+    {
+      "position": 18,
+      "label": "Criciúma",
+      "uf": "SC",
+      "values": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        40,
+        54
+      ]
+    },
+    {
+      "position": 19,
+      "label": "Gama",
+      "uf": "DF",
+      "values": [
+        35,
+        38,
+        9,
+        8,
+        21,
+        37,
+        72
+      ]
+    },
+    {
+      "position": 20,
+      "label": "CRB",
+      "uf": "AL",
+      "values": [
+        24,
+        38,
+        5,
+        9,
+        24,
+        35,
+        72
+      ]
+    }
+  ]
+}
