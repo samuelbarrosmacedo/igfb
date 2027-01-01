@@ -1,0 +1,91 @@
+{
+  "year": 1993,
+  "scope": "candidate_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "source_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+  "sources": {
+    "rsssf": "https://www.rsssfbrasil.com/tablesae/br1993.htm",
+    "spfc_pesquisa": "https://www.saopaulofc.net/especial-brasileirao-o-historico-do-tricolor/",
+    "spfc_jogos": "https://www.saopaulofc.net/sao-paulo-completa-1000-jogos-em-brasileiros/",
+    "placar_1993_regulamento": "https://www.spfcpedia.com.br/ebooks/site/placar_1087_guia-do-brasileiro-1993.pdf#page=3",
+    "placar_2007": "https://www.spfcpedia.com.br/ebooks/site/placar_1305a_guia-do-brasileiro-2007.pdf#page=18",
+    "placar_2012": "https://www.spfcpedia.com.br/ebooks/site/placar_1366b_guia-do-brasileiro-2012.pdf#page=26",
+    "galo": "https://galodigital.com.br/enciclopedia/Campeonato_Brasileiro_1993"
+  },
+  "candidates": [
+    {
+      "club_id": "corinthians",
+      "state": "SP",
+      "position": 3,
+      "first_phase": {
+        "j": 14,
+        "w": 10,
+        "d": 4,
+        "l": 0,
+        "gf": 27,
+        "ga": 8,
+        "p": 24
+      },
+      "second_phase_group": "E",
+      "second_phase": {
+        "j": 6,
+        "w": 2,
+        "d": 3,
+        "l": 1,
+        "gf": 11,
+        "ga": 10,
+        "p": 7
+      },
+      "group_winner": "Vitória",
+      "final": {
+        "j": 20,
+        "w": 12,
+        "d": 7,
+        "l": 1,
+        "gf": 38,
+        "ga": 18,
+        "p": 31
+      }
+    },
+    {
+      "club_id": "sao_paulo",
+      "state": "SP",
+      "position": 4,
+      "first_phase": {
+        "j": 14,
+        "w": 5,
+        "d": 7,
+        "l": 2,
+        "gf": 19,
+        "ga": 12,
+        "p": 17
+      },
+      "second_phase_group": "F",
+      "second_phase": {
+        "j": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 8,
+        "ga": 5,
+        "p": 9
+      },
+      "group_winner": "Palmeiras",
+      "final": {
+        "j": 20,
+        "w": 9,
+        "d": 8,
+        "l": 3,
+        "gf": 27,
+        "ga": 17,
+        "p": 26
+      }
+    }
+  ],
+  "limitations": [
+    "CBF: classificação original não localizada",
+    "Placar 1993 reproduz formato e classificação por grupos; não é regulamento homologado",
+    "As fontes secundárias podem compartilhar os mesmos dados; independência não presumida"
+  ]
+}
