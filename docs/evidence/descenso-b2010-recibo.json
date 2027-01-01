@@ -1,0 +1,384 @@
+{
+  "scope": "B2010 -> C2011 documentary internal only",
+  "sources": {
+    "fgf": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=11102",
+      "sha256": "9db60b26f4bceb30affcd9676767e893d6f89c8e126bd18aac38bff93c26f400"
+    },
+    "rec_b2010": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_serieb2010.pdf",
+      "sha256": "2f888a91af29883a68c1900ca7dea903b2931660b8d4f0ec066305a70ba313f8"
+    },
+    "rec_c2011": {
+      "url": "https://futebolcearense.com.br/2010/downloads/arquivos/arquivo_1074.pdf",
+      "sha256": "774220cde0ca0658c9fa26f6c1cc0727f7c98388451d54afa1c104cdf7edf8f6"
+    },
+    "bola_b2010": {
+      "url": "https://www.bolanaarea.com/serie_b_2010.htm",
+      "sha256": "8670df23268a7d54e50b290496b98f1770cc4f22eda93bb0c1b435d1a548d34f"
+    }
+  },
+  "rule": {
+    "article": 12,
+    "physical_page": 4,
+    "descents": 4,
+    "origin_year": 2010,
+    "destination_year": 2011,
+    "visual_review": true
+  },
+  "official_federation_classification": [
+    {
+      "position": 1,
+      "label": "Coritiba",
+      "values": [
+        71,
+        38,
+        21,
+        8,
+        9,
+        69,
+        49
+      ]
+    },
+    {
+      "position": 2,
+      "label": "Figueirense",
+      "values": [
+        67,
+        38,
+        19,
+        10,
+        9,
+        68,
+        37
+      ]
+    },
+    {
+      "position": 3,
+      "label": "Bahia",
+      "values": [
+        65,
+        38,
+        19,
+        8,
+        11,
+        63,
+        44
+      ]
+    },
+    {
+      "position": 4,
+      "label": "América (MG)",
+      "values": [
+        63,
+        38,
+        19,
+        6,
+        13,
+        56,
+        42
+      ]
+    },
+    {
+      "position": 5,
+      "label": "Portuguesa",
+      "values": [
+        62,
+        38,
+        19,
+        5,
+        14,
+        68,
+        53
+      ]
+    },
+    {
+      "position": 6,
+      "label": "Sport Recife",
+      "values": [
+        56,
+        38,
+        15,
+        11,
+        12,
+        55,
+        41
+      ]
+    },
+    {
+      "position": 7,
+      "label": "Paraná",
+      "values": [
+        53,
+        38,
+        15,
+        8,
+        15,
+        47,
+        44
+      ]
+    },
+    {
+      "position": 8,
+      "label": "Bragantino",
+      "values": [
+        53,
+        38,
+        13,
+        14,
+        11,
+        52,
+        37
+      ]
+    },
+    {
+      "position": 9,
+      "label": "ASA",
+      "values": [
+        52,
+        38,
+        16,
+        4,
+        18,
+        53,
+        56
+      ]
+    },
+    {
+      "position": 10,
+      "label": "São Caetano",
+      "values": [
+        52,
+        38,
+        14,
+        10,
+        14,
+        50,
+        52
+      ]
+    },
+    {
+      "position": 11,
+      "label": "Duque de Caxias",
+      "values": [
+        50,
+        38,
+        15,
+        5,
+        18,
+        46,
+        56
+      ]
+    },
+    {
+      "position": 12,
+      "label": "Icasa",
+      "values": [
+        49,
+        38,
+        13,
+        10,
+        15,
+        51,
+        52
+      ]
+    },
+    {
+      "position": 13,
+      "label": "Náutico",
+      "values": [
+        48,
+        38,
+        14,
+        6,
+        18,
+        41,
+        60
+      ]
+    },
+    {
+      "position": 14,
+      "label": "Ponte Preta",
+      "values": [
+        48,
+        38,
+        12,
+        12,
+        14,
+        49,
+        48
+      ]
+    },
+    {
+      "position": 15,
+      "label": "Guaratinguetá",
+      "values": [
+        47,
+        38,
+        11,
+        14,
+        13,
+        48,
+        58
+      ]
+    },
+    {
+      "position": 16,
+      "label": "Vila Nova",
+      "values": [
+        46,
+        38,
+        13,
+        7,
+        18,
+        50,
+        68
+      ]
+    },
+    {
+      "position": 17,
+      "label": "Brasiliense",
+      "values": [
+        46,
+        38,
+        12,
+        10,
+        16,
+        41,
+        59
+      ]
+    },
+    {
+      "position": 18,
+      "label": "Santo André",
+      "values": [
+        43,
+        38,
+        11,
+        10,
+        17,
+        53,
+        61
+      ]
+    },
+    {
+      "position": 19,
+      "label": "Ipatinga",
+      "values": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        47,
+        62
+      ]
+    },
+    {
+      "position": 20,
+      "label": "América (RN)",
+      "values": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        40,
+        68
+      ]
+    }
+  ],
+  "secondary": [
+    {
+      "position": 17,
+      "label": "Brasiliense",
+      "uf": "DF",
+      "values": [
+        46,
+        38,
+        12,
+        10,
+        16,
+        41,
+        59
+      ]
+    },
+    {
+      "position": 18,
+      "label": "Santo André",
+      "uf": "SP",
+      "values": [
+        43,
+        38,
+        11,
+        10,
+        17,
+        53,
+        61
+      ]
+    },
+    {
+      "position": 19,
+      "label": "Ipatinga",
+      "uf": "MG",
+      "values": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        47,
+        62
+      ]
+    },
+    {
+      "position": 20,
+      "label": "América",
+      "uf": "RN",
+      "values": [
+        41,
+        38,
+        11,
+        8,
+        19,
+        40,
+        68
+      ]
+    }
+  ],
+  "destination_rec": {
+    "article": 2,
+    "pages": [
+      1,
+      2
+    ],
+    "visual_review": true,
+    "origin": "Série B/2010",
+    "rows": [
+      [
+        2,
+        "RN",
+        "América",
+        "América Futebol Clube"
+      ],
+      [
+        5,
+        "DF",
+        "Brasiliense",
+        "Brasiliense Futebol Clube"
+      ],
+      [
+        12,
+        "MG",
+        "Ipatinga",
+        "Ipatinga Futebol Clube"
+      ],
+      [
+        20,
+        "SP",
+        "Santo André",
+        "Esporte Clube Santo André"
+      ]
+    ]
+  }
+}
