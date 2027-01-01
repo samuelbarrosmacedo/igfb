@@ -1681,6 +1681,58 @@
       "identity_source_ids": [
         "identidade-descenso-b2002-xv_piracicaba"
       ]
+    },
+    {
+      "id": "nacional_am",
+      "name": "Nacional-AM",
+      "official_name": "Nacional Futebol Clube",
+      "abbreviation": null,
+      "state": "AM",
+      "city": "Manaus",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2001-nacional_am"
+      ]
+    },
+    {
+      "id": "tuna_luso",
+      "name": "Tuna Luso",
+      "official_name": "Tuna Luso Brasileira",
+      "abbreviation": null,
+      "state": "PA",
+      "city": "Belém",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2001-tuna_luso"
+      ]
+    },
+    {
+      "id": "sergipe",
+      "name": "Sergipe",
+      "official_name": "Club Sportivo Sergipe",
+      "abbreviation": null,
+      "state": "SE",
+      "city": "Aracaju",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2001-sergipe"
+      ]
+    },
+    {
+      "id": "serra_es",
+      "name": "Serra-ES",
+      "official_name": "Sociedade Desportiva Serra Futebol Clube",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Serra",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2001-serra_es"
+      ]
     }
   ],
   "competitions": [
@@ -2811,6 +2863,34 @@
       "publisher": "Prefeitura de Piracicaba",
       "checked_on": "2027-01-01",
       "note": "Identidade territorial do evento de descenso 2002, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2001-nacional_am",
+      "url": "https://www.fafamazonas.com.br/site/clubes/nacional/",
+      "publisher": "Federação Amazonense de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2001, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2001-tuna_luso",
+      "url": "https://www.fpfpara.com.br/filiado/22",
+      "publisher": "Federação Paraense de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2001, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2001-sergipe",
+      "url": "https://fsf-se.com.br/times/sergipe/",
+      "publisher": "Federação Sergipana de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2001, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2001-serra_es",
+      "url": "https://futebolcapixaba.com/time/serra-f-c/",
+      "publisher": "Federação de Futebol do Espírito Santo",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2001, sem equivalência global nem pontuação."
     }
   ],
   "records": [

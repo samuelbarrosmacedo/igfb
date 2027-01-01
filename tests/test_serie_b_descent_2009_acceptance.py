@@ -34,7 +34,7 @@ class B2009Acceptance(unittest.TestCase):
   self.assertEqual(len(last),10)
  def test_public_unchanged(self):
   d=build_public_data(current_year=2026)
-  self.assertEqual(len(d['clubs.json']['clubs']),118)
+  self.assertEqual(len(d['clubs.json']['clubs']),122)
   self.assertEqual(d['manifest.json']['approved_results'],54)
   self.assertEqual(d['ranking.json']['ranking'],[])
   self.assertFalse(d['ranking.json']['publication_authorized'])

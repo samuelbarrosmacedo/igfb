@@ -1,0 +1,765 @@
+{
+  "scope": "four direct and two playoff sporting descents, not modern aggregate ranking",
+  "original_rec_recovered": false,
+  "sources": {
+    "direct": {
+      "url": "https://www.terra.com.br/esportes/2001/11/24/104.htm",
+      "sha256": "0095e0184e3830de910ca7e5971d37c4399bc760f49785ed19b77dae6f1ef846",
+      "direct": [
+        "abc_rn",
+        "desportiva_es",
+        "nacional_am",
+        "serra_es"
+      ]
+    },
+    "rules": {
+      "url": "https://www.terra.com.br/esportes/2001/12/21/096.htm",
+      "sha256": "6b016c1487b3ef6354f9f2b5dd73addfe6bbae812e144c579b9723e4f4ddd279",
+      "scope": "CBF playoff schedule reported by press, not original REC"
+    },
+    "final": {
+      "url": "https://www.terra.com.br/esportes/2001/12/30/058.htm",
+      "sha256": "c7eca1913832f8ad7e55b79f2a8141941a2be77dbccf20f6b65d9308db1bbe00",
+      "descents": [
+        "abc_rn",
+        "desportiva_es",
+        "nacional_am",
+        "sergipe",
+        "serra_es",
+        "tuna_luso"
+      ]
+    },
+    "tuna_playoff": {
+      "url": "https://www.bonde.com.br/esportes/futebol/malutrom-escapa-da-terceirona",
+      "sha256": "ff49e9f70f26904e7d5660b4d365bad9af0ae23a9119fa6957a32c6ac0c48b3d",
+      "legs_tuna_malutrom": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "dgabc": {
+      "url": "https://www.dgabc.com.br/Noticia/172162/serie-b-do-brasileiro-define-os-dois-clubes-rebaixados",
+      "access": "indexed_text_only",
+      "direct": [
+        "abc_rn",
+        "desportiva_es",
+        "nacional_am",
+        "serra_es"
+      ]
+    },
+    "sanction": {
+      "url": "https://www.terra.com.br/esportes/2001/10/18/160.htm",
+      "sha256": "4f09dccf079c8d00306ee1dcc187ede8fd8fb10e6a5c907f2161ade3248859ef",
+      "xv_deduction": 5,
+      "original_decision": false
+    },
+    "serra_absence": {
+      "url": "https://ge.globo.com/es/futebol/times/serra/noticia/2024/04/26/serie-d-conheca-a-historia-do-serra-no-campeonato-brasileiro.ghtml",
+      "sha256": "5b2e2fdbd9232b0d41092963b1873ba44b58220ee3ef3307b66729aa79a6807f",
+      "next_national_appearance": 2003,
+      "cause_of_2002_absence_not_asserted": true
+    },
+    "desportiva_continuity": {
+      "url": "https://www.futebolcapixaba.com/arquivo/desportiva-ferroviaria-vence-o-atletico-ac-e-garante-vaga-na-copa-do-brasil/",
+      "sha256": "060c4d8ec42d260bec8cf8ca9782dcc972d33b9cc647e9ecffe1ba351782ebf1",
+      "event_name": "Desportiva Capixaba S/A",
+      "scope": "sporting_only",
+      "same_legal_entity_claim": false
+    },
+    "tuna_destination_discrepancy": {
+      "url": "https://futebol80.com.br/links/times/tunaluso/tunalusojg.htm",
+      "access": "indexed_text_only",
+      "reported_22_sep_2002": [
+        3,
+        2
+      ],
+      "no_correction_to_printed_table": true
+    }
+  },
+  "new_identities": {
+    "nacional_am": {
+      "url": "https://www.fafamazonas.com.br/site/clubes/nacional/",
+      "sha256": "d669a42536790f01311fe0b5d54b2935a9b4c47e4204a9b81ed345214abdd9f3",
+      "name": "Nacional Futebol Clube",
+      "uf": "AM",
+      "city": "Manaus",
+      "publisher": "Federação Amazonense de Futebol"
+    },
+    "tuna_luso": {
+      "url": "https://www.fpfpara.com.br/filiado/22",
+      "sha256": "be262719504289ca7a90a5c257fcaa4acb42bd4d38b1d69d6af4bd6aaf61a6de",
+      "name": "Tuna Luso Brasileira",
+      "uf": "PA",
+      "city": "Belém",
+      "publisher": "Federação Paraense de Futebol"
+    },
+    "sergipe": {
+      "url": "https://fsf-se.com.br/times/sergipe/",
+      "access": "indexed_text_only_HTTP_503",
+      "corroboration": "https://www.aracaju.se.gov.br/noticias/78242/praca-inacio-barbosa-homenageia-o-fundador-da-cidade",
+      "name": "Club Sportivo Sergipe",
+      "uf": "SE",
+      "city": "Aracaju",
+      "publisher": "Federação Sergipana de Futebol"
+    },
+    "serra_es": {
+      "url": "https://futebolcapixaba.com/time/serra-f-c/",
+      "sha256": "23355fe78d2af842e52eceb9d684082061be66da10fce549b7f46e23d46c3af0",
+      "name": "Sociedade Desportiva Serra Futebol Clube",
+      "uf": "ES",
+      "city": "Serra",
+      "publisher": "Federação de Futebol do Espírito Santo"
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2001l2.htm",
+    "sha256": "550543db23776de92f74235893a5b5b87269d77518cf9bcfc3b576ff6aa66e58",
+    "teams": 28,
+    "matches": 364,
+    "playoff_matches": 4,
+    "xv_deduction": 5,
+    "xv_on_pitch_points": 38,
+    "group_campaigns": {
+      "1": {
+        "Paysandu": [
+          47,
+          26,
+          12,
+          11,
+          3,
+          44,
+          26
+        ],
+        "Ceará": [
+          41,
+          26,
+          12,
+          5,
+          9,
+          50,
+          36
+        ],
+        "Náutico": [
+          41,
+          26,
+          12,
+          5,
+          9,
+          44,
+          35
+        ],
+        "CRB": [
+          41,
+          26,
+          12,
+          5,
+          9,
+          35,
+          36
+        ],
+        "Fortaleza": [
+          40,
+          26,
+          11,
+          7,
+          8,
+          40,
+          27
+        ],
+        "São Raimundo": [
+          38,
+          26,
+          11,
+          5,
+          10,
+          36,
+          37
+        ],
+        "América-RN": [
+          38,
+          26,
+          9,
+          11,
+          6,
+          32,
+          30
+        ],
+        "Anapolina": [
+          34,
+          26,
+          10,
+          4,
+          12,
+          45,
+          47
+        ],
+        "Remo": [
+          32,
+          26,
+          9,
+          5,
+          12,
+          33,
+          39
+        ],
+        "Sampaio Corrêa": [
+          32,
+          26,
+          9,
+          5,
+          12,
+          32,
+          40
+        ],
+        "Sergipe": [
+          32,
+          26,
+          8,
+          8,
+          10,
+          38,
+          41
+        ],
+        "Tuna Luso": [
+          30,
+          26,
+          8,
+          6,
+          12,
+          36,
+          45
+        ],
+        "ABC": [
+          29,
+          26,
+          7,
+          8,
+          11,
+          33,
+          41
+        ],
+        "Nacional-AM": [
+          25,
+          26,
+          6,
+          7,
+          13,
+          30,
+          48
+        ]
+      },
+      "2": {
+        "Caxias": [
+          46,
+          26,
+          13,
+          7,
+          6,
+          44,
+          35
+        ],
+        "Figueirense": [
+          42,
+          26,
+          13,
+          3,
+          10,
+          50,
+          38
+        ],
+        "Avaí": [
+          42,
+          26,
+          12,
+          6,
+          8,
+          36,
+          31
+        ],
+        "União São João": [
+          41,
+          26,
+          11,
+          8,
+          7,
+          45,
+          31
+        ],
+        "Joinville": [
+          41,
+          26,
+          11,
+          8,
+          7,
+          39,
+          26
+        ],
+        "Vila Nova": [
+          37,
+          26,
+          12,
+          1,
+          13,
+          43,
+          44
+        ],
+        "Americano": [
+          37,
+          26,
+          11,
+          4,
+          11,
+          32,
+          36
+        ],
+        "Londrina": [
+          37,
+          26,
+          10,
+          7,
+          9,
+          45,
+          36
+        ],
+        "Bragantino": [
+          35,
+          26,
+          11,
+          2,
+          13,
+          40,
+          43
+        ],
+        "XV de Novembro (Pirac.)": [
+          33,
+          26,
+          12,
+          2,
+          12,
+          39,
+          45
+        ],
+        "Malutrom": [
+          32,
+          26,
+          9,
+          5,
+          12,
+          32,
+          37
+        ],
+        "Criciúma": [
+          30,
+          26,
+          8,
+          6,
+          12,
+          35,
+          40
+        ],
+        "Desportiva": [
+          29,
+          26,
+          8,
+          5,
+          13,
+          26,
+          48
+        ],
+        "Serra": [
+          24,
+          26,
+          6,
+          6,
+          14,
+          33,
+          49
+        ]
+      }
+    },
+    "playoffs": {
+      "Tuna Luso": {
+        "opponent": "Malutrom",
+        "legs": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "aggregate": [
+          1,
+          2
+        ]
+      },
+      "Sergipe": {
+        "opponent": "Criciúma",
+        "legs": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "aggregate": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2002l3.htm",
+    "sha256": "9dd785928ac1705ce4afbd91447d465b14f03a887d92ea56a6ddc958fbb0318a",
+    "matches": 62,
+    "scope": "four played destination groups and Desportiva withdrawn group",
+    "printed_discrepancies": [
+      [
+        2,
+        "Tuna Luso",
+        [
+          11,
+          6,
+          3,
+          2,
+          1,
+          8,
+          5
+        ],
+        [
+          11,
+          6,
+          3,
+          2,
+          1,
+          9,
+          6
+        ]
+      ],
+      [
+        2,
+        "Águia de Marabá",
+        [
+          4,
+          6,
+          1,
+          1,
+          4,
+          6,
+          9
+        ],
+        [
+          4,
+          6,
+          1,
+          1,
+          4,
+          7,
+          10
+        ]
+      ]
+    ],
+    "group_campaigns": {
+      "1": {
+        "Nacional-AM": [
+          22,
+          8,
+          7,
+          1,
+          0,
+          19,
+          8
+        ],
+        "Atlético Roraima": [
+          12,
+          8,
+          3,
+          3,
+          2,
+          16,
+          9
+        ],
+        "Rio Negro-AM": [
+          9,
+          8,
+          2,
+          3,
+          3,
+          10,
+          15
+        ],
+        "Ji-Paraná": [
+          8,
+          8,
+          2,
+          2,
+          4,
+          6,
+          11
+        ],
+        "Andirá": [
+          3,
+          8,
+          0,
+          3,
+          5,
+          8,
+          16
+        ]
+      },
+      "2": {
+        "Tuna Luso": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          9,
+          6
+        ],
+        "Tocantinópolis": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          10,
+          9
+        ],
+        "Ypiranga-AP": [
+          9,
+          6,
+          3,
+          0,
+          3,
+          5,
+          6
+        ],
+        "Águia de Marabá": [
+          4,
+          6,
+          1,
+          1,
+          4,
+          7,
+          10
+        ]
+      },
+      "5": {
+        "Treze": [
+          14,
+          6,
+          4,
+          2,
+          0,
+          10,
+          4
+        ],
+        "ABC": [
+          9,
+          6,
+          2,
+          3,
+          1,
+          8,
+          6
+        ],
+        "Atlético Cajazeirense": [
+          6,
+          6,
+          1,
+          3,
+          2,
+          7,
+          9
+        ],
+        "Botafogo-PB": [
+          2,
+          6,
+          0,
+          2,
+          4,
+          8,
+          14
+        ]
+      },
+      "6": {
+        "Confiança-SE": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          7,
+          4
+        ],
+        "CSA": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          8,
+          7
+        ],
+        "Corinthians Alagoano": [
+          6,
+          6,
+          1,
+          3,
+          2,
+          5,
+          5
+        ],
+        "Sergipe": [
+          3,
+          6,
+          0,
+          3,
+          3,
+          1,
+          5
+        ]
+      },
+      "8": {
+        "Ipatinga": [
+          6,
+          4,
+          1,
+          3,
+          0,
+          3,
+          2
+        ],
+        "Tupi": [
+          5,
+          4,
+          1,
+          2,
+          1,
+          4,
+          2
+        ],
+        "Rio Branco-ES": [
+          4,
+          4,
+          1,
+          1,
+          2,
+          2,
+          5
+        ]
+      }
+    },
+    "withdrawal": {
+      "desportiva_es": "listed_withdrew",
+      "serra_es": "absent_no_games_reason_not_asserted"
+    }
+  },
+  "accepted": [
+    {
+      "name": "ABC",
+      "club_id": "abc_rn",
+      "uf": "RN",
+      "route": "direct",
+      "origin_group": 1,
+      "position": 13,
+      "destination_group": 5,
+      "destination_campaign": [
+        9,
+        6,
+        2,
+        3,
+        1,
+        8,
+        6
+      ]
+    },
+    {
+      "name": "Nacional-AM",
+      "club_id": "nacional_am",
+      "uf": "AM",
+      "route": "direct",
+      "origin_group": 1,
+      "position": 14,
+      "destination_group": 1,
+      "destination_campaign": [
+        22,
+        8,
+        7,
+        1,
+        0,
+        19,
+        8
+      ]
+    },
+    {
+      "name": "Desportiva",
+      "club_id": "desportiva_es",
+      "uf": "ES",
+      "route": "direct",
+      "origin_group": 2,
+      "position": 13,
+      "destination_group": 8,
+      "destination_campaign": null
+    },
+    {
+      "name": "Serra",
+      "club_id": "serra_es",
+      "uf": "ES",
+      "route": "direct",
+      "origin_group": 2,
+      "position": 14,
+      "destination_group": null,
+      "destination_campaign": null
+    },
+    {
+      "name": "Tuna Luso",
+      "club_id": "tuna_luso",
+      "uf": "PA",
+      "route": "playoff",
+      "origin_group": 1,
+      "position": 12,
+      "destination_group": 2,
+      "destination_campaign": [
+        11,
+        6,
+        3,
+        2,
+        1,
+        9,
+        6
+      ]
+    },
+    {
+      "name": "Sergipe",
+      "club_id": "sergipe",
+      "uf": "SE",
+      "route": "playoff",
+      "origin_group": 1,
+      "position": 11,
+      "destination_group": 6,
+      "destination_campaign": [
+        3,
+        6,
+        0,
+        3,
+        3,
+        1,
+        5
+      ]
+    }
+  ]
+}
