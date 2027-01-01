@@ -2239,9 +2239,11 @@
       "participant_ids": [],
       "source_ids": [
         "ferj-carioca-2026-formato",
-        "ferj-carioca-2026-final"
+        "ferj-carioca-2026-final",
+        "ge-carioca-2026-final",
+        "ge-carioca-2026-data"
       ],
-      "updated_at": "2026-12-06T00:01:26Z"
+      "updated_at": "2027-01-01T23:03:00Z"
     },
     {
       "id": "brasileirao:2025",
@@ -2300,6 +2302,50 @@
         "ge-gaucho-2026-final"
       ],
       "updated_at": "2027-01-01T22:34:00Z"
+    },
+    {
+      "id": "paulista:2025",
+      "competition_id": "paulista",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-paulista-2025-ida",
+        "fpf-paulista-2025-final",
+        "ge-paulista-2025-datas"
+      ],
+      "updated_at": "2027-01-01T23:03:00Z"
+    },
+    {
+      "id": "carioca:2025",
+      "competition_id": "carioca",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ferj-carioca-2025-ida",
+        "ferj-carioca-2025-final",
+        "ge-carioca-2025-datas"
+      ],
+      "updated_at": "2027-01-01T23:03:00Z"
+    },
+    {
+      "id": "mineiro:2026",
+      "competition_id": "mineiro",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmf-mineiro-2026-sumula",
+        "ge-mineiro-2026-final"
+      ],
+      "updated_at": "2027-01-01T23:03:00Z"
     }
   ],
   "sources": [
@@ -3191,6 +3237,76 @@
       "publisher": "ge RS",
       "note": "Corrobora campeão e classificação de 2026; agregado 4–1.",
       "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpf-paulista-2025-ida",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=28966",
+      "publisher": "FPF",
+      "note": "Ida 16/03/2025, Palmeiras 0–1 Corinthians.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpf-paulista-2025-final",
+      "url": "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=29006",
+      "publisher": "FPF",
+      "note": "Volta em 27/03, 0–0; Corinthians campeão.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-paulista-2025-datas",
+      "url": "https://ge.globo.com/google/amp/sp/futebol/campeonato-paulista/noticia/2025/03/11/fpf-define-datas-das-finais-do-paulista-entre-corinthians-e-palmeiras.ghtml",
+      "publisher": "ge SP",
+      "note": "Datas, horários e mandos.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ferj-carioca-2025-ida",
+      "url": "https://www.fferj.com.br/Noticias/View/22383",
+      "publisher": "FERJ",
+      "note": "Ida 12/03/2025, Fluminense 1–2 Flamengo.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ferj-carioca-2025-final",
+      "url": "https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet",
+      "publisher": "FERJ",
+      "note": "Volta em 16/03, 0–0; Flamengo campeão.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-carioca-2025-datas",
+      "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2025/03/11/flamengo-x-fluminense-segundo-jogo-da-final-do-campeonato-carioca-sera-no-domingo.ghtml",
+      "publisher": "ge RJ",
+      "note": "Datas, horários e mandos.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-carioca-2026-final",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/03/08/maiores-campeoes-cariocas-flamengo-vence-40o-titulo-e-aumenta-vantagem-na-ponta-veja-ranking.ghtml",
+      "publisher": "ge RJ",
+      "note": "Final 0–0; Flamengo venceu nos pênaltis 5–4.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-carioca-2026-data",
+      "url": "https://ge.globo.com/rj/futebol/campeonato-carioca/noticia/2026/03/08/fluminense-x-flamengo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+      "publisher": "ge RJ",
+      "note": "Data e horário da final única.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fmf-mineiro-2026-sumula",
+      "url": "https://sge.fmf.com.br/sumulas/Sumula_Jogo_44480_F10.pdf#page=1",
+      "publisher": "FMF",
+      "note": "Súmula do jogo 44480: final do Módulo I, Cruzeiro 1–0 Atlético-MG, 08/03, 18h; conteúdo textual indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-mineiro-2026-final",
+      "url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/noticia/2026/03/08/todos-os-campeoes-do-campeonato-mineiro-cruzeiro-da-fim-a-jejum-e-conquista-o-39o-titulo-estadual.ghtml",
+      "publisher": "ge MG",
+      "note": "Final única; Cruzeiro campeão, Atlético-MG vice.",
+      "checked_on": "2027-01-01"
     }
   ],
   "records": [
@@ -3678,6 +3794,359 @@
       "updated_at": "2027-01-01T22:34:00Z",
       "revision": 1,
       "revision_note": "Placar de campo na final, conforme FGF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2025:standing:corinthians",
+      "edition_id": "paulista:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "corinthians"
+      ],
+      "source_ids": [
+        "fpf-paulista-2025-ida",
+        "fpf-paulista-2025-final",
+        "ge-paulista-2025-datas"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paulista:2025:standing:palmeiras",
+      "edition_id": "paulista:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "palmeiras"
+      ],
+      "source_ids": [
+        "fpf-paulista-2025-ida",
+        "fpf-paulista-2025-final",
+        "ge-paulista-2025-datas"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paulista:2025:match:final-1",
+      "edition_id": "paulista:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "palmeiras",
+        "corinthians"
+      ],
+      "source_ids": [
+        "fpf-paulista-2025-ida",
+        "fpf-paulista-2025-final",
+        "ge-paulista-2025-datas"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-03-16T18:30:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2025:match:final-2",
+      "edition_id": "paulista:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "corinthians",
+        "palmeiras"
+      ],
+      "source_ids": [
+        "fpf-paulista-2025-ida",
+        "fpf-paulista-2025-final",
+        "ge-paulista-2025-datas"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2025-03-27T21:35:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
+    },
+    {
+      "id": "carioca:2025:standing:flamengo",
+      "edition_id": "carioca:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "flamengo"
+      ],
+      "source_ids": [
+        "ferj-carioca-2025-ida",
+        "ferj-carioca-2025-final",
+        "ge-carioca-2025-datas"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FERJ; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "carioca:2025:standing:fluminense",
+      "edition_id": "carioca:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fluminense"
+      ],
+      "source_ids": [
+        "ferj-carioca-2025-ida",
+        "ferj-carioca-2025-final",
+        "ge-carioca-2025-datas"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FERJ; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "carioca:2025:match:final-1",
+      "edition_id": "carioca:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "fluminense",
+        "flamengo"
+      ],
+      "source_ids": [
+        "ferj-carioca-2025-ida",
+        "ferj-carioca-2025-final",
+        "ge-carioca-2025-datas"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-03-12T21:30:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FERJ. Sem pontuação IGFB."
+    },
+    {
+      "id": "carioca:2025:match:final-2",
+      "edition_id": "carioca:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "flamengo",
+        "fluminense"
+      ],
+      "source_ids": [
+        "ferj-carioca-2025-ida",
+        "ferj-carioca-2025-final",
+        "ge-carioca-2025-datas"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2025-03-16T16:00:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FERJ. Sem pontuação IGFB."
+    },
+    {
+      "id": "carioca:2026:standing:flamengo",
+      "edition_id": "carioca:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "flamengo"
+      ],
+      "source_ids": [
+        "ferj-carioca-2026-final",
+        "ge-carioca-2026-final",
+        "ge-carioca-2026-data"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FERJ; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "carioca:2026:standing:fluminense",
+      "edition_id": "carioca:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fluminense"
+      ],
+      "source_ids": [
+        "ferj-carioca-2026-final",
+        "ge-carioca-2026-final",
+        "ge-carioca-2026-data"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FERJ; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "carioca:2026:match:final-1",
+      "edition_id": "carioca:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "fluminense",
+        "flamengo"
+      ],
+      "source_ids": [
+        "ferj-carioca-2026-final",
+        "ge-carioca-2026-final",
+        "ge-carioca-2026-data"
+      ],
+      "label": "Final única — Pênaltis 4–5 (Fluminense–Flamengo)",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-08T18:00:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FERJ. Pênaltis 4–5 (Fluminense–Flamengo). Sem pontuação IGFB."
+    },
+    {
+      "id": "mineiro:2026:standing:cruzeiro",
+      "edition_id": "mineiro:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "cruzeiro"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2026-sumula",
+        "ge-mineiro-2026-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FMF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2026:standing:atletico_mg",
+      "edition_id": "mineiro:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "atletico_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2026-sumula",
+        "ge-mineiro-2026-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FMF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2026:match:final-1",
+      "edition_id": "mineiro:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "cruzeiro",
+        "atletico_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2026-sumula",
+        "ge-mineiro-2026-final"
+      ],
+      "label": "Final única — Ordem da súmula; mando da federação",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2026-03-08T18:00:00-03:00",
+      "updated_at": "2027-01-01T23:03:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FMF. Ordem da súmula; mando da federação. Sem pontuação IGFB."
     }
   ]
 }

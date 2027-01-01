@@ -1,0 +1,12 @@
+# Estaduais SP, RJ e MG — finais para consulta editorial
+
+| Edição | Final (ordem da ficha oficial) | Campeão | Vice |
+|---|---|---|---|
+| Paulista 2025 | Palmeiras 0–1 Corinthians (16/03), Corinthians 0–0 Palmeiras (27/03) | Corinthians | Palmeiras |
+| Carioca 2025 | Fluminense 1–2 Flamengo (12/03), Flamengo 0–0 Fluminense (16/03) | Flamengo | Fluminense |
+| Carioca 2026 | Fluminense 0–0 Flamengo (08/03), pênaltis 4–5 | Flamengo | Fluminense |
+| Mineiro 2026 | Cruzeiro 1–0 Atlético-MG (08/03), final única | Cruzeiro | Atlético-MG |
+
+Fontes: [FPF ida](https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=28966), [FPF volta](https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=29006), [ge datas e mandos](https://ge.globo.com/google/amp/sp/futebol/campeonato-paulista/noticia/2025/03/11/fpf-define-datas-das-finais-do-paulista-entre-corinthians-e-palmeiras.ghtml); [FERJ ida 2025](https://www.fferj.com.br/Noticias/View/22383), [FERJ volta 2025](https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet), [ge datas e mandos](https://ge.globo.com/futebol/times/fluminense/noticia/2025/03/11/flamengo-x-fluminense-segundo-jogo-da-final-do-campeonato-carioca-sera-no-domingo.ghtml); [FERJ final 2026](https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet), [ge final 2026](https://ge.globo.com/futebol/times/flamengo/noticia/2026/03/08/maiores-campeoes-cariocas-flamengo-vence-40o-titulo-e-aumenta-vantagem-na-ponta-veja-ranking.ghtml); [FMF súmula 44480 p.1](https://sge.fmf.com.br/sumulas/Sumula_Jogo_44480_F10.pdf#page=1) (texto indexado, não fac-símile auditado), [ge Mineiro 2026](https://ge.globo.com/mg/futebol/campeonato-mineiro/noticia/2026/03/08/todos-os-campeoes-do-campeonato-mineiro-cruzeiro-da-fim-a-jejum-e-conquista-o-39o-titulo-estadual.ghtml).
+
+Preservam-se as identidades existentes e a edição carioca 2026, antes sem registros. Pênaltis não são gols de campo; ficam no rótulo e na nota da final carioca. Na final mineira a ordem da súmula não representa mando do Cruzeiro; mando da federação. Não se presume a participação dos demais clubes, nem se alteram categoria, metodologia, aceites ou ranking. Paulista 2026 pendente de identidade inequívoca do Novorizontino moderno. Mineiro 2025 ainda não cadastrado. Não confundir resultados oficiais da federação com homologação IGFB, nem computar 2026 no recorte matemático.
