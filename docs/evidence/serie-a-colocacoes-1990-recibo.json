@@ -1,0 +1,44 @@
+{
+  "year": 1990,
+  "scope": "candidate_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "source_sha256": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+  "placar_pdf_sha256": "29176ffd21e2b1fe01a689fa4510758924437e8b6d9a85ec938be6a6868f1442",
+  "placar_page": 18,
+  "placar_printed_page": 101,
+  "sources": {
+    "rsssf": "https://www.rsssfbrasil.com/tablesae/br1990.htm",
+    "placar": "https://www.spfcpedia.com.br/ebooks/site/placar_1305a_guia-do-brasileiro-2007.pdf#page=18",
+    "tv_bahia": "https://ge.globo.com/ba/noticia/2025/03/10/tv-bahia-40-anos-personagens-de-conquistas-historicas-de-bahia-e-vitoria-revivem-decada-de-ouro.ghtml",
+    "ge_memoria": "https://ge.globo.com/platb/memoriaec/2012/05/16/os-numeros-de-corinthians-x-vasco/",
+    "diario_da_manha": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1990/12/DIARIO_DA_MANHA_1990_12_04.pdf#page=11"
+  },
+  "candidates": [
+    {
+      "club_id": "gremio",
+      "state": "RS",
+      "position": 3,
+      "matches": 23,
+      "wins": 11,
+      "draws": 7,
+      "losses": 5,
+      "gf": 28,
+      "ga": 16,
+      "points": 29
+    },
+    {
+      "club_id": "bahia",
+      "state": "BA",
+      "position": 4,
+      "matches": 23,
+      "wins": 8,
+      "draws": 10,
+      "losses": 5,
+      "gf": 25,
+      "ga": 17,
+      "points": 26
+    }
+  ],
+  "limitations": "Regulamento/classificação original CBF ausente; Placar é retrospectiva e RSSSF cita [pla], sem presumir independência. Eliminação e campanha reproduzidas, colocação corroborada por tabela e imprensa, nenhum aceite."
+}
