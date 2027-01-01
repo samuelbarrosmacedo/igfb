@@ -1,0 +1,150 @@
+{
+  "status": "documentary_addendum",
+  "base_receipt_sha256": "ee9374ca1b8c411eaa39bed1e813fa39c09879aa6fc8640505e4bf6c56673739",
+  "sources": {
+    "nominal_24_oct": {
+      "url": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22467.pdf#page=12",
+      "scope": "O Liberal, 24/10/1989; grupos F, I e J: América-PE, América-SP e Esportivo-MG expressamente destinados à divisão C; texto indexado."
+    },
+    "america_pe_10_oct": {
+      "url": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22453.pdf#page=10",
+      "scope": "O Liberal, 10/10/1989; América-PE expressamente rebaixado, um ponto."
+    },
+    "america_pe_17_oct": {
+      "url": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22460.pdf#page=12",
+      "scope": "O Liberal, 17/10/1989; reitera o descenso. Mesmo periódico, não fonte independente."
+    },
+    "america_pe": {
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=6162",
+      "scope": "FPF-PE: história e nome do América em Recife; não equipara SAF."
+    },
+    "america_sp": {
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=22710",
+      "scope": "FPF-SP: América Futebol Clube de São José do Rio Preto."
+    },
+    "esportivo_passos": {
+      "url": "https://www.almg.gov.br/projetos-de-lei/MSG/1777/1990",
+      "scope": "ALMG, mensagem 1777 de 1990: Clube Esportivo de Futebol de Passos."
+    },
+    "seletiva_mg": {
+      "url": "https://historiadofutebol.com/blog/?p=72260",
+      "scope": "Compilação menciona seletiva mineira para a C1990. Não inferir vaga automática; descenso nominal de 1989 e presença efetiva são fatos distintos."
+    }
+  },
+  "additional_named_candidates": [
+    {
+      "club_id": "america_pe",
+      "identity": [
+        "América Futebol Clube",
+        "Recife",
+        "PE"
+      ],
+      "origin_group": "F",
+      "origin_campaign": [
+        1,
+        10,
+        0,
+        1,
+        9,
+        2,
+        19
+      ],
+      "destination_group": "B",
+      "destination_campaign": [
+        2,
+        4,
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "match": {
+        "c1990_group": "B",
+        "c1990_name": "AMÉRICA Futebol Clube (Recife-PE)",
+        "b1989_group": "F",
+        "b1989_name": "América Futebol Clube (Recife-PE)",
+        "b1989_table_name": "América-PE",
+        "b1989_group_position": 6,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "identidade-descenso-b1989-america_pe"
+    },
+    {
+      "club_id": "america_sp",
+      "identity": [
+        "América Futebol Clube",
+        "São José do Rio Preto",
+        "SP"
+      ],
+      "origin_group": "I",
+      "origin_campaign": [
+        8,
+        10,
+        1,
+        6,
+        3,
+        3,
+        5
+      ],
+      "destination_group": "F",
+      "destination_campaign": [
+        2,
+        4,
+        1,
+        0,
+        3,
+        1,
+        4
+      ],
+      "match": {
+        "c1990_group": "F",
+        "c1990_name": "AMÉRICA Futebol Clube (São José do Rio Preto-SP)",
+        "b1989_group": "I",
+        "b1989_name": "América Futebol Clube (São José do Rio Preto-SP)",
+        "b1989_table_name": "América-SP",
+        "b1989_group_position": 6,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "identidade-descenso-b1989-america_sp"
+    },
+    {
+      "club_id": "esportivo_passos",
+      "identity": [
+        "Clube Esportivo de Futebol",
+        "Passos",
+        "MG"
+      ],
+      "origin_group": "J",
+      "origin_campaign": [
+        7,
+        10,
+        2,
+        3,
+        5,
+        2,
+        7
+      ],
+      "destination_group": "E",
+      "destination_campaign": [
+        4,
+        4,
+        1,
+        2,
+        1,
+        5,
+        5
+      ],
+      "match": {
+        "c1990_group": "E",
+        "c1990_name": "Clube ESPORTIVO de Futebol (Passos-MG)",
+        "b1989_group": "J",
+        "b1989_name": "Clube Esportivo de Futebol (Passos-MG)",
+        "b1989_table_name": "Esportivo-MG",
+        "b1989_group_position": 5,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "identidade-descenso-b1989-esportivo_passos"
+    }
+  ]
+}

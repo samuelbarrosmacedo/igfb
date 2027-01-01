@@ -389,7 +389,7 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 
 **Aceite interno posterior — Série B 2006:** [quatro descensos](ACEITE_DESCENSOS_B_C_2006.md) reconstituídos de 380 partidas, fonte institucional FGF e 48 de destino. Ofício CBF DT-0475/06 e referência FIFA 050548 visualmente conferidos, com desconto de três pontos do Guarani e data impressa divergente preservada. Ituano–Vila Nova, rodada 22, placar 1–1 corroborado; original RSSSF preservado. São Raimundo-AM identificado separadamente de PA e RR; não publicar pontuação.
 
-**Aceite interno parcial — Série B 1989:** [quatro descensos nominalmente confirmados](ACEITE_DESCENSOS_B_C_1989.md), América-RJ, Bangu, CSA e Paysandu. 480 jogos de grupos e 62 partidas de chaves; 60 partidas de destino. Outras 19 presenças vinculadas permanecem candidatas. Não homologar a edição como completa.
+**Aceite interno parcial — Série B 1989:** [sete descensos nominalmente confirmados](ACEITE_DESCENSOS_B_C_1989.md), América-RJ, Bangu, CSA, Paysandu, América-PE, América-SP e Esportivo-MG. 480 jogos de grupos e 62 partidas de chaves; 60 partidas de destino. Três novas identidades históricas; outras 16 presenças vinculadas permanecem candidatas. Não homologar a edição como completa.
 
 **Contexto documental — Série B 1990/1991:** [marcas nominais e permanência](CONTEXTO_SERIE_B_1990_1991.md), 120 partidas e 24 campanhas dos grupos; divergência Treze na tabela de descenso preservada. Os quatro marcados disputaram B1991; zero descensos efetivos entre eles, sem novo resultado.
 
