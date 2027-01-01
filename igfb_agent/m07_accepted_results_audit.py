@@ -17,6 +17,7 @@ from .serie_c_descent_2009_acceptance import AID as EVIDENCE_C_D_2009, IDS as CD
 from .serie_c_descent_2010_acceptance import AID as EVIDENCE_C_D_2010, IDS as CD_2010_IDS, load_accepted_c_d_2010
 from .serie_c_descent_2011_acceptance import AID as EVIDENCE_C_D_2011, IDS as CD_2011_IDS, load_accepted_c_d_2011
 from .serie_c_descent_2012_acceptance import AID as EVIDENCE_C_D_2012, IDS as CD_2012_IDS, load_accepted_c_d_2012
+from .serie_b_descent_2007_acceptance import AID as EVIDENCE_B_C_2007, IDS as BC_2007_IDS, load_accepted_b_c_2007
 from .serie_b_descent_2008_acceptance import AID as EVIDENCE_B_C_2008, IDS as BC_2008_IDS, load_accepted_b_c_2008
 from .serie_b_descent_2009_acceptance import AID as EVIDENCE_B_C_2009, IDS as BC_2009_IDS, load_accepted_b_c_2009
 from .serie_b_descent_2010_acceptance import AID as EVIDENCE_B_C_2010, IDS as BC_2010_IDS, load_accepted_b_c_2010
@@ -106,6 +107,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
     if row.competition == "relegation_b_c":
+        if row.year == 2007:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2007 and row.club in BC_2007_IDS
         if row.year == 2008:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2008 and row.club in BC_2008_IDS
         if row.year == 2009:
@@ -330,6 +333,8 @@ def build_audit():
     internal.extend(lower_1314)
     c_d_2013=load_accepted_c_d_2013(root)
     internal.extend(c_d_2013)
+    b_c_2007=load_accepted_b_c_2007(root)
+    internal.extend(b_c_2007)
     b_c_2008=load_accepted_b_c_2008(root)
     internal.extend(b_c_2008)
     b_c_2009=load_accepted_b_c_2009(root)
@@ -402,6 +407,7 @@ def build_audit():
             "b_c_2013_2014_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_1314),
             "c_d_2014_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1314),
             "c_d_2013_descent_rows_replayed": len(c_d_2013),
+            "b_c_2007_descent_rows_replayed": len(b_c_2007),
             "b_c_2008_descent_rows_replayed": len(b_c_2008),
             "b_c_2009_descent_rows_replayed": len(b_c_2009),
             "b_c_2010_descent_rows_replayed": len(b_c_2010),
