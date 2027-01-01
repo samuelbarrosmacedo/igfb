@@ -1,0 +1,216 @@
+{
+  "scope": "eight candidate descents, no internal acceptance and no score; official CBF statement of descents, regulations and tables from independent archive and republished homologation; destination RSSSF group or league table, partial direct CBF match evidence only",
+  "sources": {
+    "B15_REC.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1142#page=8",
+      "sha256": "e21d7a2d4a49e0abaff6c8eb61a9eb5d703a900d9823d235677fe52b579ddd6d"
+    },
+    "C15_REC.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1145#page=9",
+      "sha256": "816db8a25b678679ccbad788766b5e0c75513e34080dc4b51d3baa2725da9657"
+    },
+    "CBF_resultado.html": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/campeoes-e-rebaixados-do-brasileiro-em-2015",
+      "sha256": "013c0dc9ce33bd42fb4f2570f9207a5de50173f51af4d090027d775de3d4e281"
+    },
+    "B15_rsssf.html": {
+      "url": "https://www.rsssfbrasil.com/tablesae/br2015l2.htm",
+      "sha256": "27185f7f51d2d26810069ce62ff6fa82ad91fef2949b0142e1f3261e3e7498a6"
+    },
+    "C15_rsssf.html": {
+      "url": "https://rsssfbrasil.com/tablesae/br2015l3.htm",
+      "sha256": "3a45b1257aeb492fd56b1d97890c79a3f2512a78653953ac69daaadc3ba6cc52"
+    },
+    "D16_rsssf.html": {
+      "url": "https://www.rsssfbrasil.com/tablesae/br2016l4.htm",
+      "sha256": "893c4228311f1fde55863bbd84d319f9592c45b766df27678074b81442bcf422"
+    },
+    "C16_rsssf.html": {
+      "url": "https://rsssfbrasil.com/tablesae/br2016l3.htm",
+      "sha256": "a58ce88c4ff8c5f85e323a427a0242b52a8bb7de27bb0977168ee4f69430af47"
+    },
+    "B15_ato_espelho.html": {
+      "url": "https://soesporte.com.br/resultado-oficial-do-brasileiro-serie-b-2015/",
+      "sha256": "0390b83e4b4c08fec0ff78d1733e437a352843f263c9f099b179f2feb0fd6de0"
+    },
+    "C15_ato_espelho.html": {
+      "url": "https://soesporte.com.br/cbf-homologa-o-resultado-final-a-serie-c/",
+      "sha256": "edcbcfd5e3faa9de64f81213fc7ce58d351d784495294c0270dbe9cb48d1d0fe"
+    },
+    "C16_cbf_macae_mogi.html": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-c/2016/macae-x-mogi-mirim/806849",
+      "sha256": "3cd0079e13c24097af93fb7429a289a96d6a21a9cde798605e16899f1bbaa4ca"
+    },
+    "D16_cbf_caxias.html": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2016/inter-de-lages-x-caxias/807660",
+      "sha256": "c24621bf07cdfc4515d839e1548a33de1276fafe386cb156f1d40801c9703ded"
+    }
+  },
+  "rows": [
+    {
+      "competition": "relegation_b_c",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Macaé",
+      "uf": "RJ",
+      "position": 17,
+      "values": [
+        43,
+        38,
+        10,
+        13,
+        15,
+        46,
+        54
+      ],
+      "destination_games": 18,
+      "catalogue_id": null,
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_b_c",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "ABC",
+      "uf": "RN",
+      "position": 18,
+      "values": [
+        32,
+        38,
+        6,
+        14,
+        18,
+        41,
+        64
+      ],
+      "destination_games": 18,
+      "catalogue_id": "abc_rn",
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_b_c",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Boa",
+      "uf": "MG",
+      "position": 19,
+      "values": [
+        31,
+        38,
+        7,
+        10,
+        21,
+        34,
+        54
+      ],
+      "destination_games": 18,
+      "catalogue_id": "boa_esporte",
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_b_c",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Mogi Mirim",
+      "uf": "SP",
+      "position": 20,
+      "values": [
+        23,
+        38,
+        4,
+        11,
+        23,
+        32,
+        69
+      ],
+      "destination_games": 18,
+      "catalogue_id": null,
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_c_d",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Águia de Marabá",
+      "uf": "PA",
+      "position": 9,
+      "group": "A",
+      "values": [
+        15,
+        18,
+        3,
+        6,
+        9,
+        19,
+        28
+      ],
+      "destination_games": 6,
+      "catalogue_id": null,
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_c_d",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Icasa",
+      "uf": "CE",
+      "position": 10,
+      "group": "A",
+      "values": [
+        7,
+        18,
+        2,
+        1,
+        15,
+        15,
+        42
+      ],
+      "destination_games": 6,
+      "catalogue_id": null,
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_c_d",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Madureira",
+      "uf": "RJ",
+      "position": 9,
+      "group": "B",
+      "values": [
+        13,
+        18,
+        1,
+        10,
+        7,
+        19,
+        34
+      ],
+      "destination_games": 6,
+      "catalogue_id": "madureira",
+      "status": "candidate_only"
+    },
+    {
+      "competition": "relegation_c_d",
+      "origin": 2015,
+      "destination": 2016,
+      "club": "Caxias",
+      "uf": "RS",
+      "position": 10,
+      "group": "B",
+      "values": [
+        8,
+        18,
+        0,
+        8,
+        10,
+        14,
+        29
+      ],
+      "destination_games": 6,
+      "catalogue_id": null,
+      "status": "candidate_only"
+    }
+  ],
+  "gate": "five identities absent from current catalogue; both lots require four recognised clubs in current audit; original CBF final tables and direct destination records for remaining clubs not retrieved"
+}

@@ -1,0 +1,96 @@
+{
+  "scope": "Regional federation identity crosswalk for five absent catalog entries: proposals only; no official final standings, no sporting acceptance, no catalogue mutation or score. Candidate IDs are proposed except Caxias already used in the historical scoped overlay; not global aliases. Do not identify other Icasa predecessor entities, Macaé homonyms, or Caxias clubs from the labels alone.",
+  "base_commit": "f688a6fceb994f7e095ed41172a382ebd3c173db",
+  "destination_receipt_sha256": "d71a8e1df306b0ea4d2331fa9e227386a05e4f291787b3f085e2947f625cb55e",
+  "catalog_sha256": "d18d4dea205453de6444746a1bd312b70fd3ebadc82246d656b092bc83a2b39f",
+  "rows": [
+    {
+      "club": "Macaé",
+      "uf": "RJ",
+      "cbf_registry_id_candidate": 20804,
+      "candidate_id": "macae_efc",
+      "status": "candidate_only",
+      "city": "Macaé",
+      "publisher": "FERJ",
+      "source_url": "https://static.fferj.com.br/media/upload/transparencia/2010/8/1/2aa4cbff-2721-46d6-84c9-399266f16f66.pdf#page=1",
+      "file": "macae-ferj.pdf",
+      "sha256": "af6063c8ff7dfd883d1955d3f463b4ee4b9ce871cff8331fe6e4ecf0700aa991",
+      "anchors": [
+        "MACAÉ ESPORTE FUTEBOL CLUBE",
+        "Centro – Macaé"
+      ],
+      "historical_precedent": null
+    },
+    {
+      "club": "Mogi Mirim",
+      "uf": "SP",
+      "cbf_registry_id_candidate": 20221,
+      "candidate_id": "mogi_mirim",
+      "status": "candidate_only",
+      "city": "Mogi Mirim",
+      "publisher": "FPF-SP",
+      "source_url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/52/52_636486928831699100.pdf#page=2",
+      "file": "mogi-fpf.pdf",
+      "sha256": "b44a8d8ca0e388932f80dfab89ec0123a2234bc39d43adfc19857f4f4188b4ee",
+      "anchors": [
+        "Mogi Mirim Esporte Clube - Mogi Mirim"
+      ],
+      "historical_precedent": null
+    },
+    {
+      "club": "Águia de Marabá",
+      "uf": "PA",
+      "cbf_registry_id_candidate": 20782,
+      "candidate_id": "aguia_de_maraba",
+      "status": "candidate_only",
+      "city": "Marabá",
+      "publisher": "FPF-PA",
+      "source_url": "https://fpfpara.com.br/filiado/2",
+      "file": "aguia-fpf.html",
+      "sha256": "06f2ad25e943f389d0953fd04a4e66a89c3fe427fc0f251068acaf138c830e75",
+      "anchors": [
+        "Águia de Marabá Futebol Clube Cidade Marabá Estado PA"
+      ],
+      "historical_precedent": null
+    },
+    {
+      "club": "Icasa",
+      "uf": "CE",
+      "cbf_registry_id_candidate": 20253,
+      "candidate_id": "icasa",
+      "status": "candidate_only",
+      "city": "Juazeiro do Norte",
+      "publisher": "FCF",
+      "source_url": "https://www.futebolcearense.com.br/2011/clube.asp?id=43",
+      "file": "icasa-fcf.html",
+      "sha256": "4111a31dc68681357dc6b633f2dc5c6882d248c0531babbd2b1c2fe107121365",
+      "anchors": [
+        "Associação Desportiva Recreativa Cultural Icasa",
+        "07/01/2002",
+        "Juazeiro do Norte"
+      ],
+      "historical_precedent": null
+    },
+    {
+      "club": "Caxias",
+      "uf": "RS",
+      "cbf_registry_id_candidate": 20062,
+      "candidate_id": "caxias",
+      "status": "candidate_only",
+      "city": "Caxias do Sul",
+      "publisher": "FGF",
+      "source_url": "https://www.fgf.com.br/clubes/20062",
+      "file": "caxias-fgf.html",
+      "sha256": "7f089a910409a4c63561c73482459e8baa277e1d0582128c1cf72b6e79cb5a04",
+      "anchors": [
+        "Caxias do Sul · RS",
+        "Sociedade Esportiva e Recreativa Caxias do Sul"
+      ],
+      "historical_precedent": {
+        "path": "igfb_agent/serie_a_historical_identity_1975_1976.py",
+        "anchor": "(y, \"SER Caxias\", \"Caxias do Sul-RS\", \"RS\", \"Caxias\"): (\"caxias\", _CAXIAS)",
+        "sha256": "ebea0228d3e79ad44b1b4d9a5840a393aca01ee6a38a2cf03be7ce12fa61fba4"
+      }
+    }
+  ]
+}

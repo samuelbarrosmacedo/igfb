@@ -1317,6 +1317,71 @@
       "identity_source_ids": [
         "cbf-tupi-mg-serie-d-2019"
       ]
+    },
+    {
+      "id": "macae_efc",
+      "name": "Macaé",
+      "official_name": "Macaé Esporte Futebol Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Macaé",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2015-macae_efc"
+      ]
+    },
+    {
+      "id": "mogi_mirim",
+      "name": "Mogi Mirim",
+      "official_name": "Mogi Mirim Esporte Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Mogi Mirim",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2015-mogi_mirim"
+      ]
+    },
+    {
+      "id": "aguia_de_maraba",
+      "name": "Águia de Marabá",
+      "official_name": "Águia de Marabá Futebol Clube",
+      "abbreviation": null,
+      "state": "PA",
+      "city": "Marabá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2015-aguia_de_maraba"
+      ]
+    },
+    {
+      "id": "icasa",
+      "name": "Icasa",
+      "official_name": "Associação Desportiva Recreativa Cultural Icasa",
+      "abbreviation": null,
+      "state": "CE",
+      "city": "Juazeiro do Norte",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2015-icasa"
+      ]
+    },
+    {
+      "id": "caxias",
+      "name": "Caxias",
+      "official_name": "Sociedade Esportiva e Recreativa Caxias do Sul",
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Caxias do Sul",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2015-caxias"
+      ]
     }
   ],
   "competitions": [
@@ -2251,6 +2316,41 @@
       "publisher": "CBF",
       "note": "Ficha oficial para identificar Tupi de Juiz de Fora-MG; sem escudo, pontuação ou elegibilidade presumidos.",
       "checked_on": "2026-12-12"
+    },
+    {
+      "id": "federacao-descenso-2015-macae_efc",
+      "url": "https://static.fferj.com.br/media/upload/transparencia/2010/8/1/2aa4cbff-2721-46d6-84c9-399266f16f66.pdf#page=1",
+      "publisher": "FERJ",
+      "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2015-mogi_mirim",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/52/52_636486928831699100.pdf#page=2",
+      "publisher": "FPF-SP",
+      "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2015-aguia_de_maraba",
+      "url": "https://fpfpara.com.br/filiado/2",
+      "publisher": "FPF-PA",
+      "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2015-icasa",
+      "url": "https://www.futebolcearense.com.br/2011/clube.asp?id=43",
+      "publisher": "FCF",
+      "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2015-caxias",
+      "url": "https://www.fgf.com.br/clubes/20062",
+      "publisher": "FGF",
+      "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
     }
   ],
   "records": [

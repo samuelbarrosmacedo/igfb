@@ -1,0 +1,120 @@
+{
+  "scope": "candidate identity and official destination designation only; no promotion; no original CBF final table of 2015",
+  "base_candidate_receipt_sha256": "4416f5a39e8c2907b379c04b90d12fb47a7cb946f139143c441e92231cff7fe1",
+  "destination_regulations": {
+    "C16_REC.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1190#page=15",
+      "sha256": "371ee24158dd8b7cd876ef9b20ead2f5d7b3002687c02dec42e86f9ada6930cb",
+      "pages": [
+        15
+      ]
+    },
+    "D16_REC.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1194#page=18",
+      "sha256": "8734cbd4e73d8bcdce41ef708c821b87f158bd12e3a3b8db5c97cf7d8afe0487",
+      "pages": [
+        18,
+        19
+      ]
+    }
+  },
+  "rows": [
+    {
+      "club": "Macaé",
+      "uf": "RJ",
+      "official_name_in_destination_annex": "Macaé Esporte Futebol Clube",
+      "origin_in_annex": "Série B",
+      "destination": "Série C 2016",
+      "cbf_registry_id_candidate": 20804,
+      "catalogue_id_existing": null,
+      "catalogue_missing": true,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-c/2016/macae-x-mogi-mirim/806849"
+    },
+    {
+      "club": "ABC",
+      "uf": "RN",
+      "official_name_in_destination_annex": "ABC Futebol Clube",
+      "origin_in_annex": "Série B",
+      "destination": "Série C 2016",
+      "cbf_registry_id_candidate": 20042,
+      "catalogue_id_existing": "abc_rn",
+      "catalogue_missing": false,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2019/1277"
+    },
+    {
+      "club": "Boa",
+      "uf": "MG",
+      "official_name_in_destination_annex": "Boa Esporte Clube",
+      "origin_in_annex": "Série B",
+      "destination": "Série C 2016",
+      "cbf_registry_id_candidate": 21926,
+      "catalogue_id_existing": "boa_esporte",
+      "catalogue_missing": false,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2019/1277"
+    },
+    {
+      "club": "Mogi Mirim",
+      "uf": "SP",
+      "official_name_in_destination_annex": "Mogi Mirim Esporte Clube",
+      "origin_in_annex": "Série B",
+      "destination": "Série C 2016",
+      "cbf_registry_id_candidate": 20221,
+      "catalogue_id_existing": null,
+      "catalogue_missing": true,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-c/2016/macae-x-mogi-mirim/806849"
+    },
+    {
+      "club": "Águia de Marabá",
+      "uf": "PA",
+      "official_name_in_destination_annex": "Águia de Marabá Futebol Clube",
+      "origin_in_annex": "Série C/2015",
+      "destination": "Série D 2016",
+      "cbf_registry_id_candidate": 20782,
+      "catalogue_id_existing": null,
+      "catalogue_missing": true,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20782"
+    },
+    {
+      "club": "Icasa",
+      "uf": "CE",
+      "official_name_in_destination_annex": "Ass. Deportiva Recr. e Cultural Icasa",
+      "origin_in_annex": "Série C/2015",
+      "destination": "Série D 2016",
+      "cbf_registry_id_candidate": 20253,
+      "catalogue_id_existing": null,
+      "catalogue_missing": true,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2022/20253"
+    },
+    {
+      "club": "Madureira",
+      "uf": "RJ",
+      "official_name_in_destination_annex": "Madureira Esporte Clube",
+      "origin_in_annex": "Série C/2015",
+      "destination": "Série D 2016",
+      "cbf_registry_id_candidate": 20249,
+      "catalogue_id_existing": "madureira",
+      "catalogue_missing": false,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20249"
+    },
+    {
+      "club": "Caxias",
+      "uf": "RS",
+      "official_name_in_destination_annex": "Sociedade Esp. e Recreativa Caxias",
+      "origin_in_annex": "Série C/2015",
+      "destination": "Série D 2016",
+      "cbf_registry_id_candidate": 20062,
+      "catalogue_id_existing": null,
+      "catalogue_missing": true,
+      "scope": "candidate_only",
+      "cbf_registry_reference": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2016/inter-de-lages-x-caxias/807660"
+    }
+  ],
+  "limitations": "Numeric CBF IDs derive from verified profiles or previous match records, not from the Annex A alone. Five internal catalogue entries absent. Original CBF 2015 final tables not recovered. Distinguish 2016 official designation from actual participation independently demonstrated in prior receipt. Mogi Mirim official spelling differs slightly from 2015 REC; Icasa name spelling as printed."
+}

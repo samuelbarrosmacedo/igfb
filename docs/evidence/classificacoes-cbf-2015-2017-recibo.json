@@ -1,0 +1,2563 @@
+{
+  "scope": "Supplement for PRs #297, #303 and #304; organizer archive and destination evidence only, no acceptance or ranking change",
+  "sources": {
+    "b2015a": {
+      "file": "classificacao-b-20151205220400.html",
+      "archive_url": "https://web.archive.org/web/20151205220400id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-b/classificacao/2015",
+      "sha256": "4e58161478f77071c19e7dfac78c1080f4589f0134efbb173ba5b1ed8484ff89",
+      "timestamp": "20151205220400"
+    },
+    "b2015b": {
+      "file": "classificacao-b-20151229235013.html",
+      "archive_url": "https://web.archive.org/web/20151229235013id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-b/classificacao/2015",
+      "sha256": "b0e3b957a7182ad9274fe4c7926506b0654d06e2f4cb3543cbd1bca93ee63943",
+      "timestamp": "20151229235013"
+    },
+    "c2015": {
+      "file": "classificacao-c-20151215030149-fase-1013.html",
+      "archive_url": "https://web.archive.org/web/20151215030149id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2015?fase=1013",
+      "sha256": "ae3a8eb56e7292966883dfda25f13489af04478db27b5000ee597e6908d31ae8",
+      "timestamp": "20151215030149"
+    },
+    "b2016": {
+      "file": "classificacao-b2016-20161207152408.html",
+      "archive_url": "https://web.archive.org/web/20161207152408id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-b/classificacao/2016?",
+      "sha256": "6490da32d85f8a98e103fa6e6b8750d82f1dc88c797ef894d93809e736264b6f",
+      "timestamp": "20161207152408"
+    },
+    "c2016": {
+      "file": "classificacao-c2016-20161129192516.html",
+      "archive_url": "https://web.archive.org/web/20161129192516id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2016?fase=1086",
+      "sha256": "adb3b5db4847cc99f7ad341a0d38f9ca7165dd50870f2b8542bff49571b425f6",
+      "timestamp": "20161129192516"
+    },
+    "b2017": {
+      "file": "classificacao-b2017-20180114021155.html",
+      "archive_url": "https://web.archive.org/web/20180114021155id_/https://www.cbf.com.br/competicoes/brasileiro-serie-b/classificacao/2017",
+      "sha256": "52428d4761070c8985652a27306e3ae2adfae33241e6de497fb64ac0e754e36a",
+      "timestamp": "20180114021155"
+    },
+    "c2017": {
+      "file": "classificacao-c2017-20170922233035.html",
+      "archive_url": "https://web.archive.org/web/20170922233035id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2017?fase=1149",
+      "sha256": "d6de144308ddee5f59fcbce110bd11a381e8b273afcffa782d73351312005498",
+      "timestamp": "20170922233035"
+    }
+  },
+  "standings": {
+    "b2015a": [
+      {
+        "group": null,
+        "position": 1,
+        "club_uf": "Botafogo - RJ",
+        "values": [
+          72,
+          38,
+          21,
+          9,
+          8,
+          60,
+          30
+        ]
+      },
+      {
+        "group": null,
+        "position": 2,
+        "club_uf": "Santa Cruz - PE",
+        "values": [
+          67,
+          38,
+          20,
+          7,
+          11,
+          63,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 3,
+        "club_uf": "Vitória - BA",
+        "values": [
+          66,
+          38,
+          19,
+          9,
+          10,
+          58,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 4,
+        "club_uf": "América - MG",
+        "values": [
+          65,
+          38,
+          19,
+          8,
+          11,
+          55,
+          39
+        ]
+      },
+      {
+        "group": null,
+        "position": 5,
+        "club_uf": "Náutico - PE",
+        "values": [
+          63,
+          38,
+          18,
+          9,
+          11,
+          49,
+          42
+        ]
+      },
+      {
+        "group": null,
+        "position": 6,
+        "club_uf": "Bragantino - SP",
+        "values": [
+          60,
+          38,
+          19,
+          3,
+          16,
+          56,
+          56
+        ]
+      },
+      {
+        "group": null,
+        "position": 7,
+        "club_uf": "Paysandu - PA",
+        "values": [
+          60,
+          38,
+          17,
+          9,
+          12,
+          49,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 8,
+        "club_uf": "Sampaio Correa - MA",
+        "values": [
+          58,
+          38,
+          15,
+          13,
+          10,
+          51,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 9,
+        "club_uf": "Bahia - BA",
+        "values": [
+          58,
+          38,
+          15,
+          13,
+          10,
+          48,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 10,
+        "club_uf": "Luverdense - MT",
+        "values": [
+          54,
+          38,
+          15,
+          9,
+          14,
+          46,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 11,
+        "club_uf": "Crb - AL",
+        "values": [
+          54,
+          38,
+          15,
+          9,
+          14,
+          47,
+          45
+        ]
+      },
+      {
+        "group": null,
+        "position": 12,
+        "club_uf": "Criciúma - SC",
+        "values": [
+          49,
+          38,
+          12,
+          13,
+          13,
+          36,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 13,
+        "club_uf": "Paraná - PR",
+        "values": [
+          47,
+          38,
+          12,
+          11,
+          15,
+          39,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 14,
+        "club_uf": "Atlético - GO",
+        "values": [
+          46,
+          38,
+          11,
+          13,
+          14,
+          36,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 15,
+        "club_uf": "Ceará - CE",
+        "values": [
+          45,
+          38,
+          12,
+          9,
+          17,
+          42,
+          50
+        ]
+      },
+      {
+        "group": null,
+        "position": 16,
+        "club_uf": "Oeste - SP",
+        "values": [
+          44,
+          38,
+          10,
+          14,
+          14,
+          37,
+          45
+        ]
+      },
+      {
+        "group": null,
+        "position": 17,
+        "club_uf": "Macaé - RJ",
+        "values": [
+          43,
+          38,
+          10,
+          13,
+          15,
+          46,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 18,
+        "club_uf": "Abc - RN",
+        "values": [
+          32,
+          38,
+          6,
+          14,
+          18,
+          41,
+          64
+        ]
+      },
+      {
+        "group": null,
+        "position": 19,
+        "club_uf": "Boa - MG",
+        "values": [
+          31,
+          38,
+          7,
+          10,
+          21,
+          34,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 20,
+        "club_uf": "Mogi Mirim - SP",
+        "values": [
+          23,
+          38,
+          4,
+          11,
+          23,
+          32,
+          69
+        ]
+      }
+    ],
+    "b2015b": [
+      {
+        "group": null,
+        "position": 1,
+        "club_uf": "Botafogo - RJ",
+        "values": [
+          72,
+          38,
+          21,
+          9,
+          8,
+          60,
+          30
+        ]
+      },
+      {
+        "group": null,
+        "position": 2,
+        "club_uf": "Santa Cruz - PE",
+        "values": [
+          67,
+          38,
+          20,
+          7,
+          11,
+          63,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 3,
+        "club_uf": "Vitória - BA",
+        "values": [
+          66,
+          38,
+          19,
+          9,
+          10,
+          58,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 4,
+        "club_uf": "América - MG",
+        "values": [
+          65,
+          38,
+          19,
+          8,
+          11,
+          55,
+          39
+        ]
+      },
+      {
+        "group": null,
+        "position": 5,
+        "club_uf": "Náutico - PE",
+        "values": [
+          63,
+          38,
+          18,
+          9,
+          11,
+          49,
+          42
+        ]
+      },
+      {
+        "group": null,
+        "position": 6,
+        "club_uf": "Bragantino - SP",
+        "values": [
+          60,
+          38,
+          19,
+          3,
+          16,
+          56,
+          56
+        ]
+      },
+      {
+        "group": null,
+        "position": 7,
+        "club_uf": "Paysandu - PA",
+        "values": [
+          60,
+          38,
+          17,
+          9,
+          12,
+          49,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 8,
+        "club_uf": "Sampaio Correa - MA",
+        "values": [
+          58,
+          38,
+          15,
+          13,
+          10,
+          51,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 9,
+        "club_uf": "Bahia - BA",
+        "values": [
+          58,
+          38,
+          15,
+          13,
+          10,
+          48,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 10,
+        "club_uf": "Luverdense - MT",
+        "values": [
+          54,
+          38,
+          15,
+          9,
+          14,
+          46,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 11,
+        "club_uf": "Crb - AL",
+        "values": [
+          54,
+          38,
+          15,
+          9,
+          14,
+          47,
+          45
+        ]
+      },
+      {
+        "group": null,
+        "position": 12,
+        "club_uf": "Criciúma - SC",
+        "values": [
+          49,
+          38,
+          12,
+          13,
+          13,
+          36,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 13,
+        "club_uf": "Paraná - PR",
+        "values": [
+          47,
+          38,
+          12,
+          11,
+          15,
+          39,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 14,
+        "club_uf": "Atlético - GO",
+        "values": [
+          46,
+          38,
+          11,
+          13,
+          14,
+          36,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 15,
+        "club_uf": "Ceará - CE",
+        "values": [
+          45,
+          38,
+          12,
+          9,
+          17,
+          42,
+          50
+        ]
+      },
+      {
+        "group": null,
+        "position": 16,
+        "club_uf": "Oeste - SP",
+        "values": [
+          44,
+          38,
+          10,
+          14,
+          14,
+          37,
+          45
+        ]
+      },
+      {
+        "group": null,
+        "position": 17,
+        "club_uf": "Macaé - RJ",
+        "values": [
+          43,
+          38,
+          10,
+          13,
+          15,
+          46,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 18,
+        "club_uf": "Abc - RN",
+        "values": [
+          32,
+          38,
+          6,
+          14,
+          18,
+          41,
+          64
+        ]
+      },
+      {
+        "group": null,
+        "position": 19,
+        "club_uf": "Boa - MG",
+        "values": [
+          31,
+          38,
+          7,
+          10,
+          21,
+          34,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 20,
+        "club_uf": "Mogi Mirim - SP",
+        "values": [
+          23,
+          38,
+          4,
+          11,
+          23,
+          32,
+          69
+        ]
+      }
+    ],
+    "c2015": [
+      {
+        "group": "A",
+        "position": 1,
+        "club_uf": "Fortaleza - CE",
+        "values": [
+          36,
+          18,
+          10,
+          6,
+          2,
+          30,
+          14
+        ]
+      },
+      {
+        "group": "A",
+        "position": 2,
+        "club_uf": "Asa - AL",
+        "values": [
+          35,
+          18,
+          10,
+          5,
+          3,
+          24,
+          17
+        ]
+      },
+      {
+        "group": "A",
+        "position": 3,
+        "club_uf": "Vila Nova - GO",
+        "values": [
+          33,
+          18,
+          10,
+          3,
+          5,
+          24,
+          13
+        ]
+      },
+      {
+        "group": "A",
+        "position": 4,
+        "club_uf": "Confiança - SE",
+        "values": [
+          31,
+          18,
+          9,
+          4,
+          5,
+          25,
+          16
+        ]
+      },
+      {
+        "group": "A",
+        "position": 5,
+        "club_uf": "América - RN",
+        "values": [
+          29,
+          18,
+          8,
+          5,
+          5,
+          23,
+          17
+        ]
+      },
+      {
+        "group": "A",
+        "position": 6,
+        "club_uf": "Botafogo - PB",
+        "values": [
+          23,
+          18,
+          6,
+          5,
+          7,
+          25,
+          30
+        ]
+      },
+      {
+        "group": "A",
+        "position": 7,
+        "club_uf": "Cuiabá - MT",
+        "values": [
+          19,
+          18,
+          5,
+          4,
+          9,
+          20,
+          25
+        ]
+      },
+      {
+        "group": "A",
+        "position": 8,
+        "club_uf": "Salgueiro - PE",
+        "values": [
+          19,
+          18,
+          4,
+          7,
+          7,
+          17,
+          20
+        ]
+      },
+      {
+        "group": "A",
+        "position": 9,
+        "club_uf": "Águia de Marabá - PA",
+        "values": [
+          15,
+          18,
+          3,
+          6,
+          9,
+          19,
+          28
+        ]
+      },
+      {
+        "group": "A",
+        "position": 10,
+        "club_uf": "Icasa - CE",
+        "values": [
+          7,
+          18,
+          2,
+          1,
+          15,
+          15,
+          42
+        ]
+      },
+      {
+        "group": "B",
+        "position": 1,
+        "club_uf": "Londrina - PR",
+        "values": [
+          34,
+          18,
+          9,
+          7,
+          2,
+          23,
+          14
+        ]
+      },
+      {
+        "group": "B",
+        "position": 2,
+        "club_uf": "Portuguesa - SP",
+        "values": [
+          30,
+          18,
+          9,
+          3,
+          6,
+          30,
+          23
+        ]
+      },
+      {
+        "group": "B",
+        "position": 3,
+        "club_uf": "Tupi - MG",
+        "values": [
+          30,
+          18,
+          8,
+          6,
+          4,
+          18,
+          15
+        ]
+      },
+      {
+        "group": "B",
+        "position": 4,
+        "club_uf": "Brasil - RS",
+        "values": [
+          29,
+          18,
+          7,
+          8,
+          3,
+          30,
+          20
+        ]
+      },
+      {
+        "group": "B",
+        "position": 5,
+        "club_uf": "Juventude - RS",
+        "values": [
+          29,
+          18,
+          7,
+          8,
+          3,
+          30,
+          21
+        ]
+      },
+      {
+        "group": "B",
+        "position": 6,
+        "club_uf": "Guarani - SP",
+        "values": [
+          29,
+          18,
+          7,
+          8,
+          3,
+          23,
+          17
+        ]
+      },
+      {
+        "group": "B",
+        "position": 7,
+        "club_uf": "Tombense - MG",
+        "values": [
+          17,
+          18,
+          3,
+          8,
+          7,
+          16,
+          19
+        ]
+      },
+      {
+        "group": "B",
+        "position": 8,
+        "club_uf": "Guaratinguetá - SP",
+        "values": [
+          16,
+          18,
+          4,
+          4,
+          10,
+          19,
+          30
+        ]
+      },
+      {
+        "group": "B",
+        "position": 9,
+        "club_uf": "Madureira - RJ",
+        "values": [
+          13,
+          18,
+          1,
+          10,
+          7,
+          19,
+          34
+        ]
+      },
+      {
+        "group": "B",
+        "position": 10,
+        "club_uf": "Caxias - RS",
+        "values": [
+          8,
+          18,
+          0,
+          8,
+          10,
+          14,
+          29
+        ]
+      }
+    ],
+    "b2016": [
+      {
+        "group": null,
+        "position": 1,
+        "club_uf": "Atlético - GO",
+        "values": [
+          76,
+          38,
+          22,
+          10,
+          6,
+          60,
+          35
+        ]
+      },
+      {
+        "group": null,
+        "position": 2,
+        "club_uf": "Avaí - SC",
+        "values": [
+          66,
+          38,
+          19,
+          9,
+          10,
+          45,
+          34
+        ]
+      },
+      {
+        "group": null,
+        "position": 3,
+        "club_uf": "Vasco da Gama - RJ",
+        "values": [
+          65,
+          38,
+          19,
+          8,
+          11,
+          54,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 4,
+        "club_uf": "Bahia - BA",
+        "values": [
+          63,
+          38,
+          18,
+          9,
+          11,
+          57,
+          34
+        ]
+      },
+      {
+        "group": null,
+        "position": 5,
+        "club_uf": "Náutico - PE",
+        "values": [
+          60,
+          38,
+          18,
+          6,
+          14,
+          55,
+          43
+        ]
+      },
+      {
+        "group": null,
+        "position": 6,
+        "club_uf": "Londrina - PR",
+        "values": [
+          60,
+          38,
+          16,
+          12,
+          10,
+          40,
+          29
+        ]
+      },
+      {
+        "group": null,
+        "position": 7,
+        "club_uf": "Crb - AL",
+        "values": [
+          58,
+          38,
+          17,
+          7,
+          14,
+          57,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 8,
+        "club_uf": "Criciúma - SC",
+        "values": [
+          56,
+          38,
+          16,
+          8,
+          14,
+          49,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 9,
+        "club_uf": "Luverdense - MT",
+        "values": [
+          55,
+          38,
+          13,
+          16,
+          9,
+          43,
+          39
+        ]
+      },
+      {
+        "group": null,
+        "position": 10,
+        "club_uf": "Ceará - CE",
+        "values": [
+          54,
+          38,
+          14,
+          12,
+          12,
+          49,
+          47
+        ]
+      },
+      {
+        "group": null,
+        "position": 11,
+        "club_uf": "Brasil - RS",
+        "values": [
+          54,
+          38,
+          14,
+          12,
+          12,
+          40,
+          38
+        ]
+      },
+      {
+        "group": null,
+        "position": 12,
+        "club_uf": "Vila Nova - GO",
+        "values": [
+          53,
+          38,
+          15,
+          8,
+          15,
+          54,
+          52
+        ]
+      },
+      {
+        "group": null,
+        "position": 13,
+        "club_uf": "Goiás - GO",
+        "values": [
+          50,
+          38,
+          13,
+          11,
+          14,
+          49,
+          48
+        ]
+      },
+      {
+        "group": null,
+        "position": 14,
+        "club_uf": "Paysandu - PA",
+        "values": [
+          49,
+          38,
+          11,
+          16,
+          11,
+          40,
+          44
+        ]
+      },
+      {
+        "group": null,
+        "position": 15,
+        "club_uf": "Paraná - PR",
+        "values": [
+          41,
+          38,
+          10,
+          11,
+          17,
+          39,
+          55
+        ]
+      },
+      {
+        "group": null,
+        "position": 16,
+        "club_uf": "Oeste - SP",
+        "values": [
+          41,
+          38,
+          8,
+          17,
+          13,
+          32,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 17,
+        "club_uf": "Joinville - SC",
+        "values": [
+          40,
+          38,
+          9,
+          13,
+          16,
+          32,
+          42
+        ]
+      },
+      {
+        "group": null,
+        "position": 18,
+        "club_uf": "Tupi - MG",
+        "values": [
+          33,
+          38,
+          8,
+          9,
+          21,
+          40,
+          56
+        ]
+      },
+      {
+        "group": null,
+        "position": 19,
+        "club_uf": "Bragantino - SP",
+        "values": [
+          32,
+          38,
+          8,
+          8,
+          22,
+          30,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 20,
+        "club_uf": "Sampaio Correa - MA",
+        "values": [
+          27,
+          38,
+          5,
+          12,
+          21,
+          29,
+          57
+        ]
+      }
+    ],
+    "c2016": [
+      {
+        "group": "A",
+        "position": 1,
+        "club_uf": "Fortaleza - CE",
+        "values": [
+          30,
+          18,
+          8,
+          6,
+          4,
+          26,
+          17
+        ]
+      },
+      {
+        "group": "A",
+        "position": 2,
+        "club_uf": "Abc - RN",
+        "values": [
+          30,
+          18,
+          8,
+          6,
+          4,
+          24,
+          15
+        ]
+      },
+      {
+        "group": "A",
+        "position": 3,
+        "club_uf": "Botafogo - PB",
+        "values": [
+          28,
+          18,
+          7,
+          7,
+          4,
+          19,
+          13
+        ]
+      },
+      {
+        "group": "A",
+        "position": 4,
+        "club_uf": "Asa - AL",
+        "values": [
+          26,
+          18,
+          6,
+          8,
+          4,
+          16,
+          15
+        ]
+      },
+      {
+        "group": "A",
+        "position": 5,
+        "club_uf": "Remo - PA",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          21,
+          20
+        ]
+      },
+      {
+        "group": "A",
+        "position": 6,
+        "club_uf": "Cuiabá - MT",
+        "values": [
+          22,
+          18,
+          5,
+          7,
+          6,
+          19,
+          17
+        ]
+      },
+      {
+        "group": "A",
+        "position": 7,
+        "club_uf": "Confiança - SE",
+        "values": [
+          22,
+          18,
+          5,
+          7,
+          6,
+          22,
+          26
+        ]
+      },
+      {
+        "group": "A",
+        "position": 8,
+        "club_uf": "Salgueiro - PE",
+        "values": [
+          21,
+          18,
+          5,
+          6,
+          7,
+          13,
+          18
+        ]
+      },
+      {
+        "group": "A",
+        "position": 9,
+        "club_uf": "América - RN",
+        "values": [
+          20,
+          18,
+          5,
+          5,
+          8,
+          17,
+          23
+        ]
+      },
+      {
+        "group": "A",
+        "position": 10,
+        "club_uf": "Ríver - PI",
+        "values": [
+          13,
+          18,
+          2,
+          7,
+          9,
+          13,
+          26
+        ]
+      },
+      {
+        "group": "B",
+        "position": 1,
+        "club_uf": "Guarani - SP",
+        "values": [
+          38,
+          18,
+          11,
+          5,
+          2,
+          26,
+          11
+        ]
+      },
+      {
+        "group": "B",
+        "position": 2,
+        "club_uf": "Boa - MG",
+        "values": [
+          35,
+          18,
+          10,
+          5,
+          3,
+          28,
+          10
+        ]
+      },
+      {
+        "group": "B",
+        "position": 3,
+        "club_uf": "Botafogo - SP",
+        "values": [
+          31,
+          18,
+          8,
+          7,
+          3,
+          28,
+          13
+        ]
+      },
+      {
+        "group": "B",
+        "position": 4,
+        "club_uf": "Juventude - RS",
+        "values": [
+          30,
+          18,
+          8,
+          6,
+          4,
+          28,
+          18
+        ]
+      },
+      {
+        "group": "B",
+        "position": 5,
+        "club_uf": "Tombense - MG",
+        "values": [
+          29,
+          18,
+          8,
+          5,
+          5,
+          27,
+          16
+        ]
+      },
+      {
+        "group": "B",
+        "position": 6,
+        "club_uf": "Ypiranga - RS",
+        "values": [
+          28,
+          18,
+          8,
+          4,
+          6,
+          22,
+          23
+        ]
+      },
+      {
+        "group": "B",
+        "position": 7,
+        "club_uf": "Mogi Mirim - SP *",
+        "values": [
+          18,
+          18,
+          5,
+          7,
+          6,
+          12,
+          15
+        ]
+      },
+      {
+        "group": "B",
+        "position": 8,
+        "club_uf": "Macaé - RJ",
+        "values": [
+          16,
+          18,
+          4,
+          4,
+          10,
+          16,
+          26
+        ]
+      },
+      {
+        "group": "B",
+        "position": 9,
+        "club_uf": "Portuguesa - SP",
+        "values": [
+          14,
+          18,
+          4,
+          2,
+          12,
+          13,
+          26
+        ]
+      },
+      {
+        "group": "B",
+        "position": 10,
+        "club_uf": "Guaratinguetá - SP",
+        "values": [
+          4,
+          18,
+          1,
+          1,
+          16,
+          13,
+          55
+        ]
+      }
+    ],
+    "b2017": [
+      {
+        "group": null,
+        "position": 1,
+        "club_uf": "América - MG",
+        "values": [
+          73,
+          38,
+          20,
+          13,
+          5,
+          46,
+          25
+        ]
+      },
+      {
+        "group": null,
+        "position": 2,
+        "club_uf": "Internacional - RS",
+        "values": [
+          71,
+          38,
+          20,
+          11,
+          7,
+          54,
+          26
+        ]
+      },
+      {
+        "group": null,
+        "position": 3,
+        "club_uf": "Ceará - CE",
+        "values": [
+          67,
+          38,
+          19,
+          10,
+          9,
+          46,
+          32
+        ]
+      },
+      {
+        "group": null,
+        "position": 4,
+        "club_uf": "Paraná - PR",
+        "values": [
+          64,
+          38,
+          18,
+          10,
+          10,
+          49,
+          28
+        ]
+      },
+      {
+        "group": null,
+        "position": 5,
+        "club_uf": "Londrina - PR",
+        "values": [
+          62,
+          38,
+          18,
+          8,
+          12,
+          56,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 6,
+        "club_uf": "Oeste - SP",
+        "values": [
+          59,
+          38,
+          14,
+          17,
+          7,
+          43,
+          31
+        ]
+      },
+      {
+        "group": null,
+        "position": 7,
+        "club_uf": "Vila Nova - GO",
+        "values": [
+          58,
+          38,
+          15,
+          13,
+          10,
+          38,
+          30
+        ]
+      },
+      {
+        "group": null,
+        "position": 8,
+        "club_uf": "Brasil - RS",
+        "values": [
+          51,
+          38,
+          15,
+          6,
+          17,
+          43,
+          50
+        ]
+      },
+      {
+        "group": null,
+        "position": 9,
+        "club_uf": "Juventude - RS",
+        "values": [
+          51,
+          38,
+          13,
+          12,
+          13,
+          35,
+          38
+        ]
+      },
+      {
+        "group": null,
+        "position": 10,
+        "club_uf": "Boa - MG",
+        "values": [
+          50,
+          38,
+          12,
+          14,
+          12,
+          40,
+          42
+        ]
+      },
+      {
+        "group": null,
+        "position": 11,
+        "club_uf": "Paysandu - PA",
+        "values": [
+          48,
+          38,
+          13,
+          9,
+          16,
+          41,
+          41
+        ]
+      },
+      {
+        "group": null,
+        "position": 12,
+        "club_uf": "Figueirense - SC",
+        "values": [
+          48,
+          38,
+          12,
+          12,
+          14,
+          44,
+          49
+        ]
+      },
+      {
+        "group": null,
+        "position": 13,
+        "club_uf": "Criciúma - SC",
+        "values": [
+          48,
+          38,
+          12,
+          12,
+          14,
+          41,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 14,
+        "club_uf": "Goiás - GO",
+        "values": [
+          45,
+          38,
+          12,
+          9,
+          17,
+          35,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 15,
+        "club_uf": "Crb - AL",
+        "values": [
+          45,
+          38,
+          12,
+          9,
+          17,
+          35,
+          50
+        ]
+      },
+      {
+        "group": null,
+        "position": 16,
+        "club_uf": "Guarani - SP",
+        "values": [
+          44,
+          38,
+          11,
+          11,
+          16,
+          36,
+          46
+        ]
+      },
+      {
+        "group": null,
+        "position": 17,
+        "club_uf": "Luverdense - MT",
+        "values": [
+          44,
+          38,
+          10,
+          14,
+          14,
+          38,
+          40
+        ]
+      },
+      {
+        "group": null,
+        "position": 18,
+        "club_uf": "Santa Cruz - PE",
+        "values": [
+          37,
+          38,
+          8,
+          13,
+          17,
+          43,
+          54
+        ]
+      },
+      {
+        "group": null,
+        "position": 19,
+        "club_uf": "Abc - RN",
+        "values": [
+          34,
+          38,
+          9,
+          7,
+          22,
+          28,
+          49
+        ]
+      },
+      {
+        "group": null,
+        "position": 20,
+        "club_uf": "Náutico - PE",
+        "values": [
+          32,
+          38,
+          8,
+          8,
+          22,
+          29,
+          51
+        ]
+      }
+    ],
+    "c2017": [
+      {
+        "group": "A",
+        "position": 1,
+        "club_uf": "Sampaio Correa - MA",
+        "values": [
+          32,
+          18,
+          9,
+          5,
+          4,
+          24,
+          20
+        ]
+      },
+      {
+        "group": "A",
+        "position": 2,
+        "club_uf": "Csa - AL",
+        "values": [
+          32,
+          18,
+          8,
+          8,
+          2,
+          21,
+          12
+        ]
+      },
+      {
+        "group": "A",
+        "position": 3,
+        "club_uf": "Fortaleza - CE",
+        "values": [
+          27,
+          18,
+          7,
+          6,
+          5,
+          20,
+          15
+        ]
+      },
+      {
+        "group": "A",
+        "position": 4,
+        "club_uf": "Confiança - SE",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          23,
+          25
+        ]
+      },
+      {
+        "group": "A",
+        "position": 5,
+        "club_uf": "Salgueiro - PE",
+        "values": [
+          24,
+          18,
+          7,
+          3,
+          8,
+          19,
+          16
+        ]
+      },
+      {
+        "group": "A",
+        "position": 6,
+        "club_uf": "Cuiabá - MT",
+        "values": [
+          23,
+          18,
+          4,
+          11,
+          3,
+          17,
+          17
+        ]
+      },
+      {
+        "group": "A",
+        "position": 7,
+        "club_uf": "Remo - PA",
+        "values": [
+          22,
+          18,
+          5,
+          7,
+          6,
+          19,
+          21
+        ]
+      },
+      {
+        "group": "A",
+        "position": 8,
+        "club_uf": "Botafogo - PB",
+        "values": [
+          21,
+          18,
+          6,
+          3,
+          9,
+          18,
+          21
+        ]
+      },
+      {
+        "group": "A",
+        "position": 9,
+        "club_uf": "Moto Club - MA",
+        "values": [
+          20,
+          18,
+          5,
+          5,
+          8,
+          18,
+          20
+        ]
+      },
+      {
+        "group": "A",
+        "position": 10,
+        "club_uf": "Asa - AL",
+        "values": [
+          13,
+          18,
+          2,
+          7,
+          9,
+          11,
+          23
+        ]
+      },
+      {
+        "group": "B",
+        "position": 1,
+        "club_uf": "São Bento - SP",
+        "values": [
+          31,
+          18,
+          8,
+          7,
+          3,
+          20,
+          10
+        ]
+      },
+      {
+        "group": "B",
+        "position": 2,
+        "club_uf": "Tupi - MG",
+        "values": [
+          28,
+          18,
+          7,
+          7,
+          4,
+          21,
+          18
+        ]
+      },
+      {
+        "group": "B",
+        "position": 3,
+        "club_uf": "Tombense - MG",
+        "values": [
+          26,
+          18,
+          6,
+          8,
+          4,
+          19,
+          17
+        ]
+      },
+      {
+        "group": "B",
+        "position": 4,
+        "club_uf": "Volta Redonda - RJ",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          24,
+          17
+        ]
+      },
+      {
+        "group": "B",
+        "position": 5,
+        "club_uf": "Joinville - SC",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          28,
+          23
+        ]
+      },
+      {
+        "group": "B",
+        "position": 6,
+        "club_uf": "Botafogo - SP",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          25,
+          20
+        ]
+      },
+      {
+        "group": "B",
+        "position": 7,
+        "club_uf": "Ypiranga - RS",
+        "values": [
+          23,
+          18,
+          5,
+          8,
+          5,
+          23,
+          21
+        ]
+      },
+      {
+        "group": "B",
+        "position": 8,
+        "club_uf": "Bragantino - SP",
+        "values": [
+          21,
+          18,
+          4,
+          9,
+          5,
+          16,
+          19
+        ]
+      },
+      {
+        "group": "B",
+        "position": 9,
+        "club_uf": "Macaé - RJ",
+        "values": [
+          19,
+          18,
+          5,
+          4,
+          9,
+          16,
+          28
+        ]
+      },
+      {
+        "group": "B",
+        "position": 10,
+        "club_uf": "Mogi Mirim - SP",
+        "values": [
+          13,
+          18,
+          3,
+          4,
+          11,
+          15,
+          34
+        ]
+      }
+    ]
+  },
+  "origin_tables_verified": 6,
+  "accepted_results": 0,
+  "c2016_mogi_official_note": ": O Mogi Mirim EC/SP foi punido com a perda de 04 pontos em cumprimento a Decisão proferida pela 1ª CD do STJD em 19/09/2016, Processo nº 133/2016. (Atleta irregular)",
+  "prior_candidates_2016_2017": [
+    {
+      "table": "b2016",
+      "group": null,
+      "position": 17,
+      "club_uf": "Joinville - SC",
+      "values": [
+        40,
+        38,
+        9,
+        13,
+        16,
+        32,
+        42
+      ]
+    },
+    {
+      "table": "b2016",
+      "group": null,
+      "position": 18,
+      "club_uf": "Tupi - MG",
+      "values": [
+        33,
+        38,
+        8,
+        9,
+        21,
+        40,
+        56
+      ]
+    },
+    {
+      "table": "b2016",
+      "group": null,
+      "position": 19,
+      "club_uf": "Bragantino - SP",
+      "values": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        30,
+        54
+      ]
+    },
+    {
+      "table": "b2016",
+      "group": null,
+      "position": 20,
+      "club_uf": "Sampaio Corrêa - MA",
+      "values": [
+        27,
+        38,
+        5,
+        12,
+        21,
+        29,
+        57
+      ]
+    },
+    {
+      "table": "c2016",
+      "group": "A",
+      "position": 9,
+      "club_uf": "América/RN",
+      "values": [
+        20,
+        18,
+        5,
+        5,
+        8,
+        17,
+        23
+      ]
+    },
+    {
+      "table": "c2016",
+      "group": "A",
+      "position": 10,
+      "club_uf": "River/PI",
+      "values": [
+        13,
+        18,
+        2,
+        7,
+        9,
+        13,
+        26
+      ]
+    },
+    {
+      "table": "c2016",
+      "group": "B",
+      "position": 9,
+      "club_uf": "Portuguesa/SP",
+      "values": [
+        14,
+        18,
+        4,
+        2,
+        12,
+        13,
+        26
+      ]
+    },
+    {
+      "table": "c2016",
+      "group": "B",
+      "position": 10,
+      "club_uf": "Guaratinguetá/SP",
+      "values": [
+        4,
+        18,
+        1,
+        1,
+        16,
+        13,
+        55
+      ]
+    },
+    {
+      "table": "b2017",
+      "group": null,
+      "position": 17,
+      "club_uf": "Luverdense - MT",
+      "values": [
+        44,
+        38,
+        10,
+        14,
+        14,
+        38,
+        40
+      ]
+    },
+    {
+      "table": "b2017",
+      "group": null,
+      "position": 18,
+      "club_uf": "Santa Cruz - PE",
+      "values": [
+        37,
+        38,
+        8,
+        13,
+        17,
+        43,
+        54
+      ]
+    },
+    {
+      "table": "b2017",
+      "group": null,
+      "position": 19,
+      "club_uf": "ABC - RN",
+      "values": [
+        34,
+        38,
+        9,
+        7,
+        22,
+        28,
+        49
+      ]
+    },
+    {
+      "table": "b2017",
+      "group": null,
+      "position": 20,
+      "club_uf": "Náutico - PE",
+      "values": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        29,
+        51
+      ]
+    },
+    {
+      "table": "c2017",
+      "group": "A",
+      "position": 9,
+      "club_uf": "Moto Club/MA",
+      "values": [
+        20,
+        18,
+        5,
+        5,
+        8,
+        18,
+        20
+      ]
+    },
+    {
+      "table": "c2017",
+      "group": "A",
+      "position": 10,
+      "club_uf": "ASA/AL",
+      "values": [
+        13,
+        18,
+        2,
+        7,
+        9,
+        11,
+        23
+      ]
+    },
+    {
+      "table": "c2017",
+      "group": "B",
+      "position": 9,
+      "club_uf": "Macaé/RJ",
+      "values": [
+        19,
+        18,
+        5,
+        4,
+        9,
+        16,
+        28
+      ]
+    },
+    {
+      "table": "c2017",
+      "group": "B",
+      "position": 10,
+      "club_uf": "Mogi Mirim/SP",
+      "values": [
+        13,
+        18,
+        3,
+        4,
+        11,
+        15,
+        34
+      ]
+    }
+  ],
+  "d2016_destination_source": {
+    "file": "tabela-d2016-20161124014340.html",
+    "archive_url": "https://web.archive.org/web/20161124014340id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-d/tabela/2016?",
+    "sha256": "8aa65b064025655c3eeee2f038138a970e31bb8f2437fe5a175244692878da49"
+  },
+  "d2016_destination_matches": [
+    {
+      "number": 8,
+      "group": "GRUPO A04",
+      "round": 1,
+      "date": "12/06/2016",
+      "home": "Águia de Marabá - PA",
+      "away": "Tocantinópolis - TO",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "number": 9,
+      "group": "GRUPO A05",
+      "round": 1,
+      "date": "12/06/2016",
+      "home": "Juazeirense - BA",
+      "away": "Icasa - CE",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "number": 30,
+      "group": "GRUPO A15",
+      "round": 1,
+      "date": "12/06/2016",
+      "home": "Madureira - RJ",
+      "away": "Brusque - SC",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "number": 33,
+      "group": "GRUPO A17",
+      "round": 1,
+      "date": "12/06/2016",
+      "home": "Caxias - RS",
+      "away": "Metropolitano - SC",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "number": 41,
+      "group": "GRUPO A04",
+      "round": 2,
+      "date": "19/06/2016",
+      "home": "Moto Club - MA",
+      "away": "Águia de Marabá - PA",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "number": 43,
+      "group": "GRUPO A05",
+      "round": 2,
+      "date": "19/06/2016",
+      "home": "Icasa - CE",
+      "away": "Maranhão - MA",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 63,
+      "group": "GRUPO A15",
+      "round": 2,
+      "date": "19/06/2016",
+      "home": "J. Malucelli - PR",
+      "away": "Madureira - RJ",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "number": 68,
+      "group": "GRUPO A17",
+      "round": 2,
+      "date": "19/06/2016",
+      "home": "Maringá - PR",
+      "away": "Caxias - RS",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "number": 76,
+      "group": "GRUPO A04",
+      "round": 3,
+      "date": "26/06/2016",
+      "home": "Santos - AP",
+      "away": "Águia de Marabá - PA",
+      "score": [
+        2,
+        3
+      ]
+    },
+    {
+      "number": 77,
+      "group": "GRUPO A05",
+      "round": 3,
+      "date": "25/06/2016",
+      "home": "Altos - PI",
+      "away": "Icasa - CE",
+      "score": [
+        5,
+        1
+      ]
+    },
+    {
+      "number": 98,
+      "group": "GRUPO A15",
+      "round": 3,
+      "date": "25/06/2016",
+      "home": "Madureira - RJ",
+      "away": "Novo Hamburgo - RS",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "number": 102,
+      "group": "GRUPO A17",
+      "round": 3,
+      "date": "26/06/2016",
+      "home": "Caxias - RS",
+      "away": "Ituano - SP",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "number": 109,
+      "group": "GRUPO A04",
+      "round": 4,
+      "date": "02/07/2016",
+      "home": "Águia de Marabá - PA",
+      "away": "Santos - AP",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "number": 112,
+      "group": "GRUPO A05",
+      "round": 4,
+      "date": "03/07/2016",
+      "home": "Icasa - CE",
+      "away": "Altos - PI",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "number": 131,
+      "group": "GRUPO A15",
+      "round": 4,
+      "date": "03/07/2016",
+      "home": "Novo Hamburgo - RS",
+      "away": "Madureira - RJ",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "number": 135,
+      "group": "GRUPO A17",
+      "round": 4,
+      "date": "02/07/2016",
+      "home": "Ituano - SP",
+      "away": "Caxias - RS",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "number": 143,
+      "group": "GRUPO A04",
+      "round": 5,
+      "date": "10/07/2016",
+      "home": "Águia de Marabá - PA",
+      "away": "Moto Club - MA",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "number": 145,
+      "group": "GRUPO A05",
+      "round": 5,
+      "date": "10/07/2016",
+      "home": "Maranhão - MA",
+      "away": "Icasa - CE",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "number": 165,
+      "group": "GRUPO A15",
+      "round": 5,
+      "date": "09/07/2016",
+      "home": "Madureira - RJ",
+      "away": "J. Malucelli - PR",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 170,
+      "group": "GRUPO A17",
+      "round": 5,
+      "date": "10/07/2016",
+      "home": "Caxias - RS",
+      "away": "Maringá - PR",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 178,
+      "group": "GRUPO A04",
+      "round": 6,
+      "date": "17/07/2016",
+      "home": "Tocantinópolis - TO",
+      "away": "Águia de Marabá - PA",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "number": 179,
+      "group": "GRUPO A05",
+      "round": 6,
+      "date": "17/07/2016",
+      "home": "Icasa - CE",
+      "away": "Juazeirense - BA",
+      "score": [
+        0,
+        4
+      ]
+    },
+    {
+      "number": 200,
+      "group": "GRUPO A15",
+      "round": 6,
+      "date": "17/07/2016",
+      "home": "Brusque - SC",
+      "away": "Madureira - RJ",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "number": 203,
+      "group": "GRUPO A17",
+      "round": 6,
+      "date": "17/07/2016",
+      "home": "Metropolitano - SC",
+      "away": "Caxias - RS",
+      "score": [
+        0,
+        2
+      ]
+    }
+  ]
+}

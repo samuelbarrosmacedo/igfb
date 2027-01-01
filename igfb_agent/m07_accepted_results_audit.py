@@ -10,6 +10,7 @@ from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
+from .lower_descents_2015_acceptance import AID_B as EVIDENCE_B_C_2015, AID_C as EVIDENCE_C_D_2015, BC_2015_IDS, CD_2015_IDS, load_accepted_lower_2015
 from .public_export import build_public_data
 from .recopa_final_acceptance import load_accepted_recopa_finals
 from .serie_a_acceptance import ROOT, load_accepted_champions
@@ -88,10 +89,14 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
     if row.competition == "relegation_b_c":
+        if row.year == 2015:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2015 and row.club in BC_2015_IDS
         if row.year == 2018:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
+        if row.year == 2015:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2015 and row.club in CD_2015_IDS
         if row.year == 2018:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
@@ -246,6 +251,8 @@ def build_audit():
     internal.extend(c_d_2019_2021)
     c_d_2018 = load_accepted_c_d_2018(root)
     internal.extend(c_d_2018)
+    lower_2015 = load_accepted_lower_2015(root)
+    internal.extend(lower_2015)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -290,6 +297,8 @@ def build_audit():
             "c_d_2022_2023_descent_rows_replayed": len(c_d_2022_2023),
             "c_d_2019_2021_descent_rows_replayed": len(c_d_2019_2021),
             "c_d_2018_descent_rows_replayed": len(c_d_2018),
+            "b_c_2015_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_2015),
+            "c_d_2015_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_2015),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
