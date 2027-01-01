@@ -1,0 +1,351 @@
+{
+  "year": 1982,
+  "scope": "candidate_only",
+  "archive_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+  "source": "https://www.rsssfbrasil.com/tablesae/br1982.htm",
+  "statistics_order": [
+    "games",
+    "wins",
+    "draws",
+    "losses",
+    "gf",
+    "ga",
+    "points"
+  ],
+  "scope_note": "Taça de Ouro only; Taça de Prata games not counted in archive final table",
+  "museum_conflict": [
+    "atletico_mg",
+    "athletico_pr"
+  ],
+  "club_petition": {
+    "source": "https://hemeroteca-pdf.bn.gov.br/764701/per764701_1982_00099.pdf#page=8",
+    "date": "1982-09-07",
+    "verification": "OCR_only_PDF_unavailable",
+    "status": "request_not_organizer_decision",
+    "guarani_games": 20,
+    "guarani_points": 31,
+    "corinthians_points_reported": 26
+  },
+  "organizer_placement_rule": "not_located",
+  "records": [
+    {
+      "club": "guarani",
+      "archive_position": 3,
+      "phases": [
+        {
+          "group": "B",
+          "position": 1,
+          "matches": [
+            [
+              "Botafogo",
+              2,
+              1
+            ],
+            [
+              "América-RN",
+              4,
+              2
+            ],
+            [
+              "River",
+              3,
+              1
+            ],
+            [
+              "Ceará",
+              1,
+              1
+            ],
+            [
+              "River",
+              8,
+              0
+            ],
+            [
+              "Ceará",
+              8,
+              1
+            ],
+            [
+              "Botafogo",
+              4,
+              1
+            ],
+            [
+              "América-RN",
+              2,
+              1
+            ]
+          ],
+          "statistics": [
+            8,
+            7,
+            1,
+            0,
+            32,
+            8,
+            15
+          ]
+        },
+        {
+          "group": "J",
+          "position": 1,
+          "matches": [
+            [
+              "Grêmio",
+              2,
+              0
+            ],
+            [
+              "Náutico",
+              2,
+              0
+            ],
+            [
+              "Grêmio Maringá",
+              4,
+              3
+            ],
+            [
+              "Náutico",
+              2,
+              2
+            ],
+            [
+              "Grêmio Maringá",
+              3,
+              1
+            ],
+            [
+              "Grêmio",
+              0,
+              2
+            ]
+          ],
+          "statistics": [
+            6,
+            4,
+            1,
+            1,
+            13,
+            8,
+            9
+          ]
+        },
+        {
+          "stage": "third",
+          "matches": [
+            [
+              "Operário-MS",
+              1,
+              1
+            ],
+            [
+              "Operário-MS",
+              1,
+              0
+            ]
+          ],
+          "statistics": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "stage": "fourth",
+          "matches": [
+            [
+              "São Paulo-SP",
+              1,
+              0
+            ],
+            [
+              "São Paulo-SP",
+              2,
+              0
+            ]
+          ],
+          "statistics": [
+            2,
+            2,
+            0,
+            0,
+            3,
+            0,
+            4
+          ]
+        },
+        {
+          "stage": "semifinal",
+          "matches": [
+            [
+              "Flamengo",
+              1,
+              2
+            ],
+            [
+              "Flamengo",
+              2,
+              3
+            ]
+          ],
+          "statistics": [
+            2,
+            0,
+            0,
+            2,
+            3,
+            5,
+            0
+          ]
+        }
+      ],
+      "statistics": [
+        20,
+        14,
+        3,
+        3,
+        53,
+        22,
+        31
+      ]
+    },
+    {
+      "club": "corinthians",
+      "archive_position": 4,
+      "phases": [
+        {
+          "group": "K",
+          "position": 1,
+          "matches": [
+            [
+              "Flamengo",
+              1,
+              1
+            ],
+            [
+              "Internacional-RS",
+              2,
+              0
+            ],
+            [
+              "Atlético-MG",
+              3,
+              1
+            ],
+            [
+              "Internacional-RS",
+              1,
+              0
+            ],
+            [
+              "Atlético-MG",
+              2,
+              1
+            ],
+            [
+              "Flamengo",
+              0,
+              2
+            ]
+          ],
+          "statistics": [
+            6,
+            4,
+            1,
+            1,
+            9,
+            5,
+            9
+          ]
+        },
+        {
+          "stage": "third",
+          "matches": [
+            [
+              "Bahia",
+              1,
+              1
+            ],
+            [
+              "Bahia",
+              5,
+              2
+            ]
+          ],
+          "statistics": [
+            2,
+            1,
+            1,
+            0,
+            6,
+            3,
+            3
+          ]
+        },
+        {
+          "stage": "fourth",
+          "matches": [
+            [
+              "Bangu",
+              1,
+              0
+            ],
+            [
+              "Bangu",
+              1,
+              2
+            ]
+          ],
+          "statistics": [
+            2,
+            1,
+            0,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "stage": "semifinal",
+          "matches": [
+            [
+              "Grêmio",
+              1,
+              2
+            ],
+            [
+              "Grêmio",
+              1,
+              3
+            ]
+          ],
+          "statistics": [
+            2,
+            0,
+            0,
+            2,
+            2,
+            5,
+            0
+          ]
+        }
+      ],
+      "statistics": [
+        12,
+        6,
+        2,
+        4,
+        19,
+        15,
+        14
+      ]
+    }
+  ]
+}
