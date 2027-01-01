@@ -1,0 +1,119 @@
+{
+  "scope": "Four original descent rules and four canonical identities for 2016–17; historical alias proposals unchanged",
+  "rules": {
+    "b2016": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1188",
+      "sha256": "bdeaa90868dd56b09a73c4115aa51f7a4acdd90e1fea97c0e3c7905ec922d1b6",
+      "article": 10,
+      "page": 8
+    },
+    "c2016": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1190",
+      "sha256": "371ee24158dd8b7cd876ef9b20ead2f5d7b3002687c02dec42e86f9ada6930cb",
+      "article": 17,
+      "page": 9
+    },
+    "b2017": {
+      "url": "https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf",
+      "sha256": "5399dbfde540393f86621b61bdeafee1ac73ac579bf45c7c793941d321e3356e",
+      "article": 11,
+      "page": 8
+    },
+    "c2017": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1237",
+      "sha256": "08c5d085da957a10f93ae7fd90ee730be315ddee6d2adac15e97207bf28b90f3",
+      "article": 18,
+      "page": 9
+    }
+  },
+  "identities": [
+    {
+      "id": "river_pi",
+      "label": "Ríver - PI",
+      "name": "River",
+      "official_name": "River Atlético Clube",
+      "city": "Teresina",
+      "uf": "PI",
+      "cbf_id": 20077,
+      "publisher": "FFP",
+      "url": "https://www.ffp-pi.com.br/noticias/view.php?id=527",
+      "sha256": "39b54d5a5832904eb4791a167795e5e1636512f8d970f376f621e8c1b8d16d15",
+      "anchors": [
+        "River Atlético Clube",
+        "Teresina"
+      ],
+      "prior_scoped_keys": [
+        "river_pi"
+      ]
+    },
+    {
+      "id": "guaratingueta",
+      "label": "Guaratinguetá - SP",
+      "name": "Guaratinguetá",
+      "official_name": "Guaratinguetá Futebol Ltda",
+      "city": "Guaratinguetá",
+      "uf": "SP",
+      "cbf_id": 21791,
+      "publisher": "FPF-SP",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/116/116_636487584946601832.pdf",
+      "sha256": "922d85e670d17bd7e4cbb7a747736f5d9a2de8369839821609b037269c8b0900",
+      "anchors": [
+        "Guaratinguetá Futebol Ltda - Guaratinguetá"
+      ],
+      "prior_scoped_keys": []
+    },
+    {
+      "id": "moto_club",
+      "label": "Moto Club - MA",
+      "name": "Moto Club",
+      "official_name": "Moto Club de São Luís",
+      "city": "São Luís",
+      "uf": "MA",
+      "cbf_id": 20029,
+      "publisher": "FMF",
+      "url": "https://www.futebolmaranhense.com.br/assets/uploads/164365836054.pdf?v=166693280688#page=2",
+      "sha256": "6727ef8115a3af7bad1dab0ee667d012f4bf9fb6895220707801e97fd56df937",
+      "anchors": [
+        "MOTO CLUB DE SÃO LUÍS"
+      ],
+      "prior_scoped_keys": [
+        "moto_club",
+        "moto_club_ma"
+      ],
+      "scope_note": "Selected modern CBF 20029; preserve both historical proposals as originally scoped. No alias or retroactive merger."
+    },
+    {
+      "id": "asa",
+      "label": "Asa - AL",
+      "name": "ASA",
+      "official_name": "Agremiação Sportiva Arapiraquense",
+      "city": "Arapiraca",
+      "uf": "AL",
+      "cbf_id": 20108,
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/asa-completa-72-anos-de-historia",
+      "sha256": "dd47abf2d5432e5475593eac980f04de91436559f8dbbbd6b6eb310a4fe76c41",
+      "anchors": [
+        "Agremiação Sportiva Arapiraquense",
+        "Arapiraca"
+      ],
+      "prior_scoped_keys": [
+        "asa"
+      ]
+    }
+  ],
+  "withdrawal": {
+    "club": "Guaratinguetá - SP",
+    "cbf_id": 21791,
+    "outcome": "relegation_confirmed_destination_withdrawal",
+    "destination_games": 0,
+    "replacement": "Ituano - SP",
+    "replacement_games": 6,
+    "rule_note": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1241",
+      "sha256": "5f4ba7a705642d3975359b83b09e0e14229aad17e015477d5e1600e06673f205",
+      "page": 20,
+      "anchor": "Ituano/SP substitui o Guaratinguetá/SP, rebaixado na Série C/2016, que desistiu de disputar a Série D de 2017."
+    }
+  }
+}

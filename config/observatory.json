@@ -1382,6 +1382,58 @@
       "identity_source_ids": [
         "federacao-descenso-2015-caxias"
       ]
+    },
+    {
+      "id": "river_pi",
+      "name": "River",
+      "official_name": "River Atlético Clube",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Teresina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2016-2017-river_pi"
+      ]
+    },
+    {
+      "id": "guaratingueta",
+      "name": "Guaratinguetá",
+      "official_name": "Guaratinguetá Futebol Ltda",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Guaratinguetá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2016-2017-guaratingueta"
+      ]
+    },
+    {
+      "id": "moto_club",
+      "name": "Moto Club",
+      "official_name": "Moto Club de São Luís",
+      "abbreviation": null,
+      "state": "MA",
+      "city": "São Luís",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2016-2017-moto_club"
+      ]
+    },
+    {
+      "id": "asa",
+      "name": "ASA",
+      "official_name": "Agremiação Sportiva Arapiraquense",
+      "abbreviation": null,
+      "state": "AL",
+      "city": "Arapiraca",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2016-2017-asa"
+      ]
     }
   ],
   "competitions": [
@@ -2350,6 +2402,34 @@
       "url": "https://www.fgf.com.br/clubes/20062",
       "publisher": "FGF",
       "note": "Identidade documental para o descenso 2015; sem escudo, associação a homônimo ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2016-2017-river_pi",
+      "url": "https://www.ffp-pi.com.br/noticias/view.php?id=527",
+      "publisher": "FFP",
+      "note": "Identidade documental para descensos 2016–2017; sem escudo, alias global, fusão histórica ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2016-2017-guaratingueta",
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/116/116_636487584946601832.pdf",
+      "publisher": "FPF-SP",
+      "note": "Identidade documental para descensos 2016–2017; sem escudo, alias global, fusão histórica ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2016-2017-moto_club",
+      "url": "https://www.futebolmaranhense.com.br/assets/uploads/164365836054.pdf?v=166693280688#page=2",
+      "publisher": "FMF",
+      "note": "Identidade documental para descensos 2016–2017; sem escudo, alias global, fusão histórica ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2016-2017-asa",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/asa-completa-72-anos-de-historia",
+      "publisher": "CBF",
+      "note": "Identidade documental para descensos 2016–2017; sem escudo, alias global, fusão histórica ou efeito na pontuação pública.",
       "checked_on": "2027-01-01"
     }
   ],

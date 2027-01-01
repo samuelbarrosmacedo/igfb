@@ -1,0 +1,7056 @@
+{
+  "edition": 2017,
+  "competition_id": 12395,
+  "phase_id": 1148,
+  "scope": "reconstrução de placares oficiais, não tabela final originalmente publicada",
+  "regulation": "https://conteudo.cbf.com.br/cdn/201703/20170313185738_0.pdf#page=8",
+  "tie_break_art10": [
+    "vitórias",
+    "saldo",
+    "gols pró",
+    "confronto direto",
+    "vermelhos",
+    "amarelos",
+    "sorteio"
+  ],
+  "ties_remaining_after_first_three": [],
+  "rsssf": {
+    "url": "https://www.rsssf.org/tablesb/braz2017.html",
+    "sha256": "f2de43818316096c47a65a6114346355649a246f439572b7c042fcf153df8a2b",
+    "comparison": "posições e as sete métricas 20/20",
+    "labels": [
+      "América/MG",
+      "Internacional",
+      "Ceará",
+      "Paraná",
+      "Londrina",
+      "Oeste",
+      "Vila Nova",
+      "Brasil de Pelotas",
+      "Juventude",
+      "Boa Esporte",
+      "Paysandu",
+      "Figueirense",
+      "Criciúma",
+      "Goiás",
+      "CRB",
+      "Guarani",
+      "Luverdense",
+      "Santa Cruz",
+      "ABC",
+      "Náutico"
+    ]
+  },
+  "standings": [
+    {
+      "id": 20047,
+      "name": "America",
+      "position": 1,
+      "values": [
+        73,
+        38,
+        20,
+        13,
+        5,
+        46,
+        25
+      ]
+    },
+    {
+      "id": 20011,
+      "name": "Internacional",
+      "position": 2,
+      "values": [
+        71,
+        38,
+        20,
+        11,
+        7,
+        54,
+        26
+      ]
+    },
+    {
+      "id": 20031,
+      "name": "Ceará",
+      "position": 3,
+      "values": [
+        67,
+        38,
+        19,
+        10,
+        9,
+        46,
+        32
+      ]
+    },
+    {
+      "id": 20015,
+      "name": "Parana",
+      "position": 4,
+      "values": [
+        64,
+        38,
+        18,
+        10,
+        10,
+        49,
+        28
+      ]
+    },
+    {
+      "id": 20069,
+      "name": "Londrina",
+      "position": 5,
+      "values": [
+        62,
+        38,
+        18,
+        8,
+        12,
+        56,
+        46
+      ]
+    },
+    {
+      "id": 21853,
+      "name": "Osasco Sporting",
+      "position": 6,
+      "values": [
+        59,
+        38,
+        14,
+        17,
+        7,
+        43,
+        31
+      ]
+    },
+    {
+      "id": 20079,
+      "name": "Vila Nova",
+      "position": 7,
+      "values": [
+        58,
+        38,
+        15,
+        13,
+        10,
+        38,
+        30
+      ]
+    },
+    {
+      "id": 20090,
+      "name": "Brasil",
+      "position": 8,
+      "values": [
+        51,
+        38,
+        15,
+        6,
+        17,
+        43,
+        50
+      ]
+    },
+    {
+      "id": 20027,
+      "name": "Juventude",
+      "position": 9,
+      "values": [
+        51,
+        38,
+        13,
+        12,
+        13,
+        35,
+        38
+      ]
+    },
+    {
+      "id": 21926,
+      "name": "Boa",
+      "position": 10,
+      "values": [
+        50,
+        38,
+        12,
+        14,
+        12,
+        40,
+        42
+      ]
+    },
+    {
+      "id": 20017,
+      "name": "Paysandu",
+      "position": 11,
+      "values": [
+        48,
+        38,
+        13,
+        9,
+        16,
+        41,
+        41
+      ]
+    },
+    {
+      "id": 53853,
+      "name": "Figueirense",
+      "position": 12,
+      "values": [
+        48,
+        38,
+        12,
+        12,
+        14,
+        44,
+        49
+      ]
+    },
+    {
+      "id": 20019,
+      "name": "Criciúma",
+      "position": 13,
+      "values": [
+        48,
+        38,
+        12,
+        12,
+        14,
+        41,
+        46
+      ]
+    },
+    {
+      "id": 20028,
+      "name": "Goiás",
+      "position": 14,
+      "values": [
+        45,
+        38,
+        12,
+        9,
+        17,
+        35,
+        46
+      ]
+    },
+    {
+      "id": 20032,
+      "name": "CRB",
+      "position": 15,
+      "values": [
+        45,
+        38,
+        12,
+        9,
+        17,
+        35,
+        50
+      ]
+    },
+    {
+      "id": 20024,
+      "name": "Guarani",
+      "position": 16,
+      "values": [
+        44,
+        38,
+        11,
+        11,
+        16,
+        36,
+        46
+      ]
+    },
+    {
+      "id": 21725,
+      "name": "Luverdense",
+      "position": 17,
+      "values": [
+        44,
+        38,
+        10,
+        14,
+        14,
+        38,
+        40
+      ]
+    },
+    {
+      "id": 20039,
+      "name": "Santa Cruz",
+      "position": 18,
+      "values": [
+        37,
+        38,
+        8,
+        13,
+        17,
+        43,
+        54
+      ]
+    },
+    {
+      "id": 20042,
+      "name": "Abc F. C.",
+      "position": 19,
+      "values": [
+        34,
+        38,
+        9,
+        7,
+        22,
+        28,
+        49
+      ]
+    },
+    {
+      "id": 20023,
+      "name": "Náutico",
+      "position": 20,
+      "values": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        29,
+        51
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 808624,
+      "number": 1,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808625,
+      "number": 2,
+      "round": 1,
+      "date": "12/05/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808626,
+      "number": 3,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808627,
+      "number": 4,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808628,
+      "number": 5,
+      "round": 1,
+      "date": "12/05/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808629,
+      "number": 6,
+      "round": 1,
+      "date": "12/05/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808630,
+      "number": 7,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808631,
+      "number": 8,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808632,
+      "number": 9,
+      "round": 1,
+      "date": "13/05/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808633,
+      "number": 10,
+      "round": 1,
+      "date": "12/05/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808634,
+      "number": 11,
+      "round": 2,
+      "date": "16/05/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808635,
+      "number": 12,
+      "round": 2,
+      "date": "20/05/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808636,
+      "number": 13,
+      "round": 2,
+      "date": "20/05/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 3
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808637,
+      "number": 14,
+      "round": 2,
+      "date": "19/05/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808638,
+      "number": 15,
+      "round": 2,
+      "date": "20/05/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808639,
+      "number": 16,
+      "round": 2,
+      "date": "16/05/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808640,
+      "number": 17,
+      "round": 2,
+      "date": "19/05/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808641,
+      "number": 18,
+      "round": 2,
+      "date": "19/05/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808642,
+      "number": 19,
+      "round": 2,
+      "date": "20/05/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808643,
+      "number": 20,
+      "round": 2,
+      "date": "20/05/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808644,
+      "number": 21,
+      "round": 3,
+      "date": "27/05/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808645,
+      "number": 22,
+      "round": 3,
+      "date": "27/05/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808646,
+      "number": 23,
+      "round": 3,
+      "date": "26/05/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808647,
+      "number": 24,
+      "round": 3,
+      "date": "26/05/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808648,
+      "number": 25,
+      "round": 3,
+      "date": "23/05/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808649,
+      "number": 26,
+      "round": 3,
+      "date": "27/05/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808650,
+      "number": 27,
+      "round": 3,
+      "date": "27/05/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808651,
+      "number": 28,
+      "round": 3,
+      "date": "26/05/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808652,
+      "number": 29,
+      "round": 3,
+      "date": "27/05/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808653,
+      "number": 30,
+      "round": 3,
+      "date": "23/05/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808654,
+      "number": 31,
+      "round": 4,
+      "date": "02/06/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808655,
+      "number": 32,
+      "round": 4,
+      "date": "03/06/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808656,
+      "number": 33,
+      "round": 4,
+      "date": "30/05/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808657,
+      "number": 34,
+      "round": 4,
+      "date": "03/06/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 3
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808658,
+      "number": 35,
+      "round": 4,
+      "date": "02/06/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808659,
+      "number": 36,
+      "round": 4,
+      "date": "30/05/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808660,
+      "number": 37,
+      "round": 4,
+      "date": "16/05/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808661,
+      "number": 38,
+      "round": 4,
+      "date": "02/06/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808662,
+      "number": 39,
+      "round": 4,
+      "date": "03/06/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808663,
+      "number": 40,
+      "round": 4,
+      "date": "03/06/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808664,
+      "number": 41,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808665,
+      "number": 42,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808666,
+      "number": 43,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808667,
+      "number": 44,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808668,
+      "number": 45,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808669,
+      "number": 46,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808670,
+      "number": 47,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808671,
+      "number": 48,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808672,
+      "number": 49,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808673,
+      "number": 50,
+      "round": 5,
+      "date": "06/06/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808674,
+      "number": 51,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 2
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808675,
+      "number": 52,
+      "round": 6,
+      "date": "09/06/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808676,
+      "number": 53,
+      "round": 6,
+      "date": "09/06/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808677,
+      "number": 54,
+      "round": 6,
+      "date": "09/06/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808678,
+      "number": 55,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808679,
+      "number": 56,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808680,
+      "number": 57,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808681,
+      "number": 58,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808682,
+      "number": 59,
+      "round": 6,
+      "date": "09/06/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808683,
+      "number": 60,
+      "round": 6,
+      "date": "10/06/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 4
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808684,
+      "number": 61,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808685,
+      "number": 62,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808686,
+      "number": 63,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808687,
+      "number": 64,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 4
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808688,
+      "number": 65,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808689,
+      "number": 66,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 3
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808690,
+      "number": 67,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808691,
+      "number": 68,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808692,
+      "number": 69,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 4
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808693,
+      "number": 70,
+      "round": 7,
+      "date": "13/06/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808694,
+      "number": 71,
+      "round": 8,
+      "date": "16/06/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808695,
+      "number": 72,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808696,
+      "number": 73,
+      "round": 8,
+      "date": "16/06/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 3
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808697,
+      "number": 74,
+      "round": 8,
+      "date": "16/06/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808698,
+      "number": 75,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808699,
+      "number": 76,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 3
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808700,
+      "number": 77,
+      "round": 8,
+      "date": "16/06/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808701,
+      "number": 78,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808702,
+      "number": 79,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808703,
+      "number": 80,
+      "round": 8,
+      "date": "17/06/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808704,
+      "number": 81,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808705,
+      "number": 82,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808706,
+      "number": 83,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808707,
+      "number": 84,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808708,
+      "number": 85,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808709,
+      "number": 86,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808710,
+      "number": 87,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808711,
+      "number": 88,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808712,
+      "number": 89,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808713,
+      "number": 90,
+      "round": 9,
+      "date": "20/06/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808714,
+      "number": 91,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 3
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808715,
+      "number": 92,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808716,
+      "number": 93,
+      "round": 10,
+      "date": "23/06/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808717,
+      "number": 94,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808718,
+      "number": 95,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808719,
+      "number": 96,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808720,
+      "number": 97,
+      "round": 10,
+      "date": "24/06/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808721,
+      "number": 98,
+      "round": 10,
+      "date": "23/06/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808722,
+      "number": 99,
+      "round": 10,
+      "date": "23/06/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 3
+      }
+    },
+    {
+      "id": 808723,
+      "number": 100,
+      "round": 10,
+      "date": "23/06/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808724,
+      "number": 101,
+      "round": 11,
+      "date": "01/07/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808725,
+      "number": 102,
+      "round": 11,
+      "date": "30/06/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808726,
+      "number": 103,
+      "round": 11,
+      "date": "27/06/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 3
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808727,
+      "number": 104,
+      "round": 11,
+      "date": "30/06/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808728,
+      "number": 105,
+      "round": 11,
+      "date": "01/07/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808729,
+      "number": 106,
+      "round": 11,
+      "date": "27/06/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 3
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808730,
+      "number": 107,
+      "round": 11,
+      "date": "01/07/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808731,
+      "number": 108,
+      "round": 11,
+      "date": "01/07/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 3
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808732,
+      "number": 109,
+      "round": 11,
+      "date": "30/06/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808733,
+      "number": 110,
+      "round": 11,
+      "date": "01/07/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808734,
+      "number": 111,
+      "round": 12,
+      "date": "04/07/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808735,
+      "number": 112,
+      "round": 12,
+      "date": "07/07/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 3
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808736,
+      "number": 113,
+      "round": 12,
+      "date": "08/07/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808737,
+      "number": 114,
+      "round": 12,
+      "date": "07/07/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 3
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808738,
+      "number": 115,
+      "round": 12,
+      "date": "08/07/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808739,
+      "number": 116,
+      "round": 12,
+      "date": "08/07/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808740,
+      "number": 117,
+      "round": 12,
+      "date": "07/07/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808741,
+      "number": 118,
+      "round": 12,
+      "date": "08/07/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808742,
+      "number": 119,
+      "round": 12,
+      "date": "04/07/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808743,
+      "number": 120,
+      "round": 12,
+      "date": "08/07/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808744,
+      "number": 121,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808745,
+      "number": 122,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808746,
+      "number": 123,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808747,
+      "number": 124,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 3
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808748,
+      "number": 125,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808749,
+      "number": 126,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 3
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808750,
+      "number": 127,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808751,
+      "number": 128,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 2
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808752,
+      "number": 129,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808753,
+      "number": 130,
+      "round": 13,
+      "date": "11/07/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808754,
+      "number": 131,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808755,
+      "number": 132,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808756,
+      "number": 133,
+      "round": 14,
+      "date": "14/07/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808757,
+      "number": 134,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808758,
+      "number": 135,
+      "round": 14,
+      "date": "14/07/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808759,
+      "number": 136,
+      "round": 14,
+      "date": "14/07/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808760,
+      "number": 137,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808761,
+      "number": 138,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808762,
+      "number": 139,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808763,
+      "number": 140,
+      "round": 14,
+      "date": "15/07/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808764,
+      "number": 141,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808765,
+      "number": 142,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808766,
+      "number": 143,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808767,
+      "number": 144,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808768,
+      "number": 145,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808769,
+      "number": 146,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808770,
+      "number": 147,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 4
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808771,
+      "number": 148,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808772,
+      "number": 149,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808773,
+      "number": 150,
+      "round": 15,
+      "date": "18/07/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808774,
+      "number": 151,
+      "round": 16,
+      "date": "21/07/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808775,
+      "number": 152,
+      "round": 16,
+      "date": "21/07/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808776,
+      "number": 153,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808777,
+      "number": 154,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808778,
+      "number": 155,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 3
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808779,
+      "number": 156,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808780,
+      "number": 157,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 808781,
+      "number": 158,
+      "round": 16,
+      "date": "21/07/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 4
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      }
+    },
+    {
+      "id": 808782,
+      "number": 159,
+      "round": 16,
+      "date": "21/07/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 808783,
+      "number": 160,
+      "round": 16,
+      "date": "22/07/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809286,
+      "number": 161,
+      "round": 17,
+      "date": "25/07/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809287,
+      "number": 162,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809288,
+      "number": 163,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809289,
+      "number": 164,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 3
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809290,
+      "number": 165,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809291,
+      "number": 166,
+      "round": 17,
+      "date": "28/07/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809292,
+      "number": 167,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 4
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809293,
+      "number": 168,
+      "round": 17,
+      "date": "29/07/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809294,
+      "number": 169,
+      "round": 17,
+      "date": "28/07/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809295,
+      "number": 170,
+      "round": 17,
+      "date": "25/07/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809296,
+      "number": 171,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 3
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809297,
+      "number": 172,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809298,
+      "number": 173,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809299,
+      "number": 174,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809300,
+      "number": 175,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809301,
+      "number": 176,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809302,
+      "number": 177,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 4
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809303,
+      "number": 178,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 3
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809304,
+      "number": 179,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809305,
+      "number": 180,
+      "round": 18,
+      "date": "01/08/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809306,
+      "number": 181,
+      "round": 19,
+      "date": "05/08/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809307,
+      "number": 182,
+      "round": 19,
+      "date": "04/08/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809308,
+      "number": 183,
+      "round": 19,
+      "date": "04/08/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809309,
+      "number": 184,
+      "round": 19,
+      "date": "04/08/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809310,
+      "number": 185,
+      "round": 19,
+      "date": "05/08/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809311,
+      "number": 186,
+      "round": 19,
+      "date": "05/08/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809312,
+      "number": 187,
+      "round": 19,
+      "date": "07/08/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809313,
+      "number": 188,
+      "round": 19,
+      "date": "05/08/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809314,
+      "number": 189,
+      "round": 19,
+      "date": "05/08/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809315,
+      "number": 190,
+      "round": 19,
+      "date": "04/08/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809510,
+      "number": 191,
+      "round": 20,
+      "date": "08/08/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809511,
+      "number": 192,
+      "round": 20,
+      "date": "08/08/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809512,
+      "number": 193,
+      "round": 20,
+      "date": "11/08/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809513,
+      "number": 194,
+      "round": 20,
+      "date": "11/08/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809514,
+      "number": 195,
+      "round": 20,
+      "date": "11/08/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809515,
+      "number": 196,
+      "round": 20,
+      "date": "12/08/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809516,
+      "number": 197,
+      "round": 20,
+      "date": "12/08/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809517,
+      "number": 198,
+      "round": 20,
+      "date": "12/08/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809518,
+      "number": 199,
+      "round": 20,
+      "date": "12/08/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809519,
+      "number": 200,
+      "round": 20,
+      "date": "12/08/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809520,
+      "number": 201,
+      "round": 21,
+      "date": "15/08/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 4
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809521,
+      "number": 202,
+      "round": 21,
+      "date": "15/08/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809522,
+      "number": 203,
+      "round": 21,
+      "date": "19/08/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809523,
+      "number": 204,
+      "round": 21,
+      "date": "18/08/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809524,
+      "number": 205,
+      "round": 21,
+      "date": "18/08/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809525,
+      "number": 206,
+      "round": 21,
+      "date": "19/08/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809526,
+      "number": 207,
+      "round": 21,
+      "date": "19/08/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809527,
+      "number": 208,
+      "round": 21,
+      "date": "19/08/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 4
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809528,
+      "number": 209,
+      "round": 21,
+      "date": "19/08/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809529,
+      "number": 210,
+      "round": 21,
+      "date": "18/08/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809530,
+      "number": 211,
+      "round": 22,
+      "date": "22/08/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809531,
+      "number": 212,
+      "round": 22,
+      "date": "22/08/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809532,
+      "number": 213,
+      "round": 22,
+      "date": "25/08/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809533,
+      "number": 214,
+      "round": 22,
+      "date": "26/08/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809534,
+      "number": 215,
+      "round": 22,
+      "date": "26/08/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809535,
+      "number": 216,
+      "round": 22,
+      "date": "25/08/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809536,
+      "number": 217,
+      "round": 22,
+      "date": "25/08/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809537,
+      "number": 218,
+      "round": 22,
+      "date": "26/08/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 4
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809538,
+      "number": 219,
+      "round": 22,
+      "date": "26/08/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809539,
+      "number": 220,
+      "round": 22,
+      "date": "26/08/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809540,
+      "number": 221,
+      "round": 23,
+      "date": "04/09/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809541,
+      "number": 222,
+      "round": 23,
+      "date": "06/09/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809542,
+      "number": 223,
+      "round": 23,
+      "date": "06/09/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809543,
+      "number": 224,
+      "round": 23,
+      "date": "08/09/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809544,
+      "number": 225,
+      "round": 23,
+      "date": "08/09/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809545,
+      "number": 226,
+      "round": 23,
+      "date": "09/09/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809546,
+      "number": 227,
+      "round": 23,
+      "date": "09/09/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809547,
+      "number": 228,
+      "round": 23,
+      "date": "09/09/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 3
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809548,
+      "number": 229,
+      "round": 23,
+      "date": "09/09/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809549,
+      "number": 230,
+      "round": 23,
+      "date": "09/09/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809550,
+      "number": 231,
+      "round": 24,
+      "date": "12/09/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809551,
+      "number": 232,
+      "round": 24,
+      "date": "12/09/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809552,
+      "number": 233,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809553,
+      "number": 234,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809554,
+      "number": 235,
+      "round": 24,
+      "date": "15/09/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809555,
+      "number": 236,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809556,
+      "number": 237,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809557,
+      "number": 238,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809558,
+      "number": 239,
+      "round": 24,
+      "date": "16/09/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809559,
+      "number": 240,
+      "round": 24,
+      "date": "15/09/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 3
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809560,
+      "number": 241,
+      "round": 25,
+      "date": "19/09/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809561,
+      "number": 242,
+      "round": 25,
+      "date": "19/09/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 4
+      }
+    },
+    {
+      "id": 809562,
+      "number": 243,
+      "round": 25,
+      "date": "22/09/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809563,
+      "number": 244,
+      "round": 25,
+      "date": "23/09/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809564,
+      "number": 245,
+      "round": 25,
+      "date": "23/09/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809565,
+      "number": 246,
+      "round": 25,
+      "date": "23/09/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809566,
+      "number": 247,
+      "round": 25,
+      "date": "22/09/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809567,
+      "number": 248,
+      "round": 25,
+      "date": "23/09/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809568,
+      "number": 249,
+      "round": 25,
+      "date": "22/09/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809569,
+      "number": 250,
+      "round": 25,
+      "date": "23/09/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809570,
+      "number": 251,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809571,
+      "number": 252,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809572,
+      "number": 253,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809573,
+      "number": 254,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 3
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809574,
+      "number": 255,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 4
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809575,
+      "number": 256,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 3
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809576,
+      "number": 257,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809577,
+      "number": 258,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809578,
+      "number": 259,
+      "round": 26,
+      "date": "27/09/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809579,
+      "number": 260,
+      "round": 26,
+      "date": "26/09/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809580,
+      "number": 261,
+      "round": 27,
+      "date": "29/09/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809581,
+      "number": 262,
+      "round": 27,
+      "date": "29/09/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 4
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809582,
+      "number": 263,
+      "round": 27,
+      "date": "29/09/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809583,
+      "number": 264,
+      "round": 27,
+      "date": "29/09/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809584,
+      "number": 265,
+      "round": 27,
+      "date": "30/09/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809585,
+      "number": 266,
+      "round": 27,
+      "date": "30/09/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809586,
+      "number": 267,
+      "round": 27,
+      "date": "01/10/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809587,
+      "number": 268,
+      "round": 27,
+      "date": "30/09/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809588,
+      "number": 269,
+      "round": 27,
+      "date": "30/09/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809589,
+      "number": 270,
+      "round": 27,
+      "date": "30/09/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809590,
+      "number": 271,
+      "round": 28,
+      "date": "03/10/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809591,
+      "number": 272,
+      "round": 28,
+      "date": "03/10/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809592,
+      "number": 273,
+      "round": 28,
+      "date": "03/10/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809593,
+      "number": 274,
+      "round": 28,
+      "date": "06/10/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809594,
+      "number": 275,
+      "round": 28,
+      "date": "06/10/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809595,
+      "number": 276,
+      "round": 28,
+      "date": "06/10/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809596,
+      "number": 277,
+      "round": 28,
+      "date": "07/10/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809597,
+      "number": 278,
+      "round": 28,
+      "date": "07/10/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 3
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809598,
+      "number": 279,
+      "round": 28,
+      "date": "07/10/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809599,
+      "number": 280,
+      "round": 28,
+      "date": "07/10/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 3
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809600,
+      "number": 281,
+      "round": 29,
+      "date": "09/10/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809601,
+      "number": 282,
+      "round": 29,
+      "date": "13/10/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809602,
+      "number": 283,
+      "round": 29,
+      "date": "13/10/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809603,
+      "number": 284,
+      "round": 29,
+      "date": "13/10/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809604,
+      "number": 285,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809605,
+      "number": 286,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809606,
+      "number": 287,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809607,
+      "number": 288,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809608,
+      "number": 289,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809609,
+      "number": 290,
+      "round": 29,
+      "date": "14/10/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809610,
+      "number": 291,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809611,
+      "number": 292,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809612,
+      "number": 293,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809613,
+      "number": 294,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809614,
+      "number": 295,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809615,
+      "number": 296,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809616,
+      "number": 297,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809617,
+      "number": 298,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809618,
+      "number": 299,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809619,
+      "number": 300,
+      "round": 30,
+      "date": "17/10/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809865,
+      "number": 301,
+      "round": 31,
+      "date": "20/10/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809866,
+      "number": 302,
+      "round": 31,
+      "date": "20/10/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809867,
+      "number": 303,
+      "round": 31,
+      "date": "20/10/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809868,
+      "number": 304,
+      "round": 31,
+      "date": "20/10/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809869,
+      "number": 305,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809870,
+      "number": 306,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809871,
+      "number": 307,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809872,
+      "number": 308,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809873,
+      "number": 309,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809874,
+      "number": 310,
+      "round": 31,
+      "date": "21/10/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809875,
+      "number": 311,
+      "round": 32,
+      "date": "24/10/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809876,
+      "number": 312,
+      "round": 32,
+      "date": "24/10/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809877,
+      "number": 313,
+      "round": 32,
+      "date": "27/10/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 3
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809878,
+      "number": 314,
+      "round": 32,
+      "date": "27/10/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809879,
+      "number": 315,
+      "round": 32,
+      "date": "27/10/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809880,
+      "number": 316,
+      "round": 32,
+      "date": "28/10/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809881,
+      "number": 317,
+      "round": 32,
+      "date": "28/10/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809882,
+      "number": 318,
+      "round": 32,
+      "date": "28/10/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 3
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809883,
+      "number": 319,
+      "round": 32,
+      "date": "28/10/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809884,
+      "number": 320,
+      "round": 32,
+      "date": "28/10/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809885,
+      "number": 321,
+      "round": 33,
+      "date": "31/10/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809886,
+      "number": 322,
+      "round": 33,
+      "date": "04/11/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809887,
+      "number": 323,
+      "round": 33,
+      "date": "03/11/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809888,
+      "number": 324,
+      "round": 33,
+      "date": "03/11/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809889,
+      "number": 325,
+      "round": 33,
+      "date": "03/11/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809890,
+      "number": 326,
+      "round": 33,
+      "date": "04/11/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809891,
+      "number": 327,
+      "round": 33,
+      "date": "04/11/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809892,
+      "number": 328,
+      "round": 33,
+      "date": "31/10/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809893,
+      "number": 329,
+      "round": 33,
+      "date": "04/11/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809894,
+      "number": 330,
+      "round": 33,
+      "date": "03/11/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809895,
+      "number": 331,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809896,
+      "number": 332,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809897,
+      "number": 333,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 2
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809898,
+      "number": 334,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809899,
+      "number": 335,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809900,
+      "number": 336,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 2
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809901,
+      "number": 337,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809902,
+      "number": 338,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809903,
+      "number": 339,
+      "round": 34,
+      "date": "06/11/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 2
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809904,
+      "number": 340,
+      "round": 34,
+      "date": "07/11/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809905,
+      "number": 341,
+      "round": 35,
+      "date": "10/11/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809906,
+      "number": 342,
+      "round": 35,
+      "date": "10/11/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 3
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809907,
+      "number": 343,
+      "round": 35,
+      "date": "10/11/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 2
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809908,
+      "number": 344,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809909,
+      "number": 345,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809910,
+      "number": 346,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809911,
+      "number": 347,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 4
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809912,
+      "number": 348,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 2
+      }
+    },
+    {
+      "id": 809913,
+      "number": 349,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 2
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 3
+      }
+    },
+    {
+      "id": 809914,
+      "number": 350,
+      "round": 35,
+      "date": "11/11/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 2
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809915,
+      "number": 351,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809916,
+      "number": 352,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 0
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809917,
+      "number": 353,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809918,
+      "number": 354,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 1
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809919,
+      "number": 355,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809920,
+      "number": 356,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 3
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809921,
+      "number": 357,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 2
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809922,
+      "number": 358,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      }
+    },
+    {
+      "id": 809923,
+      "number": 359,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 809924,
+      "number": 360,
+      "round": 36,
+      "date": "14/11/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 2
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810095,
+      "number": 361,
+      "round": 37,
+      "date": "17/11/2017",
+      "home": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      },
+      "away": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810096,
+      "number": 362,
+      "round": 37,
+      "date": "17/11/2017",
+      "home": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 0
+      },
+      "away": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810097,
+      "number": 363,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      },
+      "away": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810098,
+      "number": 364,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 0
+      },
+      "away": {
+        "id": 20047,
+        "name": "America",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810099,
+      "number": 365,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 0
+      },
+      "away": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      }
+    },
+    {
+      "id": 810100,
+      "number": 366,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 2
+      },
+      "away": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810101,
+      "number": 367,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 1
+      },
+      "away": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 2
+      }
+    },
+    {
+      "id": 810102,
+      "number": 368,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 2
+      },
+      "away": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810103,
+      "number": 369,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 4
+      },
+      "away": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 2
+      }
+    },
+    {
+      "id": 810104,
+      "number": 370,
+      "round": 37,
+      "date": "18/11/2017",
+      "home": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 1
+      },
+      "away": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810105,
+      "number": 371,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 20031,
+        "name": "Ceará",
+        "goals": 1
+      },
+      "away": {
+        "id": 20042,
+        "name": "Abc F. C.",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810106,
+      "number": 372,
+      "round": 38,
+      "date": "21/11/2017",
+      "home": {
+        "id": 20039,
+        "name": "Santa Cruz",
+        "goals": 5
+      },
+      "away": {
+        "id": 20027,
+        "name": "Juventude",
+        "goals": 2
+      }
+    },
+    {
+      "id": 810107,
+      "number": 373,
+      "round": 38,
+      "date": "24/11/2017",
+      "home": {
+        "id": 53853,
+        "name": "Figueirense",
+        "goals": 1
+      },
+      "away": {
+        "id": 20017,
+        "name": "Paysandu",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810108,
+      "number": 374,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 20079,
+        "name": "Vila Nova",
+        "goals": 0
+      },
+      "away": {
+        "id": 20069,
+        "name": "Londrina",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810109,
+      "number": 375,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 21853,
+        "name": "Osasco Sporting",
+        "goals": 1
+      },
+      "away": {
+        "id": 20028,
+        "name": "Goiás",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810110,
+      "number": 376,
+      "round": 38,
+      "date": "24/11/2017",
+      "home": {
+        "id": 20090,
+        "name": "Brasil",
+        "goals": 3
+      },
+      "away": {
+        "id": 20019,
+        "name": "Criciúma",
+        "goals": 2
+      }
+    },
+    {
+      "id": 810111,
+      "number": 377,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 20015,
+        "name": "Parana",
+        "goals": 1
+      },
+      "away": {
+        "id": 21926,
+        "name": "Boa",
+        "goals": 1
+      }
+    },
+    {
+      "id": 810112,
+      "number": 378,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 20047,
+        "name": "America",
+        "goals": 1
+      },
+      "away": {
+        "id": 20032,
+        "name": "CRB",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810113,
+      "number": 379,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 21725,
+        "name": "Luverdense",
+        "goals": 3
+      },
+      "away": {
+        "id": 20023,
+        "name": "Náutico",
+        "goals": 0
+      }
+    },
+    {
+      "id": 810114,
+      "number": 380,
+      "round": 38,
+      "date": "25/11/2017",
+      "home": {
+        "id": 20011,
+        "name": "Internacional",
+        "goals": 2
+      },
+      "away": {
+        "id": 20024,
+        "name": "Guarani",
+        "goals": 0
+      }
+    }
+  ],
+  "official_sources": [
+    {
+      "round": 1,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/1/fase/1148",
+      "sha256": "70ac93cc04eb724a3521fb4d60209eb4256ed555d39189e02f913fd78267928a",
+      "match_ids": [
+        808633,
+        808628,
+        808629,
+        808625,
+        808626,
+        808624,
+        808630,
+        808631,
+        808627,
+        808632
+      ]
+    },
+    {
+      "round": 2,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/2/fase/1148",
+      "sha256": "42d353f3fd231dbd7b0260294a6e5167c4df86e72a8359860aabd4237bd44ad0",
+      "match_ids": [
+        808639,
+        808634,
+        808640,
+        808637,
+        808641,
+        808642,
+        808638,
+        808635,
+        808636,
+        808643
+      ]
+    },
+    {
+      "round": 3,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/3/fase/1148",
+      "sha256": "1795ff18637fd0795c46b20996eea0d6342ecc72b0e84c84b296589cbb308853",
+      "match_ids": [
+        808653,
+        808648,
+        808646,
+        808651,
+        808647,
+        808644,
+        808645,
+        808652,
+        808650,
+        808649
+      ]
+    },
+    {
+      "round": 4,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/4/fase/1148",
+      "sha256": "0e917920e562e6af332dd7026de91003e3bc82628e919fcd80ae7c30d370b33c",
+      "match_ids": [
+        808660,
+        808656,
+        808659,
+        808661,
+        808658,
+        808654,
+        808655,
+        808657,
+        808662,
+        808663
+      ]
+    },
+    {
+      "round": 5,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/5/fase/1148",
+      "sha256": "4bff73935ce26cf3088c153ddb76eccfa34ee6c9c3d69c171e6110f14f8f5462",
+      "match_ids": [
+        808664,
+        808668,
+        808669,
+        808670,
+        808665,
+        808666,
+        808667,
+        808671,
+        808672,
+        808673
+      ]
+    },
+    {
+      "round": 6,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/6/fase/1148",
+      "sha256": "58702b1b9a6557b61584e26bba8668b3fa2caabda4e1495564372f193bfe8921",
+      "match_ids": [
+        808676,
+        808677,
+        808675,
+        808682,
+        808683,
+        808679,
+        808680,
+        808681,
+        808674,
+        808678
+      ]
+    },
+    {
+      "round": 7,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/7/fase/1148",
+      "sha256": "9d8993e0a7febe4bd24ee60e044f67869818bdd6e5638cd9b4f3deecdf5411c8",
+      "match_ids": [
+        808685,
+        808688,
+        808690,
+        808693,
+        808689,
+        808686,
+        808687,
+        808684,
+        808691,
+        808692
+      ]
+    },
+    {
+      "round": 8,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/8/fase/1148",
+      "sha256": "534631698694fe3509a38f39587ea3ffcf2cd6b4be75dc65e8c8530f494dd27f",
+      "match_ids": [
+        808696,
+        808694,
+        808700,
+        808697,
+        808695,
+        808701,
+        808702,
+        808703,
+        808699,
+        808698
+      ]
+    },
+    {
+      "round": 9,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/9/fase/1148",
+      "sha256": "b8560fc5eb9ab8a4f6d39cee2883b7ac38778af47a840a5c4e2890b70d72df38",
+      "match_ids": [
+        808705,
+        808709,
+        808711,
+        808712,
+        808710,
+        808706,
+        808704,
+        808707,
+        808708,
+        808713
+      ]
+    },
+    {
+      "round": 10,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/10/fase/1148",
+      "sha256": "d00d5d032b373ebf63442763e810b3fa9eabecd1c461c8aff95acd28e548a07f",
+      "match_ids": [
+        808723,
+        808721,
+        808722,
+        808716,
+        808717,
+        808714,
+        808715,
+        808719,
+        808720,
+        808718
+      ]
+    },
+    {
+      "round": 11,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/11/fase/1148",
+      "sha256": "550350fd0527dab54d4088fd9dd560e627ece2067577562beb47822e0bb4c18a",
+      "match_ids": [
+        808729,
+        808726,
+        808732,
+        808727,
+        808725,
+        808728,
+        808733,
+        808730,
+        808731,
+        808724
+      ]
+    },
+    {
+      "round": 12,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/12/fase/1148",
+      "sha256": "17964e5b5b0c071d1c0d5c24056b8ba4cea9ba2f2464ca58c0d9f7145430d2c1",
+      "match_ids": [
+        808742,
+        808734,
+        808735,
+        808737,
+        808740,
+        808743,
+        808736,
+        808738,
+        808739,
+        808741
+      ]
+    },
+    {
+      "round": 13,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/13/fase/1148",
+      "sha256": "514ffe9917d04e58ee9efa3b701baed77815252873d67de1d1b30173c95c489c",
+      "match_ids": [
+        808746,
+        808749,
+        808750,
+        808751,
+        808747,
+        808748,
+        808744,
+        808745,
+        808752,
+        808753
+      ]
+    },
+    {
+      "round": 14,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/14/fase/1148",
+      "sha256": "bc599e341489fc47b07ed9e41b17df622fd47d1e6c6efa5ce0e5af7f9b0e5d8e",
+      "match_ids": [
+        808759,
+        808758,
+        808756,
+        808757,
+        808755,
+        808761,
+        808763,
+        808760,
+        808754,
+        808762
+      ]
+    },
+    {
+      "round": 15,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/15/fase/1148",
+      "sha256": "defb7d180895822730890eaed84ef5f29cf0f6164f44f6c3706969fe64bd894e",
+      "match_ids": [
+        808766,
+        808769,
+        808770,
+        808772,
+        808767,
+        808768,
+        808764,
+        808765,
+        808773,
+        808771
+      ]
+    },
+    {
+      "round": 16,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/16/fase/1148",
+      "sha256": "073ef90291f639bae04e95d314b6bd04e8c5fdab73cfb37901d769c03465be8c",
+      "match_ids": [
+        808781,
+        808782,
+        808775,
+        808774,
+        808780,
+        808776,
+        808777,
+        808778,
+        808779,
+        808783
+      ]
+    },
+    {
+      "round": 17,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/17/fase/1148",
+      "sha256": "e6f0e192f8763e54eb2d9dc5e5b9c013d00ab8c8a61a3a38602c8e36788edf63",
+      "match_ids": [
+        809286,
+        809295,
+        809291,
+        809294,
+        809292,
+        809288,
+        809289,
+        809290,
+        809287,
+        809293
+      ]
+    },
+    {
+      "round": 18,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/18/fase/1148",
+      "sha256": "4d1f05152d70a8f09ed46e61a7c05070bf08b6486e8f2b3b816e2de5dd5f8aa0",
+      "match_ids": [
+        809298,
+        809301,
+        809302,
+        809303,
+        809299,
+        809300,
+        809297,
+        809296,
+        809304,
+        809305
+      ]
+    },
+    {
+      "round": 19,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/19/fase/1148",
+      "sha256": "61a51db67e1dae86c913cdb90ff2596ee5087ce8905e293c793b7ff66cdd9343",
+      "match_ids": [
+        809308,
+        809309,
+        809307,
+        809315,
+        809306,
+        809310,
+        809311,
+        809313,
+        809314,
+        809312
+      ]
+    },
+    {
+      "round": 20,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/20/fase/1148",
+      "sha256": "9cf91c5a94440968c0579d1897d5296032223cb58652fb6690295f3d3cac2e76",
+      "match_ids": [
+        809510,
+        809511,
+        809512,
+        809513,
+        809514,
+        809515,
+        809516,
+        809517,
+        809518,
+        809519
+      ]
+    },
+    {
+      "round": 21,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/21/fase/1148",
+      "sha256": "3ce1fcbb1123cffd32ee1d4911f6b3e9ddbfbe69c13c73c5c691af2a52303f6d",
+      "match_ids": [
+        809520,
+        809521,
+        809529,
+        809523,
+        809524,
+        809525,
+        809526,
+        809527,
+        809528,
+        809522
+      ]
+    },
+    {
+      "round": 22,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/22/fase/1148",
+      "sha256": "693c6679b92a8916069e7fb8d58fbf196d1a8ddfa43c1d8d2e945f8e56a6fa2a",
+      "match_ids": [
+        809530,
+        809531,
+        809536,
+        809532,
+        809535,
+        809539,
+        809537,
+        809533,
+        809534,
+        809538
+      ]
+    },
+    {
+      "round": 23,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/23/fase/1148",
+      "sha256": "e0e644538585fb4fcf9a324b030a4ae7c1e5ee283be75db80a6c59ebad302fdf",
+      "match_ids": [
+        809540,
+        809541,
+        809542,
+        809543,
+        809544,
+        809545,
+        809546,
+        809547,
+        809548,
+        809549
+      ]
+    },
+    {
+      "round": 24,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/24/fase/1148",
+      "sha256": "7e6ce934c94d6f33f9d284254739b93acbbc341446b2bf47cd9bfdc4fac736d6",
+      "match_ids": [
+        809550,
+        809551,
+        809559,
+        809554,
+        809555,
+        809556,
+        809557,
+        809558,
+        809553,
+        809552
+      ]
+    },
+    {
+      "round": 25,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/25/fase/1148",
+      "sha256": "166f55a13760773c881343f3e11f7371d2bc4abb943330ce3edfd098304827f4",
+      "match_ids": [
+        809560,
+        809561,
+        809562,
+        809566,
+        809568,
+        809567,
+        809563,
+        809564,
+        809565,
+        809569
+      ]
+    },
+    {
+      "round": 26,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/26/fase/1148",
+      "sha256": "d37c7dc85100e8cb918d936c960a9903ec6ee686bba3d58aa0f6ed8d3293ea2a",
+      "match_ids": [
+        809570,
+        809571,
+        809572,
+        809573,
+        809574,
+        809575,
+        809576,
+        809577,
+        809579,
+        809578
+      ]
+    },
+    {
+      "round": 27,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/27/fase/1148",
+      "sha256": "3f0c34b5c88fe9d11dd32397abfed23c2c427ada785420407a28775619006614",
+      "match_ids": [
+        809580,
+        809581,
+        809582,
+        809583,
+        809584,
+        809585,
+        809587,
+        809588,
+        809589,
+        809586
+      ]
+    },
+    {
+      "round": 28,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/28/fase/1148",
+      "sha256": "d3cc3e7b07efbf5447ed8fb055c8200efc5047f82a02dd1580877f79e7bc122a",
+      "match_ids": [
+        809590,
+        809591,
+        809592,
+        809593,
+        809595,
+        809594,
+        809596,
+        809597,
+        809598,
+        809599
+      ]
+    },
+    {
+      "round": 29,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/29/fase/1148",
+      "sha256": "3f20b6092e62bd864825c701c5e2636758c3396ae57d4d298b35bba9248a9d2f",
+      "match_ids": [
+        809600,
+        809601,
+        809602,
+        809603,
+        809604,
+        809606,
+        809607,
+        809608,
+        809609,
+        809605
+      ]
+    },
+    {
+      "round": 30,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/30/fase/1148",
+      "sha256": "d68266b2cac6b8a7cfd77f4701cca2a80f7def52bf4f11f331aff08c394f2846",
+      "match_ids": [
+        809610,
+        809611,
+        809612,
+        809613,
+        809614,
+        809615,
+        809616,
+        809617,
+        809618,
+        809619
+      ]
+    },
+    {
+      "round": 31,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/31/fase/1148",
+      "sha256": "6915c9c9b541565297415472570770c8a0790129c35a64c53ae71e2dc67040b8",
+      "match_ids": [
+        809865,
+        809866,
+        809867,
+        809868,
+        809869,
+        809870,
+        809871,
+        809872,
+        809873,
+        809874
+      ]
+    },
+    {
+      "round": 32,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/32/fase/1148",
+      "sha256": "f97fa07a784704b0bb6fa66a58a2249884942bd8a8562321082dfe0b3c723479",
+      "match_ids": [
+        809875,
+        809876,
+        809877,
+        809878,
+        809879,
+        809880,
+        809881,
+        809882,
+        809883,
+        809884
+      ]
+    },
+    {
+      "round": 33,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/33/fase/1148",
+      "sha256": "38fb7c01cee8041226d7fd289c0e296a9c2054150db94bd6c06a5c2f75adf535",
+      "match_ids": [
+        809885,
+        809892,
+        809887,
+        809894,
+        809888,
+        809889,
+        809886,
+        809893,
+        809890,
+        809891
+      ]
+    },
+    {
+      "round": 34,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/34/fase/1148",
+      "sha256": "4bfe869a96cce1afe6dbd82a5f1013dc0c4832ec0a8f1a536fd9415c2034ae22",
+      "match_ids": [
+        809903,
+        809902,
+        809896,
+        809897,
+        809898,
+        809899,
+        809900,
+        809901,
+        809895,
+        809904
+      ]
+    },
+    {
+      "round": 35,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/35/fase/1148",
+      "sha256": "61af8faf0ea67229fe8cd7ded7a459d713e2131697819e2d9f15fcfd4fdde304",
+      "match_ids": [
+        809905,
+        809906,
+        809907,
+        809908,
+        809909,
+        809910,
+        809911,
+        809912,
+        809913,
+        809914
+      ]
+    },
+    {
+      "round": 36,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/36/fase/1148",
+      "sha256": "cf938980856f1ac5ff488fdc9d01cbd3a9741ebfb81d434d65f3401c9bdfd39d",
+      "match_ids": [
+        809916,
+        809917,
+        809918,
+        809919,
+        809920,
+        809921,
+        809922,
+        809923,
+        809924,
+        809915
+      ]
+    },
+    {
+      "round": 37,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/37/fase/1148",
+      "sha256": "e4162a0e578ab2a3c69be8ea1f9668bb48c5a91d83dadefb44dfcc9b1d445e36",
+      "match_ids": [
+        810095,
+        810096,
+        810098,
+        810099,
+        810100,
+        810101,
+        810102,
+        810103,
+        810097,
+        810104
+      ]
+    },
+    {
+      "round": 38,
+      "url": "https://www.cbf.com.br/api/cbf/jogos/campeonato/12395/rodada/38/fase/1148",
+      "sha256": "f7442fb2e9faf62b2be9932a8cb0259b240bd2c1b7ffa457862cdc502a0e875b",
+      "match_ids": [
+        810106,
+        810110,
+        810107,
+        810108,
+        810109,
+        810111,
+        810112,
+        810113,
+        810114,
+        810105
+      ]
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "scope": "Destination confirmations only for 2016–17; no approval or data import",
+  "c2017": {
+    "source": {
+      "file": "classificacao-c2017-20170922233035.html",
+      "archive_url": "https://web.archive.org/web/20170922233035id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/classificacao/2017?fase=1149",
+      "sha256": "d6de144308ddee5f59fcbce110bd11a381e8b273afcffa782d73351312005498",
+      "timestamp": "20170922233035"
+    },
+    "rows": [
+      {
+        "group": "A",
+        "position": 1,
+        "club_uf": "Sampaio Correa - MA",
+        "values": [
+          32,
+          18,
+          9,
+          5,
+          4,
+          24,
+          20
+        ]
+      },
+      {
+        "group": "B",
+        "position": 2,
+        "club_uf": "Tupi - MG",
+        "values": [
+          28,
+          18,
+          7,
+          7,
+          4,
+          21,
+          18
+        ]
+      },
+      {
+        "group": "B",
+        "position": 5,
+        "club_uf": "Joinville - SC",
+        "values": [
+          25,
+          18,
+          6,
+          7,
+          5,
+          28,
+          23
+        ]
+      },
+      {
+        "group": "B",
+        "position": 8,
+        "club_uf": "Bragantino - SP",
+        "values": [
+          21,
+          18,
+          4,
+          9,
+          5,
+          16,
+          19
+        ]
+      }
+    ]
+  },
+  "d2017": {
+    "source": "https://web.archive.org/web/20170903134928id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-d/tabela/2017",
+    "sha256": "1ca1b601fb744b4e8f99373cc8e8d426f7127dbeb86f9a520a9329e4dc7b2b2d",
+    "games": {
+      "america_rn": [
+        {
+          "number": 17,
+          "group": "GRUPO A09",
+          "round": 1,
+          "date": "21/05/2017",
+          "home": "América de Natal - RN",
+          "away": "Murici - AL",
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "number": 61,
+          "group": "GRUPO A09",
+          "round": 2,
+          "date": "28/05/2017",
+          "home": "Sergipe - SE",
+          "away": "América de Natal - RN",
+          "score": [
+            0,
+            2
+          ]
+        },
+        {
+          "number": 90,
+          "group": "GRUPO A09",
+          "round": 3,
+          "date": "05/06/2017",
+          "home": "América de Natal - RN",
+          "away": "Jacobina Ec - BA",
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "number": 127,
+          "group": "GRUPO A09",
+          "round": 4,
+          "date": "11/06/2017",
+          "home": "Jacobina Ec - BA",
+          "away": "América de Natal - RN",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 159,
+          "group": "GRUPO A09",
+          "round": 5,
+          "date": "18/06/2017",
+          "home": "América de Natal - RN",
+          "away": "Sergipe - SE",
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "number": 187,
+          "group": "GRUPO A09",
+          "round": 6,
+          "date": "25/06/2017",
+          "home": "Murici - AL",
+          "away": "América de Natal - RN",
+          "score": [
+            0,
+            2
+          ]
+        }
+      ],
+      "river_pi": [
+        {
+          "number": 9,
+          "group": "GRUPO A05",
+          "round": 1,
+          "date": "21/05/2017",
+          "home": "Ríver - PI",
+          "away": "Guarany de Sobral - CE",
+          "score": [
+            1,
+            2
+          ]
+        },
+        {
+          "number": 53,
+          "group": "GRUPO A05",
+          "round": 2,
+          "date": "28/05/2017",
+          "home": "Maranhão - MA",
+          "away": "Ríver - PI",
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "number": 83,
+          "group": "GRUPO A05",
+          "round": 3,
+          "date": "04/06/2017",
+          "home": "Potiguar - RN",
+          "away": "Ríver - PI",
+          "score": [
+            0,
+            2
+          ]
+        },
+        {
+          "number": 120,
+          "group": "GRUPO A05",
+          "round": 4,
+          "date": "11/06/2017",
+          "home": "Ríver - PI",
+          "away": "Potiguar - RN",
+          "score": [
+            2,
+            1
+          ]
+        },
+        {
+          "number": 151,
+          "group": "GRUPO A05",
+          "round": 5,
+          "date": "18/06/2017",
+          "home": "Ríver - PI",
+          "away": "Maranhão - MA",
+          "score": [
+            2,
+            1
+          ]
+        },
+        {
+          "number": 180,
+          "group": "GRUPO A05",
+          "round": 6,
+          "date": "25/06/2017",
+          "home": "Guarany de Sobral - CE",
+          "away": "Ríver - PI",
+          "score": [
+            2,
+            1
+          ]
+        }
+      ],
+      "portuguesa": [
+        {
+          "number": 25,
+          "group": "GRUPO A13",
+          "round": 1,
+          "date": "21/05/2017",
+          "home": "Portuguesa - SP",
+          "away": "Desportiva - ES",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 39,
+          "group": "GRUPO A13",
+          "round": 2,
+          "date": "27/05/2017",
+          "home": "Bangu - RJ",
+          "away": "Portuguesa - SP",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "number": 96,
+          "group": "GRUPO A13",
+          "round": 3,
+          "date": "04/06/2017",
+          "home": "Villa Nova A.c. - MG",
+          "away": "Portuguesa - SP",
+          "score": [
+            2,
+            1
+          ]
+        },
+        {
+          "number": 110,
+          "group": "GRUPO A13",
+          "round": 4,
+          "date": "09/06/2017",
+          "home": "Portuguesa - SP",
+          "away": "Villa Nova A.c. - MG",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 164,
+          "group": "GRUPO A13",
+          "round": 5,
+          "date": "17/06/2017",
+          "home": "Portuguesa - SP",
+          "away": "Bangu - RJ",
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "number": 196,
+          "group": "GRUPO A13",
+          "round": 6,
+          "date": "25/06/2017",
+          "home": "Desportiva - ES",
+          "away": "Portuguesa - SP",
+          "score": [
+            1,
+            0
+          ]
+        }
+      ],
+      "guaratingueta": [],
+      "ituano": [
+        {
+          "number": 32,
+          "group": "GRUPO A17",
+          "round": 1,
+          "date": "21/05/2017",
+          "home": "Ituano - SP",
+          "away": "São José - RS",
+          "score": [
+            2,
+            1
+          ]
+        },
+        {
+          "number": 68,
+          "group": "GRUPO A17",
+          "round": 2,
+          "date": "28/05/2017",
+          "home": "Pstc - PR",
+          "away": "Ituano - SP",
+          "score": [
+            2,
+            1
+          ]
+        },
+        {
+          "number": 75,
+          "group": "GRUPO A17",
+          "round": 3,
+          "date": "04/06/2017",
+          "home": "Metropolitano - SC",
+          "away": "Ituano - SP",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "number": 112,
+          "group": "GRUPO A17",
+          "round": 4,
+          "date": "10/06/2017",
+          "home": "Ituano - SP",
+          "away": "Metropolitano - SC",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 143,
+          "group": "GRUPO A17",
+          "round": 5,
+          "date": "17/06/2017",
+          "home": "Ituano - SP",
+          "away": "Pstc - PR",
+          "score": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": 204,
+          "group": "GRUPO A17",
+          "round": 6,
+          "date": "25/06/2017",
+          "home": "São José - RS",
+          "away": "Ituano - SP",
+          "score": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "exception": "Guaratinguetá relegated, withdrew; Ituano substitution not descent, REC D2017 p.20 note"
+  },
+  "c2018": {
+    "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2018/1222",
+    "sha256": "2811e06c6180abe3c12e1a591c48c75137670b471548fbd6216e4ea7bcdb22e4",
+    "rows": [
+      {
+        "row": [
+          "10Náutico",
+          "31",
+          "18",
+          "9",
+          "4",
+          "5",
+          "26",
+          "22",
+          "4"
+        ],
+        "links": [
+          "/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2018/1222/20023"
+        ]
+      },
+      {
+        "row": [
+          "30Santa Cruz",
+          "28",
+          "18",
+          "7",
+          "7",
+          "4",
+          "22",
+          "13",
+          "9"
+        ],
+        "links": [
+          "/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2018/1222/20039"
+        ]
+      },
+      {
+        "row": [
+          "8-1Abc",
+          "21",
+          "18",
+          "6",
+          "3",
+          "9",
+          "18",
+          "24",
+          "-6"
+        ],
+        "links": [
+          "/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2018/1222/20042"
+        ]
+      },
+      {
+        "row": [
+          "50Luverdense",
+          "24",
+          "18",
+          "7",
+          "3",
+          "8",
+          "27",
+          "25",
+          "2"
+        ],
+        "links": [
+          "/futebol-brasileiro/times/campeonato-brasileiro/serie-c/2018/1222/21725"
+        ]
+      }
+    ]
+  },
+  "d2018": [
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/moto-club-x-associacao-sportiva-sociedade-unida/811142",
+      "sha256": "96484d650bbbfd2116283123ef1da2730ca0c42debb0ccd00c782686218aa048",
+      "match_id": 811142,
+      "round": 6,
+      "number": 179,
+      "teams": [
+        [
+          20029,
+          "Moto Club"
+        ],
+        [
+          21819,
+          "Associacao Sportiva Sociedade Unida"
+        ]
+      ],
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/sparta-x-moto-club/811109",
+      "sha256": "bdbe18665f3b4288ba67714c7001ea32a63064efe99aed6d34c2835012e523cd",
+      "match_id": 811109,
+      "round": 5,
+      "number": 146,
+      "teams": [
+        [
+          40381,
+          "Sparta"
+        ],
+        [
+          20029,
+          "Moto Club"
+        ]
+      ],
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/altos-x-moto-club/811076",
+      "sha256": "0eb120667cb425214efcc0e1f0b10d8d57e1afa51e691e8024d563e7b4a1fd86",
+      "match_id": 811076,
+      "round": 4,
+      "number": 113,
+      "teams": [
+        [
+          53914,
+          "Altos"
+        ],
+        [
+          20029,
+          "Moto Club"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/moto-club-x-altos/811042",
+      "sha256": "42f067500aabfc33609358ad9aa8bac3c9980393ac968c292076fb4db745152d",
+      "match_id": 811042,
+      "round": 3,
+      "number": 79,
+      "teams": [
+        [
+          20029,
+          "Moto Club"
+        ],
+        [
+          53914,
+          "Altos"
+        ]
+      ],
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/moto-club-x-sparta/810935",
+      "sha256": "bb1a36b83e6373fb45aa21b7d9f7976e93e68e7d6b8f23f6814bd7bcce9233d7",
+      "match_id": 810935,
+      "round": 2,
+      "number": 46,
+      "teams": [
+        [
+          20029,
+          "Moto Club"
+        ],
+        [
+          40381,
+          "Sparta"
+        ]
+      ],
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "club": "Moto Club",
+      "cbf_id": 20029,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/associacao-sportiva-sociedade-unida-x-moto-club/810893",
+      "sha256": "a436f07546b6a364422c3d704c18185860eb6a8927ea5e7d627801850680a72f",
+      "match_id": 810893,
+      "round": 1,
+      "number": 28,
+      "teams": [
+        [
+          21819,
+          "Associacao Sportiva Sociedade Unida"
+        ],
+        [
+          20029,
+          "Moto Club"
+        ]
+      ],
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/asa-x-sergipe/811146",
+      "sha256": "2f77fa7612e2184ae406bae5dd11cc9e8cf8a91b6c1155f66fc921a80777e157",
+      "match_id": 811146,
+      "round": 6,
+      "number": 183,
+      "teams": [
+        [
+          20108,
+          "Asa"
+        ],
+        [
+          20034,
+          "Sergipe"
+        ]
+      ],
+      "score": [
+        2,
+        4
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/jacuipense-x-asa/811111",
+      "sha256": "2ae69642fcf64dfc5663572506e66f867ea6c24c4caef647aac6c1cafd51097e",
+      "match_id": 811111,
+      "round": 5,
+      "number": 148,
+      "teams": [
+        [
+          35152,
+          "Jacuipense"
+        ],
+        [
+          20108,
+          "Asa"
+        ]
+      ],
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/central-de-caruaru-x-asa/811079",
+      "sha256": "80dc99a84160c35b93d914477fdde9003224f383fbb82afa6c69bbfcc33be046",
+      "match_id": 811079,
+      "round": 4,
+      "number": 116,
+      "teams": [
+        [
+          20112,
+          "Central de Caruaru"
+        ],
+        [
+          20108,
+          "Asa"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/asa-x-central-de-caruaru/811044",
+      "sha256": "d88788fb56ad9e3bebea321da5c9e49ff51abaa9b5b6cb1911d15cfd961695da",
+      "match_id": 811044,
+      "round": 3,
+      "number": 81,
+      "teams": [
+        [
+          20108,
+          "Asa"
+        ],
+        [
+          20112,
+          "Central de Caruaru"
+        ]
+      ],
+      "score": [
+        3,
+        3
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/asa-x-jacuipense/810938",
+      "sha256": "092eec33cce41343693c63d2a93ea7d9a5fea8e2885f45806db27e95ed5dda00",
+      "match_id": 810938,
+      "round": 2,
+      "number": 49,
+      "teams": [
+        [
+          20108,
+          "Asa"
+        ],
+        [
+          35152,
+          "Jacuipense"
+        ]
+      ],
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "club": "ASA",
+      "cbf_id": 20108,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/sergipe-x-asa/810869",
+      "sha256": "2d438e6f7b6bdd43214541fefcee4434c24b7c8bcc886335c3b455d8f77a2718",
+      "match_id": 810869,
+      "round": 1,
+      "number": 4,
+      "teams": [
+        [
+          20034,
+          "Sergipe"
+        ],
+        [
+          20108,
+          "Asa"
+        ]
+      ],
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/macae-x-itumbiara/811157",
+      "sha256": "e68c79e14dc28d0fb59bdf534278c01b2589cbbc3ee062d519274d64eadb2e5b",
+      "match_id": 811157,
+      "round": 6,
+      "number": 194,
+      "teams": [
+        [
+          20804,
+          "Macae"
+        ],
+        [
+          20109,
+          "Itumbiara"
+        ]
+      ],
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/rive-ac-x-macae/811118",
+      "sha256": "aecec2e3977eaace0f9761aaf6efd825aae1d73779db74829a485eacaa88303f",
+      "match_id": 811118,
+      "round": 5,
+      "number": 155,
+      "teams": [
+        [
+          21871,
+          "Rive AC"
+        ],
+        [
+          20804,
+          "Macae"
+        ]
+      ],
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/macae-x-urt/811085",
+      "sha256": "981114a27b1be1a4944ce4468e04211783dbdb994b4d8118d4a618c95425c8d1",
+      "match_id": 811085,
+      "round": 4,
+      "number": 122,
+      "teams": [
+        [
+          20804,
+          "Macae"
+        ],
+        [
+          20359,
+          "URT"
+        ]
+      ],
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/urt-x-macae/811050",
+      "sha256": "6ab300e1237eff062734216170fae7e5ed3ea7bc70381ae2fd0a3f5fe0295bc7",
+      "match_id": 811050,
+      "round": 3,
+      "number": 87,
+      "teams": [
+        [
+          20359,
+          "URT"
+        ],
+        [
+          20804,
+          "Macae"
+        ]
+      ],
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/macae-x-rive-ac/810945",
+      "sha256": "ecced4c69bb89dbcb09b73e8e962d1c59fbcbf08b6e7f599c2c61f1f456299dd",
+      "match_id": 810945,
+      "round": 2,
+      "number": 56,
+      "teams": [
+        [
+          20804,
+          "Macae"
+        ],
+        [
+          21871,
+          "Rive AC"
+        ]
+      ],
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "club": "Macaé",
+      "cbf_id": 20804,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/itumbiara-x-macae/810884",
+      "sha256": "09130a1126e43ca03d86d041394b29744abf133d3005fe8c53c214eb3e8e2155",
+      "match_id": 810884,
+      "round": 1,
+      "number": 19,
+      "teams": [
+        [
+          20109,
+          "Itumbiara"
+        ],
+        [
+          20804,
+          "Macae"
+        ]
+      ],
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/mogi-mirim-x-prudentopolis/811166",
+      "sha256": "16952991b08b0c7c0c694c8d6c80731e8ff6c3df1849c25c559d06a96c7f332b",
+      "match_id": 811166,
+      "round": 6,
+      "number": 203,
+      "teams": [
+        [
+          20221,
+          "Mogi Mirim"
+        ],
+        [
+          38265,
+          "Prudentópolis"
+        ]
+      ],
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/sao-jose-x-mogi-mirim/811124",
+      "sha256": "054f0977ab2dbfd502cc462ad732e1a47457cdfa6f8fe1ae49f06aeab6d7108c",
+      "match_id": 811124,
+      "round": 5,
+      "number": 161,
+      "teams": [
+        [
+          20319,
+          "São José"
+        ],
+        [
+          20221,
+          "Mogi Mirim"
+        ]
+      ],
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/brusque-x-mogi-mirim/811093",
+      "sha256": "a476bfe60c9d38b32d716c42aa33e2ba8bc96de860b1e9203dc704180a9395ea",
+      "match_id": 811093,
+      "round": 4,
+      "number": 130,
+      "teams": [
+        [
+          20233,
+          "Brusque"
+        ],
+        [
+          20221,
+          "Mogi Mirim"
+        ]
+      ],
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/mogi-mirim-x-brusque/811056",
+      "sha256": "3e9f2ce7ee48dbadbf398c6dafa589faa54b24b09c1840c280456f89962c46ce",
+      "match_id": 811056,
+      "round": 3,
+      "number": 93,
+      "teams": [
+        [
+          20221,
+          "Mogi Mirim"
+        ],
+        [
+          20233,
+          "Brusque"
+        ]
+      ],
+      "score": [
+        1,
+        5
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/mogi-mirim-x-sao-jose/810951",
+      "sha256": "206331f7618285a741b999092be4394b54103473525cbccaf2a49a235973557c",
+      "match_id": 810951,
+      "round": 2,
+      "number": 62,
+      "teams": [
+        [
+          20221,
+          "Mogi Mirim"
+        ],
+        [
+          20319,
+          "São José"
+        ]
+      ],
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "club": "Mogi Mirim",
+      "cbf_id": 20221,
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2018/prudentopolis-x-mogi-mirim/810890",
+      "sha256": "0967c2cfac5ba983d4755e7fe655e3e31f6fc21a766d9c7cc447504784a4bd4e",
+      "match_id": 810890,
+      "round": 1,
+      "number": 25,
+      "teams": [
+        [
+          38265,
+          "Prudentópolis"
+        ],
+        [
+          20221,
+          "Mogi Mirim"
+        ]
+      ],
+      "score": [
+        2,
+        0
+      ]
+    }
+  ]
+}
