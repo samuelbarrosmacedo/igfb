@@ -1,0 +1,93 @@
+{
+  "year": 1991,
+  "scope": "candidate_only",
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "source_sha256": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+  "sources": {
+    "rsssf": "https://www.rsssfbrasil.com/tablesae/br1991.htm",
+    "spfc": "https://www.saopaulofc.net/a-conquista-do-campeonato-brasileiro-de-1991-2/",
+    "galo": "https://centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro_1991",
+    "placar": "https://www.spfcpedia.com.br/ebooks/site/placar_1305a_guia-do-brasileiro-2007.pdf#page=18",
+    "flu_bota": "https://www.netflu.com.br/fluminense-e-botafogo-se-enfrentarao-pela-353a-vez/",
+    "jornal": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1991/02/DIARIO_DA_MANHA_1991_02_02.pdf#page=9"
+  },
+  "candidates": [
+    {
+      "club_id": "atletico_mg",
+      "state": "MG",
+      "position": 3,
+      "first_phase_reconstructed": {
+        "j": 19,
+        "w": 8,
+        "d": 8,
+        "l": 3,
+        "gf": 29,
+        "ga": 19,
+        "p": 24
+      },
+      "first_phase_table_discrepancy": {
+        "gf": 1
+      },
+      "semifinals": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "final": {
+        "j": 21,
+        "w": 8,
+        "d": 10,
+        "l": 3,
+        "gf": 30,
+        "ga": 20,
+        "p": 26
+      }
+    },
+    {
+      "club_id": "fluminense",
+      "state": "RJ",
+      "position": 4,
+      "first_phase_reconstructed": {
+        "j": 19,
+        "w": 10,
+        "d": 4,
+        "l": 5,
+        "gf": 28,
+        "ga": 19,
+        "p": 24
+      },
+      "first_phase_table_discrepancy": {},
+      "semifinals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "final": {
+        "j": 21,
+        "w": 10,
+        "d": 5,
+        "l": 6,
+        "gf": 29,
+        "ga": 21,
+        "p": 25
+      }
+    }
+  ],
+  "limitations": [
+    "CBF: classificação/regulamento original ausente",
+    "RSSSF cita Placar [pla]; independência não presumida",
+    "Atlético-MG: tabela inicial 28 GP, jogos somam 29, tabela final SPFC/RSSSF 30; tabela Galo Digital 29 GP. Causa documental não estabelecida.",
+    "Fluminense: 1–0 administrativo contra Botafogo, sem gol em jogo; decisão original não localizada."
+  ]
+}
