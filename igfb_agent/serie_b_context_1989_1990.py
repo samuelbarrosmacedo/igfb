@@ -158,7 +158,48 @@ ADDITIONAL={
  'america_sp':('América-SP','América Futebol Clube','São José do Rio Preto','SP','I','F',[8,10,1,6,3,3,5],[2,4,1,0,3,1,4]),
  'esportivo_passos':('Esportivo-MG','Clube Esportivo de Futebol','Passos','MG','J','E',[7,10,2,3,5,2,7],[4,4,1,2,1,5,5]),
 }
-IDS=BASE_IDS|frozenset(ADDITIONAL)
+OCT28={
+ 'lagarto_historico':('Lagarto','Lagarto','Lagarto EC','Lagarto Esporte Clube','Lagarto','SE','G','C',6,[4,10,0,4,6,2,14],[2,4,0,2,2,1,4]),
+ 'colatina_aa':('Colatina','Colatina','Colatina','Associação Atlética Colatina','Colatina','ES','H','C',6,[4,10,1,2,7,7,17],[5,4,1,3,0,4,2]),
+ 'atletico_go':('Atlético-GO','Atlético','Atlético Goianiense','Atlético Clube Goianiense','Goiânia','GO','B','D',6,[8,10,3,2,5,11,13],[8,4,4,0,0,12,3]),
+ 'vila_nova_go':('Vila Nova','Vila Nova','Vila Nova','Vila Nova Futebol Clube','Goiânia','GO','B','D',4,[9,10,3,3,4,12,11],[4,4,2,0,2,6,6]),
+}
+OCT28_NEW=frozenset({'lagarto_historico','colatina_aa'})
+IDS=BASE_IDS|frozenset(ADDITIONAL)|frozenset(OCT28)
+OCT28_RECEIPT='descenso-b1989-adendo-28out.json'
+OCT28_DIGEST='169d061584da54fd210b9e24cad14fcd0feef8b7b2935370f4df4156437355d6'
+OCT28_SOURCES={
+ 'nominal_28_oct':{'url':'https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22471.pdf#page=12','scope':'O Liberal, 28/10/1989, p. 12; grupos B, G e H: Atlético-GO, Vila Nova, Lagarto e Colatina expressamente rebaixados. Texto indexado; origem e destino reconstituídos.'},
+ 'lagarto_historico':{'url':'https://jornaisdesergipe.ufs.br/bitstream/123456789/37780/1/Gazeta%20de%20Sergipe%201989.07.19.pdf#page=8','scope':'Gazeta de Sergipe, 19/07/1989: nome e cidade do clube histórico; acervo UFS.'},
+ 'lagarto_atlas':{'url':'https://www.listasconfef.org.br/arquivos/atlas/atlas.pdf#page=562','scope':'Atlas do esporte, histórico do Lagarto Esporte Clube e profissionalização em 1968.'},
+ 'colatina_aa':{'url':'https://www3.al.es.gov.br/Arquivo/Documents/PL/PL6032020/789185-155132740517122020.pdf#page=22','scope':'Assembleia Legislativa ES, item 321: Associação Atlética Colatina, sede Colatina.'},
+ 'colatina_contemporary':{'url':'https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919530.pdf#page=9','scope':'O Estado, 1979, nome da Associação Atlética Colatina em futebol nacional; não equiparar entidades posteriores.'},
+ 'colatina_1989':{'url':'https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22401.pdf#page=13','scope':'O Liberal, 19/08/1989, Colatina terceiro representante capixaba da Divisão Especial.'},
+ 'atletico_go':{'url':'https://www.fgf.esp.br/pt/clubes/view.php?q=319','scope':'FGF: identidade goianiense, título da Série C 1990; sem afirmar equivalência jurídica à SAF.'},
+ 'atletico_go_club':{'url':'https://atleticogoianiense.com.br/o-clube/historia.html','scope':'Histórico institucional, Atlético Clube Goianiense, Goiânia.'},
+ 'vila_nova_go':{'url':'https://www.vilanovafc.com.br/contato','scope':'Identidade de clube goianiense já catalogada, não Villa Nova-MG.'},
+}
+
+def expected_oct28(r,cat,sources):
+ out=[]
+ for cid,(tag,dtag,label,name,city,state,og,dg,pos,ov,dv) in OCT28.items():
+  club=cat.get(cid,{})
+  require((club.get('name'),club.get('state'))==(label,state),'Identidade nominal 28/10 divergente')
+  sid='identidade-descenso-b1989-'+cid
+  if cid in OCT28_NEW:
+   require((club.get('official_name'),club.get('city'))==(name,city) and club.get('identity_source_ids')==[sid] and sources.get(sid,{}).get('url')==OCT28_SOURCES[cid]['url'],'Identidade histórica nova divergente')
+  elif cid=='vila_nova_go':
+   require((club.get('official_name'),club.get('city'))==(name,city) and 'vila-nova-go-consulta' in club.get('identity_source_ids',[]),'Vila Nova identidade divergente')
+   sid='vila-nova-go-consulta'
+  else:
+   require('cbf-serie-a-2022-lista-clubes' in club.get('identity_source_ids',[]),'Atlético identidade divergente')
+   sid='cbf-serie-a-2022-lista-clubes'
+  matches=[x for x in r['origin']['c1990_matches']['matched'] if x['b1989_table_name']==tag]
+  require(len(matches)==1 and (matches[0]['b1989_group'],matches[0]['c1990_group'],matches[0]['b1989_group_position'])==(og,dg,pos) and matches[0]['b1989_final_rank'] is None,'Vínculo histórico 28/10 divergente')
+  require(r['origin']['first_phase'][og]['campaigns'][tag]==ov and r['destination']['groups'][dg]['campaigns'][dtag]==dv,'Campanha 28/10 divergente')
+  out.append({'club_id':cid,'identity':[name,city,state],'origin_group':og,'origin_campaign':ov,'destination_group':dg,'destination_campaign':dv,'match':matches[0],'identity_source_id':sid})
+ return {'status':'documentary_addendum_oct28','base_receipt_sha256':RECEIPT_DIGEST,'first_addendum_sha256':ADD_DIGEST,'sources':OCT28_SOURCES,'additional_named_candidates':out}
+
 ADD_RECEIPT='descenso-b1989-adendo-identidades.json'
 ADD_DIGEST='5a3ad4f01a0b350ed8a98136bef0f1ec460b6f262013d325372ecf218d7ae76e'
 ADD_SOURCES={
@@ -208,7 +249,11 @@ def load_accepted_b_c_1989(root=ROOT):
  add=(root/'docs/evidence'/ADD_RECEIPT).read_bytes()
  require(sha256(add).hexdigest()==ADD_DIGEST,'Adendo B1989 alterado')
  require(json.loads(add)==expected_addendum(r,cat,sources),'Adendo B1989 divergente')
+ oct28=(root/'docs/evidence'/OCT28_RECEIPT).read_bytes()
+ require(sha256(oct28).hexdigest()==OCT28_DIGEST,'Adendo 28/10 alterado')
+ require(json.loads(oct28)==expected_oct28(r,cat,sources),'Adendo 28/10 divergente')
  eid='relegation_b_c:1989'
  ds=[Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T13:10:00Z','Recorte parcial: cobertura nominal O Liberal em 24/10, 31/10 e 14/11 de 1989; reconstituição da origem e presença no destino; sem inferir demais descensos.') for cid in sorted(BASE_IDS)]
  ds.extend(Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T14:10:00Z','Adendo: cobertura nominal O Liberal 24/10/1989, identidade institucional e presença efetiva C1990; sem inferir vaga automática.') for cid in sorted(ADDITIONAL))
+ ds.extend(Decision(f'serie-b-descenso-1989-{cid}-v1',eid,cid,'relegated',AID,'igfb:validacao-documental-v1','2027-01-01T15:10:00Z','Adendo 28/10: cobertura nominal O Liberal, identidade histórica e presença efetiva C1990; sem inferir vaga automática.') for cid in sorted(OCT28))
  return tuple(materialize_approved(ds,[Edition(eid,'relegation_b_c',1989,'CBF','BR')],[Evidence(AID,B_URL,B_DIGEST,'historical_archive'),Evidence(DEST_AID,C_URL,C_DIGEST,'historical_archive')],archive_root=root/'docs/evidence'))
