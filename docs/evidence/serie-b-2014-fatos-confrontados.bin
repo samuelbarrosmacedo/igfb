@@ -1,0 +1,119 @@
+{
+  "scope": "Normalized football facts, not a copy of the source documents",
+  "uol": {
+    "url": "https://www.uol.com.br/esporte/futebol/campeonatos/serie-b/2014/jogos/",
+    "sha256": "3ebad73d451f6e6697d86b293afcf4b5ca95031db688e6d31525dbff11332de2",
+    "rows": [
+      {
+        "position": 17,
+        "label": "América-RN",
+        "values": [
+          43,
+          38,
+          12,
+          7,
+          19,
+          44,
+          53
+        ]
+      },
+      {
+        "position": 18,
+        "label": "Icasa 2",
+        "values": [
+          43,
+          38,
+          11,
+          10,
+          17,
+          34,
+          43
+        ]
+      },
+      {
+        "position": 19,
+        "label": "Vila Nova-GO",
+        "values": [
+          32,
+          38,
+          10,
+          2,
+          26,
+          35,
+          70
+        ]
+      },
+      {
+        "position": 20,
+        "label": "Portuguesa",
+        "values": [
+          25,
+          38,
+          4,
+          13,
+          21,
+          29,
+          59
+        ]
+      }
+    ]
+  },
+  "bola": {
+    "url": "https://www.bolanaarea.com/serie_b_2014.htm",
+    "sha256": "7e98f99d1df9b7323b310ecb610aea56b8acccc248d1cd91cb24b8350609e870",
+    "rows": [
+      {
+        "position": 17,
+        "label": "AMÉRICA (RN)",
+        "values": [
+          43,
+          38,
+          12,
+          7,
+          19,
+          44,
+          53
+        ]
+      },
+      {
+        "position": 18,
+        "label": "ICASA (CE)",
+        "values": [
+          43,
+          38,
+          11,
+          10,
+          17,
+          34,
+          43
+        ]
+      },
+      {
+        "position": 19,
+        "label": "VILA NOVA (GO)",
+        "values": [
+          32,
+          38,
+          10,
+          2,
+          26,
+          35,
+          70
+        ]
+      },
+      {
+        "position": 20,
+        "label": "PORTUGUESA (SP)",
+        "values": [
+          25,
+          38,
+          4,
+          13,
+          21,
+          29,
+          59
+        ]
+      }
+    ]
+  }
+}

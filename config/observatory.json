@@ -1434,6 +1434,32 @@
       "identity_source_ids": [
         "federacao-descenso-2016-2017-asa"
       ]
+    },
+    {
+      "id": "crac",
+      "name": "CRAC",
+      "official_name": "Clube Recreativo e Atlético Catalano",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Catalão",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2013-2014-crac"
+      ]
+    },
+    {
+      "id": "duque_de_caxias",
+      "name": "Duque de Caxias",
+      "official_name": "Duque de Caxias Futebol Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Duque de Caxias",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "federacao-descenso-2013-2014-duque_de_caxias"
+      ]
     }
   ],
   "competitions": [
@@ -2430,6 +2456,20 @@
       "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/asa-completa-72-anos-de-historia",
       "publisher": "CBF",
       "note": "Identidade documental para descensos 2016–2017; sem escudo, alias global, fusão histórica ou efeito na pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2013-2014-crac",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=12739",
+      "publisher": "FGF",
+      "note": "Identidade documental histórica para descenso 2014. Sem fusão com SAF, homônimos, escudo ou pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "federacao-descenso-2013-2014-duque_de_caxias",
+      "url": "https://www.fferj.com.br/noticias/duque-de-caxias-comemora-sete-anos",
+      "publisher": "FERJ",
+      "note": "Identidade documental histórica para descenso 2014. Sem fusão com SAF, homônimos, escudo ou pontuação pública.",
       "checked_on": "2027-01-01"
     }
   ],
