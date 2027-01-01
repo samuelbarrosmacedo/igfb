@@ -1,0 +1,820 @@
+{
+  "scope": "brazilian_eliminations_knockout_1988_2025_only",
+  "ranking_authorized": false,
+  "documentary_ties": 76,
+  "replayed_brazilian_eliminations": 19,
+  "archive_years": [
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "unavailable": {
+    "2025": {
+      "url": "https://www.rsssf.org/sacups/copa2025.html",
+      "observed_http_status": 404,
+      "brazilian_eliminations": 0,
+      "reason": "Finalistas Flamengo e Palmeiras; eliminados Racing Club e LDU Quito, conforme dossiê institucional."
+    }
+  },
+  "sources": [
+    {
+      "year": 1988,
+      "file": "rsssf-libertadores-semifinais-1988.bin",
+      "url": "https://www.rsssf.org/sacups/copa88.html",
+      "sha256": "a1e3fa3e15f612b5662957481f5be084baab4bd703fed4618c98d0cca5bd6e79",
+      "credit": "Frank Ballesteros, Pablo Ciullini, Karel Stokkermans and RSSSF 1997/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1989,
+      "file": "rsssf-libertadores-semifinais-1989.bin",
+      "url": "https://www.rsssf.org/sacups/copa89.html",
+      "sha256": "0eae12853857340050f3c234b08328fd29da4c28e03983b4c835e6470e8cd2b4",
+      "credit": "Frank Ballesteros, Pablo Ciullini, Karel Stokkermans and RSSSF 1997/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1990,
+      "file": "rsssf-libertadores-semifinais-1990.bin",
+      "url": "https://www.rsssf.org/sacups/copa90.html",
+      "sha256": "0f68bb8a3a5e584a555d2a2c57e2cd27f2aaa60958cd05571417bdeccf750299",
+      "credit": "Frank Ballesteros, Pablo Ciullini, Karel Stokkermans and RSSSF 1997/2015",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1991,
+      "file": "rsssf-libertadores-semifinais-1991.bin",
+      "url": "https://www.rsssf.org/sacups/copa91.html",
+      "sha256": "d4ed667797444939a4f8e7e59e4c0f537cba407d219730f482edda3ae8d7c0d7",
+      "credit": "Josef Bobrowsky, Pablo Ciullini, Ricardo Pontes and RSSSF 1997/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1992,
+      "file": "rsssf-libertadores-semifinais-1992.bin",
+      "url": "https://www.rsssf.org/sacups/copa92.html",
+      "sha256": "025d81e00e322376fd29ca2caa632f0cbb11cdca626bbf3d3d6b633d69e6b518",
+      "credit": "Pablo Ciullini, Karel Stokkermans and RSSSF 1997/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1993,
+      "file": "rsssf-libertadores-semifinais-1993.bin",
+      "url": "https://www.rsssf.org/sacups/copa93.html",
+      "sha256": "1803bdda500c726aa435d030af1a97781fc86ec6e534b2564d17cab60f9ad651",
+      "credit": "Juan Pablo Andrés, Pablo Ciullini and RSSSF 1996/2017",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1994,
+      "file": "rsssf-libertadores-semifinais-1994.bin",
+      "url": "https://www.rsssf.org/sacups/copa94.html",
+      "sha256": "8a7fb07c04f465124eb2550c9c51c1eca7d76697c4a4adc90bbd0ce6c0a40f46",
+      "credit": "Juan Pablo Andrés, Pablo Ciullini, Frank Ballesteros and RSSSF 1996/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1995,
+      "file": "rsssf-libertadores-semifinais-1995.bin",
+      "url": "https://www.rsssf.org/sacups/copa95.html",
+      "sha256": "6f9612243b16453ef84730b73b3cbe1d1cb8577c618ea347dc9cf1f52bb03b1f",
+      "credit": "Juan Pablo Andrés, Pablo Ciullini, Frank Ballesteros and RSSSF 1996/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1996,
+      "file": "rsssf-libertadores-semifinais-1996.bin",
+      "url": "https://www.rsssf.org/sacups/copa96.html",
+      "sha256": "77a65149ce8199a2561f10a463419bc492fa2c7d8f2061e084feb859141ddb9d",
+      "credit": "Pablo Ciullini, Karel Stokkermans and RSSSF 1996/2015",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1997,
+      "file": "rsssf-libertadores-semifinais-1997.bin",
+      "url": "https://www.rsssf.org/sacups/copa97.html",
+      "sha256": "2fdf1d963b24d44631632763507c23e3a5eb19877516a359a5e6d5ea90f507f7",
+      "credit": "Pablo Ciullini, Karel Stokkermans and RSSSF 1997/2015",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1998,
+      "file": "rsssf-libertadores-semifinais-1998.bin",
+      "url": "https://www.rsssf.org/sacups/copa98.html",
+      "sha256": "9421a31b6d052ba515eea51fb6b277237cf11853b7c34d4b85c192edf70476da",
+      "credit": "Karel Stokkermans and RSSSF 1997/2008",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 1999,
+      "file": "rsssf-libertadores-semifinais-1999.bin",
+      "url": "https://www.rsssf.org/sacups/copa99.html",
+      "sha256": "613d018c6234bdde3fb6aea8ad5586023800e936f71ab996350d1b5eaa1bfe1f",
+      "credit": "Juan Pablo Andrés, Pablo Ciullini and RSSSF 1998/2020",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2000,
+      "file": "rsssf-libertadores-semifinais-2000.bin",
+      "url": "https://www.rsssf.org/sacups/copa00.html",
+      "sha256": "5776b19577a6fb9a879e5c1e6a94955ca6a134974c3dce9a1bd0782ffab2bffb",
+      "credit": "Pablo Ciullini, Miguel Alvim Gonzalez, Juan Pablo Andrés and RSSSF 1999/2013",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2001,
+      "file": "rsssf-libertadores-semifinais-2001.bin",
+      "url": "https://www.rsssf.org/sacups/copa01.html",
+      "sha256": "6175445fb87bc7770448cfae0e187ae727f766c38c1b49891d6412ad9058c04a",
+      "credit": "Frank Ballesteros, Juan Pablo Andrés and RSSSF 2000/01",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2002,
+      "file": "rsssf-libertadores-semifinais-2002.bin",
+      "url": "https://www.rsssf.org/sacups/copa02.html",
+      "sha256": "e63520b0340a3290023d29d96e422e01ee4a0f7810b8b2936dcbf7bc55197f53",
+      "credit": "Miguel Alvim Gonzalez, Frank Ballesteros, Juan Pablo Andrés and RSSSF 2001/05",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2003,
+      "file": "rsssf-libertadores-semifinais-2003.bin",
+      "url": "https://www.rsssf.org/sacups/copa03.html",
+      "sha256": "a7814c8fd609fe34fe6201ff703b24862a6200aa11dab4aa5eedf29fec47cefb",
+      "credit": "Juan Pablo Andrés and RSSSF 2002/03",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2004,
+      "file": "rsssf-libertadores-semifinais-2004.bin",
+      "url": "https://www.rsssf.org/sacups/copa04.html",
+      "sha256": "2debf9d167b47d09322d83051af8aaa64eaa7bdd93113dc80d35209a15463c3d",
+      "credit": "Juan Pablo Andrés and RSSSF 2003/20",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2005,
+      "file": "rsssf-libertadores-semifinais-2005.bin",
+      "url": "https://www.rsssf.org/sacups/copa05.html",
+      "sha256": "15c5dc4010a61f87ec246e51455fd3993d3d809ce3e4fbf84ebacffe1c0efb66",
+      "credit": "Juan Pablo Andrés and RSSSF 2004/05",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2006,
+      "file": "rsssf-libertadores-semifinais-2006.bin",
+      "url": "https://www.rsssf.org/sacups/copa06.html",
+      "sha256": "6ca152db3fcb2d17025057772bd9a5bb53ccfbd5a055ea5c4b160b97e4e21285",
+      "credit": "Juan Pablo Andrés and RSSSF 2005/06",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2007,
+      "file": "rsssf-libertadores-semifinais-2007.bin",
+      "url": "https://www.rsssf.org/sacups/copa07.html",
+      "sha256": "8e0ebce184795258179409594d2b79f98aca80d6000165980049ab0318a61cae",
+      "credit": "Juan Pablo Andrés and RSSSF 2006/08",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2008,
+      "file": "rsssf-libertadores-semifinais-2008.bin",
+      "url": "https://www.rsssf.org/sacups/copa08.html",
+      "sha256": "b519d7211a9682f6622d93eb40fe6d472406089a3ae14f48b7400ea25ec38c77",
+      "credit": "Juan Pablo Andrés and RSSSF 2008/09",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2009,
+      "file": "rsssf-libertadores-semifinais-2009.bin",
+      "url": "https://www.rsssf.org/sacups/copa09.html",
+      "sha256": "987fea9b06a2746e6bd4d3f2f98aa62f6e0c5b4ccb4d3f7854524f8ad343dbaf",
+      "credit": "Juan Pablo Andrés and RSSSF 2009/10",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2010,
+      "file": "rsssf-libertadores-semifinais-2010.bin",
+      "url": "https://www.rsssf.org/sacups/copa2010.html",
+      "sha256": "1b72117aafafa19d4b54877c446799f033f7cc581409abd53cdfff56714e3c5c",
+      "credit": "Juan Pablo Andrés and RSSSF 2010/11",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2011,
+      "file": "rsssf-libertadores-semifinais-2011.bin",
+      "url": "https://www.rsssf.org/sacups/copa2011.html",
+      "sha256": "1c627a9cdb4ddc061aafe7b662dc4af16f807d1f6ceb21d8123a224875a3ce29",
+      "credit": "Juan Pablo Andrés, Erik Francisco Lugo and RSSSF 2011/17",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2012,
+      "file": "rsssf-libertadores-semifinais-2012.bin",
+      "url": "https://www.rsssf.org/sacups/copa2012.html",
+      "sha256": "330961fe8421eaba8071ab3628523f03faf79fc6e92c049bb336c19ebdde4b7b",
+      "credit": "Erik Francisco Lugo and RSSSF 2012/13",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2013,
+      "file": "rsssf-libertadores-semifinais-2013.bin",
+      "url": "https://www.rsssf.org/sacups/copa2013.html",
+      "sha256": "f0e0c62cb8e54d593b2c448bb5d82359baba964b8b03c20d3fcb7f8d0671de75",
+      "credit": "Juan Pablo Andrés, Erik Francisco Lugo and RSSSF 2013/14",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2014,
+      "file": "rsssf-libertadores-semifinais-2014.bin",
+      "url": "https://www.rsssf.org/sacups/copa2014.html",
+      "sha256": "763844adf5ea66fb5538cb862dc9773990138caf0b833b6fefc4b13c6ea04aba",
+      "credit": "Juan Pablo Andrés, Erik Francisco Lugo and RSSSF 2014/18",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2015,
+      "file": "rsssf-libertadores-semifinais-2015.bin",
+      "url": "https://www.rsssf.org/sacups/copa2015.html",
+      "sha256": "3dd7f6f2c7668895403a0049778b948ce796d4275fc60418ed27fd52184fbf0b",
+      "credit": "Erik Francisco Lugo, Karel Stokkermans and RSSSF 2015/18",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2016,
+      "file": "rsssf-libertadores-semifinais-2016.bin",
+      "url": "https://www.rsssf.org/sacups/copa2016.html",
+      "sha256": "17804e5eec6da387d205ff1cc92637d905bf0ee0bda6fbf62030eef9138895cc",
+      "credit": "Erik Francisco Lugo, Karel Stokkermans and RSSSF 2016/18",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2017,
+      "file": "rsssf-libertadores-semifinais-2017.bin",
+      "url": "https://www.rsssf.org/sacups/copa2017.html",
+      "sha256": "90526683b581db3759f64b5c6865240125ceff27ab2c6dc23b1e5c6fd998ff61",
+      "credit": "Erik Francisco Lugo, Karel Stokkermans and RSSSF 2017/18",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2018,
+      "file": "rsssf-libertadores-semifinais-2018.bin",
+      "url": "https://www.rsssf.org/sacups/copa2018.html",
+      "sha256": "456508c5edfc2e7f7255350fb03881fcb2361b3a0c648e716ac364446ac39ec7",
+      "credit": "Erik Francisco Lugo, Karel Stokkermans and RSSSF 2018/20",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2019,
+      "file": "rsssf-libertadores-semifinais-2019.bin",
+      "url": "https://www.rsssf.org/sacups/copa2019.html",
+      "sha256": "30fc0c62d22d973d9d9fcb1bc6e2d846eb890674969b82a443c9a383a002d8ea",
+      "credit": "Karel Stokkermans and RSSSF 2019/20",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2020,
+      "file": "rsssf-libertadores-semifinais-2020.bin",
+      "url": "https://www.rsssf.org/sacups/copa2020.html",
+      "sha256": "bdf3692b1c9918d6f5fe9c6fc8bf7aa71d4d44f520c18aba4e68e97c1a90e217",
+      "credit": "Karel Stokkermans and RSSSF 2020/21",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2021,
+      "file": "rsssf-libertadores-semifinais-2021.bin",
+      "url": "https://www.rsssf.org/sacups/copa2021.html",
+      "sha256": "7d34d65222379252f2bc695a0c7a3e703aeaaae39acc1bc7dbae7882b218cc4a",
+      "credit": "Karel Stokkermans and RSSSF 2021/22",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2022,
+      "file": "rsssf-libertadores-semifinais-2022.bin",
+      "url": "https://www.rsssf.org/sacups/copa2022.html",
+      "sha256": "916e26215a1db057c4d1423c7db1d03e599c90a08987e76b0fb2cc884343baa7",
+      "credit": "Karel Stokkermans and RSSSF 2022/25",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2023,
+      "file": "rsssf-libertadores-semifinais-2023.bin",
+      "url": "https://www.rsssf.org/sacups/copa2023.html",
+      "sha256": "b732aac0953adb1a7ce4ac582d96c658102182ea2b0e5ff9b9781a2a1ea66419",
+      "credit": "Osvaldo José Gorgazzi and RSSSF 2025",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    },
+    {
+      "year": 2024,
+      "file": "rsssf-libertadores-semifinais-2024.bin",
+      "url": "https://www.rsssf.org/sacups/copa2024.html",
+      "sha256": "28e255037e62cc33885cfe403db91ec9c71d750eb9b76d3d20c48f4949084b2c",
+      "credit": "Osvaldo José Gorgazzi and RSSSF 2025",
+      "permission": "Original contains permission to copy with proper author acknowledgment"
+    }
+  ],
+  "eliminations": {
+    "1989": [
+      {
+        "winner": {
+          "name": "Olimpia",
+          "country": "PY"
+        },
+        "eliminated": "internacional",
+        "first_leg": [
+          0,
+          1
+        ],
+        "return_leg": [
+          3,
+          2
+        ],
+        "aggregate": [
+          3,
+          3
+        ],
+        "penalties": [
+          5,
+          3
+        ],
+        "source_urls": [
+          "https://www.abc.com.py/deportes/futbol/olimpia/2020/05/17/el-dia-que-aparecio-la-estirpe-copera/",
+          "https://www.abc.com.py/deportes/futbol/olimpia/2021/06/01/olimpia-contra-su-rival-de-octavos/"
+        ]
+      }
+    ],
+    "1996": [
+      {
+        "winner": {
+          "name": "América de Cali",
+          "country": "CO"
+        },
+        "eliminated": "gremio",
+        "first_leg": [
+          0,
+          1
+        ],
+        "return_leg": [
+          3,
+          1
+        ],
+        "aggregate": [
+          3,
+          2
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://ge.globo.com/rs/futebol/times/gremio/noticia/gremio-passou-por-guayaquil-em-semi-que-levou-ao-bi-da-america-veja-historico.ghtml"
+        ]
+      }
+    ],
+    "2000": [
+      {
+        "winner": "palmeiras",
+        "eliminated": "corinthians",
+        "first_leg": [
+          3,
+          4
+        ],
+        "return_leg": [
+          3,
+          2
+        ],
+        "aggregate": [
+          6,
+          6
+        ],
+        "penalties": [
+          5,
+          4
+        ],
+        "source_urls": [
+          "https://www.palmeiras.com.br/noticias/vinte-anos-depois-a-historica-virada-sobre-o-rival-nas-palavras-do-heroi-galeano/"
+        ]
+      }
+    ],
+    "2001": [
+      {
+        "winner": {
+          "name": "Boca Juniors",
+          "country": "AR"
+        },
+        "eliminated": "palmeiras",
+        "first_leg": [
+          2,
+          2
+        ],
+        "return_leg": [
+          2,
+          2
+        ],
+        "aggregate": [
+          4,
+          4
+        ],
+        "penalties": [
+          3,
+          2
+        ],
+        "source_urls": [
+          "https://gol.conmebol.com/sudamericana/pt-br/news/como-se-estivesse-em-casa-boca-amplia-sua-lenda-em-solo-brasileiro"
+        ]
+      }
+    ],
+    "2002": [
+      {
+        "winner": {
+          "name": "Olimpia",
+          "country": "PY"
+        },
+        "eliminated": "gremio",
+        "first_leg": [
+          3,
+          2
+        ],
+        "return_leg": [
+          0,
+          1
+        ],
+        "aggregate": [
+          3,
+          3
+        ],
+        "penalties": [
+          5,
+          4
+        ],
+        "source_urls": [
+          "https://www1.folha.uol.com.br/fsp/esporte/fk1807200209.htm"
+        ]
+      }
+    ],
+    "2004": [
+      {
+        "winner": {
+          "name": "Once Caldas",
+          "country": "CO"
+        },
+        "eliminated": "sao_paulo",
+        "first_leg": [
+          0,
+          0
+        ],
+        "return_leg": [
+          2,
+          1
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.saopaulofc.net/raio-x-do-rival-once-caldas/"
+        ]
+      }
+    ],
+    "2007": [
+      {
+        "winner": "gremio",
+        "eliminated": "santos",
+        "first_leg": [
+          2,
+          0
+        ],
+        "return_leg": [
+          1,
+          3
+        ],
+        "aggregate": [
+          3,
+          3
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://ge.globo.com/ESP/Noticia/Futebol/Campeonatos/0%2C%2CMUL48387-4277%2C00.html",
+          "https://www.santosfc.com.br/um-historico-cheio-de-decisoes/"
+        ]
+      }
+    ],
+    "2009": [
+      {
+        "winner": "cruzeiro",
+        "eliminated": "gremio",
+        "first_leg": [
+          3,
+          1
+        ],
+        "return_leg": [
+          2,
+          2
+        ],
+        "aggregate": [
+          5,
+          3
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.uol.com.br/esporte/futebol/campeonatos/libertadores/ultimas-noticias/2009/07/02/ult7249u458.jhtm"
+        ]
+      }
+    ],
+    "2010": [
+      {
+        "winner": "internacional",
+        "eliminated": "sao_paulo",
+        "first_leg": [
+          1,
+          0
+        ],
+        "return_leg": [
+          1,
+          2
+        ],
+        "aggregate": [
+          2,
+          2
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.saopaulofc.net/tricolor-batalha-muito-faz-dois-mas-esta-fora/"
+        ]
+      }
+    ],
+    "2012": [
+      {
+        "winner": "corinthians",
+        "eliminated": "santos",
+        "first_leg": [
+          1,
+          0
+        ],
+        "return_leg": [
+          1,
+          1
+        ],
+        "aggregate": [
+          2,
+          1
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.santosfc.com.br/para-manter-a-tradicao/",
+          "https://ge.globo.com/jogo/libertadores-2012/20-06-2012/corinthians-santos.html"
+        ]
+      }
+    ],
+    "2015": [
+      {
+        "winner": {
+          "name": "Tigres UANL",
+          "country": "MX"
+        },
+        "eliminated": "internacional",
+        "first_leg": [
+          1,
+          2
+        ],
+        "return_leg": [
+          3,
+          1
+        ],
+        "aggregate": [
+          4,
+          3
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://ge.globo.com/rs/futebol/libertadores/jogo/15-07-2015/internacional-tigres-uanl/",
+          "https://www.youtube.com/watch?v=8Yh9_JA_zkM"
+        ]
+      }
+    ],
+    "2016": [
+      {
+        "winner": {
+          "name": "Atlético Nacional",
+          "country": "CO"
+        },
+        "eliminated": "sao_paulo",
+        "first_leg": [
+          2,
+          0
+        ],
+        "return_leg": [
+          2,
+          1
+        ],
+        "aggregate": [
+          4,
+          1
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://gol.conmebol.com/libertadores/pt-br/news/os-maiores-artilheiros-da-historia-da-conmebol-libertadores"
+        ]
+      }
+    ],
+    "2018": [
+      {
+        "winner": {
+          "name": "River Plate",
+          "country": "AR"
+        },
+        "eliminated": "gremio",
+        "first_leg": [
+          0,
+          1
+        ],
+        "return_leg": [
+          2,
+          1
+        ],
+        "aggregate": [
+          2,
+          2
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://gremio.net/noticias/detalhes/21937/gremio-vence-o-river-plate-e-tem-vantagem-para-o-jogo-de-volta",
+          "https://gremio.net/noticias/detalhes/21952/gremio-acaba-superado-pelo-river-plate--na-arena"
+        ]
+      },
+      {
+        "winner": {
+          "name": "Boca Juniors",
+          "country": "AR"
+        },
+        "eliminated": "palmeiras",
+        "first_leg": [
+          2,
+          0
+        ],
+        "return_leg": [
+          2,
+          2
+        ],
+        "aggregate": [
+          4,
+          2
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://gol.conmebol.com/sudamericana/pt-br/news/como-se-estivesse-em-casa-boca-amplia-sua-lenda-em-solo-brasileiro"
+        ]
+      }
+    ],
+    "2019": [
+      {
+        "winner": "flamengo",
+        "eliminated": "gremio",
+        "first_leg": [
+          1,
+          1
+        ],
+        "return_leg": [
+          5,
+          0
+        ],
+        "aggregate": [
+          6,
+          1
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.gremio.net/futebol/ficha/3703",
+          "https://gremio.net/futebol/ficha/3704"
+        ]
+      }
+    ],
+    "2021": [
+      {
+        "winner": "palmeiras",
+        "eliminated": "atletico_mg",
+        "first_leg": [
+          0,
+          0
+        ],
+        "return_leg": [
+          1,
+          1
+        ],
+        "aggregate": [
+          1,
+          1
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://palmeiras.com.br/noticias/jogo-a-jogo-a-campanha-do-tricampeonato-palestrino/"
+        ]
+      }
+    ],
+    "2022": [
+      {
+        "winner": "athletico_pr",
+        "eliminated": "palmeiras",
+        "first_leg": [
+          1,
+          0
+        ],
+        "return_leg": [
+          2,
+          2
+        ],
+        "aggregate": [
+          3,
+          2
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://www.palmeiras.com.br/noticias/abel-ferreira-analisa-duelo-com-athletico-pr-no-allianz-parque-pela-libertadores/",
+          "https://cdn.conmebol.com/wp-content/uploads/2022/08/Fixture_CONMEBOL-Libertadores_SEMIFINAL-1.pdf#page=1"
+        ]
+      }
+    ],
+    "2023": [
+      {
+        "winner": "fluminense",
+        "eliminated": "internacional",
+        "first_leg": [
+          2,
+          2
+        ],
+        "return_leg": [
+          2,
+          1
+        ],
+        "aggregate": [
+          4,
+          3
+        ],
+        "penalties": null,
+        "source_urls": [
+          "https://gol.conmebol.com/libertadores/pt-br/news/o-historico-do-fluminense-nas-semifinais-da-conmebol-libertadores"
+        ]
+      },
+      {
+        "winner": {
+          "name": "Boca Juniors",
+          "country": "AR"
+        },
+        "eliminated": "palmeiras",
+        "first_leg": [
+          0,
+          0
+        ],
+        "return_leg": [
+          1,
+          1
+        ],
+        "aggregate": [
+          1,
+          1
+        ],
+        "penalties": [
+          4,
+          2
+        ],
+        "source_urls": [
+          "https://gol.conmebol.com/sudamericana/en/news/home-brazil-boca-add-another-chapter-their-legend-brazilian-soil"
+        ]
+      }
+    ]
+  },
+  "archive_sha256": "7d9346a3e56fe1749a87ee0a97c9f91aa979504ba810297b4400cc7b5fdcf34c"
+}

@@ -9,6 +9,7 @@ from .copa_do_brasil_semifinal_acceptance import load_accepted_copa_semifinals, 
 from .copa_do_brasil_documentary_coverage import LOADERS
 from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
+from .libertadores_semifinal_acceptance import load_accepted_libertadores_knockout_eliminations, recognized_knockout_elimination, EXPECTED as LIB_KNOCKOUT_IDS
 from .libertadores_semifinal_groups_acceptance import load_accepted_libertadores_group_eliminations, recognized_group_elimination
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
@@ -83,7 +84,7 @@ def _recognized_edition(row):
 
 def _recognized_outcome(row):
     if row.outcome == "semifinal":
-        return recognized_semifinal(row) or recognized_group_elimination(row)
+        return recognized_semifinal(row) or recognized_group_elimination(row) or recognized_knockout_elimination(row)
     if row.competition == "relegation_a_b":
         if row.year == 1988:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1988
@@ -185,6 +186,11 @@ def audit_batch(published, internal, catalogue):
         ids = {r.club for r in internal if r.edition_id == eid and r.outcome == "semifinal"}
         if count != 2 or ids != set(COPA_SEMIFINAL_IDS[ys]) or cup_finals.get(eid) != {"champion","runner_up"}:
             raise ValueError("Semifinais da Copa do Brasil exigem dois eliminados distintos e finalistas aceitos")
+    modern_lib = {r.year for r in internal if recognized_knockout_elimination(r)}
+    for y in modern_lib:
+        actual = {r.club for r in internal if r.year == y and recognized_knockout_elimination(r)}
+        if actual != set(LIB_KNOCKOUT_IDS[y]):
+            raise ValueError("Semifinais da Libertadores exigem o conjunto de eliminados brasileiros da edição")
     champion_editions = {r.edition_id for r in published}
     if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
         raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
@@ -248,6 +254,8 @@ def build_audit():
     internal.extend(recovered)
     lib_group_semis=load_accepted_libertadores_group_eliminations(root)
     internal.extend(lib_group_semis)
+    lib_knockout_semis=load_accepted_libertadores_knockout_eliminations(root)
+    internal.extend(lib_knockout_semis)
     copa_semis=load_accepted_copa_semifinals(root)
     internal.extend(copa_semis)
     worlds = tuple(load_canonical_world_titles(root))
@@ -354,6 +362,7 @@ def build_audit():
             "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
             "copa_do_brasil_semifinal_rows_replayed": len(copa_semis),
             "libertadores_group_semifinal_rows_replayed": len(lib_group_semis),
+            "libertadores_knockout_semifinal_rows_replayed": len(lib_knockout_semis),
             "world_documentary_rows_replayed": len(worlds),
             "sul_americana_documentary_rows_replayed": len(sudamericana),
             "recopa_documentary_rows_replayed": len(recopa),
