@@ -1,0 +1,520 @@
+{
+  "scope": "eliminated_semifinalists_with_validated_finals_only",
+  "no_extra_award_for_finalists": true,
+  "ranking_authorized": false,
+  "archive_sha256": "83e8a2d2faece74ce9f1063116aefba869e4cae860d179978c6741cc5f55cfec",
+  "sources": [
+    {
+      "year": 1989,
+      "file": "rsssf-cbr1989.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1989.htm",
+      "sha256": "9b3a5a141f75b55cda7a63f3b4c82bbb40e0431966de815a06044e0613c93a27",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1990,
+      "file": "rsssf-cbr1990.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1990.htm",
+      "sha256": "26fe47e65642a2323be47f6026d98aee6881a9ba3edcae9e0b8998b6d03c4668",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1991,
+      "file": "rsssf-cbr1991.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1991.htm",
+      "sha256": "be5c02230269c82a067a1910b87428c2c0c8e6eead9e9ba145a4e662beaf12a9",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1992,
+      "file": "rsssf-cbr1992.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1992.htm",
+      "sha256": "4af075cab4f67e1f753077d136d9ace986d74a11b3afe717bca91f70c9dee477",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1993,
+      "file": "rsssf-cbr1993.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1993.htm",
+      "sha256": "176ca09789d5c9b66b6717f3c8b793c72631e2330fa636e0e138f21019a364f4",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1994,
+      "file": "rsssf-cbr1994.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1994.htm",
+      "sha256": "aa8fed5cf236d077ad82dc9ebf36a6d5bf46fd9e165d22cb18d2c392f7c1b199",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1995,
+      "file": "rsssf-cbr1995.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1995.htm",
+      "sha256": "5168f99d5f1dcb915c8465ff9564c3ca0c29893a1fa349c16051978d91cd69dd",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1996,
+      "file": "rsssf-cbr1996.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1996.htm",
+      "sha256": "4fd00987e5f26244a8c20e91d077b1bf5cac94497ac980557ac86eea3379fb66",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1997,
+      "file": "rsssf-cbr1997.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1997.htm",
+      "sha256": "48851012e5fb65b59b8061134f32303d06ecacaebea852120345ee73d5dd46e3",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1998,
+      "file": "rsssf-cbr1998.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1998.htm",
+      "sha256": "6efdd136c98e6dea3a16d4e76f00ae78795aafe4d642ddd4e4aa63648016b440",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 1999,
+      "file": "rsssf-cbr1999.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr1999.htm",
+      "sha256": "3335698f29c5090d539fed5fcf720babea23e3f3124698fbdfe301d37758f5c1",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2000,
+      "file": "rsssf-cbr2000.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2000.htm",
+      "sha256": "026f3aeff54bb47dbda496fa6b0af860338611fa160283e2505c9da24c13f7e7",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2001,
+      "file": "rsssf-cbr2001.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2001.htm",
+      "sha256": "7be769e21925ed9b68b45d55e7ae358886f92469d62a19a29667ef6b50b14a52",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2002,
+      "file": "rsssf-cbr2002.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2002.htm",
+      "sha256": "d3e00e6da945618fdc3f1749f81b4da097d7c6b418da58c106fcbffdaadd0ac1",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2003,
+      "file": "rsssf-cbr2003.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2003.htm",
+      "sha256": "c3a4084779c095545eaa5f314a5169e811135d62b9ef12565f92efc0a35d19b7",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2004,
+      "file": "rsssf-cbr2004.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2004.htm",
+      "sha256": "defe9042ce98117ca9887f1558c2b92ce0cd6737d3af13b730b488a2f1c6426e",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2005,
+      "file": "rsssf-cbr2005.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2005.htm",
+      "sha256": "bb85dfead0594b27bffdcd64f0f50c5c8978e1dbcb0ef3d4cba8044416cd43f4",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2006,
+      "file": "rsssf-cbr2006.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2006.htm",
+      "sha256": "cc12357493ad380cdb1ba57c8d1436596d01208aeba9cae33c3cd7516c0f29a1",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2007,
+      "file": "rsssf-cbr2007.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2007.htm",
+      "sha256": "f3df7aba010ae95763f4e678b5f026957f6156e0189f3ba095c74928d344a2de",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2008,
+      "file": "rsssf-cbr2008.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2008.htm",
+      "sha256": "039b57b79193a3380b001daec14883843337617d459bd90915d75a18f875f75d",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2009,
+      "file": "rsssf-cbr2009.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2009.htm",
+      "sha256": "84e11c544d1a10214e209bc635dd9590a32f37f1047a6104fcd41d16f259f0f3",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2010,
+      "file": "rsssf-cbr2010.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2010.htm",
+      "sha256": "d778e1138060eb6eeec3f568771e89c50a0e9686a38f7d6a92b6bbe0cc420e45",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2011,
+      "file": "rsssf-cbr2011.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2011.htm",
+      "sha256": "c33f86ca4d7e934587983442e7ae9318e073df020da873ae3c9bfe29eaee374f",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2012,
+      "file": "rsssf-cbr2012.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2012.htm",
+      "sha256": "7e50503a1c079663d078117dc4e70ea2072ed19677f69f7e435d26840cb4afc3",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2013,
+      "file": "rsssf-cbr2013.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2013.htm",
+      "sha256": "fa88301b8d0805ac599191c1dd2b129ab6277ca9e0d01a9d207683651cddf889",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2014,
+      "file": "rsssf-cbr2014.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2014.htm",
+      "sha256": "bd4ef4dedacb8afb3040728aec7b0b49b9ef935d82a0a7bebd0f26ba62bdef77",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2015,
+      "file": "rsssf-cbr2015.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2015.htm",
+      "sha256": "c847a11dbdb351bdad797603a6d43112d02825b2b92240f7f16b3f0034ce31f4",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2016,
+      "file": "rsssf-cbr2016.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2016.htm",
+      "sha256": "53e52e4d3572eb78e5736905f0507d6427c22047c8735a36e12d7f27f1e793ec",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2017,
+      "file": "rsssf-cbr2017.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2017.htm",
+      "sha256": "0bd796c052000bc201253e3cd80c5f6a49ab296db8f798e50470ba71bc3d0e8f",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2018,
+      "file": "rsssf-cbr2018.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2018.htm",
+      "sha256": "8a4426abf40695478acff1e239daa0781c433bf74db1c5ea1d7f458a68b05054",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2019,
+      "file": "rsssf-cbr2019.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2019.htm",
+      "sha256": "65a15da10ef948ba0e43e6e5e6c7ea34bf84498b62d3d99791a617d8a8a8e3a9",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2020,
+      "file": "rsssf-cbr2020.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2020.htm",
+      "sha256": "430b2cafabc6ccc09d3ca4be36f27a4926b68044183526773da87714a2388a54",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2021,
+      "file": "rsssf-cbr2021.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2021.htm",
+      "sha256": "17f0d5720586677a66260872d0f11d8fcab303f4aa983155b46482ae2f70c222",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2022,
+      "file": "rsssf-cbr2022.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2022.htm",
+      "sha256": "30ce21d2ca1846fe7f064789d6636a57a86227f8ef8ef523195810968c291ad3",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2023,
+      "file": "rsssf-cbr2023.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2023.htm",
+      "sha256": "3039889db4a2068a1f5e1ce2cd0109cd7668a47d8477e28080e115e7f9b2e661",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2024,
+      "file": "rsssf-cbr2024.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2024.htm",
+      "sha256": "5490eec8abc97c8a48e4d510e135210fb1b40308334587deefa072ecacc15440",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    },
+    {
+      "year": 2025,
+      "file": "rsssf-cbr2025.html",
+      "url": "https://www.rsssfbrasil.com/tablesae/cbr2025.htm",
+      "sha256": "4c544702a8aea54b78a0179eef250425ace1dcb82656de3e4fa5053d5d2a0058",
+      "original": true,
+      "explicit_copy_with_attribution": true
+    }
+  ],
+  "isolated_links": {
+    "1990": {
+      "documentary_id": "nautico_capibaribe_recife_1990",
+      "canonical_id": "nautico",
+      "year": 1990,
+      "name": "Clube Náutico Capibaribe",
+      "state": "PE",
+      "city": "Recife",
+      "documentary_source_url": "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7",
+      "scope": "event_only_no_global_alias"
+    },
+    "1994": {
+      "documentary_id": "linhares_esporte_clube_es_1994",
+      "canonical_id": "linhares_esporte_clube_es",
+      "year": 1994,
+      "name": "Linhares Esporte Clube",
+      "state": "ES",
+      "city": "Linhares",
+      "documentary_source_url": "https://www.futebolcapixaba.com/arquivo/historia-6/",
+      "scope": "event_only_no_global_alias",
+      "identity_source": {
+        "url": "https://www.futebolcapixaba.com/arquivo/historia-6/",
+        "sha256": "3d309385a697a8a6b654e83bae8e9b4270df7919772f2f18d353b86f7a8d18c2",
+        "publisher": "Federação de Futebol do Espírito Santo"
+      }
+    },
+    "2001": {
+      "documentary_id": "ponte_preta_campinas_2001",
+      "canonical_id": "ponte_preta",
+      "year": 2001,
+      "name": "Associação Atlética Ponte Preta",
+      "state": "SP",
+      "city": "Campinas",
+      "documentary_source_url": "https://pontepreta.com.br/27-de-janeiro-nessa-data-teve-hattrick-de-washington-sobre-o-corinthians-em-2001/",
+      "scope": "event_only_no_global_alias"
+    },
+    "2004": {
+      "documentary_id": "quinze_novembro_campo_bom_2004",
+      "canonical_id": "quinze_novembro_campo_bom",
+      "year": 2004,
+      "name": "Clube 15 de Novembro",
+      "state": "RS",
+      "city": "Campo Bom",
+      "documentary_source_url": "https://www.campobom.rs.gov.br/turismo/",
+      "scope": "event_only_no_global_alias",
+      "identity_source": {
+        "url": "https://www.campobom.rs.gov.br/turismo/",
+        "sha256": "e0578f36d2866e2560076229c73b2c0ff746c1f4e9a3d71c96cecfc02cca2a8d",
+        "publisher": "Prefeitura de Campo Bom"
+      }
+    },
+    "2006": {
+      "documentary_id": "ipatinga_mg_2006",
+      "canonical_id": "ipatinga",
+      "year": 2006,
+      "name": "Ipatinga Futebol Clube",
+      "state": "MG",
+      "city": "Ipatinga",
+      "documentary_source_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/flamengo-o-campeao-da-copa-do-brasil-de-2006",
+      "scope": "event_only_no_global_alias"
+    }
+  },
+  "penalties_orientation_exceptions": {
+    "1990_goias": "explicit_named_goias_3_1",
+    "2015_palmeiras": "rsssf_4_1_pk_in_winner_order_confirmed_by_cbf_club_documentary"
+  },
+  "semifinalists": {
+    "1989": [
+      "goias",
+      "flamengo"
+    ],
+    "1990": [
+      "criciuma",
+      "nautico"
+    ],
+    "1991": [
+      "remo",
+      "coritiba"
+    ],
+    "1992": [
+      "sport",
+      "palmeiras"
+    ],
+    "1993": [
+      "vasco",
+      "flamengo"
+    ],
+    "1994": [
+      "vasco",
+      "linhares_esporte_clube_es"
+    ],
+    "1995": [
+      "flamengo",
+      "vasco"
+    ],
+    "1996": [
+      "flamengo",
+      "gremio"
+    ],
+    "1997": [
+      "corinthians",
+      "palmeiras"
+    ],
+    "1998": [
+      "santos",
+      "vasco"
+    ],
+    "1999": [
+      "palmeiras",
+      "internacional"
+    ],
+    "2000": [
+      "santos",
+      "atletico_mg"
+    ],
+    "2001": [
+      "coritiba",
+      "ponte_preta"
+    ],
+    "2002": [
+      "sao_paulo",
+      "atletico_mg"
+    ],
+    "2003": [
+      "sport",
+      "goias"
+    ],
+    "2004": [
+      "quinze_novembro_campo_bom",
+      "vitoria"
+    ],
+    "2005": [
+      "ceara",
+      "cruzeiro"
+    ],
+    "2006": [
+      "ipatinga",
+      "fluminense"
+    ],
+    "2007": [
+      "brasiliense",
+      "botafogo"
+    ],
+    "2008": [
+      "botafogo",
+      "vasco"
+    ],
+    "2009": [
+      "vasco",
+      "coritiba"
+    ],
+    "2010": [
+      "atletico_go",
+      "gremio"
+    ],
+    "2011": [
+      "ceara",
+      "avai"
+    ],
+    "2012": [
+      "gremio",
+      "sao_paulo"
+    ],
+    "2013": [
+      "gremio",
+      "goias"
+    ],
+    "2014": [
+      "santos",
+      "flamengo"
+    ],
+    "2015": [
+      "sao_paulo",
+      "fluminense"
+    ],
+    "2016": [
+      "internacional",
+      "cruzeiro"
+    ],
+    "2017": [
+      "botafogo",
+      "gremio"
+    ],
+    "2018": [
+      "flamengo",
+      "palmeiras"
+    ],
+    "2019": [
+      "cruzeiro",
+      "gremio"
+    ],
+    "2020": [
+      "sao_paulo",
+      "america_mg"
+    ],
+    "2021": [
+      "fortaleza",
+      "flamengo"
+    ],
+    "2022": [
+      "fluminense",
+      "sao_paulo"
+    ],
+    "2023": [
+      "gremio",
+      "corinthians"
+    ],
+    "2024": [
+      "vasco",
+      "corinthians"
+    ],
+    "2025": [
+      "cruzeiro",
+      "fluminense"
+    ]
+  }
+}
