@@ -1616,6 +1616,19 @@
       "identity_source_ids": [
         "identidade-copa-semi-quinze_novembro_campo_bom"
       ]
+    },
+    {
+      "id": "sao_raimundo_am",
+      "name": "São Raimundo-AM",
+      "official_name": "São Raimundo Esporte Clube",
+      "abbreviation": null,
+      "state": "AM",
+      "city": "Manaus",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2006-sao_raimundo_am"
+      ]
     }
   ],
   "competitions": [
@@ -2711,6 +2724,13 @@
       "publisher": "Prefeitura de Campo Bom",
       "checked_on": "2027-01-01",
       "note": "Identidade histórica documentada; sem equivalência com outro clube, escudo ou pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2006-sao_raimundo_am",
+      "url": "https://www.manaus.am.gov.br/semcom/pesar-ivan-guimaraes/",
+      "publisher": "Prefeitura de Manaus",
+      "checked_on": "2027-01-01",
+      "note": "Nome, sede Manaus e Série B 2000–2006 confirmados; entidade distinta de São Raimundo-PA e RR, sem brasão ou pontos."
     }
   ],
   "records": [
