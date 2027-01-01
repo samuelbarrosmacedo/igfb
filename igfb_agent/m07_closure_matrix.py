@@ -1,6 +1,7 @@
 """Local M07 readiness inventory, never a scoring or decision input."""
 from collections import Counter
 
+from .copa_do_brasil_semifinal_acceptance import load_accepted_copa_semifinals
 from .copa_do_brasil_catalog_crosswalk import build_crosswalk
 from .conmebol_mercosul_final_acceptance import load_accepted_conmebol_mercosul_finals
 from .conmebol_mercosul_documentary import build_conmebol_mercosul
@@ -60,6 +61,7 @@ from .world_champion_review import build_review as world_review
 
 
 def build_matrix():
+    copa_semis = load_accepted_copa_semifinals()
     doc = build_summary()
     w = world_review()
     wc = Counter(r["competition"] for r in load_accepted_world_titles())
@@ -107,7 +109,7 @@ def build_matrix():
         "world_expanded": ("Mundial 2025 pesquisado, sem campeão brasileiro", "Contexto documentado; não é lacuna de campeão brasileiro", "Verificar a distinção de formato e preservar 2025 fora da Intercontinental moderna.", world),
         "libertadores": (f"{doc['libertadores']['finals_documented']} finais 1971–2025 e {doc['libertadores_semifinals']['ties_documented']} de 76 chaves do recorte 1988–2025; {doc['libertadores_semifinal_groups']['groups_documented']} de 34 grupos do recorte 1971–1987", f"{doc['libertadores']['accepted_internal_results']} resultados brasileiros de finais com aceite interno", "Chaves e grupos completos no recorte documental; não contar contexto estrangeiro como resultado brasileiro nem presumir elegibilidade.", dossier),
         "brasileirao": (f"{public_champions} campeões, {vice} vices e {doc['crosschecked_placements']['positions_documented']+doc['crosschecked_placements_2018_2019']['positions_documented']+doc['crosschecked_placements_2015_2017']['positions_documented']+doc['crosschecked_placements_2012_2014']['positions_documented']+doc['crosschecked_placements_2003_2011']['positions_documented']} terceiros/quartos recentes", f"{public_champions} campeões públicos; {vice} vices, {len(modern_placements_accepted)} terceiros/quartos recentes e {len(historical_1998_placements)} de 1998 com aceite interno", "Auditar as demais edições de 1971–2002. Não transferir a regra de 1998 a outros anos; preservar a ressalva administrativa de 2016. [1998](ACEITE_TERCEIRO_QUARTO_SERIE_A_1998.md).", "ACEITE_TERCEIROS_QUARTOS_SERIE_A.md"),
-        "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves de 1989–2025", f"{doc['copa_do_brasil']['validated_internal_results']} resultados de finais validados internamente", f"IDs editoriais ligados nas {copa_ids} finais isoladas; semifinais documentadas até 2025; verificar separadamente a elegibilidade sem lançar pontos.", dossier),
+        "copa_do_brasil": (f"{doc['copa_do_brasil']['finals_documented']} finais 1989–2025, {doc['copa_do_brasil_semifinals']['ties_documented']} chaves de 1989–2025", f"{doc['copa_do_brasil']['validated_internal_results']} finais e {len(copa_semis)} eliminações na semifinal com aceite interno", f"37 edições cobertas; {copa_ids} finais isoladas e cinco vínculos de semifinal escopados; finalistas já registrados, sem prêmio duplicado. [Semifinais](ACEITE_SEMIFINAIS_COPA_DO_BRASIL_1989_2025.md). Nenhum ponto publicado.", dossier),
         "sul_americana": (f"{len(doc['sul_americana_finals']['editions'])} finais ordinárias e {len(doc['sul_americana_exceptional_finals']['editions'])} edições excepcionais", f"{len(sudamericana_accepted)} resultados brasileiros com aceite interno", "Manter a decisão de 2012 e a atribuição sem final de 2016 separadas dos placares completos. Sem novos pontos.", "ACEITE_FINAIS_SUL_AMERICANA.md"),
         "conmebol_mercosul": (f"{len(old_cups)} finais, {sum(e['brazilian_results'] for e in old_cups)} resultados brasileiros", f"{len(old_cups_accepted)} resultados brasileiros com aceite interno", "1998/1999 permanecem separados por copa; Mercosul 2001 decidida em 2002. Sem novos pontos.", "ACEITE_COPA_CONMEBOL_MERCOSUL.md"),
         "recopa": (f"{len(doc['recopa_finals']['editions'])+len(recopa['played_editions'])+1} edições, uma sem final", f"{len(recopa_accepted)} resultados brasileiros com aceite interno", "Preservar 1991 sem vice e os jogos de 1998/1999 compartilhados com a Mercosul. Sem novos pontos.", "ACEITE_FINAIS_RECOPA.md"),

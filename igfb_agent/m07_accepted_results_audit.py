@@ -5,6 +5,7 @@ import json
 
 from .conmebol_mercosul_documentary import CONMEBOL, MERCOSUL
 from .conmebol_mercosul_final_acceptance import load_accepted_conmebol_mercosul_finals
+from .copa_do_brasil_semifinal_acceptance import load_accepted_copa_semifinals, recognized_semifinal, EXPECTED as COPA_SEMIFINAL_IDS
 from .copa_do_brasil_documentary_coverage import LOADERS
 from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
@@ -80,6 +81,8 @@ def _recognized_edition(row):
 
 
 def _recognized_outcome(row):
+    if row.outcome == "semifinal":
+        return recognized_semifinal(row)
     if row.competition == "relegation_a_b":
         if row.year == 1988:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_1988
@@ -166,11 +169,21 @@ def audit_batch(published, internal, catalogue):
         raise ValueError("Campeões da Série A não entram pela trilha interna")
     if len({_key(r) for r in all_rows}) != len(all_rows):
         raise ValueError("Resultado repetido entre lotes, inclusive com evidência diferente")
-    one_club_outcomes = [r for r in all_rows if r.outcome != "relegated"]
+    one_club_outcomes = [r for r in all_rows if r.outcome not in {"relegated", "semifinal"}]
     if len({(r.edition_id, r.outcome) for r in one_club_outcomes}) != len(one_club_outcomes):
         raise ValueError("Mais de um clube para a mesma colocação da edição")
     if len({(r.edition_id, r.club) for r in all_rows}) != len(all_rows):
         raise ValueError("Mesmo clube em colocações incompatíveis na edição")
+    cup_semi = Counter(r.edition_id for r in internal if r.competition == "copa_do_brasil" and r.outcome == "semifinal")
+    cup_finals = {r.edition_id: set() for r in internal if r.competition == "copa_do_brasil" and r.outcome in {"champion","runner_up"}}
+    for r in internal:
+        if r.edition_id in cup_finals and r.competition == "copa_do_brasil" and r.outcome in {"champion","runner_up"}:
+            cup_finals[r.edition_id].add(r.outcome)
+    for eid,count in cup_semi.items():
+        ys = int(eid.split(":")[1])
+        ids = {r.club for r in internal if r.edition_id == eid and r.outcome == "semifinal"}
+        if count != 2 or ids != set(COPA_SEMIFINAL_IDS[ys]) or cup_finals.get(eid) != {"champion","runner_up"}:
+            raise ValueError("Semifinais da Copa do Brasil exigem dois eliminados distintos e finalistas aceitos")
     champion_editions = {r.edition_id for r in published}
     if any(r.competition == "brasileirao" and r.edition_id not in champion_editions for r in internal):
         raise ValueError("Vice interno sem campeão da mesma edição na base publicada")
@@ -232,6 +245,8 @@ def build_audit():
     if held != {(r.edition_id, r.outcome) for r in recovered} or len(held) != len(recovered):
         raise ValueError("A trilha datada não cobre exatamente os resultados mantidos fora do primeiro lote")
     internal.extend(recovered)
+    copa_semis=load_accepted_copa_semifinals(root)
+    internal.extend(copa_semis)
     worlds = tuple(load_canonical_world_titles(root))
     internal.extend(worlds)
     sudamericana = tuple(load_accepted_sul_americana_finals(root))
@@ -334,6 +349,7 @@ def build_audit():
         raise ValueError("O ensaio não autoriza ranking")
     return {**report, "recovered_historical_cup_rows": len(recovered),
             "recovered_historical_cup_editions": len({r.edition_id for r in recovered}),
+            "copa_do_brasil_semifinal_rows_replayed": len(copa_semis),
             "world_documentary_rows_replayed": len(worlds),
             "sul_americana_documentary_rows_replayed": len(sudamericana),
             "recopa_documentary_rows_replayed": len(recopa),

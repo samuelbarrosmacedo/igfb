@@ -378,6 +378,8 @@ Registrar dimensão, versão do lote, linhas incluídas, exclusões, fontes e cr
 Lotes com evidência suficiente não exigem aprovação manual. Aceites parciais não se propagam para outros lotes. M07 continua pendente de homologação das dimensões aplicáveis.
 A análise de sensibilidade real de M08 deve usar somente dados homologados; a publicação do
 ranking definitivo depende de aceite explícito adicional. Este relatório não é uma aprovação.
+
+**Aceite interno posterior — Copa do Brasil 1989–2025:** a trilha documental acima permanece intacta. As 74 eliminações foram reproduzidas dos 37 originais independentes licenciados e conciliadas aos finalistas e identidades, incluindo cinco vínculos restritos à edição. Ver [lote de aceite](ACEITE_SEMIFINAIS_COPA_DO_BRASIL_1989_2025.md). Não é autorização de ranking ou pontuação pública.
 """
 
 

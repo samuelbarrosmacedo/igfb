@@ -1590,6 +1590,32 @@
       "identity_source_ids": [
         "identidade-descenso-c2009-marcilio_dias_sc"
       ]
+    },
+    {
+      "id": "linhares_esporte_clube_es",
+      "name": "Linhares EC (histórico)",
+      "official_name": "Linhares Esporte Clube",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Linhares",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-copa-semi-linhares_esporte_clube_es"
+      ]
+    },
+    {
+      "id": "quinze_novembro_campo_bom",
+      "name": "15 de Novembro",
+      "official_name": "Clube 15 de Novembro",
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Campo Bom",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-copa-semi-quinze_novembro_campo_bom"
+      ]
     }
   ],
   "competitions": [
@@ -2671,6 +2697,20 @@
       "publisher": "Federação Catarinense de Futebol",
       "checked_on": "2027-01-01",
       "note": "Identidade nominal, ID CBF 20207 coincidente em C2009 e D2010; ficha sem pontuação ou escudo."
+    },
+    {
+      "id": "identidade-copa-semi-linhares_esporte_clube_es",
+      "url": "https://www.futebolcapixaba.com/arquivo/historia-6/",
+      "publisher": "Federação de Futebol do Espírito Santo",
+      "checked_on": "2027-01-01",
+      "note": "Identidade histórica documentada; sem equivalência com outro clube, escudo ou pontuação."
+    },
+    {
+      "id": "identidade-copa-semi-quinze_novembro_campo_bom",
+      "url": "https://www.campobom.rs.gov.br/turismo/",
+      "publisher": "Prefeitura de Campo Bom",
+      "checked_on": "2027-01-01",
+      "note": "Identidade histórica documentada; sem equivalência com outro clube, escudo ou pontuação."
     }
   ],
   "records": [
