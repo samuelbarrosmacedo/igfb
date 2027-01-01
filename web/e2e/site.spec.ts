@@ -153,7 +153,13 @@ test("aceite histórico limitado não desbloqueia ranking", async ({ page }) => 
 
 test("Brasileirão 2026 aparece para consulta e fica fora do ranking", async ({ page }) => {
   await page.goto("./");
-  await page.getByRole("link", { name: "Temporada 2026", exact: true }).click();
+  await page.getByRole("link", { name: `Temporada ${exportedSeason}`, exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(`Temporada ${exportedSeason}`);
+  // The home link follows the current calendar year; keep the 2026 evidence test anchored to 2026.
+  if (exportedSeason !== 2026) {
+    await page.getByRole("combobox", { name: "Temporada" }).click();
+    await page.getByRole("option", { name: "2026", exact: true }).click();
+  }
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Temporada 2026");
   await expect(page.getByText("Consulta · fora do ranking")).toBeVisible();
   await page.getByRole("link", { name: /Campeonato Brasileiro/ }).click();
@@ -177,7 +183,7 @@ test("Brasileirão 2026 aparece para consulta e fica fora do ranking", async ({ 
   await page.getByRole("combobox", { name: "Temporada" }).selectOption("brasileirao:2024");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Brasileiro · 2024");
   await expect(page.getByRole("table", { name: "20 clubes · pontos da competição" }).locator("tbody tr")).toHaveCount(20);
-  await page.goto("./#/linha-do-tempo");
+  await page.goto("./#/linha-do-tempo?ano=2026&competicao=brasileirao");
   await expect(page.getByRole("button", { name: /2026/ })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByText("Campeão:", { exact: true })).toBeVisible();
 });
