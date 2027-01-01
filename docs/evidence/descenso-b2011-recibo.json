@@ -1,0 +1,401 @@
+{
+  "scope": "B2011 -> C2012; documentary internal only",
+  "sources": {
+    "fgf": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=12160",
+      "sha256": "5e42eacd5eed965eede467a804ad756650840f19753cef008355124b3c9795e2"
+    },
+    "rec_b2011": {
+      "url": "https://www.futebolcearense.com.br/2010/downloads/arquivos/arquivo_975.pdf",
+      "sha256": "dedcf737c2ccd431ee3f271fadb7da58ea347fb290f6dab03f9288191b9173b3"
+    },
+    "rec_c2012": {
+      "url": "https://web.archive.org/web/20150521044056id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/informacoes/2012",
+      "sha256": "1b654673ec82d3e25ef86b00dcc6a658b2c14b0c0f9a5914f7f38315b6768442"
+    },
+    "bola_b2011": {
+      "url": "https://www.bolanaarea.com/serie_b_2011.htm",
+      "sha256": "b9cd4d30cb7e9c017b551e799b0a591be64fb9fbd3e3340093bbc33894216faf"
+    }
+  },
+  "rule": {
+    "article": 10,
+    "physical_page": 4,
+    "descents": 4,
+    "origin_year": 2011,
+    "destination_year": 2012
+  },
+  "official_federation_classification": [
+    {
+      "position": 1,
+      "label": "Portuguesa",
+      "values": [
+        81,
+        38,
+        23,
+        12,
+        3,
+        82,
+        38
+      ],
+      "relegated": false
+    },
+    {
+      "position": 2,
+      "label": "Náutico",
+      "values": [
+        64,
+        38,
+        17,
+        13,
+        8,
+        51,
+        41
+      ],
+      "relegated": false
+    },
+    {
+      "position": 3,
+      "label": "Ponte Preta",
+      "values": [
+        63,
+        38,
+        17,
+        12,
+        9,
+        63,
+        45
+      ],
+      "relegated": false
+    },
+    {
+      "position": 4,
+      "label": "Sport Recife",
+      "values": [
+        61,
+        38,
+        17,
+        10,
+        11,
+        62,
+        44
+      ],
+      "relegated": false
+    },
+    {
+      "position": 5,
+      "label": "Vitória",
+      "values": [
+        60,
+        38,
+        17,
+        9,
+        12,
+        61,
+        48
+      ],
+      "relegated": false
+    },
+    {
+      "position": 6,
+      "label": "Bragantino",
+      "values": [
+        58,
+        38,
+        16,
+        10,
+        12,
+        65,
+        53
+      ],
+      "relegated": false
+    },
+    {
+      "position": 7,
+      "label": "Boa Esporte",
+      "values": [
+        57,
+        38,
+        16,
+        9,
+        13,
+        44,
+        40
+      ],
+      "relegated": false
+    },
+    {
+      "position": 8,
+      "label": "Americana",
+      "values": [
+        56,
+        38,
+        15,
+        11,
+        12,
+        40,
+        45
+      ],
+      "relegated": false
+    },
+    {
+      "position": 9,
+      "label": "Grêmio Barueri",
+      "values": [
+        53,
+        38,
+        15,
+        8,
+        15,
+        48,
+        53
+      ],
+      "relegated": false
+    },
+    {
+      "position": 10,
+      "label": "ABC",
+      "values": [
+        53,
+        38,
+        13,
+        14,
+        11,
+        52,
+        53
+      ],
+      "relegated": false
+    },
+    {
+      "position": 11,
+      "label": "Goiás",
+      "values": [
+        52,
+        38,
+        16,
+        4,
+        18,
+        51,
+        57
+      ],
+      "relegated": false
+    },
+    {
+      "position": 12,
+      "label": "Guarani",
+      "values": [
+        52,
+        38,
+        15,
+        7,
+        16,
+        51,
+        48
+      ],
+      "relegated": false
+    },
+    {
+      "position": 13,
+      "label": "Paraná",
+      "values": [
+        52,
+        38,
+        14,
+        10,
+        14,
+        48,
+        44
+      ],
+      "relegated": false
+    },
+    {
+      "position": 14,
+      "label": "Criciúma",
+      "values": [
+        51,
+        38,
+        13,
+        12,
+        13,
+        43,
+        43
+      ],
+      "relegated": false
+    },
+    {
+      "position": 15,
+      "label": "São Caetano",
+      "values": [
+        51,
+        38,
+        12,
+        15,
+        11,
+        57,
+        51
+      ],
+      "relegated": false
+    },
+    {
+      "position": 16,
+      "label": "ASA",
+      "values": [
+        48,
+        38,
+        13,
+        9,
+        16,
+        44,
+        54
+      ],
+      "relegated": false
+    },
+    {
+      "position": 17,
+      "label": "Icasa",
+      "values": [
+        47,
+        38,
+        11,
+        14,
+        13,
+        52,
+        55
+      ],
+      "relegated": true
+    },
+    {
+      "position": 18,
+      "label": "Vila Nova",
+      "values": [
+        32,
+        38,
+        7,
+        11,
+        20,
+        34,
+        53
+      ],
+      "relegated": true
+    },
+    {
+      "position": 19,
+      "label": "Salgueiro",
+      "values": [
+        26,
+        38,
+        8,
+        5,
+        25,
+        32,
+        63
+      ],
+      "relegated": true
+    },
+    {
+      "position": 20,
+      "label": "Duque de Caxias",
+      "values": [
+        17,
+        38,
+        2,
+        11,
+        25,
+        32,
+        84
+      ],
+      "relegated": true
+    }
+  ],
+  "sanction": {
+    "label": "Salgueiro",
+    "points": -3,
+    "date": "2011-10-31",
+    "round": 29,
+    "authority": "STJD"
+  },
+  "secondary_unadjusted": [
+    {
+      "position": 17,
+      "label": "Icasa",
+      "values": [
+        47,
+        38,
+        11,
+        14,
+        13,
+        52,
+        55
+      ]
+    },
+    {
+      "position": 18,
+      "label": "Vila Nova",
+      "values": [
+        32,
+        38,
+        7,
+        11,
+        20,
+        34,
+        53
+      ]
+    },
+    {
+      "position": 19,
+      "label": "Salgueiro",
+      "values": [
+        29,
+        38,
+        8,
+        5,
+        25,
+        32,
+        63
+      ]
+    },
+    {
+      "position": 20,
+      "label": "Duque de Caxias",
+      "values": [
+        17,
+        38,
+        2,
+        11,
+        25,
+        32,
+        84
+      ]
+    }
+  ],
+  "destination_annex": [
+    {
+      "row": 3,
+      "uf": "CE",
+      "label": "Icasa",
+      "name": "Associação Desportiva Recreativa e Cultural Icasa",
+      "origin": "Série B"
+    },
+    {
+      "row": 5,
+      "uf": "GO",
+      "label": "Vila Nova",
+      "name": "Vila Nova Futebol Clube",
+      "origin": "Série B"
+    },
+    {
+      "row": 11,
+      "uf": "PE",
+      "label": "Salgueiro",
+      "name": "Salgueiro Atlético Clube",
+      "origin": "Série B"
+    },
+    {
+      "row": 14,
+      "uf": "RJ",
+      "label": "Duque de Caxias",
+      "name": "Duque de Caxias Futebol Clube",
+      "origin": "Série B"
+    }
+  ]
+}
