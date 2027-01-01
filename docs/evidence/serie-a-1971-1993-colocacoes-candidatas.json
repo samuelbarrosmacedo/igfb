@@ -1,0 +1,1073 @@
+{
+  "scope": "historical_candidate_inventory_1971_1993_excluding_1987",
+  "retrospective_review": {
+    "url": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+    "checked_on": "2027-01-01",
+    "matching_order_editions": 21,
+    "unordered_archive_edition": 1975,
+    "limitation": "ordem factual comparada manualmente; origem e independência da tabela retrospectiva não comprovadas",
+    "negative_control": "1998 fora do recorte: retrospectiva inverte a ordem já aceita conforme art. 10; não usar como autoridade"
+  },
+  "editions": [
+    {
+      "year": 1971,
+      "archive_sha256": "3b82e3014a146fb6807d0c7f403f741824209cddc0cdb06e4ae8508d8b79e6ce",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1971.htm",
+      "archive_member": "br1971.bin",
+      "status": "candidate_only",
+      "champion": "atletico_mg",
+      "runner_up": "sao_paulo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "27 12 10 5 39-22 34 Qualified to Copa Libertadores 1972",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "27 10 10 7 26-23 30 Qualified to Copa Libertadores 1972",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Botafogo",
+          "club_candidate": "botafogo",
+          "raw_stats": "27 8 12 7 27-27 28",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "25 12 7 6 33-21 31",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "terceiro confirmado pela fase final; quarto depende da regra geral fora do triangular",
+      "final_group": {
+        "matches": [
+          {
+            "home": "atletico_mg",
+            "away": "sao_paulo",
+            "score": [
+              1,
+              0
+            ]
+          },
+          {
+            "home": "sao_paulo",
+            "away": "botafogo",
+            "score": [
+              4,
+              1
+            ]
+          },
+          {
+            "home": "botafogo",
+            "away": "atletico_mg",
+            "score": [
+              0,
+              1
+            ]
+          }
+        ],
+        "points": {
+          "atletico_mg": 4,
+          "sao_paulo": 2,
+          "botafogo": 0
+        },
+        "points_convention": "dois por vitória, um por empate; somente fase final"
+      }
+    },
+    {
+      "year": 1972,
+      "archive_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1972.htm",
+      "archive_member": "br1972.bin",
+      "status": "candidate_only",
+      "champion": "palmeiras",
+      "runner_up": "botafogo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Palmeiras",
+          "club_candidate": "palmeiras",
+          "raw_stats": "30 16 10 4 46-19 42 Qualified to Copa Libertadores 1973",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Botafogo",
+          "club_candidate": "botafogo",
+          "raw_stats": "30 10 13 7 38-31 33 Qualified to Copa Libertadores 1973",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "29 13 14 2 42-25 40",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "29 12 12 5 31-26 36",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1973,
+      "archive_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1973.htm",
+      "archive_member": "br1973.bin",
+      "status": "candidate_only",
+      "champion": "palmeiras",
+      "runner_up": "sao_paulo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Palmeiras",
+          "club_candidate": "palmeiras",
+          "raw_stats": "40 25 12 3 52-13 62 Qualified to Copa Libertadores 1974",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "40 17 18 5 46-22 52 Qualified to Copa Libertadores 1974",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Cruzeiro",
+          "club_candidate": "cruzeiro",
+          "raw_stats": "40 19 14 7 48-28 52",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "40 17 13 10 37-31 47",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "empate de terceiro/quarto, regra original de desempate ainda necessária",
+      "final_group": {
+        "matches": [
+          {
+            "home": "sao_paulo",
+            "away": "internacional",
+            "score": [
+              4,
+              1
+            ]
+          },
+          {
+            "home": "cruzeiro",
+            "away": "palmeiras",
+            "score": [
+              0,
+              1
+            ]
+          },
+          {
+            "home": "palmeiras",
+            "away": "internacional",
+            "score": [
+              2,
+              1
+            ]
+          },
+          {
+            "home": "cruzeiro",
+            "away": "sao_paulo",
+            "score": [
+              1,
+              0
+            ]
+          },
+          {
+            "home": "internacional",
+            "away": "cruzeiro",
+            "score": [
+              1,
+              0
+            ]
+          },
+          {
+            "home": "palmeiras",
+            "away": "sao_paulo",
+            "score": [
+              0,
+              0
+            ]
+          }
+        ],
+        "points": {
+          "palmeiras": 5,
+          "sao_paulo": 3,
+          "cruzeiro": 2,
+          "internacional": 2
+        },
+        "points_convention": "dois por vitória, um por empate; somente fase final"
+      }
+    },
+    {
+      "year": 1974,
+      "archive_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1974.htm",
+      "archive_member": "br1974.bin",
+      "status": "candidate_only",
+      "champion": "vasco",
+      "runner_up": "cruzeiro",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "28 12 12 4 33-18 36 Qualified to Copa Libertadores 1975",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Cruzeiro",
+          "club_candidate": "cruzeiro",
+          "raw_stats": "28 14 10 4 35-17 38 Qualified to Copa Libertadores 1975",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Santos",
+          "club_candidate": "santos",
+          "raw_stats": "27 13 8 6 41-25 34",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "27 12 10 5 40-26 34",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "empate de terceiro/quarto, regra original de desempate ainda necessária",
+      "final_group": {
+        "matches": [
+          {
+            "home": "vasco",
+            "away": "santos",
+            "score": [
+              2,
+              1
+            ]
+          },
+          {
+            "home": "internacional",
+            "away": "cruzeiro",
+            "score": [
+              1,
+              1
+            ]
+          },
+          {
+            "home": "cruzeiro",
+            "away": "vasco",
+            "score": [
+              1,
+              1
+            ]
+          },
+          {
+            "home": "santos",
+            "away": "internacional",
+            "score": [
+              2,
+              1
+            ]
+          },
+          {
+            "home": "santos",
+            "away": "cruzeiro",
+            "score": [
+              1,
+              3
+            ]
+          },
+          {
+            "home": "vasco",
+            "away": "internacional",
+            "score": [
+              2,
+              2
+            ]
+          }
+        ],
+        "points": {
+          "cruzeiro": 4,
+          "vasco": 4,
+          "santos": 2,
+          "internacional": 2
+        },
+        "points_convention": "dois por vitória, um por empate; somente fase final"
+      }
+    },
+    {
+      "year": 1975,
+      "archive_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1975.htm",
+      "archive_member": "br1975.bin",
+      "status": "candidate_only",
+      "champion": "internacional",
+      "runner_up": "cruzeiro",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [],
+      "archive_semifinal_losers": [
+        "fluminense",
+        "santa_cruz"
+      ],
+      "retrospective_candidate_order": [
+        "fluminense",
+        "santa_cruz"
+      ],
+      "blocker": "ordem apenas retrospectiva; acervo não contém tabela final"
+    },
+    {
+      "year": 1976,
+      "archive_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1976.htm",
+      "archive_member": "br1976.bin",
+      "status": "candidate_only",
+      "champion": "internacional",
+      "runner_up": "corinthians",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "23 15/ 4 1 3 59-13 54 Qualified to Copa Libertadores 1977",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "23 6/ 7 5 5 31-18 38 Qualified to Copa Libertadores 1977",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "22 8/ 3 7 4 40-18 37",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Fluminense-RJ",
+          "club_candidate": "fluminense",
+          "raw_stats": "22 6/ 5 7 4 34-19 35",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1977,
+      "archive_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1977.htm",
+      "archive_member": "br1977.bin",
+      "status": "candidate_only",
+      "champion": "sao_paulo",
+      "runner_up": "atletico_mg",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "21 9/ 4 4 4 40-15 40 Qualified to Copa Libertadores 1978",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "21 11/ 6 4 0 55-16 49 Qualified to Copa Libertadores 1978",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Operário/CG",
+          "club_candidate": "operario_campo_grande",
+          "raw_stats": "20 6/ 4 6 4 28-16 32",
+          "catalog_present": false
+        },
+        {
+          "position": 4,
+          "source_club": "Londrina",
+          "club_candidate": "londrina",
+          "raw_stats": "20 4/ 6 4 6 33-28 28",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente",
+      "identity_note": "Operário de Campo Grande, MT à época; candidato sem ficha canônica, distinto de Operário-PR",
+      "identity_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Oper%C3%A1rio-MS"
+    },
+    {
+      "year": 1978,
+      "archive_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1978.htm",
+      "archive_member": "br1978.bin",
+      "status": "candidate_only",
+      "champion": "guarani",
+      "runner_up": "palmeiras",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Guarani",
+          "club_candidate": "guarani",
+          "raw_stats": "32 6/14 8 4 57-22 54 Qualified to Copa Libertadores 1979",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Palmeiras",
+          "club_candidate": "palmeiras",
+          "raw_stats": "32 5/ 8 13 6 42-19 44 Qualified to Copa Libertadores 1979",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "31 5/17 5 4 55-26 54",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "30 6/11 10 3 61-22 50",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1979,
+      "archive_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1979.htm",
+      "archive_member": "br1979.bin",
+      "status": "candidate_only",
+      "champion": "internacional",
+      "runner_up": "vasco",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Internacional-RS",
+          "club_candidate": "internacional",
+          "raw_stats": "23 16 7 0 40-13 39 Qualified to Copa Libertadores 1980",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "14 8 4 2 27- 8 20 Qualified to Copa Libertadores 1980",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Coritiba",
+          "club_candidate": "coritiba",
+          "raw_stats": "21 9 5 7 24-20 23",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Palmeiras",
+          "club_candidate": "palmeiras",
+          "raw_stats": "5 3 1 1 16- 6 7",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1980,
+      "archive_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1980.htm",
+      "archive_member": "br1980.bin",
+      "status": "candidate_only",
+      "champion": "flamengo",
+      "runner_up": "atletico_mg",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Flamengo-RJ",
+          "club_candidate": "flamengo",
+          "raw_stats": "22 14 6 2 46-20 34 Qualified to Copa Libertadores 1981",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "22 15 4 3 46-16 34 Qualified to Copa Libertadores 1981",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "20 13 1 6 38-22 27",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Coritiba",
+          "club_candidate": "coritiba",
+          "raw_stats": "20 11 4 5 38-21 26",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1981,
+      "archive_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1981.htm",
+      "archive_member": "br1981.bin",
+      "status": "candidate_only",
+      "champion": "gremio",
+      "runner_up": "sao_paulo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Grêmio",
+          "club_candidate": "gremio",
+          "raw_stats": "23 14 2 7 32-21 30 Qualified to Copa Libertadores 1982",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "23 13 6 4 32-15 32 Qualified to Copa Libertadores 1982",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Ponte Preta",
+          "club_candidate": "ponte_preta",
+          "raw_stats": "21 10 8 3 31-22 28",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Botafogo",
+          "club_candidate": "botafogo",
+          "raw_stats": "21 10 6 5 33-20 26",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1982,
+      "archive_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1982.htm",
+      "archive_member": "br1982.bin",
+      "status": "candidate_only",
+      "champion": "flamengo",
+      "runner_up": "gremio",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Flamengo",
+          "club_candidate": "flamengo",
+          "raw_stats": "23 15 6 2 48-27 36 Qualified to Copa Libertadores 1983",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Grêmio",
+          "club_candidate": "gremio",
+          "raw_stats": "23 11 7 5 28-16 29 Qualified to Copa Libertadores 1983",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Guarani",
+          "club_candidate": "guarani",
+          "raw_stats": "20 14 3 3 53-22 31",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "12 6 2 4 19-15 14",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1983,
+      "archive_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1983.htm",
+      "archive_member": "br1983.bin",
+      "status": "candidate_only",
+      "champion": "flamengo",
+      "runner_up": "santos",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Flamengo",
+          "club_candidate": "flamengo",
+          "raw_stats": "26 14 7 5 57-30 35 Qualified to Copa Libertadores 1984",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Santos",
+          "club_candidate": "santos",
+          "raw_stats": "26 13 10 3 45-28 36 Qualified to Copa Libertadores 1984",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "24 14 7 3 41-18 35",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Atlético-PR",
+          "club_candidate": "athletico_pr",
+          "raw_stats": "24 11 6 7 32-28 28",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1984,
+      "archive_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1984.htm",
+      "archive_member": "br1984.bin",
+      "status": "candidate_only",
+      "champion": "fluminense",
+      "runner_up": "vasco",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Fluminense",
+          "club_candidate": "fluminense",
+          "raw_stats": "26 15 9 2 37-13 39 Qualified to Copa Libertadores 1985",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "26 14 5 7 51-20 33 Qualified to Copa Libertadores 1985",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Grêmio",
+          "club_candidate": "gremio",
+          "raw_stats": "24 14 6 4 39-19 34",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "24 9 10 5 31-19 28",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1985,
+      "archive_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1985.htm",
+      "archive_member": "br1985.bin",
+      "status": "candidate_only",
+      "champion": "coritiba",
+      "runner_up": "bangu",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Coritiba",
+          "club_candidate": "coritiba",
+          "raw_stats": "29 12 7 10 25-27 31 Qualified to Copa Libertadores 1986",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Bangu",
+          "club_candidate": "bangu",
+          "raw_stats": "31 20 8 3 55-23 48 Qualified to Copa Libertadores 1986",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Brasil (Pel.)",
+          "club_candidate": "brasil_pelotas",
+          "raw_stats": "30 14 8 8 48-33 36",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "28 13 9 6 37-23 35",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1986,
+      "archive_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1986.htm",
+      "archive_member": "br1986.bin",
+      "status": "candidate_only",
+      "champion": "sao_paulo",
+      "runner_up": "guarani",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "34 17 13 4 62-22 47 * Qualified to Copa Libertadores 1987",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Guarani",
+          "club_candidate": "guarani",
+          "raw_stats": "34 21 11 2 59-18 53 * Qualified to Copa Libertadores 1987",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "32 17 11 4 39-20 45 *",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "América-RJ",
+          "club_candidate": "america_gb",
+          "raw_stats": "32 11 12 9 29-29 34 *",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1988,
+      "archive_sha256": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1988.htm",
+      "archive_member": "br1988.bin",
+      "status": "candidate_only",
+      "champion": "bahia",
+      "runner_up": "internacional",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Bahia",
+          "club_candidate": "bahia",
+          "raw_stats": "29 13 4/ 3 (4) 5 33-23 52 Qualified to Copa Libertadores 1989",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Internacional",
+          "club_candidate": "internacional",
+          "raw_stats": "29 12 6/ 4 (3) 4 40-26 53 Qualified to Copa Libertadores 1989",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Fluminense",
+          "club_candidate": "fluminense",
+          "raw_stats": "27 10 3/ 5 (1) 8 27-21 41",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Grêmio",
+          "club_candidate": "gremio",
+          "raw_stats": "27 10 2/ 5 (2) 8 27-24 40",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1989,
+      "archive_sha256": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1989.htm",
+      "archive_member": "br1989.bin",
+      "status": "candidate_only",
+      "champion": "vasco",
+      "runner_up": "sao_paulo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "19 9 8 2 27-16 26 Qualified to Copa Libertadores 1990",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "19 7 9 3 25-16 23",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Cruzeiro",
+          "club_candidate": "cruzeiro",
+          "raw_stats": "18 9 5 4 23-14 23",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Botafogo",
+          "club_candidate": "botafogo",
+          "raw_stats": "18 9 4 5 20-16 22",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1990,
+      "archive_sha256": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1990.htm",
+      "archive_member": "br1990.bin",
+      "status": "candidate_only",
+      "champion": "corinthians",
+      "runner_up": "sao_paulo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "25 12 8 5 23-20 32 Qualified to Copa Libertadores 1991",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "25 10 7 8 24-18 27",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Grêmio",
+          "club_candidate": "gremio",
+          "raw_stats": "23 11 7 5 28-16 29",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Bahia",
+          "club_candidate": "bahia",
+          "raw_stats": "23 8 10 5 25-17 26",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1991,
+      "archive_sha256": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1991.htm",
+      "archive_member": "br1991.bin",
+      "status": "candidate_only",
+      "champion": "sao_paulo",
+      "runner_up": "bragantino",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "23 12 7 4 28-15 31 Qualified to Copa Libertadores 1992",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Bragantino",
+          "club_candidate": "bragantino",
+          "raw_stats": "23 10 10 3 29-16 30",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Atlético-MG",
+          "club_candidate": "atletico_mg",
+          "raw_stats": "21 8 10 3 30-20 26",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Fluminense",
+          "club_candidate": "fluminense",
+          "raw_stats": "21 10 5 6 29-21 25",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    },
+    {
+      "year": 1992,
+      "archive_sha256": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1992.htm",
+      "archive_member": "br1992.bin",
+      "status": "candidate_only",
+      "champion": "flamengo",
+      "runner_up": "botafogo",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Flamengo",
+          "club_candidate": "flamengo",
+          "raw_stats": "32 27 12 8 7 44-31 32 Qualified to Copa Libertadores 1993",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Botafogo",
+          "club_candidate": "botafogo",
+          "raw_stats": "34 27 15 4 8 46-32 34",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Vasco da Gama",
+          "club_candidate": "vasco",
+          "raw_stats": "32 25 11 10 4 41-23 32",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "Bragantino",
+          "club_candidate": "bragantino",
+          "raw_stats": "32 25 12 8 5 22-17 32",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente",
+      "stats_note": "o original repete campo de pontos; cauda preservada sem reinterpretar as colunas"
+    },
+    {
+      "year": 1993,
+      "archive_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "archive_source": "https://www.rsssfbrasil.com/tablesae/br1993.htm",
+      "archive_member": "br1993.bin",
+      "status": "candidate_only",
+      "champion": "palmeiras",
+      "runner_up": "vitoria",
+      "retrospective_source": "https://www.centroatleticanodememoria.com.br/enciclopedia/Campeonato_Brasileiro",
+      "retrospective_independence": "not_established",
+      "archive_rows": [
+        {
+          "position": 1,
+          "source_club": "Palmeiras",
+          "club_candidate": "palmeiras",
+          "raw_stats": "22 16 4 2 40-17 36 Qualified to Copa Libertadores 1994",
+          "catalog_present": true
+        },
+        {
+          "position": 2,
+          "source_club": "Vitória",
+          "club_candidate": "vitoria",
+          "raw_stats": "24 11 8 5 39-27 30",
+          "catalog_present": true
+        },
+        {
+          "position": 3,
+          "source_club": "Corinthians",
+          "club_candidate": "corinthians",
+          "raw_stats": "20 12 7 1 38-18 31",
+          "catalog_present": true
+        },
+        {
+          "position": 4,
+          "source_club": "São Paulo",
+          "club_candidate": "sao_paulo",
+          "raw_stats": "20 9 8 3 27-17 26",
+          "catalog_present": true
+        }
+      ],
+      "blocker": "regra de classificação ou publicação original do organizador pendente"
+    }
+  ],
+  "approved_results": 0,
+  "ranking_authorized": false
+}
