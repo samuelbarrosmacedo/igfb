@@ -1,0 +1,773 @@
+{
+  "scope": "B1998 six descents only; no 1999 or 2000 module inference",
+  "original_rec_recovered": false,
+  "original_administrative_decisions_recovered": false,
+  "sources": {
+    "final": {
+      "url": "https://www.uol.com.br/esporte/futebol/serieb.htm",
+      "sha256": "dc003566e81bc117ceb979c114769ad98edd76cb5d75d30129b930915d43b1be",
+      "date": "1998-12-20",
+      "descents": [
+        "americano_campos",
+        "atletico_go",
+        "fluminense",
+        "juventus_sp",
+        "nautico",
+        "volta_redonda"
+      ]
+    },
+    "entry": {
+      "url": "https://www1.folha.uol.com.br/fsp/esporte/fk15079918.htm",
+      "sha256": "cb8952b7669d35b72c1bbd08726a7e800aafca336ebfa4ccb95aacc7906bace4",
+      "date": "1999-07-15",
+      "descents": [
+        "americano_campos",
+        "atletico_go",
+        "fluminense",
+        "juventus_sp",
+        "nautico",
+        "volta_redonda"
+      ],
+      "scope": "six clubs start after state selectors"
+    },
+    "entry_regional": {
+      "url": "https://www1.folha.uol.com.br/fsp/ribeirao/ri16079910.htm",
+      "sha256": "89b88268c9551eb9f8d6a260dde3df7239fe4e545ca0d0844629d22101d3aca1",
+      "date": "1999-07-16",
+      "descents": [
+        "americano_campos",
+        "atletico_go",
+        "fluminense",
+        "juventus_sp",
+        "nautico",
+        "volta_redonda"
+      ],
+      "independent_of_folha_entry": false
+    },
+    "admin_origin": {
+      "url": "https://www1.folha.uol.com.br/fsp/esporte/fk22109814.htm",
+      "access": "indexed_text_only",
+      "scope": "contemporary dispute, not final administrative decision"
+    },
+    "admin_destination": {
+      "url": "https://www.dgabc.com.br/Noticia/278263/justica-desportiva-rejeita-recurso-do-anapolina",
+      "access": "indexed_text_only",
+      "scope": "appeal rejected, not exact final score"
+    }
+  },
+  "identity": {
+    "url": "https://www.juventus.com.br/2017/11/jogo-comemorativo-de-20-anos-do-acesso-a-serie-b-do-campeonato-brasileiro/",
+    "sha256": "435d55a69e2c26a7804f6227715ccb5ef1c9755af9e66cb238e24ee8b959a994",
+    "name": "Clube Atlético Juventus",
+    "city": "São Paulo",
+    "uf": "SP",
+    "publisher": "Clube Atlético Juventus",
+    "scope": "1997 access, 1998 edition identity corroborated by the two archived tables and contemporary press"
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1998l2.htm",
+    "sha256": "8712b2071c1b810b756e02ec2baf44e32ac440143abe66446d024b6b553c0bc2",
+    "matches": 120,
+    "group_campaigns": {
+      "A": {
+        "Remo": [
+          20,
+          10,
+          6,
+          2,
+          2,
+          16,
+          9
+        ],
+        "Desportiva": [
+          16,
+          10,
+          5,
+          1,
+          4,
+          11,
+          10
+        ],
+        "Londrina": [
+          15,
+          10,
+          4,
+          3,
+          3,
+          15,
+          10
+        ],
+        "União São João": [
+          13,
+          10,
+          3,
+          4,
+          3,
+          7,
+          10
+        ],
+        "Atlético-GO": [
+          10,
+          10,
+          2,
+          4,
+          4,
+          8,
+          10
+        ],
+        "Náutico": [
+          8,
+          10,
+          2,
+          2,
+          6,
+          5,
+          13
+        ]
+      },
+      "B": {
+        "Botafogo-SP": [
+          21,
+          10,
+          7,
+          0,
+          3,
+          15,
+          7
+        ],
+        "Santa Cruz": [
+          16,
+          10,
+          4,
+          4,
+          2,
+          9,
+          8
+        ],
+        "Criciúma": [
+          15,
+          10,
+          5,
+          0,
+          5,
+          17,
+          13
+        ],
+        "Vila Nova": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          16,
+          14
+        ],
+        "Sampaio Corrêa": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          5,
+          9
+        ],
+        "Volta Redonda": [
+          6,
+          10,
+          2,
+          0,
+          8,
+          8,
+          19
+        ]
+      },
+      "C": {
+        "XV de Novembro (Piracic.)": [
+          24,
+          10,
+          8,
+          0,
+          2,
+          24,
+          12
+        ],
+        "Ceará": [
+          15,
+          10,
+          4,
+          3,
+          3,
+          13,
+          16
+        ],
+        "Tuna Luso": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          15,
+          10
+        ],
+        "Gama": [
+          13,
+          10,
+          4,
+          1,
+          5,
+          13,
+          12
+        ],
+        "Bahia": [
+          13,
+          10,
+          4,
+          1,
+          5,
+          14,
+          14
+        ],
+        "Americano": [
+          6,
+          10,
+          1,
+          3,
+          6,
+          8,
+          23
+        ]
+      },
+      "D": {
+        "Joinville": [
+          17,
+          10,
+          5,
+          2,
+          3,
+          10,
+          8
+        ],
+        "ABC": [
+          15,
+          10,
+          4,
+          3,
+          3,
+          19,
+          15
+        ],
+        "Paysandu": [
+          14,
+          10,
+          3,
+          5,
+          2,
+          8,
+          5
+        ],
+        "CRB": [
+          14,
+          10,
+          3,
+          5,
+          2,
+          8,
+          8
+        ],
+        "Fluminense": [
+          11,
+          10,
+          2,
+          5,
+          3,
+          12,
+          12
+        ],
+        "Juventus-SP": [
+          7,
+          10,
+          1,
+          4,
+          5,
+          6,
+          15
+        ]
+      }
+    },
+    "printed_discrepancies": []
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1999l3.htm",
+    "sha256": "8524a4b25d75e594355a71575aded1c8a3e277f6a247c0281f8a527f9183e708",
+    "matches": 120,
+    "scope": "groups C–F only, after state selectors",
+    "group_campaigns": {
+      "C": {
+        "Náutico": [
+          26,
+          10,
+          8,
+          2,
+          0,
+          25,
+          6
+        ],
+        "Sergipe": [
+          17,
+          10,
+          5,
+          2,
+          3,
+          11,
+          12
+        ],
+        "CSA": [
+          13,
+          10,
+          3,
+          4,
+          3,
+          14,
+          9
+        ],
+        "Itabaiana": [
+          12,
+          10,
+          3,
+          3,
+          4,
+          14,
+          16
+        ],
+        "Unibol": [
+          10,
+          10,
+          2,
+          4,
+          4,
+          13,
+          16
+        ],
+        "Fluminense-BA": [
+          4,
+          10,
+          1,
+          1,
+          8,
+          7,
+          25
+        ]
+      },
+      "D": {
+        "Serra": [
+          22,
+          10,
+          7,
+          1,
+          2,
+          14,
+          4
+        ],
+        "Fluminense-RJ": [
+          21,
+          10,
+          7,
+          0,
+          3,
+          17,
+          10
+        ],
+        "Villa Nova": [
+          18,
+          10,
+          5,
+          3,
+          2,
+          13,
+          7
+        ],
+        "Anapolina": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          8,
+          9
+        ],
+        "Goiânia": [
+          8,
+          10,
+          2,
+          2,
+          6,
+          8,
+          15
+        ],
+        "Dom Pedro II": [
+          2,
+          10,
+          0,
+          2,
+          8,
+          6,
+          21
+        ]
+      },
+      "E": {
+        "Americano": [
+          20,
+          10,
+          6,
+          2,
+          2,
+          13,
+          8
+        ],
+        "Juventus": [
+          17,
+          10,
+          5,
+          2,
+          3,
+          10,
+          8
+        ],
+        "Atlético-GO": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          15,
+          11
+        ],
+        "Bangu": [
+          14,
+          10,
+          3,
+          5,
+          2,
+          10,
+          7
+        ],
+        "Juventude-MT": [
+          13,
+          10,
+          4,
+          1,
+          5,
+          8,
+          10
+        ],
+        "Operário-MS": [
+          4,
+          10,
+          0,
+          4,
+          6,
+          10,
+          22
+        ]
+      },
+      "F": {
+        "Caxias": [
+          19,
+          10,
+          5,
+          4,
+          1,
+          20,
+          8
+        ],
+        "Figueirense": [
+          19,
+          10,
+          5,
+          4,
+          1,
+          23,
+          14
+        ],
+        "Brasil (Pelotas)": [
+          16,
+          10,
+          5,
+          1,
+          4,
+          16,
+          12
+        ],
+        "Rio Branco-PR": [
+          15,
+          10,
+          4,
+          3,
+          3,
+          17,
+          17
+        ],
+        "América-SP": [
+          9,
+          10,
+          2,
+          3,
+          5,
+          13,
+          25
+        ],
+        "Volta Redonda": [
+          4,
+          10,
+          1,
+          1,
+          8,
+          9,
+          22
+        ]
+      }
+    },
+    "printed_discrepancies": [
+      [
+        "C",
+        "Náutico",
+        [
+          26,
+          10,
+          8,
+          2,
+          0,
+          25,
+          7
+        ],
+        [
+          26,
+          10,
+          8,
+          2,
+          0,
+          25,
+          6
+        ]
+      ],
+      [
+        "C",
+        "Fluminense-BA",
+        [
+          4,
+          10,
+          1,
+          1,
+          8,
+          8,
+          25
+        ],
+        [
+          4,
+          10,
+          1,
+          1,
+          8,
+          7,
+          25
+        ]
+      ],
+      [
+        "D",
+        "Villa Nova",
+        [
+          18,
+          10,
+          5,
+          3,
+          2,
+          13,
+          10
+        ],
+        [
+          18,
+          10,
+          5,
+          3,
+          2,
+          13,
+          7
+        ]
+      ],
+      [
+        "D",
+        "Anapolina",
+        [
+          14,
+          10,
+          4,
+          2,
+          4,
+          11,
+          9
+        ],
+        [
+          14,
+          10,
+          4,
+          2,
+          4,
+          8,
+          9
+        ]
+      ]
+    ]
+  },
+  "accepted": [
+    {
+      "club_id": "atletico_go",
+      "name": "Atlético-GO",
+      "origin_group": "A",
+      "position": 5,
+      "origin_campaign": [
+        10,
+        10,
+        2,
+        4,
+        4,
+        8,
+        10
+      ],
+      "destination_group": "E",
+      "destination_campaign_replayed": [
+        14,
+        10,
+        4,
+        2,
+        4,
+        15,
+        11
+      ]
+    },
+    {
+      "club_id": "nautico",
+      "name": "Náutico",
+      "origin_group": "A",
+      "position": 6,
+      "origin_campaign": [
+        8,
+        10,
+        2,
+        2,
+        6,
+        5,
+        13
+      ],
+      "destination_group": "C",
+      "destination_campaign_replayed": [
+        26,
+        10,
+        8,
+        2,
+        0,
+        25,
+        6
+      ]
+    },
+    {
+      "club_id": "volta_redonda",
+      "name": "Volta Redonda",
+      "origin_group": "B",
+      "position": 6,
+      "origin_campaign": [
+        6,
+        10,
+        2,
+        0,
+        8,
+        8,
+        19
+      ],
+      "destination_group": "F",
+      "destination_campaign_replayed": [
+        4,
+        10,
+        1,
+        1,
+        8,
+        9,
+        22
+      ]
+    },
+    {
+      "club_id": "americano_campos",
+      "name": "Americano",
+      "origin_group": "C",
+      "position": 6,
+      "origin_campaign": [
+        6,
+        10,
+        1,
+        3,
+        6,
+        8,
+        23
+      ],
+      "destination_group": "E",
+      "destination_campaign_replayed": [
+        20,
+        10,
+        6,
+        2,
+        2,
+        13,
+        8
+      ]
+    },
+    {
+      "club_id": "fluminense",
+      "name": "Fluminense",
+      "origin_group": "D",
+      "position": 5,
+      "origin_campaign": [
+        11,
+        10,
+        2,
+        5,
+        3,
+        12,
+        12
+      ],
+      "destination_group": "D",
+      "destination_campaign_replayed": [
+        21,
+        10,
+        7,
+        0,
+        3,
+        17,
+        10
+      ]
+    },
+    {
+      "club_id": "juventus_sp",
+      "name": "Juventus-SP",
+      "origin_group": "D",
+      "position": 6,
+      "origin_campaign": [
+        7,
+        10,
+        1,
+        4,
+        5,
+        6,
+        15
+      ],
+      "destination_group": "E",
+      "destination_campaign_replayed": [
+        17,
+        10,
+        5,
+        2,
+        3,
+        10,
+        8
+      ]
+    }
+  ]
+}
