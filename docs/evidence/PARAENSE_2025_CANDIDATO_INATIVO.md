@@ -1,0 +1,8 @@
+# Paraense 2025: candidato inativo
+
+Documenta apenas campeão e vice, um único estadual masculino Série A de 2025, sem admitir competição como elegível, publicar, ou pontuar. Antes da cópia, a base f688a6f não tinha competição Paraense nem edição equivalente; as duas identidades PA já estavam no catálogo. A introdução do candidato não toca o catálogo. Qualquer futuro cadastro da competição ou da edição deverá conciliar esta chave para evitar duplicação; este recibo não estabelece regra editorial.
+
+Remo ganhou a ida por 3×2 e perdeu a volta por 0×1. Entre os dois jogos: uma vitória para cada equipe e saldo zero, agregado 3×3. Na volta foram 6×5 para o Remo nos pênaltis em campo próprio da súmula, como prevê o art. 26, II do REC. Clube do Remo campeão, Paysandu vice. Os placares de campo, o agregado e os pênaltis não se somam. Fontes FPF e hashes das súmulas e do REC, conferidos no dossiê anterior, estão no JSON privado. A publicação desse resultado e o cálculo de pontos permanecem fora do escopo.
+
+Revisão independente de 31/12/2026: [ge Pará, 11/05/2025](https://ge.globo.com/pa/futebol/times/remo/noticia/2025/05/11/tecnico-do-remo-daniel-paulista-dedica-titulo-do-parazao-para-a-mae.ghtml) confirma Remo campeão, vitória por 3×2 na ida, derrota por 0×1 na volta e 6×5 nas penalidades. O candidato documental continua inativo: nenhum resultado passa ao catálogo ou ao ranking, e a elegibilidade estadual está em aberto.
+A súmula da volta foi recuperada novamente nesta revisão (HTTP 200, SHA-256 idêntico ao anterior). A ida e o REC excederam o limite de espera desta rodada; seus hashes continuam como recibos anteriores, não como novas verificações.
