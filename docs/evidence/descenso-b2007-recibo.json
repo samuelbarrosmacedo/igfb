@@ -1,0 +1,597 @@
+{
+  "scope": "factual_transition_not_original_regulation_or_complete_official_table",
+  "origin_rec_original_recovered": false,
+  "destination_rec_original_recovered": false,
+  "independent_official_match_collection": "not attempted after previous CBF access denial",
+  "source_evidence": {
+    "fgf": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=23454",
+      "publisher": "Federação Goiana de Futebol",
+      "date": "2021-10-31",
+      "bytes_sha256": "28bbcaa86baef10c8a03700f2a60a6eb65f7625dd7b34ad9c3a961881cdb583d",
+      "confirmed_descents": [
+        "paulista_jundiai",
+        "santa_cruz",
+        "remo",
+        "ituano"
+      ],
+      "last_place": "ituano"
+    },
+    "ituano": {
+      "url": "https://ituanofc.com/noticias/comunicado",
+      "publisher": "Ituano FC",
+      "date": "2024-11-18",
+      "bytes_sha256": "6a18f9570ce3997a1f3524ab5a37bfa8fb8ac6b8c145ab120b585a1fb44a3938",
+      "confirmed_transition": 2007
+    },
+    "fpf_sanction_corroboration": {
+      "url": "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=13467",
+      "publisher": "Federação Paulista de Futebol",
+      "date": "2019-10-31",
+      "method": "public web text; direct retrieval 403, no raw hash",
+      "marilia_points_penalty": 6
+    },
+    "rule": {
+      "url": "https://www.futeboldegoyaz.com.br/campeonatos/94/edicao?aba=rg",
+      "method": "secondary rule transcription, public web text; direct retrieval 403, no raw hash",
+      "four_bottom": true,
+      "first_three_tiebreakers": [
+        "wins",
+        "goal_difference",
+        "goals_for"
+      ]
+    },
+    "press_final": {
+      "url": "https://www.dgabc.com.br/Noticia/150781/confira-um-raio-x-da-ultima-rodada-e-a-classificacao-final-da-serie-b",
+      "publisher": "Diário do Grande ABC",
+      "method": "web index, direct retrieval 403; not asserted complete last round",
+      "confirmed_descents": [
+        "paulista_jundiai",
+        "santa_cruz",
+        "remo",
+        "ituano"
+      ]
+    },
+    "destination_announcement": {
+      "url": "https://imirante.com/esporte/sao-luis/2008/05/07/cbf-divulga-regulamento-e-tabela-da-serie-c",
+      "publisher": "Imirante (CBF News)",
+      "date": "2008-05-07",
+      "bytes_sha256": "9897489118f3e9ab6a25c2fef3abab8db5db549d77640c98f57dfbae15f6767f",
+      "preliminary_not_final": true,
+      "groups": {
+        "2": "remo",
+        "5": "santa_cruz",
+        "11": "paulista_jundiai",
+        "14": "ituano"
+      },
+      "not_counted_as_independent_of_other_cbf_news_copies": true
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2007l2.htm",
+    "sha256": "37b79279927d327864559c18c257d1d8b752d86242bb4e7fb3e06c945051ab62",
+    "matches": 380,
+    "rounds": 38,
+    "sanction": {
+      "club": "Marília",
+      "in_field_points": 59,
+      "penalty": 6,
+      "official_points_reported": 53
+    },
+    "table": [
+      {
+        "position": 1,
+        "name": "Coritiba",
+        "campaign": [
+          69,
+          38,
+          21,
+          6,
+          11,
+          54,
+          41
+        ]
+      },
+      {
+        "position": 2,
+        "name": "Ipatinga",
+        "campaign": [
+          67,
+          38,
+          20,
+          7,
+          11,
+          60,
+          41
+        ]
+      },
+      {
+        "position": 3,
+        "name": "Portuguesa",
+        "campaign": [
+          63,
+          38,
+          17,
+          12,
+          9,
+          63,
+          46
+        ]
+      },
+      {
+        "position": 4,
+        "name": "Vitória",
+        "campaign": [
+          59,
+          38,
+          18,
+          5,
+          15,
+          68,
+          50
+        ]
+      },
+      {
+        "position": 5,
+        "name": "Fortaleza",
+        "campaign": [
+          56,
+          38,
+          17,
+          5,
+          16,
+          51,
+          46
+        ]
+      },
+      {
+        "position": 6,
+        "name": "Marília",
+        "campaign": [
+          53,
+          38,
+          17,
+          8,
+          13,
+          66,
+          61
+        ]
+      },
+      {
+        "position": 7,
+        "name": "Criciúma",
+        "campaign": [
+          53,
+          38,
+          15,
+          8,
+          15,
+          51,
+          44
+        ]
+      },
+      {
+        "position": 8,
+        "name": "CRB",
+        "campaign": [
+          53,
+          38,
+          15,
+          8,
+          15,
+          54,
+          62
+        ]
+      },
+      {
+        "position": 9,
+        "name": "Brasiliense",
+        "campaign": [
+          53,
+          38,
+          14,
+          11,
+          13,
+          57,
+          53
+        ]
+      },
+      {
+        "position": 10,
+        "name": "São Caetano",
+        "campaign": [
+          53,
+          38,
+          13,
+          14,
+          11,
+          45,
+          39
+        ]
+      },
+      {
+        "position": 11,
+        "name": "Ponte Preta",
+        "campaign": [
+          52,
+          38,
+          13,
+          13,
+          12,
+          58,
+          55
+        ]
+      },
+      {
+        "position": 12,
+        "name": "Gama",
+        "campaign": [
+          51,
+          38,
+          14,
+          9,
+          15,
+          53,
+          56
+        ]
+      },
+      {
+        "position": 13,
+        "name": "Barueri",
+        "campaign": [
+          51,
+          38,
+          14,
+          9,
+          15,
+          57,
+          71
+        ]
+      },
+      {
+        "position": 14,
+        "name": "Santo André",
+        "campaign": [
+          51,
+          38,
+          13,
+          12,
+          13,
+          51,
+          50
+        ]
+      },
+      {
+        "position": 15,
+        "name": "Avaí",
+        "campaign": [
+          51,
+          38,
+          13,
+          12,
+          13,
+          52,
+          55
+        ]
+      },
+      {
+        "position": 16,
+        "name": "Ceará",
+        "campaign": [
+          50,
+          38,
+          13,
+          11,
+          14,
+          58,
+          58
+        ]
+      },
+      {
+        "position": 17,
+        "name": "Paulista",
+        "campaign": [
+          45,
+          38,
+          12,
+          9,
+          17,
+          58,
+          61
+        ]
+      },
+      {
+        "position": 18,
+        "name": "Santa Cruz",
+        "campaign": [
+          42,
+          38,
+          10,
+          12,
+          16,
+          47,
+          65
+        ]
+      },
+      {
+        "position": 19,
+        "name": "Remo",
+        "campaign": [
+          36,
+          38,
+          10,
+          6,
+          22,
+          53,
+          69
+        ]
+      },
+      {
+        "position": 20,
+        "name": "Ituano",
+        "campaign": [
+          33,
+          38,
+          8,
+          9,
+          21,
+          41,
+          74
+        ]
+      }
+    ],
+    "printed_discrepancy": [
+      {
+        "club": "Ituano",
+        "printed": [
+          33,
+          38,
+          8,
+          9,
+          20,
+          41,
+          74
+        ],
+        "reconstructed": [
+          33,
+          38,
+          8,
+          9,
+          21,
+          41,
+          74
+        ]
+      }
+    ]
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2008l3.htm",
+    "sha256": "df39fe91b31b562a27349955ee4a04fe1ab0ad2c76a334165cc4ec0db1bb6aed",
+    "selected_matches": 48,
+    "groups": {
+      "2": {
+        "Cristal": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        "Remo": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          12,
+          5
+        ],
+        "Holanda": [
+          12,
+          6,
+          4,
+          0,
+          2,
+          11,
+          8
+        ],
+        "Progresso": [
+          3,
+          6,
+          1,
+          0,
+          5,
+          3,
+          13
+        ]
+      },
+      "5": {
+        "Campinense": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          11,
+          6
+        ],
+        "Potiguar": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          9,
+          10
+        ],
+        "Central": [
+          6,
+          6,
+          1,
+          3,
+          2,
+          1,
+          6
+        ],
+        "Santa Cruz-PE": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          7,
+          6
+        ]
+      },
+      "11": {
+        "América": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          7,
+          3
+        ],
+        "Paulista": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          6,
+          6
+        ],
+        "Duque de Caxias": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          8,
+          8
+        ],
+        "Serra": [
+          6,
+          6,
+          2,
+          0,
+          4,
+          7,
+          11
+        ]
+      },
+      "14": {
+        "Guarani": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          5,
+          4
+        ],
+        "Linense": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          5,
+          7
+        ],
+        "Ituano": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          10,
+          8
+        ],
+        "Madureira": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          8,
+          9
+        ]
+      }
+    },
+    "scope": "four relevant first-stage groups only; 2008 format differs from 2009, no C-to-D result inferred"
+  },
+  "accepted": [
+    {
+      "position": 17,
+      "name": "Paulista",
+      "uf": "SP",
+      "club_id": "paulista_jundiai",
+      "destination_name": "Paulista",
+      "group": 11,
+      "destination_campaign": [
+        8,
+        6,
+        2,
+        2,
+        2,
+        6,
+        6
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Santa Cruz",
+      "uf": "PE",
+      "club_id": "santa_cruz",
+      "destination_name": "Santa Cruz-PE",
+      "group": 5,
+      "destination_campaign": [
+        8,
+        6,
+        2,
+        2,
+        2,
+        7,
+        6
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Remo",
+      "uf": "PA",
+      "club_id": "remo",
+      "destination_name": "Remo",
+      "group": 2,
+      "destination_campaign": [
+        11,
+        6,
+        3,
+        2,
+        1,
+        12,
+        5
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Ituano",
+      "uf": "SP",
+      "club_id": "ituano",
+      "destination_name": "Ituano",
+      "group": 14,
+      "destination_campaign": [
+        10,
+        6,
+        3,
+        1,
+        2,
+        10,
+        8
+      ]
+    }
+  ]
+}

@@ -384,6 +384,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 **Aceite interno posterior — Libertadores 1971–1987:** [nove eliminações brasileiras](ACEITE_GRUPOS_SEMIFINAIS_LIBERTADORES_1971_1987.md) obtidas da reprodução dos 34 grupos semifinais e das finais conciliadas. Os classificados não são duplicados; clubes estrangeiros não recebem registros. M07/M08 e o ranking continuam fechados.
 
 **Aceite interno posterior — Libertadores 1988–2025:** [19 eliminações brasileiras nas chaves semifinais](ACEITE_SEMIFINAIS_LIBERTADORES_1988_2025.md) confrontadas com 37 originais licenciados RSSSF de 1988–2024 e o dossiê institucional de 76 chaves. Não se afirma replay independente das 76 chaves. Em 2025, original RSSSF indisponível; os dois finalistas brasileiros excluem novas eliminações BR nesse ano. Não duplicar finalistas nem alterar pontuação ou elegibilidade.
+
+**Aceite interno posterior — Série B 2007:** [quatro descensos](ACEITE_DESCENSOS_B_C_2007.md) reproduzidos a partir de 380 partidas, corroboração institucional FGF e 48 partidas em quatro grupos efetivos da Série C 2008. Marília teve seis pontos descontados; tabela impressa RSSSF do Ituano registra 20 derrotas, enquanto os placares geram 21, sem mudança de pontos ou corte. Sem original REC, sem novo ranking e sem confundir C2008 com a C2009.
 """
 
 
