@@ -1,0 +1,439 @@
+{
+  "scope": "B1994 first phase two effective sporting descents",
+  "original_rec_recovered": false,
+  "sources": {
+    "rule": {
+      "url": "https://www1.folha.uol.com.br/fsp/1994/8/13/caderno_especial/4.html",
+      "sha256": "3e1edd85babd9be4da495baad32f4013329d7517c8534851294dbbf03f1050ed",
+      "scope": "Contemporary two worst campaigns across groups; tiebreak by wins, goal difference"
+    },
+    "retrospective": {
+      "url": "https://www.bolanaarea.com/serie_b_1994.htm",
+      "sha256": "68952f5c11f38cbaf7093a7d22919a96c3a6c5259e08c8293b9fe09e4ddb6587",
+      "scope": "Confirms two relegated clubs"
+    },
+    "df1994": {
+      "url": "https://www.rsssfbrasil.com/tablesae/df1994.htm",
+      "scope": "Full historical name and territory; related RSSSF source, not independent confirmation"
+    },
+    "history": {
+      "url": "https://historiadofutebol.com/blog/?p=91338",
+      "scope": "Historical club and both descent names; seat not conflated with stadium"
+    },
+    "historical_name": {
+      "url": "https://www.rsssfbrasil.com/tablesae/br234hist.htm",
+      "sha256": "3efab33cd9a1532aada892c7c5f27dd29e649da9ab91591fb5dd5b255f3b12e7",
+      "scope": "Later name context; do not equate to Flamengo-RJ or globally merge identities"
+    }
+  },
+  "identity": {
+    "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=57d93ffd-4446-3a19-b5c1-a200dc4e1646#page=55",
+    "name": "Grêmio Esportivo Tiradentes",
+    "uf": "DF",
+    "city": null,
+    "scope": "Official DODF extract indexed; precise seat not asserted. Historic identity only."
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1994l2.htm",
+    "sha256": "94ad25dfec5ee1927bb06e65c44a668f245ab83e269b46b0c68b49727a35e484",
+    "campaigns": {
+      "A": {
+        "América-RN": [
+          13,
+          10,
+          4,
+          5,
+          1,
+          16,
+          12
+        ],
+        "Tuna Luso": [
+          11,
+          10,
+          5,
+          1,
+          4,
+          15,
+          11
+        ],
+        "Moto Club": [
+          10,
+          10,
+          4,
+          2,
+          4,
+          12,
+          16
+        ],
+        "Ceará": [
+          10,
+          10,
+          3,
+          4,
+          3,
+          16,
+          12
+        ],
+        "Central": [
+          10,
+          10,
+          3,
+          4,
+          3,
+          18,
+          16
+        ],
+        "Fortaleza": [
+          6,
+          10,
+          1,
+          4,
+          5,
+          9,
+          19
+        ]
+      },
+      "B": {
+        "Sergipe": [
+          11,
+          10,
+          5,
+          1,
+          4,
+          15,
+          12
+        ],
+        "Desportiva": [
+          11,
+          10,
+          4,
+          3,
+          3,
+          8,
+          8
+        ],
+        "Americano": [
+          11,
+          10,
+          4,
+          3,
+          3,
+          7,
+          8
+        ],
+        "Santa Cruz": [
+          10,
+          10,
+          3,
+          4,
+          3,
+          11,
+          11
+        ],
+        "Democrata (GV)": [
+          9,
+          10,
+          1,
+          7,
+          2,
+          7,
+          8
+        ],
+        "CRB": [
+          8,
+          10,
+          3,
+          2,
+          5,
+          10,
+          11
+        ]
+      },
+      "C": {
+        "Goiás": [
+          13,
+          10,
+          5,
+          3,
+          2,
+          15,
+          9
+        ],
+        "Atlético-PR": [
+          12,
+          10,
+          5,
+          2,
+          3,
+          8,
+          8
+        ],
+        "Londrina": [
+          10,
+          10,
+          3,
+          4,
+          3,
+          13,
+          13
+        ],
+        "Goiatuba": [
+          9,
+          10,
+          4,
+          1,
+          5,
+          11,
+          10
+        ],
+        "América-SP": [
+          8,
+          10,
+          3,
+          2,
+          5,
+          9,
+          11
+        ],
+        "Barra do Garças": [
+          8,
+          10,
+          3,
+          2,
+          5,
+          7,
+          12
+        ]
+      },
+      "D": {
+        "Ponte Preta": [
+          14,
+          10,
+          6,
+          2,
+          2,
+          13,
+          10
+        ],
+        "Mogi Mirim": [
+          12,
+          10,
+          4,
+          4,
+          2,
+          11,
+          6
+        ],
+        "Juventude": [
+          11,
+          10,
+          4,
+          3,
+          3,
+          16,
+          12
+        ],
+        "Coritiba": [
+          11,
+          10,
+          4,
+          3,
+          3,
+          12,
+          8
+        ],
+        "Bangu": [
+          7,
+          10,
+          2,
+          3,
+          5,
+          10,
+          12
+        ],
+        "Tiradentes-DF": [
+          5,
+          10,
+          2,
+          1,
+          7,
+          6,
+          20
+        ]
+      }
+    },
+    "duplicate_context": [
+      [
+        "C",
+        "Desportiva",
+        0,
+        1,
+        "Americano"
+      ]
+    ],
+    "marked": [
+      "Fortaleza",
+      "Tiradentes-DF"
+    ],
+    "cut": [
+      [
+        5,
+        2,
+        -14,
+        "Tiradentes-DF"
+      ],
+      [
+        6,
+        1,
+        -10,
+        "Fortaleza"
+      ],
+      [
+        7,
+        2,
+        -2,
+        "Bangu"
+      ],
+      [
+        8,
+        3,
+        -5,
+        "Barra do Garças"
+      ]
+    ],
+    "matches": 120,
+    "points_per_win": 2
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1995l3.htm",
+    "sha256": "98ffa4b0df52de82451d19222b8e1d5f6af997a804ea79bb60ba54ec8d0116c6",
+    "campaigns": {
+      "9": {
+        "Anápolis": [
+          13,
+          6,
+          4,
+          1,
+          1,
+          9,
+          3
+        ],
+        "Vila Nova": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          6,
+          3
+        ],
+        "Ceilandense": [
+          9,
+          6,
+          3,
+          0,
+          3,
+          9,
+          7
+        ],
+        "Tiradentes": [
+          1,
+          6,
+          0,
+          1,
+          5,
+          3,
+          14
+        ]
+      },
+      "11": {
+        "Fortaleza": [
+          14,
+          6,
+          4,
+          2,
+          0,
+          11,
+          3
+        ],
+        "Ferroviário": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          12,
+          7
+        ],
+        "Potiguar": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          7,
+          9
+        ],
+        "Alecrim": [
+          1,
+          6,
+          0,
+          1,
+          5,
+          0,
+          11
+        ]
+      }
+    },
+    "matches": 24,
+    "points_per_win": 3
+  },
+  "accepted": [
+    {
+      "club_id": "fortaleza",
+      "origin_group": "A",
+      "origin_campaign": [
+        6,
+        10,
+        1,
+        4,
+        5,
+        9,
+        19
+      ],
+      "destination_group": "11",
+      "destination_campaign": [
+        14,
+        6,
+        4,
+        2,
+        0,
+        11,
+        3
+      ]
+    },
+    {
+      "club_id": "tiradentes_df",
+      "origin_group": "D",
+      "origin_campaign": [
+        5,
+        10,
+        2,
+        1,
+        7,
+        6,
+        20
+      ],
+      "destination_group": "9",
+      "destination_campaign": [
+        1,
+        6,
+        0,
+        1,
+        5,
+        3,
+        14
+      ]
+    }
+  ]
+}

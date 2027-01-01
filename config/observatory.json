@@ -1785,6 +1785,19 @@
       "identity_source_ids": [
         "identidade-descenso-b1995-democrata_gv"
       ]
+    },
+    {
+      "id": "tiradentes_df",
+      "name": "Tiradentes-DF",
+      "official_name": "Grêmio Esportivo Tiradentes",
+      "abbreviation": null,
+      "state": "DF",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1994-tiradentes_df"
+      ]
     }
   ],
   "competitions": [
@@ -2971,6 +2984,13 @@
       "publisher": "Federação Mineira de Futebol",
       "checked_on": "2027-01-01",
       "note": "Identidade territorial do evento de descenso 1995, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b1994-tiradentes_df",
+      "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=57d93ffd-4446-3a19-b5c1-a200dc4e1646#page=55",
+      "publisher": "Diário Oficial do Distrito Federal",
+      "checked_on": "2027-01-01",
+      "note": "Extrato indexado 07/04/1989, p. 55; identidade histórica territorial, sede específica não afirmada."
     }
   ],
   "records": [
