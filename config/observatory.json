@@ -1655,6 +1655,32 @@
       "identity_source_ids": [
         "identidade-descenso-b2005-uniao_barbarense"
       ]
+    },
+    {
+      "id": "americano_campos",
+      "name": "Americano-RJ",
+      "official_name": "Americano Futebol Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Campos dos Goytacazes",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2002-americano_campos"
+      ]
+    },
+    {
+      "id": "xv_piracicaba",
+      "name": "XV de Piracicaba",
+      "official_name": "Esporte Clube XV de Novembro de Piracicaba",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Piracicaba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2002-xv_piracicaba"
+      ]
     }
   ],
   "competitions": [
@@ -2771,6 +2797,20 @@
       "publisher": "Federação Paulista de Futebol",
       "checked_on": "2027-01-01",
       "note": "Nome e município no REC estadual; distinta de União São João de Araras. Sem pontos ou escudo."
+    },
+    {
+      "id": "identidade-descenso-b2002-americano_campos",
+      "url": "https://servicos.fferj.com.br/ClubesLigas/ViewTeam?alias=13",
+      "publisher": "FERJ",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2002, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b2002-xv_piracicaba",
+      "url": "https://piracicaba.sp.gov.br/noticias/codepac-inicia-processo-para-reconhecer-o-xv-de-piracicaba-como-patrimonio-cultural-imaterial/",
+      "publisher": "Prefeitura de Piracicaba",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 2002, sem equivalência global nem pontuação."
     }
   ],
   "records": [

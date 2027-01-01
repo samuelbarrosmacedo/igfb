@@ -17,6 +17,7 @@ from .serie_c_descent_2009_acceptance import AID as EVIDENCE_C_D_2009, IDS as CD
 from .serie_c_descent_2010_acceptance import AID as EVIDENCE_C_D_2010, IDS as CD_2010_IDS, load_accepted_c_d_2010
 from .serie_c_descent_2011_acceptance import AID as EVIDENCE_C_D_2011, IDS as CD_2011_IDS, load_accepted_c_d_2011
 from .serie_c_descent_2012_acceptance import AID as EVIDENCE_C_D_2012, IDS as CD_2012_IDS, load_accepted_c_d_2012
+from .serie_b_descent_2002_acceptance import AID as EVIDENCE_B_C_2002, IDS as BC_2002_IDS, load_accepted_b_c_2002
 from .serie_b_descent_2003_acceptance import AID as EVIDENCE_B_C_2003, IDS as BC_2003_IDS, load_accepted_b_c_2003
 from .serie_b_descent_2004_acceptance import AID as EVIDENCE_B_C_2004, IDS as BC_2004_IDS, load_accepted_b_c_2004
 from .serie_b_descent_2005_acceptance import AID as EVIDENCE_B_C_2005, IDS as BC_2005_IDS, load_accepted_b_c_2005
@@ -111,6 +112,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_A_B_2007
         return (2003 <= row.year <= 2006 or 2008 <= row.year <= 2012 or 2014 <= row.year <= 2025) and row.outcome == "relegated"
     if row.competition == "relegation_b_c":
+        if row.year == 2002:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2002 and row.club in BC_2002_IDS
         if row.year == 2003:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2003 and row.club in BC_2003_IDS
         if row.year == 2004:
@@ -215,8 +218,10 @@ def audit_batch(published, internal, catalogue):
            for year, count in descents.items()):
         raise ValueError("Descenso exige dois clubes em 1990, 1991, 1994, 1995 e 2003 oito clubes em 1993 ou quatro clubes nas demais edições auditadas da Série A")
     b_c = Counter(r.year for r in internal if r.competition == "relegation_b_c")
-    if any(count != (2 if year == 2003 else 6 if year in (2004, 2005) else 4) for year,count in b_c.items()):
-        raise ValueError("Descenso B→C exige quatro clubes distintos; 2003 admite dois e 2004–2005 admitem os seis documentados")
+    if any(count != (2 if year == 2003 else 6 if year in (2002, 2004, 2005) else 4) for year,count in b_c.items()):
+        raise ValueError("Descenso B→C exige quatro clubes distintos; 2003 admite dois; 2002 e 2004–2005 admitem os seis documentados")
+    if 2002 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==2002} != BC_2002_IDS:
+        raise ValueError("Descenso B2002 exige o conjunto exato de seis clubes")
     if 2003 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==2003} != BC_2003_IDS:
         raise ValueError("Descenso B2003 exige o conjunto exato de dois clubes")
     if 2004 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==2004} != BC_2004_IDS:
@@ -351,6 +356,8 @@ def build_audit():
     internal.extend(lower_1314)
     c_d_2013=load_accepted_c_d_2013(root)
     internal.extend(c_d_2013)
+    b_c_2002=load_accepted_b_c_2002(root)
+    internal.extend(b_c_2002)
     b_c_2003=load_accepted_b_c_2003(root)
     internal.extend(b_c_2003)
     b_c_2004=load_accepted_b_c_2004(root)
@@ -433,6 +440,7 @@ def build_audit():
             "b_c_2013_2014_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_1314),
             "c_d_2014_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1314),
             "c_d_2013_descent_rows_replayed": len(c_d_2013),
+            "b_c_2002_descent_rows_replayed": len(b_c_2002),
             "b_c_2003_descent_rows_replayed": len(b_c_2003),
             "b_c_2004_descent_rows_replayed": len(b_c_2004),
             "b_c_2005_descent_rows_replayed": len(b_c_2005),
