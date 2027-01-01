@@ -1733,6 +1733,19 @@
       "identity_source_ids": [
         "identidade-descenso-b2001-serra_es"
       ]
+    },
+    {
+      "id": "juventus_sp",
+      "name": "Juventus-SP",
+      "official_name": "Clube Atlético Juventus",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "São Paulo",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1998-juventus_sp"
+      ]
     }
   ],
   "competitions": [
@@ -2891,6 +2904,13 @@
       "publisher": "Federação de Futebol do Espírito Santo",
       "checked_on": "2027-01-01",
       "note": "Identidade territorial do evento de descenso 2001, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b1998-juventus_sp",
+      "url": "https://www.juventus.com.br/2017/11/jogo-comemorativo-de-20-anos-do-acesso-a-serie-b-do-campeonato-brasileiro/",
+      "publisher": "Clube Atlético Juventus",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 1998, sem equivalência global nem pontuação."
     }
   ],
   "records": [
