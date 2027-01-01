@@ -1,0 +1,3840 @@
+{
+  "scope": "C2012 only; 179 effective CBF games and one independently corroborated noncandidate game",
+  "sources": {
+    "origin_rec": {
+      "url": "https://web.archive.org/web/20150521044056id_/http://www.cbf.com.br:80/competicoes/brasileiro-serie-c/informacoes/2012",
+      "sha256": "1b654673ec82d3e25ef86b00dcc6a658b2c14b0c0f9a5914f7f38315b6768442"
+    },
+    "destination_rec": {
+      "url": "https://conteudo.cbf.com.br/cdn/201304/72333092.pdf",
+      "sha256": "207bb08c75fca8d5902f7aafab10d7fb7b2debd7501a7935148870b12bb6aa2e"
+    },
+    "federation_rec_link": {
+      "url": "https://fcf.com.br/cbf-divulga-documentos-da-serie-d/",
+      "sha256": "af5c6e5eb9668aaee26c3d50cb879a933611c9c52c9b8f4f0bb84add66feb119"
+    },
+    "bola_c2012_b": {
+      "url": "https://www.bolanaarea.com/serie_c_2012_fase1_gb.htm",
+      "sha256": "dde1b882e9d4b8fc90458c1839d13be75826bd169867e6eef0c0486b947981ae"
+    },
+    "bola_d2013_a": {
+      "url": "https://www.bolanaarea.com/serie_d_2013_fase1-a.htm",
+      "sha256": "277358383c855b3deeba850161ad5e4d0d7ecf7663a71a36c156b823077f0a15"
+    },
+    "bola_d2013_b": {
+      "url": "https://www.bolanaarea.com/serie_d_2013_fase1-b.htm",
+      "sha256": "f431c3bd3d2e3ac7354f61e1eb2021247ffd67bd1d3eb481dd91b4cf85004d55"
+    },
+    "guarany_identity": {
+      "url": "https://www.futebolcearense.com.br/2011/clube.asp?id=70",
+      "sha256": "b76e10f955aec1f85334ef4738109f33853998b8351ec9ab8490a42352039fec"
+    },
+    "substitution_match": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/salgueiro-x-treze/776903?view=documentos",
+      "sha256": "cffe9881142fc01d8a374a3b5fd04d618f8a897d2e1de98ff57ae409f1f40b2a"
+    }
+  },
+  "origin_rule": {
+    "article": 16,
+    "count": 4,
+    "per_group": 2,
+    "tiebreak_article": 12,
+    "tiebreak": [
+      "wins",
+      "goal_difference",
+      "goals_for"
+    ],
+    "stale_body_clubs": 21,
+    "annex_a_clubs": 20,
+    "annex_b_groups": {
+      "A": [
+        "Fortaleza",
+        "Águia de Marabá",
+        "Guarany",
+        "Paysandu",
+        "Icasa",
+        "Salgueiro",
+        "Cuiabá",
+        "Santa Cruz",
+        "Luverdense",
+        "Treze"
+      ],
+      "B": [
+        "Brasiliense",
+        "Madureira",
+        "Vila Nova",
+        "Caxias",
+        "Tupi",
+        "Chapecoense",
+        "Duque de Caxias",
+        "Oeste",
+        "Macaé",
+        "Santo André"
+      ]
+    }
+  },
+  "destination_annex": {
+    "date": "2013-04-02",
+    "pages": [
+      8,
+      9
+    ],
+    "rows": [
+      {
+        "page": 8,
+        "row": 7,
+        "uf": "CE",
+        "label": "Guarany",
+        "name": "Guarany Sporting Club",
+        "origin": "Série C"
+      },
+      {
+        "page": 8,
+        "row": 14,
+        "uf": "MG",
+        "label": "Tupi",
+        "name": "Tupi Football Club",
+        "origin": "Série C"
+      },
+      {
+        "page": 8,
+        "row": 21,
+        "uf": "PE",
+        "label": "Salgueiro",
+        "name": "Salgueiro Atlético Clube",
+        "origin": "Série C"
+      },
+      {
+        "page": 9,
+        "row": 37,
+        "uf": "SP",
+        "label": "Santo André",
+        "name": "Esporte Clube Santo André",
+        "origin": "Série C"
+      }
+    ],
+    "note_origin": "Série C = clubes rebaixados no Campeonato Brasileiro 2012",
+    "visual_review": true
+  },
+  "original_match_records": [
+    {
+      "number": 1,
+      "match_id": 768975,
+      "round": 1,
+      "group": "A",
+      "date": "01/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768975",
+      "sha256": "af7d040ee444c69bd14b906baea72309098d87edf17f6a742d9ed98ce9ae6008",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 2,
+      "match_id": 768976,
+      "round": 1,
+      "group": "A",
+      "date": "02/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768976",
+      "sha256": "b34f72571b60d4384f582e5f4ce1aeab7416e61668fbb7c28e357f314ab67eea",
+      "mandante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 3,
+      "match_id": 768977,
+      "round": 1,
+      "group": "A",
+      "date": "01/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768977",
+      "sha256": "3c7c896bd5d5ef2d18bdf925b29e05a4a59488181e7ffa1d967652bec6f6ab61",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 4,
+      "match_id": 768978,
+      "round": 1,
+      "group": "A",
+      "date": "01/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768978",
+      "sha256": "eb89c2822fdcec00d461e580c5fc06f41db03993d9ca5e2d691f8e02d3fa4152",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 5,
+      "match_id": 768979,
+      "round": 1,
+      "group": "A",
+      "date": "26/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768979",
+      "sha256": "617dd15fb9f50a8667360d15b6c55662ea35547b147789bf7756a3145419b1e4",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        0
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 6,
+      "match_id": 768980,
+      "round": 2,
+      "group": "A",
+      "date": "07/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768980",
+      "sha256": "00477c9e2e4fbe88faf5a52963924bfacdb7927b1612cdad4727a8de4b063b66",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 7,
+      "match_id": 768981,
+      "round": 2,
+      "group": "A",
+      "date": "07/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768981",
+      "sha256": "56480433e32f19266f0bc5daa3f40d1e52da9050c1a9706d91e79109bdaf59fb",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 8,
+      "match_id": 768982,
+      "round": 2,
+      "group": "A",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768982",
+      "sha256": "9774207cd647da300cba173f47cbc59d167be3ab6d31a67de08634cd8da8bea2",
+      "mandante": [
+        20253,
+        "Icasa",
+        3
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 9,
+      "match_id": 768983,
+      "round": 2,
+      "group": "A",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768983",
+      "sha256": "be79d40870604f7052d2f48917d55db893617ca696411474147d3ecf2cfd3ad2",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 10,
+      "match_id": 768984,
+      "round": 2,
+      "group": "A",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768984",
+      "sha256": "c957e053d8355250c347d95dabfd71a47304583b605c8564ccabffc7283e9825",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 11,
+      "match_id": 768985,
+      "round": 3,
+      "group": "A",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768985",
+      "sha256": "59291c2253807bd550a3c85ce0965a09c3ceef4adf50778604b13f2d16ba2b6f",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        2
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 12,
+      "match_id": 768986,
+      "round": 3,
+      "group": "A",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768986",
+      "sha256": "634a3f5ccd4df4e135524df1314f5b8b9293aac7f8736eb85f6ddb41756f0591",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 13,
+      "match_id": 768987,
+      "round": 3,
+      "group": "A",
+      "date": "16/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768987",
+      "sha256": "2f623e6ab5be42f63bf2ee8146576946d6efe318c43602cdc2ecceda72e2279b",
+      "mandante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 14,
+      "match_id": 768988,
+      "round": 3,
+      "group": "A",
+      "date": "15/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768988",
+      "sha256": "19f358946876606499161ca04816e83d3bbae15a0fb9f37e6fbaf601af0fe3b5",
+      "mandante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 15,
+      "match_id": 768989,
+      "round": 3,
+      "group": "A",
+      "date": "15/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768989",
+      "sha256": "e3f196761f14cfcfb335d2b33a1ac1940051010f96da73f78d19eb11e3ef59fa",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 16,
+      "match_id": 768990,
+      "round": 4,
+      "group": "A",
+      "date": "20/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768990",
+      "sha256": "4c64c073bf044ddda2c6a6a78b9ec1001d821344c61d43d52f620db0c02b9588",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        3
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 17,
+      "match_id": 768991,
+      "round": 4,
+      "group": "A",
+      "date": "21/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768991",
+      "sha256": "01ae7fc9adf8f5c469d72903b1ec05ac35b02b4a1b1b73ae65e17e50efd6e186",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 18,
+      "match_id": 768992,
+      "round": 4,
+      "group": "A",
+      "date": "22/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768992",
+      "sha256": "fd9e77f18b60c5b02ab2c59e4fc62d606733881c83e7bb1cbfa02c3b5cf82967",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 19,
+      "match_id": 768993,
+      "round": 4,
+      "group": "A",
+      "date": "24/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768993",
+      "sha256": "ddd59294c5fda8c5d0fb5bc426d660950aafb0f21a653ed7346bda2d00a899b0",
+      "mandante": [
+        20071,
+        "Treze",
+        0
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 20,
+      "match_id": 768994,
+      "round": 4,
+      "group": "A",
+      "date": "22/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768994",
+      "sha256": "f9b014d6f5c3bfa3f1e743a0cf39bb17b44eae3d810944cb0f3678a8cb80154c",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 21,
+      "match_id": 768995,
+      "round": 5,
+      "group": "A",
+      "date": "29/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768995",
+      "sha256": "cf716da46f3f7bbd678e26f72a4e348d9d3c5b716e982ee5e2ad303d1d999fc2",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 768996,
+      "round": 5,
+      "group": "A",
+      "date": "30/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768996",
+      "sha256": "c8d3e48bd3004956166e9658d7ca22293f4e6257b9db96e4513578375787befe",
+      "mandante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 768997,
+      "round": 5,
+      "group": "A",
+      "date": "29/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768997",
+      "sha256": "e0aa8d3d63e9321ecbc03f5f5e84200eb339c9b51e9708b24fad7ace0859c926",
+      "mandante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 768998,
+      "round": 5,
+      "group": "A",
+      "date": "29/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768998",
+      "sha256": "7dc96bf209017af26793bbb575fb19a851ff4500903ca9f2bd34a413514cf4f2",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        6
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 768999,
+      "round": 5,
+      "group": "A",
+      "date": "29/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768999",
+      "sha256": "ba92f4ee39a552af59828963340a5bd13cce5ab95bd20e166c885ad1c960a88e",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 769000,
+      "round": 6,
+      "group": "A",
+      "date": "05/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769000",
+      "sha256": "6dd840af188db78e7a1bd430a7d0ceae1a73e6f76b940ef906816914fadca466",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        0
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 769001,
+      "round": 6,
+      "group": "A",
+      "date": "04/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769001",
+      "sha256": "819ca7783d1f6c8ddce86851a153a5ef4e01474faebe363d55dcc3c25a331ebd",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 769002,
+      "round": 6,
+      "group": "A",
+      "date": "04/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769002",
+      "sha256": "f1899dcc2a1b152ab57beecc2df5c9c04f9e4f87e0eab53a4e19c9fb4d60fef0",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        4
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 769003,
+      "round": 6,
+      "group": "A",
+      "date": "05/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769003",
+      "sha256": "c0a571d1cd8885948c42bc074cec99b6a1d1d8072a1e000a02507e4322f95533",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 769004,
+      "round": 6,
+      "group": "A",
+      "date": "05/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769004",
+      "sha256": "0108edcdeaa64d699889c4bb7f3018f049471949bf0710d262e0925087ac8c5d",
+      "mandante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 769005,
+      "round": 7,
+      "group": "A",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769005",
+      "sha256": "78b94945f924850aaca11abd88635b1cc37f227fd44bcbc8e0bbc352e2c551ab",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 769006,
+      "round": 7,
+      "group": "A",
+      "date": "11/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769006",
+      "sha256": "da94d2a6560dae58eff6d24d34006f1f2d3ace41a79966a73a314ea1fd4097b7",
+      "mandante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 769007,
+      "round": 7,
+      "group": "A",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769007",
+      "sha256": "f46a887b5ebe619ab0e423d64699106772efbeed209d4089687a7c93d18a9ddb",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 769008,
+      "round": 7,
+      "group": "A",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769008",
+      "sha256": "45b88723947c5c01a0cc3647538a33e2bbdd179e59205424fefb90c63e9df56e",
+      "mandante": [
+        20071,
+        "Treze",
+        3
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 769009,
+      "round": 7,
+      "group": "A",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769009",
+      "sha256": "ad8d6fa7dec24ce242865844380fcaea9c4fcf80c75b92033eadad001aad9f71",
+      "mandante": [
+        21725,
+        "Luverdense",
+        5
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 769010,
+      "round": 8,
+      "group": "A",
+      "date": "18/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769010",
+      "sha256": "00f54116ececb0264dd696241b0610347067909dc7ea7c20625be6537240edaf",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        3
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 769011,
+      "round": 8,
+      "group": "A",
+      "date": "18/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769011",
+      "sha256": "96040c2f7c8eceba4a671ec8eaac7d00934fae1bc376d06ad002d315c502e7ef",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        5
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 769012,
+      "round": 8,
+      "group": "A",
+      "date": "19/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769012",
+      "sha256": "e6853cbd7136f257c39788a65ae6836a246bf7519fe3536e9bf7b6b8870dee80",
+      "mandante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 769013,
+      "round": 8,
+      "group": "A",
+      "date": "19/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769013",
+      "sha256": "c0d109166d53d2d56a6264aa98ff175ff9c65d1cf0da3353583ee0547dce8621",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 769014,
+      "round": 8,
+      "group": "A",
+      "date": "19/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769014",
+      "sha256": "a156bff6966ce9bbc78d0e2437f8893dd22133500ed6db09a033740466a513f7",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 769015,
+      "round": 9,
+      "group": "A",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769015",
+      "sha256": "bbb70886a468f4a020093a59c15e3e17f61dfdd950e6c2cdb57da95544c6dfa9",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        6
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 769016,
+      "round": 9,
+      "group": "A",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769016",
+      "sha256": "23e257dce7676a75d4870d54ead1ffe212612f2214dca9b739a6498aa1f10bc5",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 769017,
+      "round": 9,
+      "group": "A",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769017",
+      "sha256": "4100396f5208d405c91313930ff7c1a9826932ad3411d84ce52b4cb397c2774d",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        4
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 769018,
+      "round": 9,
+      "group": "A",
+      "date": "26/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769018",
+      "sha256": "110e7a72ebb7b4a05cffe259579094b70f501850f0b3b55f91f4dd09a4f0b31c",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        1
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 769019,
+      "round": 9,
+      "group": "A",
+      "date": "26/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769019",
+      "sha256": "8ab0eedbbb4561ad7cd3b1a37c6c64b261aecdb0bfef3dabd3ce5a2454dc9c3b",
+      "mandante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 769020,
+      "round": 10,
+      "group": "A",
+      "date": "02/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769020",
+      "sha256": "0d5ae4cf7aec051349746c6ea484151b9f1427c77eb105bfb3ebf64262c418c2",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 769021,
+      "round": 10,
+      "group": "A",
+      "date": "01/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769021",
+      "sha256": "7e699adfcc2f5c574dbcddc0a15b4efc299022b2df397a539496e1200ba5b0bd",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 769022,
+      "round": 10,
+      "group": "A",
+      "date": "02/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769022",
+      "sha256": "63cf2c40a63f7f8ed3c5ad080d217a35fc17684b77a2e0be93d2bd9edf18ceac",
+      "mandante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 49,
+      "match_id": 769023,
+      "round": 10,
+      "group": "A",
+      "date": "02/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769023",
+      "sha256": "befede2187ffb4eca3182ca44b6a786e466fa5e25ae070f616aee9a54dfe9b53",
+      "mandante": [
+        20071,
+        "Treze",
+        4
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 50,
+      "match_id": 769024,
+      "round": 10,
+      "group": "A",
+      "date": "02/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769024",
+      "sha256": "ec6d1641f695a3ac21fc9fe4b95baed2330063a83692081f0b6b2d5b15a029b2",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 51,
+      "match_id": 769025,
+      "round": 11,
+      "group": "A",
+      "date": "13/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769025",
+      "sha256": "f3043c27cb846921af42d6fed51f5341f5e5dfe58d344443318ff55236b6072a",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 52,
+      "match_id": 769026,
+      "round": 11,
+      "group": "A",
+      "date": "08/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769026",
+      "sha256": "1c611523ec296fa93a94e08a27897ee3a8f57e1787524c31cc77db6151ad8610",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 53,
+      "match_id": 769027,
+      "round": 11,
+      "group": "A",
+      "date": "09/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769027",
+      "sha256": "694341717746b63643b25b918692671f7dd4a4ef921f11fea6bd88505b71a9dc",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 54,
+      "match_id": 769028,
+      "round": 11,
+      "group": "A",
+      "date": "09/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769028",
+      "sha256": "cd2b36ff7742a5a2a9a7168d64eefb22ed746620062bc511311af50e274a003c",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        3
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 55,
+      "match_id": 769029,
+      "round": 11,
+      "group": "A",
+      "date": "09/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769029",
+      "sha256": "9ed2b94a49f48da116d53dba6da67ace1cbaa823e65b27aa86b6d33c79156e9e",
+      "mandante": [
+        20071,
+        "Treze",
+        2
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 56,
+      "match_id": 769030,
+      "round": 12,
+      "group": "A",
+      "date": "15/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769030",
+      "sha256": "cea01b0175e771ba0b14d3fb95a72fc91f50af2e7c0d75b4263871ec1c9e55f8",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 57,
+      "match_id": 769031,
+      "round": 12,
+      "group": "A",
+      "date": "16/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769031",
+      "sha256": "d62bc2d4e09b93127060d4f18a09943842d8e526c435f10a74c7a6227ffc5c91",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 58,
+      "match_id": 769032,
+      "round": 12,
+      "group": "A",
+      "date": "16/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769032",
+      "sha256": "ad17f4620ccbacc7cf69c8dfb6076f10e83ca31237d3a6f68a7e53974bfa4c62",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        3
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 59,
+      "match_id": 769033,
+      "round": 12,
+      "group": "A",
+      "date": "16/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769033",
+      "sha256": "0e9ed2003b7b79d4b0759cd7e3441cd8448f2e9c1a5a241379dfc0413b92cc72",
+      "mandante": [
+        20071,
+        "Treze",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 60,
+      "match_id": 769034,
+      "round": 12,
+      "group": "A",
+      "date": "16/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769034",
+      "sha256": "938c7a941fd8fd590f5b2cb64f01933e91402c572a51938f2022ec5d4daa53e0",
+      "mandante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 61,
+      "match_id": 769035,
+      "round": 13,
+      "group": "A",
+      "date": "23/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769035",
+      "sha256": "f0dc5f84af6f4a6cadbe69d56fa99a1de335c887055901c41dc907fd73ba9fdb",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        3
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 62,
+      "match_id": 769036,
+      "round": 13,
+      "group": "A",
+      "date": "22/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769036",
+      "sha256": "2b5a9181ef211e34080294c9d04430d903d345eefefd2722e06cc2c6a1ffc530",
+      "mandante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 63,
+      "match_id": 769037,
+      "round": 13,
+      "group": "A",
+      "date": "23/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769037",
+      "sha256": "fed462908bca1f2d70654bf1040e0842820f2b4a52b9abfde67e5e872f893cee",
+      "mandante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 64,
+      "match_id": 769038,
+      "round": 13,
+      "group": "A",
+      "date": "23/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769038",
+      "sha256": "4c9ce5f146dbc4d6b077c47410aeb4a311e61e81768ad0710bd0b06f3b95db16",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 65,
+      "match_id": 769039,
+      "round": 13,
+      "group": "A",
+      "date": "23/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769039",
+      "sha256": "97b18850db8ec52968388c53b270432f34c9bd25027f7a45c61ab6e8e34f35d5",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        5
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 66,
+      "match_id": 769040,
+      "round": 14,
+      "group": "A",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769040",
+      "sha256": "b189480893d7f1b30ef77139b3c120f4000f4799e990217f7fbd9a7a9eac213e",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 67,
+      "match_id": 769041,
+      "round": 14,
+      "group": "A",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769041",
+      "sha256": "2acfa61a44977156c9a4a0b00d7e1d665941e8af53570903abab26d072e4af07",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 68,
+      "match_id": 769042,
+      "round": 14,
+      "group": "A",
+      "date": "30/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769042",
+      "sha256": "442f7828677aaa2ba0d8de1e081e93452f85c38a4f8e9027665b105b1c95bbd2",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 69,
+      "match_id": 769043,
+      "round": 14,
+      "group": "A",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769043",
+      "sha256": "8e249d2d0d9b6839a3ee082fe4ba8b83ae51548a5a8e0d10b6f927832f903a0f",
+      "mandante": [
+        20071,
+        "Treze",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 70,
+      "match_id": 769044,
+      "round": 14,
+      "group": "A",
+      "date": "30/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769044",
+      "sha256": "ade39a2efeaaefc363b59c522475c8a204825342bc79a4e057c6ab1182dc3160",
+      "mandante": [
+        21725,
+        "Luverdense",
+        3
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 71,
+      "match_id": 769045,
+      "round": 15,
+      "group": "A",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769045",
+      "sha256": "5c16c4e9ae8db1f2ff5d8c6a431c4e080aa74db42aea4b14e5baa38fdba10d59",
+      "mandante": [
+        20017,
+        "Paysandu",
+        5
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 72,
+      "match_id": 769046,
+      "round": 15,
+      "group": "A",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769046",
+      "sha256": "c901cc240d05d35cb7d6f90903b2157cf5ce37f31f98af73a53dd08ad9abed9d",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 73,
+      "match_id": 769047,
+      "round": 15,
+      "group": "A",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769047",
+      "sha256": "f8b0d11bf1ffb406fe3d3ad4424de7189b01ef416afe60ba791ce6b4c9777b60",
+      "mandante": [
+        20253,
+        "Icasa",
+        3
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 74,
+      "match_id": 769048,
+      "round": 15,
+      "group": "A",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769048",
+      "sha256": "2c62fd597b9a7d1b2440fc03c9d609dcc7c5670e96a1e8880173f1e9b5621b20",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 75,
+      "match_id": 769049,
+      "round": 15,
+      "group": "A",
+      "date": "05/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769049",
+      "sha256": "79cd486d66f2b59c00b116fdfc0f61548048118ffd8cd7aba69acb7611b72f42",
+      "mandante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 76,
+      "match_id": 769050,
+      "round": 16,
+      "group": "A",
+      "date": "15/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769050",
+      "sha256": "684906d8e49944339e9c9227888ef2297c1fb5226cb701ecdfe094dbc01a38e4",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        2
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 77,
+      "match_id": 769051,
+      "round": 16,
+      "group": "A",
+      "date": "14/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769051",
+      "sha256": "30217f1af17ded4e20d9f91872a3867251bbbe2395be1be46607346d11b7b41b",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 78,
+      "match_id": 769052,
+      "round": 16,
+      "group": "A",
+      "date": "13/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769052",
+      "sha256": "0dc571eaa278f9cd921ef0b96a50ac239cb959c3486b47b2da1b51a53c098d6f",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 79,
+      "match_id": 769053,
+      "round": 16,
+      "group": "A",
+      "date": "14/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769053",
+      "sha256": "63adbea7af43dea5fd898fd038756bfa1f9f598d66c048021726b7abc08adc7a",
+      "mandante": [
+        20253,
+        "Icasa",
+        2
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 80,
+      "match_id": 769054,
+      "round": 16,
+      "group": "A",
+      "date": "14/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769054",
+      "sha256": "9ef9640b1fecd54b9dc3ade376bb4c97c804bf10757afdc6f6aadc7fd1af610a",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 81,
+      "match_id": 769055,
+      "round": 17,
+      "group": "A",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769055",
+      "sha256": "4b0f61a9508dcdf43367408e3c2910ffddaf0f6524c6a0d8efc5be3478449e68",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20253,
+        "Icasa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 82,
+      "match_id": 769056,
+      "round": 17,
+      "group": "A",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769056",
+      "sha256": "390e2b62fa80bd796da66551bbbadedb6e28cce7d0b88caecee1f068642cc764",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 83,
+      "match_id": 769057,
+      "round": 17,
+      "group": "A",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769057",
+      "sha256": "24356c6f99a15759c03897ef5770f0cf76290b895882583b8384e736c2deb10f",
+      "mandante": [
+        20017,
+        "Paysandu",
+        4
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 84,
+      "match_id": 769058,
+      "round": 17,
+      "group": "A",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769058",
+      "sha256": "0ca7f837d808ef10687b43a2e8fbe3cceedb04d4e1a86ca5ca766a469d10b1da",
+      "mandante": [
+        20800,
+        "Cuiabá",
+        2
+      ],
+      "visitante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 85,
+      "match_id": 769059,
+      "round": 17,
+      "group": "A",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769059",
+      "sha256": "3b0ffcc13fdd1422b3be480c9c6dc53d73486c580a0e623600c311ab0907cb07",
+      "mandante": [
+        20071,
+        "Treze",
+        4
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 86,
+      "match_id": 769060,
+      "round": 18,
+      "group": "A",
+      "date": "28/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769060",
+      "sha256": "85e580276efd832acd266bfce9b231bbfb1bfc86f681bbd6846be47991889324",
+      "mandante": [
+        20412,
+        "Guarany de Sobral",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 87,
+      "match_id": 769061,
+      "round": 18,
+      "group": "A",
+      "date": "28/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769061",
+      "sha256": "c0a1875d7a6c1dc091c080b0769da959baf59e45f43d2ebd1ca134d009c72c1e",
+      "mandante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "visitante": [
+        20071,
+        "Treze",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 88,
+      "match_id": 769062,
+      "round": 18,
+      "group": "A",
+      "date": "28/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769062",
+      "sha256": "077834355e19adc02cf7301ef471acda57bef1750745bf712ad7f0a7bf091155",
+      "mandante": [
+        20253,
+        "Icasa",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 89,
+      "match_id": 769063,
+      "round": 18,
+      "group": "A",
+      "date": "28/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769063",
+      "sha256": "d7edede66ac5ff1014198010c09208bbd8ed0dc3450c88d0dee008757f1e9e72",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20800,
+        "Cuiabá",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 90,
+      "match_id": 769064,
+      "round": 18,
+      "group": "A",
+      "date": "28/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769064",
+      "sha256": "ca300c67bc7f30c860f2d3078e911e2dd49d6d15e25696d3cfa3d6d5b6389850",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 91,
+      "match_id": 769065,
+      "round": 1,
+      "group": "B",
+      "date": "30/06/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769065",
+      "sha256": "53e1bacb3f49c186257d0bf4167d712878e8f11ab22ed3b9db01456e8c16b239",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 92,
+      "match_id": 769066,
+      "round": 1,
+      "group": "B",
+      "date": "01/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769066",
+      "sha256": "2411bbf52db16e72efa92535d95e7f94dfe73bf68285539e7f45c2536e7b8daf",
+      "mandante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 93,
+      "match_id": 769067,
+      "round": 1,
+      "group": "B",
+      "date": "30/06/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769067",
+      "sha256": "7321527748bfc09424babbd075a6ccbb1311af46853b17d240a18745bca81c74",
+      "mandante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 94,
+      "match_id": 769068,
+      "round": 1,
+      "group": "B",
+      "date": "30/06/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769068",
+      "sha256": "1a014ad7fb5923a9636b76c625e803b488bef4c1c9c160ce91159a9b5566b2b4",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 95,
+      "match_id": 769069,
+      "round": 1,
+      "group": "B",
+      "date": "30/06/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769069",
+      "sha256": "f2ccc8d69bd945a86661c893f9efec481d86f3d47eaa6c09e647640b8f87fe37",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        4
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 96,
+      "match_id": 769070,
+      "round": 2,
+      "group": "B",
+      "date": "06/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769070",
+      "sha256": "641a38e8ad1c9083ec779fae5a6f14c8fb02743c8fd4d0c4b5fe87d5bbbe7ddf",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 97,
+      "match_id": 769071,
+      "round": 2,
+      "group": "B",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769071",
+      "sha256": "8410e1c946ebb0fa895940c6966a7d8fb491e23ca51928d59a6d164033e7869a",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 98,
+      "match_id": 769072,
+      "round": 2,
+      "group": "B",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769072",
+      "sha256": "faa09655b2d99c01ea496082d20f91c6ba1ff1a0d072e13c82a8835e41a4e835",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 99,
+      "match_id": 769073,
+      "round": 2,
+      "group": "B",
+      "date": "07/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769073",
+      "sha256": "a4ea41030f1c92ec868c7991b5973ab041ca92336d710be76bdb56e636574a5b",
+      "mandante": [
+        20804,
+        "Macae",
+        4
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 100,
+      "match_id": 769074,
+      "round": 2,
+      "group": "B",
+      "date": "08/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769074",
+      "sha256": "8b5b0ab875fcc4c1679655da7b76f6d67f1faf469358c51a90ef8b7b21d2f616",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        0
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 101,
+      "match_id": 769075,
+      "round": 3,
+      "group": "B",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769075",
+      "sha256": "7e5f61aff1315867b4d2581584f11a34071debce82d20ad925e3e15ec05e5e4f",
+      "mandante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 102,
+      "match_id": 769076,
+      "round": 3,
+      "group": "B",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769076",
+      "sha256": "b18658f7cb96742cb45871dc7396529cdc9da1f9e29337df5e8a7ea04a35d889",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 103,
+      "match_id": 769077,
+      "round": 3,
+      "group": "B",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769077",
+      "sha256": "60a361e44d3ea9a0317595cda90d5459b2235b0d5a2dd23aac19f291d30f958e",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 104,
+      "match_id": 769078,
+      "round": 3,
+      "group": "B",
+      "date": "15/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769078",
+      "sha256": "fb8a07698082afa22f262a5a447915f707f5774ae9f97b66e76d1e394a21d516",
+      "mandante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 105,
+      "match_id": 769079,
+      "round": 3,
+      "group": "B",
+      "date": "14/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769079",
+      "sha256": "d508ada83d9dc7a3b7cd221d92eba5a3a38e26acacffe35c3223daa03ffbf857",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 106,
+      "match_id": 769080,
+      "round": 4,
+      "group": "B",
+      "date": "20/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769080",
+      "sha256": "ed159b49cbe6a007a4c0444dd32d3498e637cd8fb54553ebde7902f3b8ad13f3",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 107,
+      "match_id": 769081,
+      "round": 4,
+      "group": "B",
+      "date": "21/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769081",
+      "sha256": "962fae2a0f6eb000e5d6f46512d2b096e472efc20215e334faea45747e877140",
+      "mandante": [
+        20219,
+        "Tupi",
+        2
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 108,
+      "match_id": 769082,
+      "round": 4,
+      "group": "B",
+      "date": "21/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769082",
+      "sha256": "166aa81396eb4081129f753ef3e030078cd1d99b2cea616eb222c2597a5cec3f",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 109,
+      "match_id": 769083,
+      "round": 4,
+      "group": "B",
+      "date": "22/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769083",
+      "sha256": "488770e2ecb1c09bd8c41cfa83dcd86b874b591775cdc78c88fe376479a63fd5",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 110,
+      "match_id": 769084,
+      "round": 4,
+      "group": "B",
+      "date": "22/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769084",
+      "sha256": "e47782d14ee5e9d6ba75bf345b71ddbcf135986bbf2907f07d77674e2cdaac25",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        4
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 111,
+      "match_id": 769085,
+      "round": 5,
+      "group": "B",
+      "date": "28/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769085",
+      "sha256": "9cece014d75dc3143198cda7fb6b3b7825a8b29cea1f20b37d9c0720a729c163",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 112,
+      "match_id": 769086,
+      "round": 5,
+      "group": "B",
+      "date": "28/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769086",
+      "sha256": "4f5589f04ff369e5a5f0a100df97c2f73b1af1e40beda57a252414d159d6a37d",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 113,
+      "match_id": 769087,
+      "round": 5,
+      "group": "B",
+      "date": "29/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769087",
+      "sha256": "59413350936e8c170f50805c5a4faab35dd88b9c24fbd1519d8dc5c9601c3c82",
+      "mandante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 114,
+      "match_id": 769088,
+      "round": 5,
+      "group": "B",
+      "date": "28/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769088",
+      "sha256": "c491dd230379f86382236465d844b273182159bccebeb4a75aafc07b78f2f767",
+      "mandante": [
+        20804,
+        "Macae",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 115,
+      "match_id": 769089,
+      "round": 5,
+      "group": "B",
+      "date": "28/07/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769089",
+      "sha256": "b5934f42c6ed281e9826a9e1eb33c9b8a499bfbdb1107e506feb3fcddbcb8bdc",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        0
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 116,
+      "match_id": 769090,
+      "round": 6,
+      "group": "B",
+      "date": "03/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769090",
+      "sha256": "13cfe99e03762bd45d7cb7343eccfe22b3db4dd36c854b9e6500799e65c832f8",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 117,
+      "match_id": 769091,
+      "round": 6,
+      "group": "B",
+      "date": "05/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769091",
+      "sha256": "5d6446e96d8e80ebf4d4107bb686696eb80ce3691722c32ccaca358a3ad7acf0",
+      "mandante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 118,
+      "match_id": 769092,
+      "round": 6,
+      "group": "B",
+      "date": "04/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769092",
+      "sha256": "8cca1caefe12f8fc3cdb5abc20858deecfea27b2336eace14567711839b9597e",
+      "mandante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 119,
+      "match_id": 769093,
+      "round": 6,
+      "group": "B",
+      "date": "04/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769093",
+      "sha256": "fde769ecfc04f81d35117968fa38e1761b816cab9ed1cb6f0534cfac9add9490",
+      "mandante": [
+        20249,
+        "Madureira",
+        2
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 120,
+      "match_id": 769094,
+      "round": 6,
+      "group": "B",
+      "date": "04/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769094",
+      "sha256": "e10259bd619f37b95a172029d0639119d9abb709df43e2f90a8bec3a90032eb7",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 121,
+      "match_id": 769095,
+      "round": 7,
+      "group": "B",
+      "date": "11/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769095",
+      "sha256": "daa036282e2e9ce3120e4dfa1c89dade01f72b94bd562ef0d331ca6aef63da06",
+      "mandante": [
+        20219,
+        "Tupi",
+        2
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 122,
+      "match_id": 769096,
+      "round": 7,
+      "group": "B",
+      "date": "11/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769096",
+      "sha256": "cce59dfec4d5d56219ab0d1c6fe0c867391d150bfa5b508db612aba6f7a78f4f",
+      "mandante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 123,
+      "match_id": 769097,
+      "round": 7,
+      "group": "B",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769097",
+      "sha256": "65567acf5b75cead0ad721e61345a3d9a6e695eb1318024ea3f03f4909948a8e",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 124,
+      "match_id": 769098,
+      "round": 7,
+      "group": "B",
+      "date": "11/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769098",
+      "sha256": "d344504af0b15e0531bc4896d8d2b75171c3d5bc427d1136d20e040ac84c4cad",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        2
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 125,
+      "match_id": 769099,
+      "round": 7,
+      "group": "B",
+      "date": "12/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769099",
+      "sha256": "f64e8ec7bb3986d856b58715e0137737b8568d7ec5932d9386647c2189278853",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        5
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 126,
+      "match_id": 769100,
+      "round": 8,
+      "group": "B",
+      "date": "17/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769100",
+      "sha256": "8e9da76f67fa5248b52435d02d2f0f0aa8acf4c52cedc5c3f757642fa0dd90b0",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 127,
+      "match_id": 769101,
+      "round": 8,
+      "group": "B",
+      "date": "19/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769101",
+      "sha256": "a1dddcacb902e437d92409a46fea8f40be29a3dac4757fa7abf3f6c06ec624e1",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 128,
+      "match_id": 769102,
+      "round": 8,
+      "group": "B",
+      "date": "18/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769102",
+      "sha256": "e367a3123f803a82a1333e4c5dd1697c16483a0107147016f6748339d2c7453e",
+      "mandante": [
+        20804,
+        "Macae",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 129,
+      "match_id": 769103,
+      "round": 8,
+      "group": "B",
+      "date": "18/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769103",
+      "sha256": "2bb44c74ef4dbe2718b44ea9438625b503dcc29b5b40e2dd3efb6d9519dbaf3e",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        3
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 130,
+      "match_id": 769104,
+      "round": 8,
+      "group": "B",
+      "date": "18/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769104",
+      "sha256": "09870a4e1a9af0f699d92b13b13a67f95e57fb64effca149ef51eb69dd6ddee4",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 131,
+      "match_id": 769105,
+      "round": 9,
+      "group": "B",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769105",
+      "sha256": "864d1fb983f3ef89d029cd05f05102c8d803bfe1699b3147c8664542f202df9f",
+      "mandante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 132,
+      "match_id": 769106,
+      "round": 9,
+      "group": "B",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769106",
+      "sha256": "01bf1635a82edfbf58dbc945a8c194950ac93dbed0e39660f0a2396483e829bc",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 133,
+      "match_id": 769107,
+      "round": 9,
+      "group": "B",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769107",
+      "sha256": "c9ec715822633dc261f7a291b0a1739eeccc52a8567c78b39d09194ff03b0bb7",
+      "mandante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 134,
+      "match_id": 769108,
+      "round": 9,
+      "group": "B",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769108",
+      "sha256": "3cb17029ee6fc0353eb2b51527f8ae73508634d0d009bdf9d989ea69fc419ca8",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 135,
+      "match_id": 769109,
+      "round": 9,
+      "group": "B",
+      "date": "25/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769109",
+      "sha256": "cb6b4c28b802c088ec76aa11dc0f0b8f37877b768dcb7f9274f907be60f58f4c",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 136,
+      "match_id": 769110,
+      "round": 10,
+      "group": "B",
+      "date": "31/08/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769110",
+      "sha256": "8ae6f0ce6e28cf3d65fa4fdf1c3040facf1b7e626ef2a0aecec5bd9a17158d1a",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 137,
+      "match_id": 769111,
+      "round": 10,
+      "group": "B",
+      "date": "02/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769111",
+      "sha256": "8eca5dd379e61dcc1c9429fc514588512e7a9f9b69c3b89077b5fcc30aa024f8",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 138,
+      "match_id": 769112,
+      "round": 10,
+      "group": "B",
+      "date": "01/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769112",
+      "sha256": "a20982956f8ee6da836ba3252513ce3cb4f99c4cb9ed6e4ecb2191ff619c29d6",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 139,
+      "match_id": 769113,
+      "round": 10,
+      "group": "B",
+      "date": "01/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769113",
+      "sha256": "480f455571d8a9d2294ec2b1da7e9813207d68659685742bc079438062c17060",
+      "mandante": [
+        20804,
+        "Macae",
+        4
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 140,
+      "match_id": 769114,
+      "round": 10,
+      "group": "B",
+      "date": "01/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769114",
+      "sha256": "bb71a6fc936fd8a5805041bfa7188d034ee740050feb2c9f0d8aca82bbfbfeee",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        2
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 141,
+      "match_id": 769115,
+      "round": 11,
+      "group": "B",
+      "date": "08/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769115",
+      "sha256": "484683b29ea4f06fb45a117ee09b247ba12a084d655a09cec3023899d10f36f2",
+      "mandante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 142,
+      "match_id": 769116,
+      "round": 11,
+      "group": "B",
+      "date": "08/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769116",
+      "sha256": "af03bced03ec618bf37c9bbdf75f46a2a239780d2655d7065da65d6620c4ad48",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 143,
+      "match_id": 769117,
+      "round": 11,
+      "group": "B",
+      "date": "09/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769117",
+      "sha256": "80cb9441255cbdb7c10102ad437d8a4e2b8becfba267faef06c4199ef78efcd2",
+      "mandante": [
+        20062,
+        "Caxias",
+        3
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 144,
+      "match_id": 769118,
+      "round": 11,
+      "group": "B",
+      "date": "08/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769118",
+      "sha256": "87a9c3ffe4f1ebc4c79c25f802831ad70157867e6ee5a5deef4e319f681b12a3",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 145,
+      "match_id": 769119,
+      "round": 11,
+      "group": "B",
+      "date": "08/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769119",
+      "sha256": "0df45b7d9b00f8bf42cc1ea51cc9ea7aa7a99be14a464e95faa167077c9b3f28",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 146,
+      "match_id": 769120,
+      "round": 12,
+      "group": "B",
+      "date": "14/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769120",
+      "sha256": "34a17cb3696bb41b0393c919dbd717c830b2aac9ea1c654a1ea83551f4ecccb4",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 147,
+      "match_id": 769121,
+      "round": 12,
+      "group": "B",
+      "date": "15/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769121",
+      "sha256": "a618a8b13cb364ca8ca5a1a913562298bab21f76d0696480c3e5e3fe9855ad5f",
+      "mandante": [
+        20219,
+        "Tupi",
+        2
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 148,
+      "match_id": 769122,
+      "round": 12,
+      "group": "B",
+      "date": "15/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769122",
+      "sha256": "f743aa38effca530c24c5ffc5d97919c68dd3a655e602153ac4b4e3226b484a6",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        4
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 149,
+      "match_id": 769123,
+      "round": 12,
+      "group": "B",
+      "date": "15/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769123",
+      "sha256": "fc3a0cdf10b6ec0cb1d6e38366b943a4299108f16b3cdcbd978073b5a669d30a",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 150,
+      "match_id": 769124,
+      "round": 12,
+      "group": "B",
+      "date": "16/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769124",
+      "sha256": "1a09bcaba35728cf6b53a459eac6352bc436c63eb4e5d835c8393ebd9e9f5b19",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 151,
+      "match_id": 769125,
+      "round": 13,
+      "group": "B",
+      "date": "22/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769125",
+      "sha256": "cd48500bdaeeb423c7be2042f162545301876789ab3f0292041abac95842bf39",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 152,
+      "match_id": 769126,
+      "round": 13,
+      "group": "B",
+      "date": "23/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769126",
+      "sha256": "b75fbb75df807f705f32cdd5971a824df8b397ac05bb935fa6fe9bb327609457",
+      "mandante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 153,
+      "match_id": 769127,
+      "round": 13,
+      "group": "B",
+      "date": "22/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769127",
+      "sha256": "1e8294b1a3016fe8a4c92aaa69dedccc45233909c50f68075c950b863d96819a",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        3
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 154,
+      "match_id": 769128,
+      "round": 13,
+      "group": "B",
+      "date": "22/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769128",
+      "sha256": "144acc14631c8701c8341bf11da272ef7be1d54163c63ebd3b8e07eb6ac02b6a",
+      "mandante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 155,
+      "match_id": 769129,
+      "round": 13,
+      "group": "B",
+      "date": "22/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769129",
+      "sha256": "9871c9c29c78dc73018ef09fe18821839e018a9a947f8e660e214bd2cc23a67e",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 156,
+      "match_id": 769130,
+      "round": 14,
+      "group": "B",
+      "date": "28/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769130",
+      "sha256": "aca7a143a90870a3aa33fff40d9ed5d82241bdf2d512e94591990e2b3fb301c7",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        2
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 157,
+      "match_id": 769131,
+      "round": 14,
+      "group": "B",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769131",
+      "sha256": "f4580d8015606cca696aab9fb7b467893100a149ba874d81653dde8298969529",
+      "mandante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 158,
+      "match_id": 769132,
+      "round": 14,
+      "group": "B",
+      "date": "30/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769132",
+      "sha256": "0760a6d73f9d8e76ff48b883d6700f65a71bca82474651f3972d249337520e20",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        3
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 159,
+      "match_id": 769133,
+      "round": 14,
+      "group": "B",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769133",
+      "sha256": "10d956a5654f6640a2f5e54b3fcb16cb696d545c34af5c5866892a29f68b5db8",
+      "mandante": [
+        20249,
+        "Madureira",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 160,
+      "match_id": 769134,
+      "round": 14,
+      "group": "B",
+      "date": "29/09/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769134",
+      "sha256": "2fcbdce547bbb32f00bd574199a2590eb0a2db7e9e146b1aedd265fbc9bdadd3",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 161,
+      "match_id": 769135,
+      "round": 15,
+      "group": "B",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769135",
+      "sha256": "b62f399f7bbbe77903e90f1c7982b8804cc08c943cc8999014bd65b324a265a4",
+      "mandante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 162,
+      "match_id": 769136,
+      "round": 15,
+      "group": "B",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769136",
+      "sha256": "cbda5a852c6319c7d4b89c111ecab3ec1f12ef42f148c847bee679384871b49d",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 163,
+      "match_id": 769137,
+      "round": 15,
+      "group": "B",
+      "date": "06/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769137",
+      "sha256": "af24b628b675925d7989d85c2ef7bfa98d7aa9ecf1195cae054a42e3e6a9fa0d",
+      "mandante": [
+        21796,
+        "Duque de Caxias",
+        0
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 164,
+      "match_id": 769138,
+      "round": 15,
+      "group": "B",
+      "date": "09/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769138",
+      "sha256": "e9289e88296840986d8acd7a0d95a316c906665ae9f673512169fea73d20b6bc",
+      "mandante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 165,
+      "match_id": 769139,
+      "round": 15,
+      "group": "B",
+      "date": "05/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769139",
+      "sha256": "1a055d3d1d72701ff530b368a571c34e54a9271891dd0c21db90448f3aec99b8",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        0
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 166,
+      "match_id": 769140,
+      "round": 16,
+      "group": "B",
+      "date": "12/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769140",
+      "sha256": "edfdc01b46f915b8c121af2dfa128f456c4c8787cdf52824fceb8869e2e10be4",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 167,
+      "match_id": 769141,
+      "round": 16,
+      "group": "B",
+      "date": "14/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769141",
+      "sha256": "623733f6f354b9c2ed02d3a52ef7d6f45c72d41f59f8e3a34b3669af82af4bce",
+      "mandante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 168,
+      "match_id": 769142,
+      "round": 16,
+      "group": "B",
+      "date": "13/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769142",
+      "sha256": "f0ec961fa662d8f7d0c87bfab3f81b4ac7b5c2caa2a67e3dc297f5834189379d",
+      "mandante": [
+        20249,
+        "Madureira",
+        3
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 169,
+      "match_id": 769143,
+      "round": 16,
+      "group": "B",
+      "date": "13/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769143",
+      "sha256": "98f1b4067053cbbbdb7e7c5caeb308da04a6ff11206c017fed7e9ef786e4f725",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        2
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 170,
+      "match_id": 769144,
+      "round": 16,
+      "group": "B",
+      "date": "13/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769144",
+      "sha256": "1432d1db1d0300f7368c681a58364ae620d4650b15b5d26842cc975548525060",
+      "mandante": [
+        20804,
+        "Macae",
+        2
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 171,
+      "match_id": 769145,
+      "round": 17,
+      "group": "B",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769145",
+      "sha256": "36a7383ef3a75655e8ff012680557f3739e9ab34983cc9b2000e8cf24d4eb6bb",
+      "mandante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "visitante": [
+        21853,
+        "Osasco Sporting",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 172,
+      "match_id": 769146,
+      "round": 17,
+      "group": "B",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769146",
+      "sha256": "a64432fc3ccb79cc1d25079d92339f524f9b81a8b3795bcff6155d546197aa31",
+      "mandante": [
+        20121,
+        "Santo André",
+        0
+      ],
+      "visitante": [
+        21796,
+        "Duque de Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 173,
+      "match_id": 769147,
+      "round": 17,
+      "group": "B",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769147",
+      "sha256": "d5fc80ae60275437e2edbf8fe94d9a437971229c84abc2dfc4b37cf610d8fbe0",
+      "mandante": [
+        20249,
+        "Madureira",
+        2
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 174,
+      "match_id": 769148,
+      "round": 17,
+      "group": "B",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769148",
+      "sha256": "ce96ab0c4252bce8c123d3f2e8e718c8f8cb8838a6692d991993ba9bd584c1e6",
+      "mandante": [
+        20062,
+        "Caxias",
+        3
+      ],
+      "visitante": [
+        20446,
+        "Brasiliense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 175,
+      "match_id": 769149,
+      "round": 17,
+      "group": "B",
+      "date": "20/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769149",
+      "sha256": "798f506936dad5eed201a9a12109fd026cd175a4c338f7e6be92bd97976e408c",
+      "mandante": [
+        20079,
+        "Vila Nova",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 176,
+      "match_id": 769150,
+      "round": 18,
+      "group": "B",
+      "date": "27/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769150",
+      "sha256": "f77e00fb4422f967ecbd5a10d37eb78832cbce3a23350b2c22e2d5c9207468ad",
+      "mandante": [
+        20446,
+        "Brasiliense",
+        4
+      ],
+      "visitante": [
+        20079,
+        "Vila Nova",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 177,
+      "match_id": 769151,
+      "round": 18,
+      "group": "B",
+      "date": "27/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769151",
+      "sha256": "a110ff7a3e40b6726915fa387594e59f9e7ba8cb783d0e91390f3c8d49f44eb8",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        5
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 178,
+      "match_id": 769152,
+      "round": 18,
+      "group": "B",
+      "date": "27/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769152",
+      "sha256": "68e0551469881b644741c6cd52069cc8b21db8281453ad8e0d6f30fa6b266178",
+      "mandante": [
+        20804,
+        "Macae",
+        3
+      ],
+      "visitante": [
+        20121,
+        "Santo André",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 179,
+      "match_id": 769153,
+      "round": 18,
+      "group": "B",
+      "date": "27/10/2012",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/769153",
+      "sha256": "5bdfb002e161004409de50d755f4c4e3a00d51d205de4dc2f949996731a444d2",
+      "mandante": [
+        21853,
+        "Osasco Sporting",
+        0
+      ],
+      "visitante": [
+        20249,
+        "Madureira",
+        0
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "replacement": {
+    "number": 181,
+    "match_id": 776903,
+    "round": 1,
+    "group": "A",
+    "date": "04/07/2012",
+    "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/salgueiro-x-treze/776903?view=documentos",
+    "sha256": "cffe9881142fc01d8a374a3b5fd04d618f8a897d2e1de98ff57ae409f1f40b2a",
+    "mandante": [
+      21788,
+      "Salgueiro",
+      2
+    ],
+    "visitante": [
+      20071,
+      "Treze",
+      0
+    ],
+    "replaces_placeholder_match_id": 768979
+  },
+  "missing_cbf": {
+    "match_id_attempted": 769154,
+    "number": 180,
+    "round": 18,
+    "group": "B",
+    "http_status": 500,
+    "mandante": [
+      21796,
+      "Duque de Caxias",
+      2
+    ],
+    "visitante": [
+      20062,
+      "Caxias",
+      1
+    ],
+    "corroboration": "RSSSF + Bola na Área; not CBF result"
+  },
+  "destination_secondary": {
+    "guarany_sobral": {
+      "source": "bola_d2013_a",
+      "row": [
+        "3º Guarany de Sobral (CE)",
+        "12",
+        "8",
+        "3",
+        "3",
+        "2",
+        "8",
+        "8",
+        "0"
+      ],
+      "values": [
+        12,
+        8,
+        3,
+        3,
+        2,
+        8,
+        8
+      ]
+    },
+    "salgueiro_pe": {
+      "source": "bola_d2013_a",
+      "row": [
+        "2º Salgueiro (PE)",
+        "15",
+        "8",
+        "4",
+        "3",
+        "1",
+        "16",
+        "7",
+        "9"
+      ],
+      "values": [
+        15,
+        8,
+        4,
+        3,
+        1,
+        16,
+        7
+      ]
+    },
+    "tupi_mg": {
+      "source": "bola_d2013_b",
+      "row": [
+        "1º Tupi (MG)",
+        "21",
+        "8",
+        "7",
+        "0",
+        "1",
+        "17",
+        "8",
+        "9"
+      ],
+      "values": [
+        21,
+        8,
+        7,
+        0,
+        1,
+        17,
+        8
+      ]
+    },
+    "santo_andre": {
+      "source": "bola_d2013_b",
+      "row": [
+        "2º Santo André (SP)",
+        "14",
+        "8",
+        "4",
+        "2",
+        "2",
+        "11",
+        "8",
+        "3"
+      ],
+      "values": [
+        14,
+        8,
+        4,
+        2,
+        2,
+        11,
+        8
+      ]
+    }
+  },
+  "new_identity": {
+    "id": "guarany_sobral",
+    "name": "Guarany Sporting Club",
+    "state": "CE",
+    "city": "Sobral",
+    "cbf_id": 20412
+  }
+}

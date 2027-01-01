@@ -10,6 +10,7 @@ from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
+from .serie_c_descent_2012_acceptance import AID as EVIDENCE_C_D_2012, IDS as CD_2012_IDS, load_accepted_c_d_2012
 from .serie_b_descent_2012_acceptance import AID as EVIDENCE_B_C_2012, IDS as BC_2012_IDS, load_accepted_b_c_2012
 from .serie_c_descent_2013_acceptance import AID as EVIDENCE_C_D_2013, IDS as CD_2013_IDS, load_accepted_c_d_2013
 from .lower_descents_2013_2014_acceptance import ARCHIVE as LOWER_1314_ARCHIVES, IDS as LOWER_1314_IDS, load_accepted_lower_2013_2014
@@ -107,6 +108,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
+        if row.year == 2012:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2012 and row.club in CD_2012_IDS
         if row.year == 2013:
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2013 and row.club in CD_2013_IDS
         if row.year == 2014:
@@ -282,6 +285,8 @@ def build_audit():
     internal.extend(c_d_2013)
     b_c_2012=load_accepted_b_c_2012(root)
     internal.extend(b_c_2012)
+    c_d_2012=load_accepted_c_d_2012(root)
+    internal.extend(c_d_2012)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -334,6 +339,7 @@ def build_audit():
             "c_d_2014_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1314),
             "c_d_2013_descent_rows_replayed": len(c_d_2013),
             "b_c_2012_descent_rows_replayed": len(b_c_2012),
+            "c_d_2012_descent_rows_replayed": len(c_d_2012),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
