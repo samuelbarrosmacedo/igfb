@@ -1538,6 +1538,32 @@
       "identity_source_ids": [
         "identidade-descenso-c2011-marilia_sp"
       ]
+    },
+    {
+      "id": "alecrim",
+      "name": "Alecrim",
+      "official_name": "Alecrim Futebol Clube",
+      "abbreviation": null,
+      "state": "RN",
+      "city": "Natal",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2010-alecrim"
+      ]
+    },
+    {
+      "id": "sao_raimundo_pa",
+      "name": "São Raimundo-PA",
+      "official_name": "São Raimundo Esporte Clube",
+      "abbreviation": null,
+      "state": "PA",
+      "city": "Santarém",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2010-sao_raimundo_pa"
+      ]
     }
   ],
   "competitions": [
@@ -2591,6 +2617,20 @@
       "publisher": "CBF",
       "checked_on": "2027-01-01",
       "note": "Identidade oficial, ID CBF 20383 coincidente em C2011 e D2012; ficha sem pontuação ou escudo."
+    },
+    {
+      "id": "identidade-descenso-c2010-alecrim",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768799",
+      "publisher": "CBF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade REC D2011, ID CBF 20125 coincidente na origem e destino; ficha sem pontuação/escudo e sem homologar fatos históricos anteriores."
+    },
+    {
+      "id": "identidade-descenso-c2010-sao_raimundo_pa",
+      "url": "https://www.fpfpara.com.br/filiado/10",
+      "publisher": "Federação Paraense de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade REC D2011, ID CBF 21732 coincidente na origem e destino; ficha sem pontuação/escudo e sem homologar fatos históricos anteriores."
     }
   ],
   "records": [

@@ -1,0 +1,3494 @@
+{
+  "scope": "C2010 -> D2011 documentary internal only",
+  "sources": {
+    "origin_rec": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/07/regulamento_seriec2010-1.pdf",
+      "sha256": "b5a3c1cc256e6d457ff416c6d213918f60f8a45cca5bc669b0579cdd52a0618f"
+    },
+    "destination_rec": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried_2011.pdf",
+      "sha256": "114222fcdb47a5d609b3a0a4c1c9015a332e6326816ebe7b6e9c4543a0414db6"
+    },
+    "bola_origin": {
+      "url": "https://www.bolanaarea.com/serie_c_2010.htm",
+      "sha256": "69db2d8960cc93a1d05f7839dddcee295f5043fa830ad9b32cf20141b8cda18e"
+    },
+    "bola_d_a": {
+      "url": "https://www.bolanaarea.com/serie_d_2011_fase1-a.htm",
+      "sha256": "d18c07e4b2af2469ee2131959dad990505f155738883c9dd766dedbb438466ad"
+    },
+    "bola_d_b": {
+      "url": "https://www.bolanaarea.com/serie_d_2011_fase1-b.htm",
+      "sha256": "6e8614c9f0e7e97faa40b09064ca7df79e16163f57cefed5c9d70250e7b51b62"
+    },
+    "alecrim_identity": {
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768799",
+      "sha256": "112ab25ae32518bca828860d5e7245cae48ff9a899adad1c86e6aad01db88fe1"
+    },
+    "sao_raimundo_identity": {
+      "url": "https://www.fpfpara.com.br/filiado/10",
+      "sha256": "1b3dedaa2d3f9bfcd5cdab55eab8740655b2be062ab624983da3340d38783541"
+    },
+    "boa_history": {
+      "url": "https://boaesporte.com.br/institucional-boa/",
+      "sha256": "1d22ce41e68133b4df0deac70e2b7dc7404c1391e30ad5c0a7e49f1e2d840300"
+    },
+    "cbf_statement_via_ge": {
+      "url": "https://ge.globo.com/futebol/brasileirao-serie-d/noticia/2011/10/cbf-oficializa-cancelamento-de-anapolina-go-x-tocantinopolis-.html",
+      "sha256": "e1f512213e02d8590a07f5fe48d60d2575476d35107bfd36c1b2cf2adbf9f02f"
+    }
+  },
+  "origin_rule": {
+    "article": 16,
+    "page": 7,
+    "revision": 1,
+    "date": "2010-05-21",
+    "groups": "ABCD",
+    "per_group": 1,
+    "tiebreak_article": 13,
+    "tiebreak_page": 6,
+    "criteria": [
+      "wins",
+      "goal_difference",
+      "goals_for"
+    ],
+    "visual_review": true
+  },
+  "destination_annex": {
+    "pages": [
+      12,
+      13,
+      14
+    ],
+    "visual_review": true,
+    "origin": "Série C/2010",
+    "rows": [
+      [
+        12,
+        10,
+        "DF",
+        "Sociedade Esportiva do Gama"
+      ],
+      [
+        13,
+        20,
+        "PA",
+        "São Raimundo Esporte Clube"
+      ],
+      [
+        13,
+        30,
+        "RN",
+        "Alecrim Futebol Clube"
+      ],
+      [
+        14,
+        34,
+        "RS",
+        "Esporte Clube Juventude"
+      ]
+    ]
+  },
+  "origin_matches": [
+    {
+      "number": 1,
+      "match_id": 768770,
+      "round": 1,
+      "group": "A",
+      "date": "17/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768770",
+      "sha256": "1ab79384c3580cd15b0b27786bdba1f193a7aafdb0bed1e8beac5f49ff5e762a",
+      "mandante": [
+        20017,
+        "Paysandu",
+        6
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 2,
+      "match_id": 768771,
+      "round": 1,
+      "group": "A",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768771",
+      "sha256": "54f13f4c498791bad9c9128a44ede8093fc49782c9491f4ac8511e79ae9214ff",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 3,
+      "match_id": 768772,
+      "round": 2,
+      "group": "A",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768772",
+      "sha256": "16af62ff4934374a78897205913521606605c6d5a0f60c64c70233f0bab241f8",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        0
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 4,
+      "match_id": 768773,
+      "round": 2,
+      "group": "A",
+      "date": "24/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768773",
+      "sha256": "98773cc053401233446ca219659363bfeeee5e698bf49b3ca6dd1d13487e4634",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 5,
+      "match_id": 768774,
+      "round": 3,
+      "group": "A",
+      "date": "28/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768774",
+      "sha256": "6fe1704e64526c98bb84b30a001e906dddb6a201c1e2dc990b3b0651d23bdbf3",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        2
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 6,
+      "match_id": 768775,
+      "round": 3,
+      "group": "A",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768775",
+      "sha256": "0442ca916733db07dbb6c40cf1be56bf90f4d066db572303a7df818a79d48408",
+      "mandante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 7,
+      "match_id": 768776,
+      "round": 4,
+      "group": "A",
+      "date": "07/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768776",
+      "sha256": "4553af05c57f45fb5ffc7da575ab6b9cdb64c89b84b606a3ad2685c5e16c89bd",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 8,
+      "match_id": 768777,
+      "round": 4,
+      "group": "A",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768777",
+      "sha256": "2716ca491f41705911d1fa607160f2c8cb1b62429161d5a613803c4bfcf524c6",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        3
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 9,
+      "match_id": 768778,
+      "round": 5,
+      "group": "A",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768778",
+      "sha256": "1f7b8c5e48e252a47cc28727e1c2b42ffc12a268dae2df4c0140032656b1c6b7",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        0
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 10,
+      "match_id": 768779,
+      "round": 5,
+      "group": "A",
+      "date": "14/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768779",
+      "sha256": "60f01c3b8a8c11b354f4e53452c50edd3cb49b9164b3f00fad5b6478731e4c58",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        4
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 11,
+      "match_id": 768780,
+      "round": 6,
+      "group": "A",
+      "date": "18/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768780",
+      "sha256": "e749e8f45e6cc28f6f231fe629b16ab02a7b7604475cc707ee97440427eb4fa0",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 12,
+      "match_id": 768781,
+      "round": 6,
+      "group": "A",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768781",
+      "sha256": "db18a02173c078cb97891ecd997a8a4cd65c259b8f1ad850f07672d6f36d235a",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 13,
+      "match_id": 768782,
+      "round": 7,
+      "group": "A",
+      "date": "28/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768782",
+      "sha256": "39b03ec57de02d6185496cf98790e239dccd510da7e8f4451d95059f6740453a",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 14,
+      "match_id": 768783,
+      "round": 7,
+      "group": "A",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768783",
+      "sha256": "d01a3c81dda7c01ed7ee57243c9a52dc53bc636dad4b92281096a31370174c9f",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        2
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 15,
+      "match_id": 768784,
+      "round": 8,
+      "group": "A",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768784",
+      "sha256": "a106fb720557943a7a2e1987346845482fc77c50ece0075d04252f29e99e3d6b",
+      "mandante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 16,
+      "match_id": 768785,
+      "round": 8,
+      "group": "A",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768785",
+      "sha256": "eb3831d507510d8576c4bce1a0801164d3723abee3f8c3d8cff85edbd3d47043",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        2
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 17,
+      "match_id": 768786,
+      "round": 9,
+      "group": "A",
+      "date": "11/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768786",
+      "sha256": "830c3d12ed888e00f09c2d8345215ee65987bceb28ef0f02be199313c778a05d",
+      "mandante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "visitante": [
+        20258,
+        "Rio Branco",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 18,
+      "match_id": 768787,
+      "round": 9,
+      "group": "A",
+      "date": "11/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768787",
+      "sha256": "121936d4a7c293bd25ec9c244afd273b4b780a65fe9c0371d20018d91d4dd0a9",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        0
+      ],
+      "visitante": [
+        20782,
+        "Aguia de Maraba",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 19,
+      "match_id": 768788,
+      "round": 10,
+      "group": "A",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768788",
+      "sha256": "6757dbfdfd41f481c75e730460163eac10175b30c5f075986401feb82d399414",
+      "mandante": [
+        20258,
+        "Rio Branco",
+        3
+      ],
+      "visitante": [
+        20017,
+        "Paysandu",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 20,
+      "match_id": 768789,
+      "round": 10,
+      "group": "A",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768789",
+      "sha256": "355624176b8f12882ab5655df149d27a6d783b2b0323fa4b59707b681b75d657",
+      "mandante": [
+        20782,
+        "Aguia de Maraba",
+        1
+      ],
+      "visitante": [
+        20048,
+        "Fortaleza Esporte Clube",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 21,
+      "match_id": 768790,
+      "round": 1,
+      "group": "B",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768790",
+      "sha256": "2dfcef3ddb3294e4ff7e60438e60285d241a2e7e1747ee1a2026d7403c2b359c",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 768791,
+      "round": 1,
+      "group": "B",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768791",
+      "sha256": "716ac09d96634fa3cda816ba025c2a2c879c8ab7cafa650a4830f468e4bde65c",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 768792,
+      "round": 2,
+      "group": "B",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768792",
+      "sha256": "be5d95f64162a9804431e615e2dc871b1f47adc24d3ff11e6bafe9592d82c678",
+      "mandante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "visitante": [
+        20060,
+        "Campinense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 768793,
+      "round": 2,
+      "group": "B",
+      "date": "24/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768793",
+      "sha256": "021c5b4ed8fa8fa0b0668b19c3b36970a22f930c10c22f0191009785a79492a8",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 768794,
+      "round": 3,
+      "group": "B",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768794",
+      "sha256": "39a7852d2bedf28ca656571793f6930b424f37968943a5f471d2e06f7c8127de",
+      "mandante": [
+        20060,
+        "Campinense",
+        2
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 768795,
+      "round": 3,
+      "group": "B",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768795",
+      "sha256": "c730aaf02fc8df1898cefc5768028d6fcc444c3f18a158e86a4f6aad9537a8d4",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 768796,
+      "round": 4,
+      "group": "B",
+      "date": "07/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768796",
+      "sha256": "a4289fec8b971683f810e8d65f223a4d2060a8b7bc72da2ab57db42d33b97e2f",
+      "mandante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "visitante": [
+        20060,
+        "Campinense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 768797,
+      "round": 4,
+      "group": "B",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768797",
+      "sha256": "64affdd3332d1660b36d60971479eada7ce4b2eb9a08f6c938f3a2fc1a333cc6",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        0
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 768798,
+      "round": 5,
+      "group": "B",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768798",
+      "sha256": "bc123af9d93123b734bc7b9629ba18f12f478c9068ae4ff78586b1cbf0d5a096",
+      "mandante": [
+        20060,
+        "Campinense",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 768799,
+      "round": 5,
+      "group": "B",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768799",
+      "sha256": "4332c820a5207ee58c9c197d5225e1deaefb89fedda901a635147d6b87d4b9b7",
+      "mandante": [
+        20125,
+        "Alecrim",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 768800,
+      "round": 6,
+      "group": "B",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768800",
+      "sha256": "68d78f532b3da10f34deb863ba4da6e81a77e13572cab3f81f64e13e074b3185",
+      "mandante": [
+        20060,
+        "Campinense",
+        0
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 768801,
+      "round": 6,
+      "group": "B",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768801",
+      "sha256": "40ea2a1b85b045677f2abca8daa694adac85a40d74ee63259ea78000021fc883",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        3
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 768802,
+      "round": 7,
+      "group": "B",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768802",
+      "sha256": "c10949da7bd3030857d06aebda6f11f2215b583cd06c0c4a3085438df2521ace",
+      "mandante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 768803,
+      "round": 7,
+      "group": "B",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768803",
+      "sha256": "fe8e9e107e5bc6313361e3a49c548ba17d49b6fc522c5021820c6d08b34fac85",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "visitante": [
+        20060,
+        "Campinense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 768804,
+      "round": 8,
+      "group": "B",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768804",
+      "sha256": "285ba4aa31c917d7870d1eb75f7048b7faf1c6eb74958614adf4180e66531b40",
+      "mandante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "visitante": [
+        20060,
+        "Campinense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 768805,
+      "round": 8,
+      "group": "B",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768805",
+      "sha256": "45e6ccd1d98c27a973efefbb08998b322eb23f17adb4768507ef7fa0a3fce1e1",
+      "mandante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 768806,
+      "round": 9,
+      "group": "B",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768806",
+      "sha256": "394e5ee67566cfa5b79fa73277da6b0fdccb9e6c5c6645718d4d6e76fac79300",
+      "mandante": [
+        21788,
+        "Salgueiro",
+        3
+      ],
+      "visitante": [
+        20032,
+        "CRB",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 768807,
+      "round": 9,
+      "group": "B",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768807",
+      "sha256": "e67bf28abd1f72d4da6fd6867c5422aef2ef61d7f9f713a0759560b933954e32",
+      "mandante": [
+        20060,
+        "Campinense",
+        2
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 768808,
+      "round": 10,
+      "group": "B",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768808",
+      "sha256": "2a4f759ac365573a45b7ed9c476a4c4804ea95dc88149ccbe0315f3f9708560c",
+      "mandante": [
+        20032,
+        "CRB",
+        1
+      ],
+      "visitante": [
+        20042,
+        "ABC F.C.",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 768809,
+      "round": 10,
+      "group": "B",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768809",
+      "sha256": "edd7f401db224bf7e5588fbe0fd995a9090ed7ea269256e23f0e4d75f3475a07",
+      "mandante": [
+        20125,
+        "Alecrim",
+        0
+      ],
+      "visitante": [
+        21788,
+        "Salgueiro",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 768810,
+      "round": 1,
+      "group": "C",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768810",
+      "sha256": "37b7750b4dfafb27751071695681976c73976dd25d312adb11dd32b50bf8d6b9",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 768811,
+      "round": 1,
+      "group": "C",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768811",
+      "sha256": "4af6bd640ab1e10a190889ca6571bb21152fe11208d2c90b660d8200b28c98f3",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 768812,
+      "round": 2,
+      "group": "C",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768812",
+      "sha256": "bf14991359980817ebbf15179d3cfca3290666eb5c16bacb8c7b1354f0a95c3f",
+      "mandante": [
+        20803,
+        "Boa",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 768813,
+      "round": 2,
+      "group": "C",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768813",
+      "sha256": "cbe4e245369140d0b4a62ad05e4a91eee6012a6c97f700c48fae82b7bd6341d5",
+      "mandante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 768814,
+      "round": 3,
+      "group": "C",
+      "date": "28/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768814",
+      "sha256": "745a3f6d08e5b83c675f558808ba981a48f2d250bcf491389d7e100a9e3b543a",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 768815,
+      "round": 3,
+      "group": "C",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768815",
+      "sha256": "22e3b327ca8a1ee045117c43f9157f1e39c38cd117700939e63c7cf35d73a88c",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 768816,
+      "round": 4,
+      "group": "C",
+      "date": "07/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768816",
+      "sha256": "e09f2394b502c45fe71c836c07a3f495569e300f572a4d8b2c444fa3c11b517b",
+      "mandante": [
+        20804,
+        "Macae",
+        3
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 768817,
+      "round": 4,
+      "group": "C",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768817",
+      "sha256": "cb995979ed379888ad9fcf3dffa62beba1d30b81e276ac4f6c8dc785a7f233fb",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 49,
+      "match_id": 768818,
+      "round": 5,
+      "group": "C",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768818",
+      "sha256": "70e6d7f457c58a07dcde73691ea75f2e12ba5b9a93de8c23256003c2dddebe5c",
+      "mandante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 50,
+      "match_id": 768819,
+      "round": 5,
+      "group": "C",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768819",
+      "sha256": "185a04bdfd45f4e64616bee5fea3d7a99cd5f79c66fcbd2d1af5039e9a9f7584",
+      "mandante": [
+        20803,
+        "Boa",
+        1
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 51,
+      "match_id": 768820,
+      "round": 6,
+      "group": "C",
+      "date": "21/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768820",
+      "sha256": "0b6605689556126855059a90bdf81150d9dadd4e4de2cefe35c50712c8b1a104",
+      "mandante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 52,
+      "match_id": 768821,
+      "round": 6,
+      "group": "C",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768821",
+      "sha256": "b9277cc28cbe4b57a8ad8ae870d4874bf6386b16fd89254d9ac280522489b481",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 53,
+      "match_id": 768822,
+      "round": 7,
+      "group": "C",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768822",
+      "sha256": "a2a693c83858f6da2c7bc81f5d4ceb8c04532587283a219b73356eb0e68c6c84",
+      "mandante": [
+        20803,
+        "Boa",
+        0
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 54,
+      "match_id": 768823,
+      "round": 7,
+      "group": "C",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768823",
+      "sha256": "72ad63ca2483f4e922d7d6eb013f15e364158ea2550d9fa6c2e4574a09b869b2",
+      "mandante": [
+        21725,
+        "Luverdense",
+        2
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 55,
+      "match_id": 768824,
+      "round": 8,
+      "group": "C",
+      "date": "01/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768824",
+      "sha256": "14588f5277eafda1fdd4186a7fd82c5a91d36b6dafd7fdca328da14fb00377d7",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20383,
+        "Marilia",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 56,
+      "match_id": 768825,
+      "round": 8,
+      "group": "C",
+      "date": "04/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768825",
+      "sha256": "0f5d307c5247b23d7ac308e83d3706dbb2a89878711b9d285e2f2c894b5259fc",
+      "mandante": [
+        20804,
+        "Macae",
+        0
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 57,
+      "match_id": 768826,
+      "round": 9,
+      "group": "C",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768826",
+      "sha256": "f0d313c0af3cbde99d9a10251da1aa015086c3d391e1666dbccdae62a083aac1",
+      "mandante": [
+        21725,
+        "Luverdense",
+        3
+      ],
+      "visitante": [
+        20804,
+        "Macae",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 58,
+      "match_id": 768827,
+      "round": 9,
+      "group": "C",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768827",
+      "sha256": "3efa97ae9168153d7c8fdbcc1b8cabcb50600e743695053f07d45e902d288e4b",
+      "mandante": [
+        20383,
+        "Marilia",
+        1
+      ],
+      "visitante": [
+        20803,
+        "Boa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 59,
+      "match_id": 768828,
+      "round": 10,
+      "group": "C",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768828",
+      "sha256": "ad4a96be53c53f3ddcf74ca4ffcd42aeac2328c450f36b3e0113035eb63324c3",
+      "mandante": [
+        20804,
+        "Macae",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 60,
+      "match_id": 768829,
+      "round": 10,
+      "group": "C",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768829",
+      "sha256": "28b3a3c8643e7d4bbc324fe52c9184fbff2e680c2fd6ead5c12d9b46e028481f",
+      "mandante": [
+        20803,
+        "Boa",
+        3
+      ],
+      "visitante": [
+        21725,
+        "Luverdense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 61,
+      "match_id": 768830,
+      "round": 1,
+      "group": "D",
+      "date": "18/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768830",
+      "sha256": "417d366f960f35a48ff92a316477dd5ec442654fc637cbf7a34afe282c0f4746",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 62,
+      "match_id": 768831,
+      "round": 1,
+      "group": "D",
+      "date": "17/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768831",
+      "sha256": "cba6104745508286434c4f168f71e465e99bb1e56292ebff2a64c3a1551b2b39",
+      "mandante": [
+        20090,
+        "Brasil",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 63,
+      "match_id": 768832,
+      "round": 2,
+      "group": "D",
+      "date": "24/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768832",
+      "sha256": "644ac57678d4c2f42ab0a2bc1b315ab8a3494c3fe8efe1915ea0bd157918f378",
+      "mandante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 64,
+      "match_id": 768833,
+      "round": 2,
+      "group": "D",
+      "date": "25/07/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768833",
+      "sha256": "59108d2ce72c8e3bdffddecfc7525d56b05294f5db93166e8091c0c02722e7be",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 65,
+      "match_id": 768834,
+      "round": 3,
+      "group": "D",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768834",
+      "sha256": "d401a8436cb63bfdd03db6147a55add53bac43e8e351360242b30e0bd393be8b",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        3
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 66,
+      "match_id": 768835,
+      "round": 3,
+      "group": "D",
+      "date": "01/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768835",
+      "sha256": "88a56adc3cd499fdea0e48820961f1fc2c5a8837f0383599c9a370229dfcc593",
+      "mandante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 67,
+      "match_id": 768836,
+      "round": 4,
+      "group": "D",
+      "date": "07/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768836",
+      "sha256": "1cdd65d47a99d28fac355279967ab2344202c175e3f14db4de80bf768a837b4a",
+      "mandante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 68,
+      "match_id": 768837,
+      "round": 4,
+      "group": "D",
+      "date": "08/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768837",
+      "sha256": "bded7f1bc3434c1d87910b2beb8eafddedcb89687dcb38b7d8434cbdddd1b24d",
+      "mandante": [
+        20019,
+        "Criciúma",
+        2
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 69,
+      "match_id": 768838,
+      "round": 5,
+      "group": "D",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768838",
+      "sha256": "8fb8ea8a3da82a8438933b1f9b0328dd969f9d475e9120a8cf943173dd1362f6",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 70,
+      "match_id": 768839,
+      "round": 5,
+      "group": "D",
+      "date": "15/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768839",
+      "sha256": "93b9918c757bbf85d2f722b8a4d2004ab086e4c1d4b05b7c45d41db30daa8784",
+      "mandante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 71,
+      "match_id": 768840,
+      "round": 6,
+      "group": "D",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768840",
+      "sha256": "c7ea1f5c86c2053f16e2baaeddfa7adaa29b673211fc30565dece4fa265b8823",
+      "mandante": [
+        20027,
+        "Juventude",
+        0
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 72,
+      "match_id": 768841,
+      "round": 6,
+      "group": "D",
+      "date": "22/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768841",
+      "sha256": "eff0969fda70762615a4df7fe0046791ac1ab249fed6f5f0eca509a3ecab70e7",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 73,
+      "match_id": 768842,
+      "round": 7,
+      "group": "D",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768842",
+      "sha256": "95b886cb4d3421b417d2e869c1f3bee9f72e4d4beac217e26aa9bdb68a7504db",
+      "mandante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 74,
+      "match_id": 768843,
+      "round": 7,
+      "group": "D",
+      "date": "29/08/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768843",
+      "sha256": "95deecdf55d9dcf5bb0a2a2a7ce4a564ba2902a80163f5e9df0380a752171251",
+      "mandante": [
+        20062,
+        "Caxias",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 75,
+      "match_id": 768844,
+      "round": 8,
+      "group": "D",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768844",
+      "sha256": "56944d5b04579e9b68f2984bc323056a8686bb546c1600375a86e11906a463fa",
+      "mandante": [
+        20027,
+        "Juventude",
+        2
+      ],
+      "visitante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 76,
+      "match_id": 768845,
+      "round": 8,
+      "group": "D",
+      "date": "05/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768845",
+      "sha256": "60d0d825f3f2491c038d212eb65bac5ffb1a896e524f05c41f16a11b343d80f9",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 77,
+      "match_id": 768846,
+      "round": 9,
+      "group": "D",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768846",
+      "sha256": "b94d61780cc40f3e3b50719e7f26f97079476d4b9d5499a1a586c9ab31fffbfb",
+      "mandante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "visitante": [
+        20019,
+        "Criciúma",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 78,
+      "match_id": 768847,
+      "round": 9,
+      "group": "D",
+      "date": "12/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768847",
+      "sha256": "d74bb180536864e1af710e4a0a27b2da49cd9909be2d77c69d4fc5cac83414bb",
+      "mandante": [
+        20086,
+        "Chapecoense",
+        1
+      ],
+      "visitante": [
+        20062,
+        "Caxias",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 79,
+      "match_id": 768848,
+      "round": 10,
+      "group": "D",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768848",
+      "sha256": "06d2b1fc54521d8d6f85f1239fd6cddf8462e8009814bcae7eca5bb55e332b20",
+      "mandante": [
+        20019,
+        "Criciúma",
+        1
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 80,
+      "match_id": 768849,
+      "round": 10,
+      "group": "D",
+      "date": "19/09/2010",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/768849",
+      "sha256": "17c6a810e41a1dd354134e8f224e2136cc07211c25acd62c5073f70c0ed6d61a",
+      "mandante": [
+        20062,
+        "Caxias",
+        0
+      ],
+      "visitante": [
+        20090,
+        "Brasil",
+        0
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "destination_collected_records": [
+    {
+      "number": 21,
+      "match_id": 771916,
+      "round": 1,
+      "group": "A2",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771916",
+      "sha256": "93888dd91596ce788e5114477fa4ffe25062da09e2cacd21aa58b7258fe2a217",
+      "mandante": [
+        20810,
+        "Trem",
+        2
+      ],
+      "visitante": [
+        21762,
+        "Independente",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 22,
+      "match_id": 771917,
+      "round": 1,
+      "group": "A2",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771917",
+      "sha256": "1dd086a96e1b95f8b71e7ebf78c0230dc87eaa092b52c97d987f0f0712f9df17",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 23,
+      "match_id": 771918,
+      "round": 2,
+      "group": "A2",
+      "date": "23/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771918",
+      "sha256": "1689362bbc1d8dbf1b1cbf3aa00b44bed32f7a1632d9e1c8a19de1b847eaaadb",
+      "mandante": [
+        21762,
+        "Independente",
+        4
+      ],
+      "visitante": [
+        21893,
+        "Comercial",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 24,
+      "match_id": 771919,
+      "round": 2,
+      "group": "A2",
+      "date": "24/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771919",
+      "sha256": "657725f48a2dd3957108ac91066a8aa60050dfa57cc937b6dfc28aa0c5013339",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        5
+      ],
+      "visitante": [
+        20810,
+        "Trem",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 25,
+      "match_id": 771920,
+      "round": 3,
+      "group": "A2",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771920",
+      "sha256": "e74b9243dcac5587f4b8a60f497ac8ff51cd713cc6c254989ecf55b38b409c30",
+      "mandante": [
+        21893,
+        "Comercial",
+        2
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 26,
+      "match_id": 771921,
+      "round": 3,
+      "group": "A2",
+      "date": "01/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771921",
+      "sha256": "ec179fc1840844f8f840e0d55cf6e8d6ae53a09c7e6a85ab3242752388f356f6",
+      "mandante": [
+        20810,
+        "Trem",
+        2
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 27,
+      "match_id": 771922,
+      "round": 4,
+      "group": "A2",
+      "date": "06/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771922",
+      "sha256": "f9d15aba6cab3a3e4c935fbed891253159e0d1a74456d5d631ec7a778e9d5e42",
+      "mandante": [
+        21893,
+        "Comercial",
+        1
+      ],
+      "visitante": [
+        20810,
+        "Trem",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 28,
+      "match_id": 771923,
+      "round": 4,
+      "group": "A2",
+      "date": "06/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771923",
+      "sha256": "78ff243388094bb63d8b702aeb1c2c25362835de48c062b1d4bef6bf6fcc5766",
+      "mandante": [
+        21762,
+        "Independente",
+        0
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 29,
+      "match_id": 771924,
+      "round": 5,
+      "group": "A2",
+      "date": "14/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771924",
+      "sha256": "ad47fac89fb932b8266292e9ced42a3667addb2005344df5c978a5a6818657b3",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        4
+      ],
+      "visitante": [
+        21762,
+        "Independente",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 30,
+      "match_id": 771925,
+      "round": 5,
+      "group": "A2",
+      "date": "14/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771925",
+      "sha256": "db7f36dd4f88d217738e9301e3100390551f4c5db5c9dcb4a14aba490b619e23",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "visitante": [
+        21893,
+        "Comercial",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 31,
+      "match_id": 771926,
+      "round": 6,
+      "group": "A2",
+      "date": "22/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771926",
+      "sha256": "de0ed037bb1066b657c33124331e9fd48c43b02a10e7933154f578ae18944de9",
+      "mandante": [
+        20810,
+        "Trem",
+        1
+      ],
+      "visitante": [
+        21893,
+        "Comercial",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 32,
+      "match_id": 771927,
+      "round": 6,
+      "group": "A2",
+      "date": "21/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771927",
+      "sha256": "78db0a696998f3404a7f3d98590f78058efc379855816502d809881b6c1b15d3",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "visitante": [
+        21762,
+        "Independente",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 33,
+      "match_id": 771928,
+      "round": 7,
+      "group": "A2",
+      "date": "27/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771928",
+      "sha256": "72fb88f641131cfa70cbb6f8868a5c5d875e27ae2e3c6240f9002c769b3a8eb1",
+      "mandante": [
+        21762,
+        "Independente",
+        2
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 34,
+      "match_id": 771929,
+      "round": 7,
+      "group": "A2",
+      "date": "28/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771929",
+      "sha256": "f32f679213ded45c88c29fdf0467587e8377f6ebc87e2b60cd7a3903bd2a6416",
+      "mandante": [
+        21893,
+        "Comercial",
+        0
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 35,
+      "match_id": 771930,
+      "round": 8,
+      "group": "A2",
+      "date": "04/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771930",
+      "sha256": "5b3dc08448a226a03f93a83fc3af678271f1e6d81515aed7ea63e1599a56b447",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        3
+      ],
+      "visitante": [
+        21893,
+        "Comercial",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 36,
+      "match_id": 771931,
+      "round": 8,
+      "group": "A2",
+      "date": "05/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771931",
+      "sha256": "009ee3fe92bbc88078a9fc96ce7bc91803f53fca6914b38f2f6811e04d827309",
+      "mandante": [
+        21732,
+        "São Raimundo",
+        2
+      ],
+      "visitante": [
+        20810,
+        "Trem",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 37,
+      "match_id": 771932,
+      "round": 9,
+      "group": "A2",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771932",
+      "sha256": "80f464a5ee4bf95c2dc046919a15b8d06e60a0689e5615e7c960196dad09c949",
+      "mandante": [
+        21893,
+        "Comercial",
+        1
+      ],
+      "visitante": [
+        21762,
+        "Independente",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 38,
+      "match_id": 771933,
+      "round": 9,
+      "group": "A2",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771933",
+      "sha256": "8d61ec809648c9a16290a537c79f31d41cfc0c609412d38157068cc3d605939e",
+      "mandante": [
+        20810,
+        "Trem",
+        1
+      ],
+      "visitante": [
+        20056,
+        "Sampaio Corrêa",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 39,
+      "match_id": 771934,
+      "round": 10,
+      "group": "A2",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771934",
+      "sha256": "ef873fc07edb38fa1c3a1f4f23f8142badf22a0a74e09e164544dd528d05efaf",
+      "mandante": [
+        21762,
+        "Independente",
+        1
+      ],
+      "visitante": [
+        20810,
+        "Trem",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 40,
+      "match_id": 771935,
+      "round": 10,
+      "group": "A2",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771935",
+      "sha256": "cf2a7c8fe11b9d1d81e77b4d51573fa5f2135d846bb36a2991a287979da45615",
+      "mandante": [
+        20056,
+        "Sampaio Corrêa",
+        1
+      ],
+      "visitante": [
+        21732,
+        "São Raimundo",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 41,
+      "match_id": 771936,
+      "round": 1,
+      "group": "A3",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771936",
+      "sha256": "e60866db05a10a4df05f589e978988581d2e3a616be79115cb50891764a09bd1",
+      "mandante": [
+        21872,
+        "Guarani de Juazeiro",
+        3
+      ],
+      "visitante": [
+        21787,
+        "Sport Club Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 42,
+      "match_id": 771937,
+      "round": 1,
+      "group": "A3",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771937",
+      "sha256": "81ea9c54fba805f42c0e258db87af6b3fcada19db4d9a96e18e763ca20844ed0",
+      "mandante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 43,
+      "match_id": 771938,
+      "round": 2,
+      "group": "A3",
+      "date": "24/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771938",
+      "sha256": "cfc4ee6b8af74290a5b800267072cdaf0bc017c6a51d686fa500cc93b8156b36",
+      "mandante": [
+        21787,
+        "Sport Club Santa Cruz",
+        2
+      ],
+      "visitante": [
+        20255,
+        "Porto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 44,
+      "match_id": 771939,
+      "round": 2,
+      "group": "A3",
+      "date": "24/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771939",
+      "sha256": "ec4080d058e7e1026d16a9d11764ead28d1bb83a381c2bc9285c30e8c5ce9905",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "visitante": [
+        21872,
+        "Guarani de Juazeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 45,
+      "match_id": 771940,
+      "round": 3,
+      "group": "A3",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771940",
+      "sha256": "cbc0fbd3284e3eacf71de98139bb2fc623c3f60a0976001bb69488dc73e9e2bd",
+      "mandante": [
+        20255,
+        "Porto",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 46,
+      "match_id": 771941,
+      "round": 3,
+      "group": "A3",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771941",
+      "sha256": "7f9f38d969af416a88607f238f4b8b523f5aabb8b26a03593f01e094b6decf9d",
+      "mandante": [
+        21872,
+        "Guarani de Juazeiro",
+        0
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 47,
+      "match_id": 771942,
+      "round": 4,
+      "group": "A3",
+      "date": "07/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771942",
+      "sha256": "d5abfbd55e9764561e30cafff6d1d96fb2fe249fd6f956fb6f916be902275a87",
+      "mandante": [
+        20255,
+        "Porto",
+        0
+      ],
+      "visitante": [
+        21872,
+        "Guarani de Juazeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 48,
+      "match_id": 771943,
+      "round": 4,
+      "group": "A3",
+      "date": "07/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771943",
+      "sha256": "bf2af0314cafa258689175b47b0bcb43368eb36157e96737da2018fb583f2808",
+      "mandante": [
+        21787,
+        "Sport Club Santa Cruz",
+        2
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 49,
+      "match_id": 771944,
+      "round": 5,
+      "group": "A3",
+      "date": "14/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771944",
+      "sha256": "4acfc70ba771a332a17e7932cad23c74c78dafed9446926bcb18832cdeb89bf5",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "visitante": [
+        21787,
+        "Sport Club Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 50,
+      "match_id": 771945,
+      "round": 5,
+      "group": "A3",
+      "date": "14/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771945",
+      "sha256": "b40880101efb1ecd8b0cce5216e8c5f5d2a34e4a6c6cad8d1bee43b43081275f",
+      "mandante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "visitante": [
+        20255,
+        "Porto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 51,
+      "match_id": 771946,
+      "round": 6,
+      "group": "A3",
+      "date": "21/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771946",
+      "sha256": "2f6e0a178fb16ae57d32ec7736d960e227709a40f35c0cf164cc2d36a691005d",
+      "mandante": [
+        20125,
+        "Alecrim",
+        0
+      ],
+      "visitante": [
+        21787,
+        "Sport Club Santa Cruz",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 52,
+      "match_id": 771947,
+      "round": 6,
+      "group": "A3",
+      "date": "21/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771947",
+      "sha256": "ec0c61940a2b3948f3c4734af5d801617ee0d730da31a6c685da683571f01f3c",
+      "mandante": [
+        21872,
+        "Guarani de Juazeiro",
+        2
+      ],
+      "visitante": [
+        20255,
+        "Porto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 53,
+      "match_id": 771948,
+      "round": 7,
+      "group": "A3",
+      "date": "28/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771948",
+      "sha256": "61faaec6cf48dea25985f9cb7bc6426e18ed2a9608a79d7ff837020b4fbc14f7",
+      "mandante": [
+        20255,
+        "Porto",
+        3
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 54,
+      "match_id": 771949,
+      "round": 7,
+      "group": "A3",
+      "date": "28/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771949",
+      "sha256": "7a41738c8d5f8f2fc7e61c90a0f07e08f84cb8d32f65ba2d572525d0d8204b4f",
+      "mandante": [
+        21787,
+        "Sport Club Santa Cruz",
+        0
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 55,
+      "match_id": 771950,
+      "round": 8,
+      "group": "A3",
+      "date": "04/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771950",
+      "sha256": "43b3992f335aa5b8fb780a3b1bce3ae89a92609493df187c7f45b124cf0de76a",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "visitante": [
+        20255,
+        "Porto",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 56,
+      "match_id": 771951,
+      "round": 8,
+      "group": "A3",
+      "date": "04/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771951",
+      "sha256": "c9cde8f5d4c2c93d551fee700e50bd8861a15331a18c39a97c5dbf8ffb05c605",
+      "mandante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "visitante": [
+        21872,
+        "Guarani de Juazeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 57,
+      "match_id": 771952,
+      "round": 9,
+      "group": "A3",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771952",
+      "sha256": "2428e37063870259ef3c7f1ab5240dbf2342f94bab5ae3de2ff9a1a877775c6a",
+      "mandante": [
+        20255,
+        "Porto",
+        1
+      ],
+      "visitante": [
+        21787,
+        "Sport Club Santa Cruz",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 58,
+      "match_id": 771953,
+      "round": 9,
+      "group": "A3",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771953",
+      "sha256": "78610e47eb444e6d806c267d557cc0a2142d619f950ab4670bf5fe5ac49455a5",
+      "mandante": [
+        21872,
+        "Guarani de Juazeiro",
+        2
+      ],
+      "visitante": [
+        20039,
+        "Santa Cruz",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 59,
+      "match_id": 771954,
+      "round": 10,
+      "group": "A3",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771954",
+      "sha256": "e01d689a2a1e68889ca3ecbf174f833755007f4952b7169c0d160c8c6f9c3b87",
+      "mandante": [
+        21787,
+        "Sport Club Santa Cruz",
+        1
+      ],
+      "visitante": [
+        21872,
+        "Guarani de Juazeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 60,
+      "match_id": 771955,
+      "round": 10,
+      "group": "A3",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771955",
+      "sha256": "5150fa6e4296019de21e1db7eb0174d2d30cddcd16b7e227c3fc30ae23b645a8",
+      "mandante": [
+        20039,
+        "Santa Cruz",
+        2
+      ],
+      "visitante": [
+        20125,
+        "Alecrim",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 81,
+      "match_id": 771976,
+      "round": 1,
+      "group": "A5",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771976",
+      "sha256": "7d412d5c2b5697b5ad1eec7e74cd19a7397c53216193def416c5e6e4a64c152a",
+      "mandante": [
+        20288,
+        "Tocantinopolis",
+        1
+      ],
+      "visitante": [
+        20088,
+        "Anapolina",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 82,
+      "match_id": 771977,
+      "round": 1,
+      "group": "A5",
+      "date": "18/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771977",
+      "sha256": "7e35212294e97aca3530c7f0a4cd8dee68d0d2edbcbead480e0546e40aa8f766",
+      "mandante": [
+        20109,
+        "Itumbiara",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 83,
+      "match_id": 771978,
+      "round": 2,
+      "group": "A5",
+      "date": "23/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771978",
+      "sha256": "cd28b8a011d21137bc9738a127ac2b39dd30f73a8c9e0400bc159e7e8ab93dea",
+      "mandante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "visitante": [
+        20288,
+        "Tocantinopolis",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 84,
+      "match_id": 771979,
+      "round": 2,
+      "group": "A5",
+      "date": "24/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771979",
+      "sha256": "6335ce11f95130fb08955ddb73b645719cc9495b62e51179de28c2c7f2d41086",
+      "mandante": [
+        20088,
+        "Anapolina",
+        1
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 85,
+      "match_id": 771980,
+      "round": 3,
+      "group": "A5",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771980",
+      "sha256": "24f6e04b3d6ec613a9edd642bb59e9e991c7fa1274ece75a06b250115acf013e",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 86,
+      "match_id": 771981,
+      "round": 3,
+      "group": "A5",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771981",
+      "sha256": "37638f1cb41030e7d11b81e77a2602f0ef8526ab115bbd471f21d9709465316f",
+      "mandante": [
+        20288,
+        "Tocantinopolis",
+        3
+      ],
+      "visitante": [
+        20109,
+        "Itumbiara",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 87,
+      "match_id": 771982,
+      "round": 4,
+      "group": "A5",
+      "date": "06/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771982",
+      "sha256": "f0ee26cbb29e7b3ab2f7fb3c32cf3c717f38b952a53f8f954e7608e4bd7c5653",
+      "mandante": [
+        20098,
+        "Gama",
+        2
+      ],
+      "visitante": [
+        20288,
+        "Tocantinopolis",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 88,
+      "match_id": 771983,
+      "round": 4,
+      "group": "A5",
+      "date": "07/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771983",
+      "sha256": "e965ebf65772fc45b81ffb50705f6013a5fc7fd3b3f6dbb75f7afcf5c5b01b37",
+      "mandante": [
+        20088,
+        "Anapolina",
+        2
+      ],
+      "visitante": [
+        20109,
+        "Itumbiara",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 89,
+      "match_id": 771984,
+      "round": 5,
+      "group": "A5",
+      "date": "13/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771984",
+      "sha256": "159c63765e68048e7a5912fab4ce74de6618774259cb8d1fc2f232d44390f2f7",
+      "mandante": [
+        20219,
+        "Tupi",
+        3
+      ],
+      "visitante": [
+        20088,
+        "Anapolina",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 90,
+      "match_id": 771985,
+      "round": 5,
+      "group": "A5",
+      "date": "11/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771985",
+      "sha256": "fc2c629774a5457de0b63a33116c2d76dbbec1ba04fdb4ef679da665edb987d2",
+      "mandante": [
+        20109,
+        "Itumbiara",
+        2
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 91,
+      "match_id": 771986,
+      "round": 6,
+      "group": "A5",
+      "date": "21/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771986",
+      "sha256": "710f7d3d82f1edaf043b6c54fad054e3b82352c49541c4a4ba67bd96c95674af",
+      "mandante": [
+        20288,
+        "Tocantinopolis",
+        1
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 92,
+      "match_id": 771987,
+      "round": 6,
+      "group": "A5",
+      "date": "18/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771987",
+      "sha256": "2f9e7a3e58691ac4d0f290a6466f1ca360ed990d226e7876bdf9ca676315af62",
+      "mandante": [
+        20109,
+        "Itumbiara",
+        1
+      ],
+      "visitante": [
+        20088,
+        "Anapolina",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 93,
+      "match_id": 771988,
+      "round": 7,
+      "group": "A5",
+      "date": "28/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771988",
+      "sha256": "1e002f7b539e439d178cfad41a9c46c0425162f546bc2efd4677125956f0f9bb",
+      "mandante": [
+        20088,
+        "Anapolina",
+        2
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 94,
+      "match_id": 771989,
+      "round": 7,
+      "group": "A5",
+      "date": "27/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771989",
+      "sha256": "a17d87084dc6e902e93ba5f8fc1b8a305eba4d312922ca7810b33036bbc5727a",
+      "mandante": [
+        20098,
+        "Gama",
+        1
+      ],
+      "visitante": [
+        20109,
+        "Itumbiara",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 95,
+      "match_id": 771990,
+      "round": 8,
+      "group": "A5",
+      "date": "03/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771990",
+      "sha256": "ecccd9bc4621553a3501c20228c0dde47d3cb85166df02e80543cc610d38221b",
+      "mandante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "visitante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 96,
+      "match_id": 771991,
+      "round": 8,
+      "group": "A5",
+      "date": "01/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771991",
+      "sha256": "ce18e86b214d67ed9d7738dda49288d2e35b01f1de847bfd1aed3475586470f9",
+      "mandante": [
+        20109,
+        "Itumbiara",
+        3
+      ],
+      "visitante": [
+        20288,
+        "Tocantinopolis",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 97,
+      "match_id": 771992,
+      "round": 9,
+      "group": "A5",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771992",
+      "sha256": "c75f7ce05a23d085159823f30f35cf85313d5891786ae2f6dd3fb7dacd5c0bbe",
+      "mandante": [
+        20098,
+        "Gama",
+        0
+      ],
+      "visitante": [
+        20088,
+        "Anapolina",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 98,
+      "match_id": 771993,
+      "round": 9,
+      "group": "A5",
+      "date": "11/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771993",
+      "sha256": "a440526d06eeff1597a94b200f7036560480110232455ae614229d91c201a490",
+      "mandante": [
+        20288,
+        "Tocantinopolis",
+        3
+      ],
+      "visitante": [
+        20219,
+        "Tupi",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 99,
+      "match_id": 771994,
+      "round": 10,
+      "group": "A5",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771994",
+      "sha256": "2b574b37bed674bf2d4af446d7805708df8b62a362d0b756756af9f4d95a898b",
+      "mandante": [
+        20088,
+        "Anapolina",
+        4
+      ],
+      "visitante": [
+        20288,
+        "Tocantinopolis",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 100,
+      "match_id": 771995,
+      "round": 1,
+      "group": "A5",
+      "date": "16/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/771995",
+      "sha256": "dcf3e19190000bb4380db7fee26ce59193a19cca48148a1d8ba46c4882f415b2",
+      "mandante": [
+        20356,
+        "A. A. São Mateus",
+        0
+      ],
+      "visitante": [
+        20065,
+        "Voltaço",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 140,
+      "match_id": 772035,
+      "round": 1,
+      "group": "A8",
+      "date": "17/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772035",
+      "sha256": "5dc53cd7a3f7373164385f696700bd522c633237443d5f0f2fa28b3a2e7cbdfc",
+      "mandante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        1
+      ],
+      "visitante": [
+        21882,
+        "Cruzeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 141,
+      "match_id": 772036,
+      "round": 1,
+      "group": "A8",
+      "date": "16/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772036",
+      "sha256": "f1c9606e2172458019f78e3e3c835071362449d9163acbe2c1fe53c9fb95b836",
+      "mandante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "visitante": [
+        20233,
+        "Brusque",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 142,
+      "match_id": 772037,
+      "round": 2,
+      "group": "A8",
+      "date": "23/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772037",
+      "sha256": "263ce0c246e16c15f691ee446ec60e32825763987b5d2b8ac8a994b3eb3b1e47",
+      "mandante": [
+        21882,
+        "Cruzeiro",
+        0
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 143,
+      "match_id": 772038,
+      "round": 2,
+      "group": "A8",
+      "date": "24/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772038",
+      "sha256": "b2e771047656c4d19c8f6804caf4b0e1149164776b3b42f67d1c006002f6500a",
+      "mandante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "visitante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 144,
+      "match_id": 772039,
+      "round": 3,
+      "group": "A8",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772039",
+      "sha256": "0aa190dd441a8752da382e2db679cdb5ad87597863a678bfb6099ae4df3288cc",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "visitante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 145,
+      "match_id": 772040,
+      "round": 3,
+      "group": "A8",
+      "date": "31/07/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772040",
+      "sha256": "16a7f42a825c74c27cf189497e462c4dda567f0f8f199be19584e1eab74bb97c",
+      "mandante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 146,
+      "match_id": 772041,
+      "round": 4,
+      "group": "A8",
+      "date": "06/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772041",
+      "sha256": "28c5130b3beda8b072626570fa9792806410251459a2fd2c6009d8912a2a79ab",
+      "mandante": [
+        21882,
+        "Cruzeiro",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 147,
+      "match_id": 772042,
+      "round": 4,
+      "group": "A8",
+      "date": "06/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772042",
+      "sha256": "49d86d6f1561a9088404bb352b8b07a9bca213eaf8d1b4fca3c6bcaec5d70a68",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        1
+      ],
+      "visitante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 148,
+      "match_id": 772043,
+      "round": 5,
+      "group": "A8",
+      "date": "13/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772043",
+      "sha256": "b9b4c115ff30463411ad3a30faefa51f983480ea3917f46145f716388c7b2ad3",
+      "mandante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 149,
+      "match_id": 772044,
+      "round": 5,
+      "group": "A8",
+      "date": "14/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772044",
+      "sha256": "ec5753945981733fc2a1d3b202a0278fc1333a4ffb10e5d2185be0ec473ea37c",
+      "mandante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "visitante": [
+        21882,
+        "Cruzeiro",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 150,
+      "match_id": 772045,
+      "round": 6,
+      "group": "A8",
+      "date": "21/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772045",
+      "sha256": "a768967dd513638b26586f20036da854ec0f7640ae235a215fadd0ac9501cf84",
+      "mandante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        1
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 151,
+      "match_id": 772046,
+      "round": 6,
+      "group": "A8",
+      "date": "20/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772046",
+      "sha256": "e7c763840e3883b03ca91d39888fe58d8e7afe0abdef62c797bc52a84248d079",
+      "mandante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "visitante": [
+        21882,
+        "Cruzeiro",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 152,
+      "match_id": 772047,
+      "round": 7,
+      "group": "A8",
+      "date": "27/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772047",
+      "sha256": "5f921aeb84313e161b0053a1967bc98c33d2d15211f68c81148d5cd33d32fad8",
+      "mandante": [
+        21882,
+        "Cruzeiro",
+        0
+      ],
+      "visitante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 153,
+      "match_id": 772048,
+      "round": 7,
+      "group": "A8",
+      "date": "27/08/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772048",
+      "sha256": "b901edeb979e3861e65b51a929a689cfd5deed9ea7ba8a3ec0ea62f4bbb78d36",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        4
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 154,
+      "match_id": 772049,
+      "round": 8,
+      "group": "A8",
+      "date": "03/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772049",
+      "sha256": "29d17ef7ea73960dddb608e101820abb974f445c7e73ea3dd13d2cd00ab861ec",
+      "mandante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "visitante": [
+        21794,
+        "Metropolitano",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 155,
+      "match_id": 772050,
+      "round": 8,
+      "group": "A8",
+      "date": "03/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772050",
+      "sha256": "3b0f6b84f1e149ddbdfa1c28c72ed850b7290b4d59a9c58064b71c9b0f632f5b",
+      "mandante": [
+        20027,
+        "Juventude",
+        3
+      ],
+      "visitante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        0
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 156,
+      "match_id": 772051,
+      "round": 9,
+      "group": "A8",
+      "date": "14/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772051",
+      "sha256": "89d4438ebb2ea6dad4b1e8bdbf987a6d91448b114d524b40552f4285416081fa",
+      "mandante": [
+        21794,
+        "Metropolitano",
+        2
+      ],
+      "visitante": [
+        21882,
+        "Cruzeiro",
+        3
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 157,
+      "match_id": 772052,
+      "round": 9,
+      "group": "A8",
+      "date": "14/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772052",
+      "sha256": "d06c05cadfaf3aa35f1acc0ece3004f2e750208f08fae08acc99a89a8d306207",
+      "mandante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        0
+      ],
+      "visitante": [
+        20233,
+        "Brusque",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 158,
+      "match_id": 772053,
+      "round": 10,
+      "group": "A8",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772053",
+      "sha256": "b431fcacd866b5c314fdf3f258c27015164f989ba4a54fa652dcdfd8546986c7",
+      "mandante": [
+        21882,
+        "Cruzeiro",
+        2
+      ],
+      "visitante": [
+        20816,
+        "Leão do Vale - Cianorte",
+        2
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 159,
+      "match_id": 772054,
+      "round": 10,
+      "group": "A8",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772054",
+      "sha256": "82e3908e611aea7ed88ad7b6654694d3646f3e83470c1d22f771c7f2ea304c30",
+      "mandante": [
+        20233,
+        "Brusque",
+        0
+      ],
+      "visitante": [
+        20027,
+        "Juventude",
+        1
+      ],
+      "alterations_count": 0
+    },
+    {
+      "number": 160,
+      "match_id": 772055,
+      "round": 10,
+      "group": "A8",
+      "date": "18/09/2011",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772055",
+      "sha256": "92e136eece0705b46c02f1d5da6021b8233f44604b3c732fa6a83c43ad771ce1",
+      "mandante": [
+        20219,
+        "Tupi",
+        1
+      ],
+      "visitante": [
+        20109,
+        "Itumbiara",
+        0
+      ],
+      "alterations_count": 0
+    }
+  ],
+  "destination_replacement": {
+    "number": 177,
+    "match_id": 772072,
+    "round": 10,
+    "group": "A5",
+    "date": "17/10/2011",
+    "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/partida/772072",
+    "sha256": "690c8355ad021a0545e73ca96ed944ec7c7d42d16680456bf93b8b4928c2bbf1",
+    "alterations_count": 0,
+    "mandante": [
+      20088,
+      "Anapolina",
+      6
+    ],
+    "visitante": [
+      20288,
+      "Tocantinopolis",
+      1
+    ]
+  },
+  "destination_group_corrections": {
+    "excluded_a6_number": 100,
+    "number_160_group": "A5",
+    "number_140_group": "A8",
+    "annulled_number": 99,
+    "replacement_number": 177,
+    "replacement_official_stage_label": "Quartas de Final",
+    "effective_round": 10,
+    "effective_group": "A5",
+    "stjd_oficio": "803/2011",
+    "replacement_reason": "STJD cancellation and replay, confirmed by CBF match record and independent archives"
+  },
+  "origin_table_discrepancy": {
+    "group": "B",
+    "club_id": 20032,
+    "cbf_goals_for": 8,
+    "rsssf_printed_goals_for": 9,
+    "bola_goals_for": 8,
+    "all_match_scores_agree": true,
+    "affects_descent": false
+  },
+  "scoped_name": {
+    "id": 20803,
+    "source_current_label": "Boa",
+    "historical_label": "Ituiutaba",
+    "competition": "C2010",
+    "no_global_alias": true
+  },
+  "identity": {
+    "alecrim": {
+      "name": "Alecrim Futebol Clube",
+      "state": "RN",
+      "city": "Natal",
+      "cbf_id": 20125
+    },
+    "sao_raimundo_pa": {
+      "name": "São Raimundo Esporte Clube",
+      "state": "PA",
+      "city": "Santarém",
+      "cbf_id": 21732
+    }
+  },
+  "secondary_origin": {
+    "sao_raimundo_pa": [
+      20,
+      3,
+      8,
+      0,
+      3,
+      5,
+      8,
+      15
+    ],
+    "alecrim": [
+      17,
+      10,
+      8,
+      2,
+      4,
+      2,
+      9,
+      10
+    ],
+    "gama_df": [
+      19,
+      5,
+      8,
+      0,
+      5,
+      3,
+      5,
+      11
+    ],
+    "juventude": [
+      18,
+      8,
+      8,
+      1,
+      5,
+      2,
+      6,
+      8
+    ]
+  },
+  "secondary_destination": {
+    "sao_raimundo_pa": [
+      4,
+      10,
+      8,
+      2,
+      4,
+      2,
+      9,
+      8
+    ],
+    "alecrim": [
+      4,
+      9,
+      8,
+      3,
+      0,
+      5,
+      7,
+      12
+    ],
+    "gama_df": [
+      4,
+      9,
+      8,
+      2,
+      3,
+      3,
+      8,
+      9
+    ],
+    "juventude": [
+      1,
+      19,
+      8,
+      6,
+      1,
+      1,
+      19,
+      7
+    ]
+  },
+  "supplemental_secondary": {
+    "CRB": [
+      11,
+      11,
+      8,
+      3,
+      2,
+      3,
+      8,
+      11
+    ],
+    "Anapolina": [
+      2,
+      13,
+      8,
+      4,
+      1,
+      3,
+      15,
+      11
+    ],
+    "Tocantinópolis": [
+      5,
+      7,
+      8,
+      2,
+      1,
+      5,
+      10,
+      18
+    ]
+  }
+}
