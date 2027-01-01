@@ -389,6 +389,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 
 **Aceite interno posterior — Série B 2006:** [quatro descensos](ACEITE_DESCENSOS_B_C_2006.md) reconstituídos de 380 partidas, fonte institucional FGF e 48 de destino. Ofício CBF DT-0475/06 e referência FIFA 050548 visualmente conferidos, com desconto de três pontos do Guarani e data impressa divergente preservada. Ituano–Vila Nova, rodada 22, placar 1–1 corroborado; original RSSSF preservado. São Raimundo-AM identificado separadamente de PA e RR; não publicar pontuação.
 
+**Aceite interno posterior — Série B 1997:** [cinco descensos](ACEITE_DESCENSOS_B_C_1997.md), 100 partidas de origem e 60 de destino. Dois participantes da C1998, três ausências sem causa afirmada. Três descensos previstos na edição 1996 foram cancelados; zero resultados canônicos para 1996.
+
 **Aceite interno posterior — Série B 1998:** [seis descensos](ACEITE_DESCENSOS_B_C_1998.md), 120 partidas de origem e 120 de destino. UOL e Folha confirmam os seis clubes; quatro divergências GF/GA no destino não mudam presença nem descenso. Juventus-SP cadastrado sem pontos/escudo.
 
 **Aceite interno posterior — Série B 2001:** [seis descensos](ACEITE_DESCENSOS_B_C_2001.md), quatro diretos e dois em repescagem. 364 partidas de grupos, quatro jogos de repescagem, 62 partidas de destino/contexto. Desportiva desistente, Serra sem presença em 2002. Sem equiparar módulos de 2000 ou inferir participação.
