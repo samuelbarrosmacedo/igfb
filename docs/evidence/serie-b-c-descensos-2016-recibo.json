@@ -1,0 +1,1434 @@
+{
+  "sources": {
+    "fgf-b2016.html": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=18263",
+      "sha256": "fefbbd040eb8bb6c6b18c627923adca24b9c74e955b85b62465a27d3a0b26927"
+    },
+    "rec-b2016.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1188",
+      "sha256": "bdeaa90868dd56b09a73c4115aa51f7a4acdd90e1fea97c0e3c7905ec922d1b6"
+    },
+    "rec-c2016.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1190",
+      "sha256": "371ee24158dd8b7cd876ef9b20ead2f5d7b3002687c02dec42e86f9ada6930cb"
+    },
+    "rec-c2017.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1237",
+      "sha256": "08c5d085da957a10f93ae7fd90ee730be315ddee6d2adac15e97207bf28b90f3"
+    },
+    "rec-d2017.pdf": {
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1241",
+      "sha256": "5f4ba7a705642d3975359b83b09e0e14229aad17e015477d5e1600e06673f205"
+    },
+    "rsssf-b2016.html": {
+      "url": "https://rsssf.github.io/tables/braz2016.html",
+      "sha256": "669f0a6a8b639131ff1376f5bd0de9e343d81caa7c53edd406f597d180d91ad5"
+    },
+    "rsssf-c2016.html": {
+      "url": "https://rsssfbrasil.com/tablesae/br2016l3.htm",
+      "sha256": "a58ce88c4ff8c5f85e323a427a0242b52a8bb7de27bb0977168ee4f69430af47"
+    },
+    "rsssf-c2017.html": {
+      "url": "https://rsssfbrasil.com/tablesae/br2017l3.htm",
+      "sha256": "0b27904b4e286d6bb80d649f9ccd2895fda89bf53f976671bec65f0a9a479a18"
+    },
+    "rsssf-d2017.html": {
+      "url": "https://rsssfbrasil.com/tablesae/br2017l4.htm",
+      "sha256": "019da1980261d561fc66d3956b9224841fadbbf8e57c70b174214ee26e72968d"
+    },
+    "bola-b2016.html": {
+      "url": "https://www.bolanaarea.com/serie_b_2016.htm",
+      "sha256": "0663dd5334dec1a06035ea4ce9d7603c544b2445b80fa3cf690b53479bb043c5"
+    },
+    "bola-c2016a.html": {
+      "url": "https://www.bolanaarea.com/serie_c_2016_fase1-a.htm",
+      "sha256": "424bd4f6a69d9a009fdf00877ce3244aa404d4c5e5bd98ea9362b367aba35e15"
+    },
+    "bola-c2016b.html": {
+      "url": "https://www.bolanaarea.com/serie_c_2016_fase1-b.htm",
+      "sha256": "9a520f2617f2d5bcec1ddfadc8bd1b216e2deac91688b2d7840b4677c3b2c94b"
+    },
+    "fpf-guaratingueta.pdf": {
+      "url": "https://futebolpaulista.com.br/Repositorio/Competicao/Regulamento/116/116_636487584946601832.pdf",
+      "sha256": "922d85e670d17bd7e4cbb7a747736f5d9a2de8369839821609b037269c8b0900"
+    },
+    "ffp-river.html": {
+      "url": "https://www.ffp-pi.com.br/noticias/view.php?id=527",
+      "sha256": "39b54d5a5832904eb4791a167795e5e1636512f8d970f376f621e8c1b8d16d15"
+    }
+  },
+  "b_to_c": [
+    {
+      "name": "Joinville",
+      "uf": "SC",
+      "position": 17,
+      "full_name": "Joinville Esporte Clube",
+      "catalogue_id": "joinville",
+      "fgf": [
+        40,
+        38,
+        9,
+        13,
+        16,
+        32,
+        42,
+        -10
+      ],
+      "rsssf": [
+        40,
+        38,
+        9,
+        13,
+        16,
+        32,
+        42,
+        -10
+      ],
+      "bola": [
+        40,
+        38,
+        9,
+        13,
+        16,
+        32,
+        42,
+        -10
+      ],
+      "destination_designation": "Série B",
+      "destination_matches": 18
+    },
+    {
+      "name": "Tupi",
+      "uf": "MG",
+      "position": 18,
+      "full_name": "Tupi Football Club",
+      "catalogue_id": "tupi_mg",
+      "fgf": [
+        33,
+        38,
+        8,
+        9,
+        21,
+        40,
+        56,
+        -16
+      ],
+      "rsssf": [
+        33,
+        38,
+        8,
+        9,
+        21,
+        40,
+        56,
+        -16
+      ],
+      "bola": [
+        33,
+        38,
+        8,
+        9,
+        21,
+        40,
+        56,
+        -16
+      ],
+      "destination_designation": "Série B",
+      "destination_matches": 18
+    },
+    {
+      "name": "Bragantino",
+      "uf": "SP",
+      "position": 19,
+      "full_name": "Clube Atlético Bragantino",
+      "catalogue_id": "bragantino",
+      "fgf": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        30,
+        52,
+        -22
+      ],
+      "rsssf": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        30,
+        54,
+        -24
+      ],
+      "bola": [
+        32,
+        38,
+        8,
+        8,
+        22,
+        30,
+        54,
+        -24
+      ],
+      "destination_designation": "Série B",
+      "destination_matches": 18
+    },
+    {
+      "name": "Sampaio Corrêa",
+      "uf": "MA",
+      "position": 20,
+      "full_name": "Sampaio Corrêa Futebol Clube",
+      "catalogue_id": "sampaio_correa_ma",
+      "fgf": [
+        27,
+        38,
+        5,
+        12,
+        21,
+        29,
+        57,
+        -28
+      ],
+      "rsssf": [
+        27,
+        38,
+        5,
+        12,
+        21,
+        29,
+        57,
+        -28
+      ],
+      "bola": [
+        27,
+        38,
+        5,
+        12,
+        21,
+        29,
+        57,
+        -28
+      ],
+      "destination_designation": "Série B",
+      "destination_matches": 18
+    }
+  ],
+  "c_to_d": [
+    {
+      "group": "A",
+      "position": 9,
+      "club": "América/RN",
+      "full_name": "América Futebol Clube",
+      "catalogue_id": "america_rn",
+      "rsssf": [
+        20,
+        18,
+        5,
+        5,
+        8,
+        17,
+        23,
+        -6
+      ],
+      "bola": [
+        20,
+        18,
+        5,
+        5,
+        8,
+        17,
+        23,
+        -6
+      ],
+      "destination_designation": "Série C/2016",
+      "destination_matches": 6,
+      "replacement": null
+    },
+    {
+      "group": "A",
+      "position": 10,
+      "club": "River/PI",
+      "full_name": "River Atlético Clube",
+      "catalogue_id": null,
+      "rsssf": [
+        13,
+        18,
+        2,
+        7,
+        9,
+        13,
+        26,
+        -13
+      ],
+      "bola": [
+        13,
+        18,
+        2,
+        7,
+        9,
+        13,
+        26,
+        -13
+      ],
+      "destination_designation": "Série C/2016",
+      "destination_matches": 6,
+      "replacement": null
+    },
+    {
+      "group": "B",
+      "position": 9,
+      "club": "Portuguesa/SP",
+      "full_name": "Associação Portuguesa de Desportos",
+      "catalogue_id": "portuguesa",
+      "rsssf": [
+        14,
+        18,
+        4,
+        2,
+        12,
+        13,
+        26,
+        -13
+      ],
+      "bola": [
+        14,
+        18,
+        4,
+        2,
+        12,
+        13,
+        26,
+        -13
+      ],
+      "destination_designation": "Série C/2016",
+      "destination_matches": 6,
+      "replacement": null
+    },
+    {
+      "group": "B",
+      "position": 10,
+      "club": "Guaratinguetá/SP",
+      "full_name": "Guaratinguetá Futebol Ltda",
+      "catalogue_id": null,
+      "rsssf": [
+        4,
+        18,
+        1,
+        1,
+        16,
+        13,
+        55,
+        -42
+      ],
+      "bola": [
+        4,
+        18,
+        1,
+        1,
+        16,
+        13,
+        55,
+        -42
+      ],
+      "destination_designation": "withdrawal_after_relegation",
+      "destination_matches": 0,
+      "replacement": "Ituano/SP"
+    }
+  ],
+  "c_2016_matches": [
+    [
+      "Cuiabá/MT",
+      1,
+      1,
+      "Remo/PA"
+    ],
+    [
+      "Guarani/SP",
+      4,
+      0,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Boa Esporte/MG",
+      1,
+      1,
+      "Tombense/MG"
+    ],
+    [
+      "ASA/AL",
+      1,
+      1,
+      "Confiança/SE"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      0,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "América/RN",
+      1,
+      0,
+      "ABC/RN"
+    ],
+    [
+      "Fortaleza/CE",
+      1,
+      1,
+      "River/PI"
+    ],
+    [
+      "Portuguesa/SP",
+      1,
+      2,
+      "Macaé/RJ"
+    ],
+    [
+      "Juventude/RS",
+      1,
+      1,
+      "Ypiranga/RS"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      0,
+      "Botafogo/PB"
+    ],
+    [
+      "ABC/RN",
+      2,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Macaé/RJ",
+      1,
+      5,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Tombense/MG",
+      1,
+      1,
+      "Guarani/SP"
+    ],
+    [
+      "Botafogo/PB",
+      1,
+      0,
+      "Cuiabá/MT"
+    ],
+    [
+      "Mogi Mirim/SP",
+      0,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      5,
+      "Juventude/RS"
+    ],
+    [
+      "River/PI",
+      2,
+      3,
+      "América/RN"
+    ],
+    [
+      "Ypiranga/RS",
+      2,
+      1,
+      "Botafogo/SP"
+    ],
+    [
+      "Confiança/SE",
+      0,
+      2,
+      "Fortaleza/CE"
+    ],
+    [
+      "Remo/PA",
+      0,
+      1,
+      "ASA/AL"
+    ],
+    [
+      "Portuguesa/SP",
+      3,
+      1,
+      "Ypiranga/RS"
+    ],
+    [
+      "Juventude/RS",
+      0,
+      2,
+      "Guarani/SP"
+    ],
+    [
+      "Tombense/MG",
+      1,
+      0,
+      "Macaé/RJ"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      1,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "Botafogo/SP",
+      2,
+      0,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      0,
+      "ABC/RN"
+    ],
+    [
+      "ASA/AL",
+      0,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Cuiabá/MT",
+      3,
+      0,
+      "Confiança/SE"
+    ],
+    [
+      "River/PI",
+      1,
+      2,
+      "Remo/PA"
+    ],
+    [
+      "América/RN",
+      0,
+      3,
+      "Fortaleza/CE"
+    ],
+    [
+      "ABC/RN",
+      0,
+      0,
+      "Confiança/SE"
+    ],
+    [
+      "Remo/PA",
+      0,
+      0,
+      "Botafogo/PB"
+    ],
+    [
+      "Mogi Mirim/SP",
+      1,
+      1,
+      "Tombense/MG"
+    ],
+    [
+      "Portuguesa/SP",
+      0,
+      5,
+      "Botafogo/SP"
+    ],
+    [
+      "Ypiranga/RS",
+      3,
+      2,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Guarani/SP",
+      1,
+      0,
+      "Macaé/RJ"
+    ],
+    [
+      "ASA/AL",
+      0,
+      0,
+      "River/PI"
+    ],
+    [
+      "Fortaleza/CE",
+      2,
+      0,
+      "Cuiabá/MT"
+    ],
+    [
+      "Salgueiro/PE",
+      2,
+      0,
+      "América/RN"
+    ],
+    [
+      "Boa Esporte/MG",
+      2,
+      1,
+      "Juventude/RS"
+    ],
+    [
+      "Macaé/RJ",
+      0,
+      1,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "Fortaleza/CE",
+      0,
+      1,
+      "ABC/RN"
+    ],
+    [
+      "Juventude/RS",
+      1,
+      2,
+      "Portuguesa/SP"
+    ],
+    [
+      "Tombense/MG",
+      4,
+      0,
+      "Ypiranga/RS"
+    ],
+    [
+      "Guarani/SP",
+      2,
+      1,
+      "Boa Esporte/MG"
+    ],
+    [
+      "América/RN",
+      1,
+      2,
+      "ASA/AL"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      1,
+      "River/PI"
+    ],
+    [
+      "Cuiabá/MT",
+      0,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Confiança/SE",
+      3,
+      5,
+      "Remo/PA"
+    ],
+    [
+      "Botafogo/SP",
+      6,
+      2,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Remo/PA",
+      1,
+      1,
+      "ABC/RN"
+    ],
+    [
+      "América/RN",
+      1,
+      1,
+      "Botafogo/PB"
+    ],
+    [
+      "Guaratinguetá/SP",
+      2,
+      2,
+      "Tombense/MG"
+    ],
+    [
+      "Ypiranga/RS",
+      2,
+      0,
+      "Macaé/RJ"
+    ],
+    [
+      "Boa Esporte/MG",
+      1,
+      1,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "ASA/AL",
+      1,
+      0,
+      "Cuiabá/MT"
+    ],
+    [
+      "River/PI",
+      1,
+      2,
+      "Confiança/SE"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      1,
+      "Fortaleza/CE"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      1,
+      "Juventude/RS"
+    ],
+    [
+      "Portuguesa/SP",
+      0,
+      0,
+      "Guarani/SP"
+    ],
+    [
+      "Macaé/RJ",
+      3,
+      1,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Guarani/SP",
+      0,
+      0,
+      "Botafogo/SP"
+    ],
+    [
+      "ABC/RN",
+      4,
+      0,
+      "River/PI"
+    ],
+    [
+      "Mogi Mirim/SP",
+      3,
+      1,
+      "Ypiranga/RS"
+    ],
+    [
+      "Boa Esporte/MG",
+      1,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "Juventude/RS",
+      3,
+      0,
+      "Tombense/MG"
+    ],
+    [
+      "Confiança/SE",
+      1,
+      1,
+      "Botafogo/PB"
+    ],
+    [
+      "Fortaleza/CE",
+      2,
+      1,
+      "ASA/AL"
+    ],
+    [
+      "Cuiabá/MT",
+      2,
+      2,
+      "América/RN"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      0,
+      "Remo/PA"
+    ],
+    [
+      "Guaratinguetá/SP",
+      2,
+      1,
+      "Portuguesa/SP"
+    ],
+    [
+      "Macaé/RJ",
+      1,
+      2,
+      "Juventude/RS"
+    ],
+    [
+      "Ypiranga/RS",
+      1,
+      0,
+      "Boa Esporte/MG"
+    ],
+    [
+      "ABC/RN",
+      2,
+      1,
+      "Cuiabá/MT"
+    ],
+    [
+      "River/PI",
+      1,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Confiança/SE",
+      0,
+      2,
+      "América/RN"
+    ],
+    [
+      "Remo/PA",
+      2,
+      0,
+      "Fortaleza/CE"
+    ],
+    [
+      "Tombense/MG",
+      3,
+      1,
+      "Botafogo/SP"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      0,
+      "ASA/AL"
+    ],
+    [
+      "Mogi Mirim/SP",
+      1,
+      0,
+      "Guarani/SP"
+    ],
+    [
+      "América/RN",
+      1,
+      1,
+      "Remo/PA"
+    ],
+    [
+      "Boa Esporte/MG",
+      4,
+      0,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "ASA/AL",
+      2,
+      1,
+      "ABC/RN"
+    ],
+    [
+      "Cuiabá/MT",
+      0,
+      1,
+      "River/PI"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      1,
+      "Confiança/SE"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      1,
+      "Macaé/RJ"
+    ],
+    [
+      "Fortaleza/CE",
+      1,
+      0,
+      "Botafogo/PB"
+    ],
+    [
+      "Guarani/SP",
+      2,
+      1,
+      "Ypiranga/RS"
+    ],
+    [
+      "Juventude/RS",
+      2,
+      1,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "Portuguesa/SP",
+      0,
+      2,
+      "Tombense/MG"
+    ],
+    [
+      "Macaé/RJ",
+      1,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "River/PI",
+      1,
+      1,
+      "Fortaleza/CE"
+    ],
+    [
+      "ABC/RN",
+      1,
+      0,
+      "América/RN"
+    ],
+    [
+      "Mogi Mirim/SP",
+      0,
+      0,
+      "Botafogo/SP"
+    ],
+    [
+      "Confiança/SE",
+      1,
+      0,
+      "ASA/AL"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      1,
+      "Guarani/SP"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Ypiranga/RS",
+      0,
+      0,
+      "Juventude/RS"
+    ],
+    [
+      "Tombense/MG",
+      0,
+      1,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Remo/PA",
+      2,
+      0,
+      "Cuiabá/MT"
+    ],
+    [
+      "Portuguesa/SP",
+      1,
+      0,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "ASA/AL",
+      2,
+      2,
+      "Remo/PA"
+    ],
+    [
+      "Boa Esporte/MG",
+      2,
+      0,
+      "Macaé/RJ"
+    ],
+    [
+      "Cuiabá/MT",
+      2,
+      0,
+      "Botafogo/PB"
+    ],
+    [
+      "Juventude/RS",
+      4,
+      0,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "América/RN",
+      1,
+      1,
+      "River/PI"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      0,
+      "Ypiranga/RS"
+    ],
+    [
+      "Fortaleza/CE",
+      2,
+      2,
+      "Confiança/SE"
+    ],
+    [
+      "Guarani/SP",
+      2,
+      0,
+      "Tombense/MG"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      0,
+      "ABC/RN"
+    ],
+    [
+      "Macaé/RJ",
+      0,
+      0,
+      "Tombense/MG"
+    ],
+    [
+      "Remo/PA",
+      1,
+      0,
+      "River/PI"
+    ],
+    [
+      "Mogi Mirim/SP",
+      2,
+      1,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Confiança/SE",
+      1,
+      1,
+      "Cuiabá/MT"
+    ],
+    [
+      "Salgueiro/PE",
+      0,
+      1,
+      "ASA/AL"
+    ],
+    [
+      "Fortaleza/CE",
+      2,
+      1,
+      "América/RN"
+    ],
+    [
+      "Boa Esporte/MG",
+      0,
+      0,
+      "Botafogo/SP"
+    ],
+    [
+      "Ypiranga/RS",
+      1,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "ABC/RN",
+      1,
+      1,
+      "Botafogo/PB"
+    ],
+    [
+      "Guarani/SP",
+      1,
+      1,
+      "Juventude/RS"
+    ],
+    [
+      "Macaé/RJ",
+      2,
+      4,
+      "Guarani/SP"
+    ],
+    [
+      "América/RN",
+      2,
+      0,
+      "Salgueiro/PE"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      0,
+      "Remo/PA"
+    ],
+    [
+      "Juventude/RS",
+      1,
+      1,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Tombense/MG",
+      4,
+      0,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "Guaratinguetá/SP",
+      1,
+      3,
+      "Ypiranga/RS"
+    ],
+    [
+      "Confiança/SE",
+      1,
+      1,
+      "ABC/RN"
+    ],
+    [
+      "River/PI",
+      0,
+      0,
+      "ASA/AL"
+    ],
+    [
+      "Cuiabá/MT",
+      2,
+      0,
+      "Fortaleza/CE"
+    ],
+    [
+      "Botafogo/SP",
+      2,
+      1,
+      "Portuguesa/SP"
+    ],
+    [
+      "ABC/RN",
+      2,
+      1,
+      "Fortaleza/CE"
+    ],
+    [
+      "Portuguesa/SP",
+      1,
+      2,
+      "Juventude/RS"
+    ],
+    [
+      "River/PI",
+      2,
+      2,
+      "Botafogo/PB"
+    ],
+    [
+      "Mogi Mirim/SP",
+      0,
+      0,
+      "Macaé/RJ"
+    ],
+    [
+      "ASA/AL",
+      2,
+      0,
+      "América/RN"
+    ],
+    [
+      "Boa Esporte/MG",
+      1,
+      0,
+      "Guarani/SP"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      4,
+      "Botafogo/SP"
+    ],
+    [
+      "Ypiranga/RS",
+      2,
+      1,
+      "Tombense/MG"
+    ],
+    [
+      "Salgueiro/PE",
+      2,
+      2,
+      "Cuiabá/MT"
+    ],
+    [
+      "Remo/PA",
+      2,
+      0,
+      "Confiança/SE"
+    ],
+    [
+      "Fortaleza/CE",
+      3,
+      1,
+      "Salgueiro/PE"
+    ],
+    [
+      "Macaé/RJ",
+      0,
+      2,
+      "Ypiranga/RS"
+    ],
+    [
+      "Botafogo/PB",
+      1,
+      2,
+      "América/RN"
+    ],
+    [
+      "Mogi Mirim/SP",
+      0,
+      0,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Tombense/MG",
+      2,
+      1,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Cuiabá/MT",
+      2,
+      0,
+      "ASA/AL"
+    ],
+    [
+      "Confiança/SE",
+      4,
+      1,
+      "River/PI"
+    ],
+    [
+      "Juventude/RS",
+      0,
+      0,
+      "Botafogo/SP"
+    ],
+    [
+      "Guarani/SP",
+      1,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "ABC/RN",
+      2,
+      0,
+      "Remo/PA"
+    ],
+    [
+      "Tombense/MG",
+      3,
+      0,
+      "Juventude/RS"
+    ],
+    [
+      "Portuguesa/SP",
+      0,
+      2,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      3,
+      "Macaé/RJ"
+    ],
+    [
+      "Ypiranga/RS",
+      0,
+      0,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "ASA/AL",
+      1,
+      1,
+      "Fortaleza/CE"
+    ],
+    [
+      "Botafogo/PB",
+      2,
+      1,
+      "Confiança/SE"
+    ],
+    [
+      "América/RN",
+      0,
+      1,
+      "Cuiabá/MT"
+    ],
+    [
+      "Remo/PA",
+      1,
+      1,
+      "Salgueiro/PE"
+    ],
+    [
+      "River/PI",
+      0,
+      2,
+      "ABC/RN"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      2,
+      "Guarani/SP"
+    ],
+    [
+      "Fortaleza/CE",
+      4,
+      1,
+      "Remo/PA"
+    ],
+    [
+      "América/RN",
+      0,
+      2,
+      "Confiança/SE"
+    ],
+    [
+      "Botafogo/SP",
+      1,
+      0,
+      "Tombense/MG"
+    ],
+    [
+      "Boa Esporte/MG",
+      2,
+      0,
+      "Ypiranga/RS"
+    ],
+    [
+      "Cuiabá/MT",
+      2,
+      2,
+      "ABC/RN"
+    ],
+    [
+      "ASA/AL",
+      0,
+      0,
+      "Botafogo/PB"
+    ],
+    [
+      "Salgueiro/PE",
+      1,
+      0,
+      "River/PI"
+    ],
+    [
+      "Juventude/RS",
+      2,
+      1,
+      "Macaé/RJ"
+    ],
+    [
+      "Portuguesa/SP",
+      3,
+      1,
+      "Guaratinguetá/SP"
+    ],
+    [
+      "Guarani/SP",
+      1,
+      0,
+      "Mogi Mirim/SP"
+    ],
+    [
+      "Macaé/RJ",
+      1,
+      1,
+      "Botafogo/SP"
+    ],
+    [
+      "Ypiranga/RS",
+      2,
+      2,
+      "Guarani/SP"
+    ],
+    [
+      "Tombense/MG",
+      2,
+      0,
+      "Portuguesa/SP"
+    ],
+    [
+      "Guaratinguetá/SP",
+      0,
+      4,
+      "Boa Esporte/MG"
+    ],
+    [
+      "Mogi Mirim/SP",
+      1,
+      2,
+      "Juventude/RS"
+    ],
+    [
+      "Botafogo/PB",
+      0,
+      0,
+      "Fortaleza/CE"
+    ],
+    [
+      "Confiança/SE",
+      2,
+      1,
+      "Salgueiro/PE"
+    ],
+    [
+      "Remo/PA",
+      0,
+      0,
+      "América/RN"
+    ],
+    [
+      "ABC/RN",
+      2,
+      2,
+      "ASA/AL"
+    ],
+    [
+      "River/PI",
+      0,
+      0,
+      "Cuiabá/MT"
+    ]
+  ],
+  "replacement_matches": 6,
+  "mogi_points": {
+    "field": 22,
+    "reported_after_penalty": 18,
+    "official_decision_verified": false
+  },
+  "missing_catalogue_ids": [
+    "River/PI",
+    "Guaratinguetá/SP"
+  ],
+  "organizer_origin_table_verified": false,
+  "accepted_results": 0
+}
