@@ -1,0 +1,27 @@
+import unittest
+from igfb_agent.serie_b_context_1989_1990 import ROOT,AID,DEST_AID,IDS,build_context,build_1990,expected_receipt,load_accepted_b_c_1989
+from igfb_agent.m07_accepted_results_audit import audit_batch,_recognized_outcome
+from igfb_agent.scoring import Result
+class B1989ContextTests(unittest.TestCase):
+ def test_replay_scope_and_discrepancies(self):
+  r=build_context();b=r['origin'];c=r['destination']
+  self.assertEqual(sum(g['games'] for g in b['first_phase'].values()),480)
+  self.assertEqual(2*sum(len(x) for x in b['knockout_pairs'].values()),62)
+  self.assertEqual(len(b['first_phase_differences']),1)
+  self.assertEqual(len(b['top32_differences']),3)
+  self.assertEqual(b['missing'],['Rio Negro'])
+  self.assertEqual(len(b['c1990_matches']['matched']),23)
+  self.assertEqual(len(b['c1990_matches']['unmatched']),7)
+  self.assertEqual(sum(g['count'] for g in c['groups'].values()),60)
+  self.assertEqual(c['differences'],[])
+  self.assertEqual({x['club_id'] for x in r['explicit_named_candidates']},IDS)
+ def test_only_named_clubs(self):
+  r=load_accepted_b_c_1989();self.assertEqual({x.club for x in r},IDS)
+  self.assertEqual(audit_batch([],r,set(IDS))['internal_approved'],4)
+  self.assertFalse(_recognized_outcome(Result('fortaleza',1989,'relegation_b_c','relegated',AID,True,'relegation_b_c:1989')))
+  self.assertFalse(_recognized_outcome(Result('tuna_luso',1989,'relegation_b_c','relegated',AID,True,'relegation_b_c:1989')))
+  with self.assertRaises(ValueError):audit_batch([],r[:1],set(IDS))
+ def test_changed_sources_rejected(self):
+  e=ROOT/'docs/evidence';b=(e/f'{AID}.bin').read_bytes();c=(e/f'{DEST_AID}.bin').read_bytes();r=build_1990(ROOT)
+  with self.assertRaises(ValueError):expected_receipt(b+b' ',c,r)
+  with self.assertRaises(ValueError):expected_receipt(b,c+b' ',r)
