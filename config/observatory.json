@@ -1499,6 +1499,19 @@
       "identity_source_ids": [
         "identidade-descenso-b2012-crb"
       ]
+    },
+    {
+      "id": "guarany_sobral",
+      "name": "Guarany de Sobral",
+      "official_name": "Guarany Sporting Club",
+      "abbreviation": null,
+      "state": "CE",
+      "city": "Sobral",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2012-guarany_sobral"
+      ]
     }
   ],
   "competitions": [
@@ -2531,6 +2544,13 @@
       "publisher": "CBF",
       "checked_on": "2027-01-01",
       "note": "Identidade de CRB no Anexo A C2013 e origem B2012; sem homologar presenças antigas, escudo ou pontuação."
+    },
+    {
+      "id": "identidade-descenso-c2012-guarany_sobral",
+      "url": "https://www.futebolcearense.com.br/2011/clube.asp?id=70",
+      "publisher": "FCF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade distinta de Guarani de Juazeiro/SP, anexo D2013 e CBF registro 20412; sem pontuação, escudo ou fusão histórica."
     }
   ],
   "records": [
