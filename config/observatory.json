@@ -1460,6 +1460,32 @@
       "identity_source_ids": [
         "federacao-descenso-2013-2014-duque_de_caxias"
       ]
+    },
+    {
+      "id": "baraunas_rn",
+      "name": "Baraúnas",
+      "official_name": "Associação Cultural Esporte Clube Baraúnas",
+      "abbreviation": null,
+      "state": "RN",
+      "city": "Mossoró",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2013-baraunas_rn"
+      ]
+    },
+    {
+      "id": "rio_branco_ac",
+      "name": "Rio Branco-AC",
+      "official_name": "Rio Branco Football Club",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-c2013-rio_branco_ac"
+      ]
     }
   ],
   "competitions": [
@@ -2470,6 +2496,20 @@
       "url": "https://www.fferj.com.br/noticias/duque-de-caxias-comemora-sete-anos",
       "publisher": "FERJ",
       "note": "Identidade documental histórica para descenso 2014. Sem fusão com SAF, homônimos, escudo ou pontuação pública.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "identidade-descenso-c2013-baraunas_rn",
+      "url": "https://dom.mossoro.rn.gov.br/dom/ato/13685",
+      "publisher": "Diário Oficial do Município de Mossoró",
+      "note": "Identidade corroborada pelo Anexo A do REC D2014; não funde homônimos nem homologa participações ou pontos públicos.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "identidade-descenso-c2013-rio_branco_ac",
+      "url": "https://ffac.com.br/equipe/rio-branco-fc",
+      "publisher": "FFAC",
+      "note": "Identidade corroborada pelo Anexo A do REC D2014; não funde homônimos nem homologa participações ou pontos públicos.",
       "checked_on": "2027-01-01"
     }
   ],

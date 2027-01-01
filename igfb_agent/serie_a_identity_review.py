@@ -166,16 +166,17 @@ SERIE_A_EDITORIAL_ONLY = frozenset({
 # Fichas admitidas por descensos de 2015 não homologam presenças anteriores.
 LOWER_DESCENT_2015_CATALOG_ONLY = frozenset({"macae_efc", "mogi_mirim", "aguia_de_maraba", "icasa", "caxias"})
 # Cadastro moderno de Moto Club não consolida as duas propostas históricas.
+LOWER_DESCENT_C2013_CATALOG_ONLY = frozenset({"baraunas_rn","rio_branco_ac"})
 LOWER_DESCENT_2013_2014_CATALOG_ONLY = frozenset({"crac","duque_de_caxias"})
 LOWER_DESCENT_2016_2017_CATALOG_ONLY = frozenset({"river_pi","guaratingueta","moto_club","asa"})
 CATALOG_REGISTERED_AFTER_HISTORICAL_REVIEW = (
-    CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY | SERIE_A_EDITORIAL_ONLY | LOWER_DESCENT_2015_CATALOG_ONLY | LOWER_DESCENT_2016_2017_CATALOG_ONLY | LOWER_DESCENT_2013_2014_CATALOG_ONLY
+    CATALOG_REGISTERED_FROM_PROPOSAL | {"remo"} | COPA_FINAL_CATALOG_ONLY | SERIE_A_EDITORIAL_ONLY | LOWER_DESCENT_2015_CATALOG_ONLY | LOWER_DESCENT_2016_2017_CATALOG_ONLY | LOWER_DESCENT_2013_2014_CATALOG_ONLY | LOWER_DESCENT_C2013_CATALOG_ONLY
 )
 
 def resolve_rows(tables, club_ids):
     """Emite estados candidatos sem gravar no catálogo nem recalcular resultados."""
     # Fichas de consulta não são decisões sobre ocorrências esportivas.
-    club_ids = set(club_ids) - COPA_FINAL_CATALOG_ONLY - SERIE_A_EDITORIAL_ONLY - LOWER_DESCENT_2015_CATALOG_ONLY - LOWER_DESCENT_2016_2017_CATALOG_ONLY - LOWER_DESCENT_2013_2014_CATALOG_ONLY
+    club_ids = set(club_ids) - COPA_FINAL_CATALOG_ONLY - SERIE_A_EDITORIAL_ONLY - LOWER_DESCENT_2015_CATALOG_ONLY - LOWER_DESCENT_2016_2017_CATALOG_ONLY - LOWER_DESCENT_2013_2014_CATALOG_ONLY - LOWER_DESCENT_C2013_CATALOG_ONLY
     index = _alias_index(club_ids, CATALOG_ALIASES)
     proposals = {c["id"]: c for c in PROPOSED_CATALOG_CLUBS}
     proposal_ids = set(proposals)

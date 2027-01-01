@@ -10,6 +10,7 @@ from .copa_do_brasil_historical_result_overlay import load_overlay
 from .copa_do_brasil_isolated_final_acceptance import load_isolated_final_results
 from .libertadores_final_acceptance import load_documentary_accepted_libertadores_finals
 from .m07_documentary_summary import CUP_RANGES
+from .serie_c_descent_2013_acceptance import AID as EVIDENCE_C_D_2013, IDS as CD_2013_IDS, load_accepted_c_d_2013
 from .lower_descents_2013_2014_acceptance import ARCHIVE as LOWER_1314_ARCHIVES, IDS as LOWER_1314_IDS, load_accepted_lower_2013_2014
 from .lower_descents_2016_2017_acceptance import ARCHIVE as LOWER_1617_ARCHIVES, IDS as LOWER_1617_IDS, load_accepted_lower_2016_2017
 from .lower_descents_2015_acceptance import AID_B as EVIDENCE_B_C_2015, AID_C as EVIDENCE_C_D_2015, BC_2015_IDS, CD_2015_IDS, load_accepted_lower_2015
@@ -103,6 +104,8 @@ def _recognized_outcome(row):
             return row.outcome == "relegated" and row.evidence_id == EVIDENCE_B_C_2018
         return 2019 <= row.year <= 2025 and row.outcome == "relegated"
     if row.competition == "relegation_c_d":
+        if row.year == 2013:
+            return row.outcome == "relegated" and row.evidence_id == EVIDENCE_C_D_2013 and row.club in CD_2013_IDS
         if row.year == 2014:
             return row.outcome == "relegated" and row.evidence_id == LOWER_1314_ARCHIVES["c2014"][0] and row.club in LOWER_1314_IDS["c2014"]
         if row.year in {2016, 2017}:
@@ -153,8 +156,10 @@ def audit_batch(published, internal, catalogue):
     if any(count != 4 for count in b_c.values()):
         raise ValueError("Descenso B→C exige quatro clubes distintos do grupo único")
     c_d = Counter(r.year for r in internal if r.competition == "relegation_c_d")
-    if any(count != 4 for count in c_d.values()):
-        raise ValueError("Descenso C→D exige quatro clubes distintos da primeira fase")
+    if any(count != (5 if year == 2013 else 4) for year,count in c_d.items()):
+        raise ValueError("Descenso C→D exige quatro clubes distintos; somente 2013 admite os cinco documentados")
+    if 2013 in c_d and {r.club for r in internal if r.competition == "relegation_c_d" and r.year == 2013} != CD_2013_IDS:
+        raise ValueError("Exceção C2013 exige o conjunto documental exato")
     transitions = [(r.year, r.club) for r in internal if r.outcome == "relegated"]
     if len(set(transitions)) != len(transitions):
         raise ValueError("Mesmo clube com dois descensos na mesma edição")
@@ -270,6 +275,8 @@ def build_audit():
     internal.extend(lower_1617)
     lower_1314 = load_accepted_lower_2013_2014(root)
     internal.extend(lower_1314)
+    c_d_2013=load_accepted_c_d_2013(root)
+    internal.extend(c_d_2013)
     report = audit_batch(published, internal, ids)
     # Observa a saída pública existente. Não gera uma saída com o lote interno.
     public = build_public_data(current_year=2026)
@@ -320,6 +327,7 @@ def build_audit():
             "c_d_2016_2017_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1617),
             "b_c_2013_2014_descent_rows_replayed": sum(r.competition == "relegation_b_c" for r in lower_1314),
             "c_d_2014_descent_rows_replayed": sum(r.competition == "relegation_c_d" for r in lower_1314),
+            "c_d_2013_descent_rows_replayed": len(c_d_2013),
             "new_public_approvals": 0, "ranking_authorized": False}
 
 
