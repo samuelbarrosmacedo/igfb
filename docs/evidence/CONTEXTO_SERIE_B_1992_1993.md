@@ -1,0 +1,12 @@
+# Série B 1992 → 1993: contexto sem descenso efetivo
+
+A Divisão Classificatória de 1992, segundo nível nacional, não deve ser confundida com a competição então denominada Série B (terceiro nível). A classificação final tem 32 equipes e 12 promovidas à Série A 1993. Taguatinga (6 pontos) e Operário-MT (4) ocupam as últimas duas posições, sem marca de descenso na própria tabela. Bola na Área relata previsão de duas quedas; não dispomos do REC original. Em 1993 não houve as divisões nacionais inferiores. Os oito torneios seletivos regionais serviram à Série B 1994, não constituem Série B ou C 1993. Logo, não há transição esportiva efetiva B1992→C1993 para contabilizar. Não se afirma que toda saída anterior ou posterior seja administrativa.
+
+## Evidência e limites
+
+- [RSSSF B1992](https://www.rsssfbrasil.com/tablesae/br1992l2.htm), Marcelo Leme de Arruda, Santiago Reis da Cruz, Julio Bovi Diogo, Ricardo FF Pontes e RSSSF. Original já preservado. Replay dos quatro grupos, 224 jogos dirigidos (dois pontos por vitória), 31/32 campanhas idênticas. Itaperuna: GF/GA impressos 18–23, replay 17–22; pontos e vitórias iguais. Preservar divergência, sem efeito no contexto.
+- [RSSSF C1992](https://www.rsssfbrasil.com/tablesae/br1992l3.htm), Marcelo Leme de Arruda, Julio Bovi Diogo, Santiago Reis da Cruz, Ricardo Pontes, Vítor Dias, RSSSF Brazil e RSSSF. Confirma ausência de divisões inferiores em 1993.
+- [RSSSF seletiva 1993](https://www.rsssfbrasil.com/tablesae/br1993lq.htm), Santiago Reis da Cruz, Paulo Torres, João Batista Lopes, Marcelo Leme Arruda, Marcos Queiroz, Lisandro Pavan, Guillermo Rivera, Natanael Duarte e Vítor Dias, RSSSF e RSSSF Brazil. Oito torneios qualificatórios para 1994.
+- [Bola na Área](https://www.bolanaarea.com/serie_b_1992.htm), previsão de descensos e ausência da divisão seguinte. [ge](https://ge.globo.com/google/amp/pb/blogs/nordestino-de-coracao/post/2019/01/01/serie-b-de-2019-tera-a-menor-representacao-nordestina-da-historia-da-2a-divisao-nacional.ghtml), cancelamento do segundo nível em 1993. Fontes secundárias; ato original não localizado.
+
+Arquivos RSSSF reproduzidos conforme licença explícita nos originais e com atribuição. Recibo `serie-b-contexto-1992-1993-recibo.json` e módulo `igfb_agent.serie_b_context_1992_1993` verificam os hashes, campanhas, posições e escopo. Zero resultados canônicos; sem alteração de pesos, elegibilidade, catálogo, ranking ou cobertura de descensos. B1991→C1992 permanece indeterminado: indicação/desistência não comprova rebaixamento.

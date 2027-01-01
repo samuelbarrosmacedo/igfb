@@ -1,0 +1,369 @@
+{
+  "status": "documentation_only",
+  "first_phase": {
+    "I": {
+      "Santa Cruz": [
+        19,
+        14,
+        6,
+        7,
+        1,
+        18,
+        6
+      ],
+      "Ceará": [
+        17,
+        14,
+        5,
+        7,
+        2,
+        11,
+        10
+      ],
+      "Fortaleza": [
+        16,
+        14,
+        6,
+        4,
+        4,
+        15,
+        11
+      ],
+      "Campinense": [
+        15,
+        14,
+        5,
+        5,
+        4,
+        12,
+        14
+      ],
+      "Picos": [
+        14,
+        14,
+        3,
+        8,
+        3,
+        10,
+        14
+      ],
+      "CSA": [
+        13,
+        14,
+        6,
+        1,
+        7,
+        16,
+        14
+      ],
+      "ABC": [
+        10,
+        14,
+        3,
+        4,
+        7,
+        10,
+        16
+      ],
+      "Central": [
+        8,
+        14,
+        3,
+        2,
+        9,
+        12,
+        19
+      ]
+    },
+    "II": {
+      "Remo": [
+        19,
+        14,
+        9,
+        1,
+        4,
+        30,
+        12
+      ],
+      "Vitória-BA": [
+        17,
+        14,
+        6,
+        5,
+        3,
+        18,
+        9
+      ],
+      "Desportiva": [
+        17,
+        14,
+        7,
+        3,
+        4,
+        16,
+        16
+      ],
+      "Anapolina": [
+        15,
+        14,
+        6,
+        3,
+        5,
+        15,
+        16
+      ],
+      "Confiança": [
+        13,
+        14,
+        5,
+        3,
+        6,
+        12,
+        17
+      ],
+      "Itaperuna": [
+        13,
+        14,
+        4,
+        5,
+        5,
+        17,
+        22
+      ],
+      "Americano": [
+        12,
+        14,
+        4,
+        4,
+        6,
+        15,
+        17
+      ],
+      "Taguatinga": [
+        6,
+        14,
+        1,
+        4,
+        9,
+        14,
+        28
+      ]
+    },
+    "III": {
+      "Criciúma": [
+        16,
+        14,
+        7,
+        2,
+        5,
+        15,
+        9
+      ],
+      "Coritiba": [
+        16,
+        14,
+        6,
+        4,
+        4,
+        11,
+        9
+      ],
+      "União São João": [
+        14,
+        14,
+        5,
+        4,
+        5,
+        12,
+        10
+      ],
+      "Juventus-SP": [
+        14,
+        14,
+        5,
+        4,
+        5,
+        11,
+        9
+      ],
+      "Botafogo-SP": [
+        14,
+        14,
+        5,
+        4,
+        5,
+        10,
+        10
+      ],
+      "Noroeste": [
+        13,
+        14,
+        5,
+        3,
+        6,
+        13,
+        20
+      ],
+      "Bangu": [
+        13,
+        14,
+        4,
+        5,
+        5,
+        9,
+        9
+      ],
+      "Joinville": [
+        12,
+        14,
+        4,
+        4,
+        6,
+        6,
+        11
+      ]
+    },
+    "IV": {
+      "América-MG": [
+        18,
+        14,
+        6,
+        6,
+        2,
+        12,
+        5
+      ],
+      "Paraná": [
+        18,
+        14,
+        5,
+        8,
+        1,
+        17,
+        10
+      ],
+      "Grêmio": [
+        17,
+        14,
+        6,
+        5,
+        3,
+        22,
+        13
+      ],
+      "São José-SP": [
+        16,
+        14,
+        6,
+        4,
+        4,
+        22,
+        13
+      ],
+      "Ponte Preta": [
+        16,
+        14,
+        5,
+        6,
+        3,
+        15,
+        13
+      ],
+      "Londrina": [
+        13,
+        14,
+        5,
+        3,
+        6,
+        15,
+        16
+      ],
+      "Operário-MS": [
+        10,
+        14,
+        2,
+        6,
+        6,
+        13,
+        19
+      ],
+      "Operário-MT": [
+        4,
+        14,
+        1,
+        2,
+        11,
+        11,
+        38
+      ]
+    }
+  },
+  "first_phase_matches": 224,
+  "points_per_win": 2,
+  "differences": [
+    [
+      "II",
+      "Itaperuna",
+      [
+        13,
+        14,
+        4,
+        5,
+        5,
+        18,
+        23
+      ],
+      [
+        13,
+        14,
+        4,
+        5,
+        5,
+        17,
+        22
+      ]
+    ]
+  ],
+  "final_bottom": [
+    [
+      31,
+      "Taguatinga",
+      [
+        6,
+        14,
+        1,
+        4,
+        9,
+        14,
+        28
+      ],
+      ""
+    ],
+    [
+      32,
+      "Operário-MT",
+      [
+        4,
+        14,
+        1,
+        2,
+        11,
+        11,
+        38
+      ],
+      ""
+    ]
+  ],
+  "promotions_to_a1993": 12,
+  "b_c1993_not_held": true,
+  "qualifiers_for_b1994": 8,
+  "effective_b1992_to_c1993_descents": 0,
+  "canonical_results": [],
+  "sources": {
+    "b1992": "https://www.rsssfbrasil.com/tablesae/br1992l2.htm",
+    "c1992": "https://www.rsssfbrasil.com/tablesae/br1992l3.htm",
+    "qualifiers1993": "https://www.rsssfbrasil.com/tablesae/br1993lq.htm",
+    "context": "https://www.bolanaarea.com/serie_b_1992.htm",
+    "corroboration": "https://ge.globo.com/google/amp/pb/blogs/nordestino-de-coracao/post/2019/01/01/serie-b-de-2019-tera-a-menor-representacao-nordestina-da-historia-da-2a-divisao-nacional.ghtml"
+  }
+}
