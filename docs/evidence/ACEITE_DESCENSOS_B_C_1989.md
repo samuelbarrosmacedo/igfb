@@ -41,4 +41,21 @@ A edição de 24/10/1989 de O Liberal identifica nominalmente também América-P
 - [O Liberal, 10/10/1989, p. 10](https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22453.pdf#page=10) e [17/10, p. 12](https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22460.pdf#page=12): América-PE. Não são fontes independentes do relato de 24/10.
 - [Seletiva mineira para a C1990](https://historiadofutebol.com/blog/?p=72260): relato histórico adicional de seleção estadual. O aceite não implica vaga automática pelo descenso; distingue a queda nominal da participação efetiva no terceiro nível.
 
-O adendo `descenso-b1989-adendo-identidades.json` vincula o hash do recibo original, as três fontes institucionais, os grupos, os nomes e campanhas exatas. As identidades recebem fichas sem escudo, equivalência jurídica a entidade posterior ou pontos. Total parcial agora sete, outras 16 correspondências seguem candidatas. Ranking não autorizado; não homologar a edição integral.
+O adendo `descenso-b1989-adendo-identidades.json` vincula o hash do recibo original, as três fontes institucionais, os grupos, os nomes e campanhas exatas. As identidades recebem fichas sem escudo, equivalência jurídica a entidade posterior ou pontos. Total parcial do primeiro adendo, sete, com outras 16 correspondências ainda candidatas. Ranking não autorizado; não homologar a edição integral.
+
+## Segundo adendo — quatro descensos expressamente nomeados em 28/10/1989
+
+[O Liberal, 28/10/1989, p. 12](https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22471.pdf#page=12) confirma nominalmente os descensos de Atlético-GO e Vila Nova (grupo B), Lagarto (G) e Colatina (H). O recibo original de 1989 e o de 1990 reconciliam as quatro campanhas e a presença no destino. Não se deduz que toda eliminação implique vaga automática.
+
+| Clube | Origem: grupo, posição, pontos | Destino: grupo, pontos |
+| --- | --- | --- |
+| Atlético Clube Goianiense, Goiânia/GO | B, 6º, 8 | D, 8 |
+| Vila Nova Futebol Clube, Goiânia/GO | B, 4º, 9 | D, 4 |
+| Lagarto Esporte Clube, Lagarto/SE | G, 6º, 4 | C, 2 |
+| Associação Atlética Colatina, Colatina/ES | H, 6º, 4 | C, 5 |
+
+- Atlético: [Federação Goiana de Futebol](https://www.fgf.esp.br/pt/clubes/view.php?q=319) confirma identidade e título da Série C 1990; [história institucional](https://atleticogoianiense.com.br/o-clube/historia.html) confirma Goiânia. Vila Nova: identidade já catalogada em [site do clube](https://www.vilanovafc.com.br/contato); não confundir homônimos. Nenhuma alteração nas fichas preexistentes ou equivalência com SAF.
+- Lagarto: [Gazeta de Sergipe, 19/07/1989, acervo UFS](https://jornaisdesergipe.ufs.br/bitstream/123456789/37780/1/Gazeta%20de%20Sergipe%201989.07.19.pdf#page=8) identifica nome e sede à época; [Atlas do Esporte](https://www.listasconfef.org.br/arquivos/atlas/atlas.pdf#page=562) corrobora o clube histórico. Separado de Lagartense e Lagarto FC.
+- Colatina: [Assembleia Legislativa ES, relação legal, item 321](https://www3.al.es.gov.br/Arquivo/Documents/PL/PL6032020/789185-155132740517122020.pdf#page=22) identifica entidade e sede; [O Estado, 1979](https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919530.pdf#page=9) corrobora a identidade no futebol nacional. [O Liberal, 19/08/1989](https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22401.pdf#page=13) confirma a vaga capixaba. Não equiparar a CTE Colatina, Atlético Colatinense ou Colatina Sociedade Esportiva.
+
+O segundo adendo `descenso-b1989-adendo-28out.json` preserva e vincula os hashes dos dois recibos anteriores. Duas fichas históricas novas sem escudo/pontuação; dois IDs existentes. Total parcial 11; 12 correspondências ainda candidatas. Nenhuma homologação integral da edição ou autorização de ranking.

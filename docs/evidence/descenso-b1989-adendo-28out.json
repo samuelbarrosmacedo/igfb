@@ -1,0 +1,197 @@
+{
+  "status": "documentary_addendum_oct28",
+  "base_receipt_sha256": "ee9374ca1b8c411eaa39bed1e813fa39c09879aa6fc8640505e4bf6c56673739",
+  "first_addendum_sha256": "5a3ad4f01a0b350ed8a98136bef0f1ec460b6f262013d325372ecf218d7ae76e",
+  "sources": {
+    "nominal_28_oct": {
+      "url": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22471.pdf#page=12",
+      "scope": "O Liberal, 28/10/1989, p. 12; grupos B, G e H: Atlético-GO, Vila Nova, Lagarto e Colatina expressamente rebaixados. Texto indexado; origem e destino reconstituídos."
+    },
+    "lagarto_historico": {
+      "url": "https://jornaisdesergipe.ufs.br/bitstream/123456789/37780/1/Gazeta%20de%20Sergipe%201989.07.19.pdf#page=8",
+      "scope": "Gazeta de Sergipe, 19/07/1989: nome e cidade do clube histórico; acervo UFS."
+    },
+    "lagarto_atlas": {
+      "url": "https://www.listasconfef.org.br/arquivos/atlas/atlas.pdf#page=562",
+      "scope": "Atlas do esporte, histórico do Lagarto Esporte Clube e profissionalização em 1968."
+    },
+    "colatina_aa": {
+      "url": "https://www3.al.es.gov.br/Arquivo/Documents/PL/PL6032020/789185-155132740517122020.pdf#page=22",
+      "scope": "Assembleia Legislativa ES, item 321: Associação Atlética Colatina, sede Colatina."
+    },
+    "colatina_contemporary": {
+      "url": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919530.pdf#page=9",
+      "scope": "O Estado, 1979, nome da Associação Atlética Colatina em futebol nacional; não equiparar entidades posteriores."
+    },
+    "colatina_1989": {
+      "url": "https://hemeroteca-pdf.bn.gov.br/761036/per761036_1989_22401.pdf#page=13",
+      "scope": "O Liberal, 19/08/1989, Colatina terceiro representante capixaba da Divisão Especial."
+    },
+    "atletico_go": {
+      "url": "https://www.fgf.esp.br/pt/clubes/view.php?q=319",
+      "scope": "FGF: identidade goianiense, título da Série C 1990; sem afirmar equivalência jurídica à SAF."
+    },
+    "atletico_go_club": {
+      "url": "https://atleticogoianiense.com.br/o-clube/historia.html",
+      "scope": "Histórico institucional, Atlético Clube Goianiense, Goiânia."
+    },
+    "vila_nova_go": {
+      "url": "https://www.vilanovafc.com.br/contato",
+      "scope": "Identidade de clube goianiense já catalogada, não Villa Nova-MG."
+    }
+  },
+  "additional_named_candidates": [
+    {
+      "club_id": "lagarto_historico",
+      "identity": [
+        "Lagarto Esporte Clube",
+        "Lagarto",
+        "SE"
+      ],
+      "origin_group": "G",
+      "origin_campaign": [
+        4,
+        10,
+        0,
+        4,
+        6,
+        2,
+        14
+      ],
+      "destination_group": "C",
+      "destination_campaign": [
+        2,
+        4,
+        0,
+        2,
+        2,
+        1,
+        4
+      ],
+      "match": {
+        "c1990_group": "C",
+        "c1990_name": "LAGARTO Esporte Clube (Lagarto-SE)",
+        "b1989_group": "G",
+        "b1989_name": "Lagarto Esporte Clube (Lagarto-SE)",
+        "b1989_table_name": "Lagarto",
+        "b1989_group_position": 6,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "identidade-descenso-b1989-lagarto_historico"
+    },
+    {
+      "club_id": "colatina_aa",
+      "identity": [
+        "Associação Atlética Colatina",
+        "Colatina",
+        "ES"
+      ],
+      "origin_group": "H",
+      "origin_campaign": [
+        4,
+        10,
+        1,
+        2,
+        7,
+        7,
+        17
+      ],
+      "destination_group": "C",
+      "destination_campaign": [
+        5,
+        4,
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "match": {
+        "c1990_group": "C",
+        "c1990_name": "Associação Atlética COLATINA (Colatina-ES)",
+        "b1989_group": "H",
+        "b1989_name": "Associação Atlética Colatina (Colatina-ES)",
+        "b1989_table_name": "Colatina",
+        "b1989_group_position": 6,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "identidade-descenso-b1989-colatina_aa"
+    },
+    {
+      "club_id": "atletico_go",
+      "identity": [
+        "Atlético Clube Goianiense",
+        "Goiânia",
+        "GO"
+      ],
+      "origin_group": "B",
+      "origin_campaign": [
+        8,
+        10,
+        3,
+        2,
+        5,
+        11,
+        13
+      ],
+      "destination_group": "D",
+      "destination_campaign": [
+        8,
+        4,
+        4,
+        0,
+        0,
+        12,
+        3
+      ],
+      "match": {
+        "c1990_group": "D",
+        "c1990_name": "ATLÉTICO Clube Goianiense (Goiânia-GO)",
+        "b1989_group": "B",
+        "b1989_name": "Atlético Clube Goianiense (Goiânia-GO)",
+        "b1989_table_name": "Atlético-GO",
+        "b1989_group_position": 6,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "cbf-serie-a-2022-lista-clubes"
+    },
+    {
+      "club_id": "vila_nova_go",
+      "identity": [
+        "Vila Nova Futebol Clube",
+        "Goiânia",
+        "GO"
+      ],
+      "origin_group": "B",
+      "origin_campaign": [
+        9,
+        10,
+        3,
+        3,
+        4,
+        12,
+        11
+      ],
+      "destination_group": "D",
+      "destination_campaign": [
+        4,
+        4,
+        2,
+        0,
+        2,
+        6,
+        6
+      ],
+      "match": {
+        "c1990_group": "D",
+        "c1990_name": "VILA NOVA Futebol Clube (Goiânia-GO)",
+        "b1989_group": "B",
+        "b1989_name": "Vila Nova Futebol Clube (Goiânia-GO)",
+        "b1989_table_name": "Vila Nova",
+        "b1989_group_position": 4,
+        "b1989_final_rank": null
+      },
+      "identity_source_id": "vila-nova-go-consulta"
+    }
+  ]
+}

@@ -237,9 +237,9 @@ def audit_batch(published, internal, catalogue):
         raise ValueError("Descenso exige dois clubes em 1990, 1991, 1994, 1995 e 2003 oito clubes em 1993 ou quatro clubes nas demais edições auditadas da Série A")
     b_c = Counter(r.year for r in internal if r.competition == "relegation_b_c")
     if any(count != (len(BC_1989_IDS) if year == 1989 else 1 if year == 1995 else 2 if year in (1994, 2003) else 5 if year == 1997 else 6 if year in (1998, 2001, 2002, 2004, 2005) else 4) for year,count in b_c.items()):
-        raise ValueError("Descenso B→C exige quatro clubes distintos; 1995 admite um; 1994 e 2003 admitem dois; 1989 admite o lote nominal parcial de sete; 1997 admite cinco; 1998, 2001–2002 e 2004–2005 admitem os seis documentados")
+        raise ValueError("Descenso B→C exige quatro clubes distintos; 1995 admite um; 1994 e 2003 admitem dois; 1989 admite o lote nominal parcial de onze; 1997 admite cinco; 1998, 2001–2002 e 2004–2005 admitem os seis documentados")
     if 1989 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==1989} != BC_1989_IDS:
-        raise ValueError("Lote parcial B1989 exige o conjunto nominal documentado de sete clubes")
+        raise ValueError("Lote parcial B1989 exige o conjunto nominal documentado de onze clubes")
     if 1994 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==1994} != BC_1994_IDS:
         raise ValueError("Descenso B1994 exige Fortaleza e Tiradentes-DF")
     if 1995 in b_c and {r.club for r in internal if r.competition=="relegation_b_c" and r.year==1995} != BC_1995_IDS:

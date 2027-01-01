@@ -28,5 +28,5 @@ class Descents1994Tests(unittest.TestCase):
   cat=copy.deepcopy(self.cat);cat['tiradentes_df']['city']='Ceilândia'
   with self.assertRaises(ValueError):reconcile(self.receipt,cat,self.src,self.b,self.c)
  def test_catalogue(self):
-  p=build_public_data(current_year=2026);cards={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(cards),130)
+  p=build_public_data(current_year=2026);cards={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(cards),132)
   self.assertIsNone(cards['tiradentes_df']['score']);self.assertIsNone(cards['tiradentes_df']['crest']);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertEqual(p['ranking.json']['ranking'],[]);self.assertFalse(p['ranking.json']['publication_authorized'])

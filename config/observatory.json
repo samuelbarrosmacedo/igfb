@@ -1837,6 +1837,32 @@
       "identity_source_ids": [
         "identidade-descenso-b1989-esportivo_passos"
       ]
+    },
+    {
+      "id": "lagarto_historico",
+      "name": "Lagarto EC",
+      "official_name": "Lagarto Esporte Clube",
+      "abbreviation": null,
+      "state": "SE",
+      "city": "Lagarto",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1989-lagarto_historico"
+      ]
+    },
+    {
+      "id": "colatina_aa",
+      "name": "Colatina",
+      "official_name": "Associação Atlética Colatina",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Colatina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1989-colatina_aa"
+      ]
     }
   ],
   "competitions": [
@@ -3051,6 +3077,20 @@
       "publisher": "Assembleia Legislativa de Minas Gerais",
       "checked_on": "2027-01-01",
       "note": "Identidade contemporânea em mensagem 1777/1990; sem equivalência com associação posterior."
+    },
+    {
+      "id": "identidade-descenso-b1989-lagarto_historico",
+      "url": "https://jornaisdesergipe.ufs.br/bitstream/123456789/37780/1/Gazeta%20de%20Sergipe%201989.07.19.pdf#page=8",
+      "publisher": "Gazeta de Sergipe, acervo Universidade Federal de Sergipe",
+      "checked_on": "2027-01-01",
+      "note": "Cobertura contemporânea de 19/07/1989: clube e sede histórica, sem equivalência com Atlético Lagartense ou Lagarto FC atual."
+    },
+    {
+      "id": "identidade-descenso-b1989-colatina_aa",
+      "url": "https://www3.al.es.gov.br/Arquivo/Documents/PL/PL6032020/789185-155132740517122020.pdf#page=22",
+      "publisher": "Assembleia Legislativa do Espírito Santo",
+      "checked_on": "2027-01-01",
+      "note": "Relação legal de entidades de utilidade pública, item 321; nome e sede. Não equiparar outros clubes de Colatina."
     }
   ],
   "records": [
