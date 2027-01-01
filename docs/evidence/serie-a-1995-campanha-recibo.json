@@ -1,0 +1,499 @@
+{
+  "source_sha256": "acb9a2fa54fa0dff3d41db56bc13f7c0a7dfe878a2cb4d021de64b007d65f76b",
+  "source_bytes": 16420,
+  "unique_matches": 49,
+  "club_match_occurrences": 50,
+  "columns": [
+    "games",
+    "wins",
+    "draws",
+    "losses",
+    "goals_for",
+    "goals_against",
+    "points"
+  ],
+  "candidates": {
+    "Cruzeiro": {
+      "uf": "MG",
+      "candidate_position": 3,
+      "phase_totals": [
+        [
+          11,
+          8,
+          1,
+          2,
+          23,
+          11,
+          25
+        ],
+        [
+          12,
+          4,
+          2,
+          6,
+          17,
+          15,
+          14
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "totals": [
+        25,
+        12,
+        5,
+        8,
+        41,
+        27,
+        41
+      ],
+      "accepted": false
+    },
+    "Fluminense": {
+      "uf": "RJ",
+      "candidate_position": 4,
+      "phase_totals": [
+        [
+          11,
+          6,
+          3,
+          2,
+          10,
+          4,
+          21
+        ],
+        [
+          12,
+          2,
+          7,
+          3,
+          9,
+          12,
+          13
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          6,
+          6,
+          3
+        ]
+      ],
+      "totals": [
+        25,
+        9,
+        10,
+        6,
+        25,
+        22,
+        37
+      ],
+      "accepted": false
+    }
+  },
+  "matches": [
+    {
+      "phase": 0,
+      "date_as_source": "Aug 20",
+      "home": "Cruzeiro",
+      "away": "Juventude",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 27",
+      "home": "Cruzeiro",
+      "away": "Corinthians",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 31",
+      "home": "Palmeiras",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 3
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 3",
+      "home": "Bragantino",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 10",
+      "home": "Cruzeiro",
+      "away": "Vitória",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 13",
+      "home": "Paysandu",
+      "away": "Cruzeiro",
+      "home_goals": 1,
+      "away_goals": 3
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 24",
+      "home": "Paraná",
+      "away": "Cruzeiro",
+      "home_goals": 1,
+      "away_goals": 2
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 28",
+      "home": "Grêmio",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Oct 1",
+      "home": "Cruzeiro",
+      "away": "Botafogo",
+      "home_goals": 5,
+      "away_goals": 3
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Oct 4",
+      "home": "Cruzeiro",
+      "away": "Guarani",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Oct 8",
+      "home": "Flamengo",
+      "away": "Cruzeiro",
+      "home_goals": 0,
+      "away_goals": 2
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 20",
+      "home": "Fluminense",
+      "away": "Criciúma",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 24",
+      "home": "Bahia",
+      "away": "Fluminense",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 27",
+      "home": "União São João",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 3
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Aug 30",
+      "home": "Fluminense",
+      "away": "Santos",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 2",
+      "home": "São Paulo",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 7",
+      "home": "Vasco da Gama",
+      "away": "Fluminense",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 10",
+      "home": "Fluminense",
+      "away": "Portuguesa",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 20",
+      "home": "Fluminense",
+      "away": "Sport",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Sep 23",
+      "home": "Internacional",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Oct 1",
+      "home": "Fluminense",
+      "away": "Goiás",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 0,
+      "date_as_source": "Oct 8",
+      "home": "Atlético",
+      "away": "Fluminense",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 12",
+      "home": "Atlético",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 14",
+      "home": "Paraná",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 15",
+      "home": "Cruzeiro",
+      "away": "Vasco da Gama",
+      "home_goals": 2,
+      "away_goals": 3
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 18",
+      "home": "Fluminense",
+      "away": "Flamengo",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 22",
+      "home": "Santos",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 22",
+      "home": "Fluminense",
+      "away": "Vitória",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 24",
+      "home": "Fluminense",
+      "away": "Grêmio",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 28",
+      "home": "Palmeiras",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Oct 29",
+      "home": "Cruzeiro",
+      "away": "Goiás",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 5",
+      "home": "Fluminense",
+      "away": "Guarani",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 5",
+      "home": "Portuguesa",
+      "away": "Cruzeiro",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 8",
+      "home": "Cruzeiro",
+      "away": "São Paulo",
+      "home_goals": 1,
+      "away_goals": 3
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 9",
+      "home": "Bragantino",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 12",
+      "home": "Cruzeiro",
+      "away": "União São João",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 12",
+      "home": "Paysandu",
+      "away": "Fluminense",
+      "home_goals": 0,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 19",
+      "home": "Fluminense",
+      "away": "Cruzeiro",
+      "home_goals": 0,
+      "away_goals": 2
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 21",
+      "home": "Cruzeiro",
+      "away": "Criciúma",
+      "home_goals": 4,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 22",
+      "home": "Juventude",
+      "away": "Fluminense",
+      "home_goals": 3,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 26",
+      "home": "Fluminense",
+      "away": "Corinthians",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 26",
+      "home": "Sport",
+      "away": "Cruzeiro",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 29",
+      "home": "Internacional",
+      "away": "Cruzeiro",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 3",
+      "home": "Botafogo",
+      "away": "Fluminense",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 1,
+      "date_as_source": "Nov 3",
+      "home": "Cruzeiro",
+      "away": "Bahia",
+      "home_goals": 5,
+      "away_goals": 0
+    },
+    {
+      "phase": 2,
+      "date_as_source": "Dec 6",
+      "home": "Cruzeiro",
+      "away": "Botafogo",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "phase": 2,
+      "date_as_source": "Dec 7",
+      "home": "Fluminense",
+      "away": "Santos",
+      "home_goals": 4,
+      "away_goals": 1
+    },
+    {
+      "phase": 2,
+      "date_as_source": "Dec 10",
+      "home": "Santos",
+      "away": "Fluminense",
+      "home_goals": 5,
+      "away_goals": 2
+    },
+    {
+      "phase": 2,
+      "date_as_source": "Dec 10",
+      "home": "Botafogo",
+      "away": "Cruzeiro",
+      "home_goals": 0,
+      "away_goals": 0
+    }
+  ],
+  "organizer_classification_verified": false,
+  "source_final_table_discrepancy": "Cruzeiro registra 9 derrotas na tabela retrospectiva; jogos reconstituídos indicam 8. Original preservado."
+}
