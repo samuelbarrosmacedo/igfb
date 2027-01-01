@@ -1,0 +1,570 @@
+{
+  "scope": "B1997 five sporting descents only; B1996 cancellation is context",
+  "original_rec_recovered": false,
+  "sources": {
+    "rule": {
+      "url": "https://www1.folha.uol.com.br/fsp/1997/7/02/esporte/17.html",
+      "sha256": "264bc157c350317b98252dc9b900f514d9a02f10f22dfd0a8106d427a05b0723",
+      "scope": "CBF format reported contemporaneously; last of each five-team group descends"
+    },
+    "five": {
+      "url": "https://www.bolanaarea.com/serie_b_1997.htm",
+      "sha256": "77c9d3132090f8692a6181b43dba73e55f152c3c18c20ea802ed728f82d3787c",
+      "descents": [
+        "central_pe",
+        "goiatuba_go",
+        "mogi_mirim",
+        "moto_club",
+        "sergipe"
+      ],
+      "scope": "retrospective corroboration, not official REC"
+    },
+    "mogi": {
+      "url": "https://www1.folha.uol.com.br/fsp/1997/10/23/esporte/24.html",
+      "sha256": "3cbc1d6c0335cfa73d0ccde230cb53f566c21efc8f564cfb66796fa71aaa8be4",
+      "club": "mogi_mirim"
+    },
+    "moto": {
+      "url": "https://www1.folha.uol.com.br/fsp/1997/11/26/esporte/26.html",
+      "sha256": "b67d90d6b2a081804a06c3b057b3212d64f58d862514e91161745a6b86d6f22d",
+      "club": "moto_club"
+    },
+    "goiatuba": {
+      "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1997/09/DIARIO_DA_MANHA_1997_09_04.pdf#page=14",
+      "sha256": "6667533ba0e98f12661cd01a86c2da0914d805edfb01983c0780b026b982309f",
+      "club": "goiatuba_go"
+    },
+    "cancellation": {
+      "url": "https://www.folhadelondrina.com.br/esporte/ricardo-teixeira-foge-e-cbf-divulga-nota-oficial-27287.html",
+      "sha256": "ef39cb089bd6f4c05f1f471494ec9b0e9079dda56ae8f555fd7c63bd0c48f490",
+      "scope": "CBF statement reproduced in June 1997 cancels 1996 A and B relegation, original act not recovered"
+    }
+  },
+  "identities": {
+    "central_pe": {
+      "url": "https://fpf-pe.com.br/pt/noticias/view.php?q=6351",
+      "sha256": "a90242bc5f0c86397076a8b6314df63f579f4e5322c2291bc21abe1471f0671c",
+      "name": "Central Sport Club",
+      "city": "Caruaru",
+      "uf": "PE",
+      "publisher": "Federação Pernambucana de Futebol"
+    },
+    "goiatuba_go": {
+      "url": "https://www.fgf.esp.br/assets/uploads/estadios/laudos/174370647862.pdf#page=2",
+      "sha256": "c5fe2e105b53235a850e0f882096c4de538ca5690d3eecc4e0c3cb7872bec5d5",
+      "name": "Goiatuba Esporte Clube",
+      "city": "Goiatuba",
+      "uf": "GO",
+      "publisher": "Prefeitura de Goiatuba, laudo publicado pela FGF"
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1997l2.htm",
+    "sha256": "6ac0aba6718a90394a3a6b8b3b96f6111d16880ea352be0b88b20fc2ce3fced7",
+    "matches": 100,
+    "campaigns": {
+      "A": {
+        "Gama": [
+          15,
+          8,
+          4,
+          3,
+          1,
+          12,
+          5
+        ],
+        "Tuna Luso": [
+          15,
+          8,
+          4,
+          3,
+          1,
+          9,
+          5
+        ],
+        "Atlético-GO": [
+          9,
+          8,
+          2,
+          3,
+          3,
+          7,
+          9
+        ],
+        "Remo": [
+          8,
+          8,
+          2,
+          2,
+          4,
+          8,
+          8
+        ],
+        "Moto Club": [
+          6,
+          8,
+          1,
+          3,
+          4,
+          10,
+          19
+        ]
+      },
+      "B": {
+        "Ceará": [
+          17,
+          8,
+          5,
+          2,
+          1,
+          8,
+          7
+        ],
+        "Paysandu": [
+          14,
+          8,
+          4,
+          2,
+          2,
+          12,
+          7
+        ],
+        "ABC": [
+          12,
+          8,
+          3,
+          3,
+          2,
+          9,
+          6
+        ],
+        "Santa Cruz": [
+          7,
+          8,
+          2,
+          1,
+          5,
+          6,
+          12
+        ],
+        "Central": [
+          5,
+          8,
+          1,
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "C": {
+        "CRB": [
+          13,
+          8,
+          4,
+          1,
+          3,
+          10,
+          10
+        ],
+        "América-MG": [
+          13,
+          8,
+          4,
+          1,
+          3,
+          9,
+          11
+        ],
+        "Vila Nova": [
+          12,
+          8,
+          3,
+          3,
+          2,
+          13,
+          8
+        ],
+        "Náutico": [
+          11,
+          8,
+          3,
+          2,
+          3,
+          11,
+          11
+        ],
+        "Sergipe": [
+          6,
+          8,
+          1,
+          3,
+          4,
+          9,
+          12
+        ]
+      },
+      "D": {
+        "Ponte Preta": [
+          17,
+          8,
+          5,
+          2,
+          1,
+          11,
+          4
+        ],
+        "Desportiva": [
+          14,
+          8,
+          4,
+          2,
+          2,
+          5,
+          3
+        ],
+        "Americano": [
+          12,
+          8,
+          3,
+          3,
+          2,
+          8,
+          8
+        ],
+        "Botafogo-SP": [
+          10,
+          8,
+          3,
+          1,
+          4,
+          11,
+          14
+        ],
+        "Goiatuba": [
+          2,
+          8,
+          0,
+          2,
+          6,
+          2,
+          8
+        ]
+      },
+      "E": {
+        "Londrina": [
+          16,
+          8,
+          5,
+          1,
+          2,
+          12,
+          8
+        ],
+        "Joinville": [
+          14,
+          8,
+          4,
+          2,
+          2,
+          11,
+          9
+        ],
+        "XV de Novembro (Pir)": [
+          11,
+          8,
+          3,
+          2,
+          3,
+          11,
+          14
+        ],
+        "Volta Redonda": [
+          8,
+          8,
+          2,
+          2,
+          4,
+          10,
+          11
+        ],
+        "Mogi Mirim": [
+          6,
+          8,
+          1,
+          3,
+          4,
+          10,
+          12
+        ]
+      }
+    }
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1998l3.htm",
+    "sha256": "21fed54fc56f70dceccc564e2cef2eb62815ac63ed7110cf48cc2833d1644029",
+    "matches": 60,
+    "campaigns": {
+      "2": {
+        "Moto Club": [
+          18,
+          10,
+          5,
+          3,
+          2,
+          14,
+          9
+        ],
+        "Viana": [
+          17,
+          10,
+          5,
+          2,
+          3,
+          16,
+          9
+        ],
+        "Picos": [
+          15,
+          10,
+          3,
+          6,
+          1,
+          12,
+          10
+        ],
+        "Ferroviário": [
+          13,
+          10,
+          3,
+          4,
+          3,
+          20,
+          17
+        ],
+        "Fortaleza": [
+          13,
+          10,
+          3,
+          4,
+          3,
+          18,
+          15
+        ],
+        "Cori-Sabbá": [
+          3,
+          10,
+          0,
+          3,
+          7,
+          7,
+          27
+        ]
+      },
+      "8": {
+        "Mogi Mirim": [
+          20,
+          10,
+          6,
+          2,
+          2,
+          14,
+          8
+        ],
+        "Rio Branco-MG": [
+          19,
+          10,
+          5,
+          4,
+          1,
+          10,
+          6
+        ],
+        "Atlético Sorocaba": [
+          16,
+          10,
+          5,
+          1,
+          4,
+          13,
+          9
+        ],
+        "Nacional-SP": [
+          16,
+          10,
+          4,
+          4,
+          2,
+          9,
+          6
+        ],
+        "Madureira": [
+          6,
+          10,
+          0,
+          6,
+          4,
+          7,
+          15
+        ],
+        "CFZ do Rio": [
+          4,
+          10,
+          1,
+          1,
+          8,
+          4,
+          13
+        ]
+      }
+    },
+    "absent_reason_not_asserted": [
+      "central_pe",
+      "sergipe",
+      "goiatuba_go"
+    ]
+  },
+  "context_1996": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1996l2.htm",
+    "sha256": "f5d458a52cbd08eb8ea61496ac5ba4dd7c6a1b6652669f3f3a97d4872ceea92f",
+    "archive_marked": {
+      "Central": [
+        4,
+        8,
+        1,
+        1,
+        6,
+        9,
+        16
+      ],
+      "Sergipe": [
+        5,
+        8,
+        1,
+        2,
+        5,
+        6,
+        17
+      ],
+      "Goiatuba": [
+        6,
+        8,
+        1,
+        3,
+        4,
+        6,
+        10
+      ]
+    },
+    "retained_b1997": [
+      "Central",
+      "Sergipe",
+      "Goiatuba"
+    ],
+    "effective_descents": 0,
+    "scope": "1996 cancellation decided in 1997; no canonical result"
+  },
+  "accepted": [
+    {
+      "club_id": "moto_club",
+      "name": "Moto Club",
+      "origin_group": "A",
+      "position": 5,
+      "origin_campaign": [
+        6,
+        8,
+        1,
+        3,
+        4,
+        10,
+        19
+      ],
+      "destination_group": 2,
+      "destination_campaign": [
+        18,
+        10,
+        5,
+        3,
+        2,
+        14,
+        9
+      ]
+    },
+    {
+      "club_id": "central_pe",
+      "name": "Central",
+      "origin_group": "B",
+      "position": 5,
+      "origin_campaign": [
+        5,
+        8,
+        1,
+        2,
+        5,
+        8,
+        11
+      ],
+      "destination_group": null,
+      "destination_campaign": null
+    },
+    {
+      "club_id": "sergipe",
+      "name": "Sergipe",
+      "origin_group": "C",
+      "position": 5,
+      "origin_campaign": [
+        6,
+        8,
+        1,
+        3,
+        4,
+        9,
+        12
+      ],
+      "destination_group": null,
+      "destination_campaign": null
+    },
+    {
+      "club_id": "goiatuba_go",
+      "name": "Goiatuba",
+      "origin_group": "D",
+      "position": 5,
+      "origin_campaign": [
+        2,
+        8,
+        0,
+        2,
+        6,
+        2,
+        8
+      ],
+      "destination_group": null,
+      "destination_campaign": null
+    },
+    {
+      "club_id": "mogi_mirim",
+      "name": "Mogi Mirim",
+      "origin_group": "E",
+      "position": 5,
+      "origin_campaign": [
+        6,
+        8,
+        1,
+        3,
+        4,
+        10,
+        12
+      ],
+      "destination_group": 8,
+      "destination_campaign": [
+        20,
+        10,
+        6,
+        2,
+        2,
+        14,
+        8
+      ]
+    }
+  ]
+}

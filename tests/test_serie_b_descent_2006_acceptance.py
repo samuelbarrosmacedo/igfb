@@ -38,7 +38,7 @@ class Descents2006Tests(unittest.TestCase):
   with self.assertRaises(ValueError):reconcile(r,self.cat,self.sources,self.raw,self.dest)
  def test_114_identity_cards_preserve_publication_gate(self):
   p=build_public_data(current_year=2026);cards={c['id']:c for c in p['clubs.json']['clubs']}
-  self.assertEqual(len(cards),123)
+  self.assertEqual(len(cards),125)
   self.assertEqual(cards['sao_raimundo_am']['state'],'AM')
   self.assertEqual(cards['sao_raimundo_pa']['state'],'PA')
   self.assertIsNone(cards['sao_raimundo_am']['score']);self.assertIsNone(cards['sao_raimundo_am']['crest'])

@@ -1746,6 +1746,32 @@
       "identity_source_ids": [
         "identidade-descenso-b1998-juventus_sp"
       ]
+    },
+    {
+      "id": "central_pe",
+      "name": "Central-PE",
+      "official_name": "Central Sport Club",
+      "abbreviation": null,
+      "state": "PE",
+      "city": "Caruaru",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1997-central_pe"
+      ]
+    },
+    {
+      "id": "goiatuba_go",
+      "name": "Goiatuba",
+      "official_name": "Goiatuba Esporte Clube",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Goiatuba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1997-goiatuba_go"
+      ]
     }
   ],
   "competitions": [
@@ -2911,6 +2937,20 @@
       "publisher": "Clube Atlético Juventus",
       "checked_on": "2027-01-01",
       "note": "Identidade territorial do evento de descenso 1998, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b1997-central_pe",
+      "url": "https://fpf-pe.com.br/pt/noticias/view.php?q=6351",
+      "publisher": "Federação Pernambucana de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 1997, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b1997-goiatuba_go",
+      "url": "https://www.fgf.esp.br/assets/uploads/estadios/laudos/174370647862.pdf#page=2",
+      "publisher": "Prefeitura de Goiatuba, laudo publicado pela FGF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 1997, sem equivalência global nem pontuação."
     }
   ],
   "records": [
