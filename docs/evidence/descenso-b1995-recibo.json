@@ -1,0 +1,322 @@
+{
+  "scope": "B1995 one effective sporting descent; administrative context only",
+  "original_rec_recovered": false,
+  "sources": {
+    "press": {
+      "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1995/11/DIARIO_DA_MANHA_1995_11_26.pdf#page=15",
+      "sha256": "feb67e422f6f6dfd89ec8003e8b93f51d4a0a2f90f361aa975f704b7cacf100e",
+      "scope": "Contemporaneous report names both sporting descents"
+    },
+    "ponte": {
+      "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/10/04/ponte-preta-cai-com-novo-recorde-negativo-na-serie-b-e-pode-ter-pior-campanha-da-historia.ghtml",
+      "sha256": "16e4898ff7ef3c1e40ccc6e4fc3e53f51460b14b97323a224fbf4bc432866b20",
+      "scope": "Ponte retained in B1996"
+    },
+    "museum": {
+      "url": "https://acervo.museudofutebol.org.br/pessoas-e-instituicoes/democrata-de-governador-valadares/",
+      "scope": "B1994 and B1995; C2007, not C1996"
+    },
+    "conflict": {
+      "url": "https://www.bolanaarea.com/serie_b_1995.htm",
+      "scope": "Retrospective denies relegation; ranks both last; contemporaneous reporting and destination evidence take precedence"
+    },
+    "joinville": {
+      "url": "https://www.clicrbs.com.br/sites/swf/an_jec40anos/assets/40-historias-gloriosas.pdf#page=63",
+      "scope": "Indexed institutional historical account confirms both initially relegated and substitutions; no original REC"
+    },
+    "barra": {
+      "url": "https://ge.globo.com/mt/noticia/2013/10/barra-do-garcas-foi-ultimo-time-de-mato-grosso-na-serie-b-em-1995.html",
+      "scope": "Barra not sporting relegated; did not compete in B1996 due to debt"
+    }
+  },
+  "identity": {
+    "url": "https://fmf.com.br/Competicoes/DetalheEquipe.aspx?e=910DF45E1763D42789265F94815F9853",
+    "sha256": "e5ac8e7c5ebcdd9c2aed1177d859492abfa17f2c5f65296c5d8cced21ede6359",
+    "name": "Esporte Clube Democrata",
+    "city": "Governador Valadares",
+    "uf": "MG"
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1995l2.htm",
+    "sha256": "456d44aa787af9fffe1f52981dba3f0abcd00dce5bed2b711cb327a66b40546b",
+    "matches": 120,
+    "campaigns": {
+      "A": {
+        "Ceará": [
+          16,
+          10,
+          3,
+          7,
+          0,
+          6,
+          3
+        ],
+        "Tuna Luso": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          11,
+          10
+        ],
+        "Remo": [
+          13,
+          10,
+          3,
+          4,
+          3,
+          11,
+          11
+        ],
+        "América-RN": [
+          12,
+          10,
+          3,
+          3,
+          4,
+          8,
+          10
+        ],
+        "Moto Club": [
+          12,
+          10,
+          3,
+          3,
+          4,
+          7,
+          9
+        ],
+        "Náutico": [
+          11,
+          10,
+          2,
+          5,
+          3,
+          8,
+          8
+        ]
+      },
+      "B": {
+        "Santa Cruz": [
+          18,
+          10,
+          5,
+          3,
+          2,
+          17,
+          7
+        ],
+        "Sergipe": [
+          17,
+          10,
+          5,
+          2,
+          3,
+          10,
+          9
+        ],
+        "Desportiva": [
+          17,
+          10,
+          4,
+          5,
+          1,
+          10,
+          7
+        ],
+        "Central": [
+          15,
+          10,
+          4,
+          3,
+          3,
+          10,
+          5
+        ],
+        "CRB": [
+          9,
+          10,
+          2,
+          3,
+          5,
+          11,
+          20
+        ],
+        "Democrata (G.Val.)": [
+          5,
+          10,
+          1,
+          2,
+          7,
+          7,
+          17
+        ]
+      },
+      "C": {
+        "Atlético-PR": [
+          23,
+          10,
+          7,
+          2,
+          1,
+          17,
+          7
+        ],
+        "Goiatuba": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          12,
+          13
+        ],
+        "Americano": [
+          14,
+          10,
+          4,
+          2,
+          4,
+          8,
+          9
+        ],
+        "Novorizontino": [
+          13,
+          10,
+          4,
+          1,
+          5,
+          11,
+          11
+        ],
+        "América-SP": [
+          11,
+          10,
+          2,
+          5,
+          3,
+          10,
+          9
+        ],
+        "Barra do Garças": [
+          8,
+          10,
+          2,
+          2,
+          6,
+          8,
+          17
+        ]
+      },
+      "D": {
+        "Coritiba": [
+          21,
+          10,
+          6,
+          3,
+          1,
+          17,
+          5
+        ],
+        "Mogi Mirim": [
+          20,
+          10,
+          6,
+          2,
+          2,
+          11,
+          5
+        ],
+        "Londrina": [
+          14,
+          10,
+          3,
+          5,
+          2,
+          14,
+          6
+        ],
+        "Bangu": [
+          13,
+          10,
+          4,
+          1,
+          5,
+          6,
+          11
+        ],
+        "Ferroviária": [
+          9,
+          10,
+          2,
+          3,
+          5,
+          4,
+          16
+        ],
+        "Ponte Preta": [
+          5,
+          10,
+          1,
+          2,
+          7,
+          6,
+          15
+        ]
+      }
+    },
+    "marked": [
+      "Democrata (G.Val.)",
+      "Ponte Preta"
+    ]
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1996l3.htm",
+    "sha256": "1f13ffaf1e9ee3a197e946aabbbb95c3e09c558ae3d1b37d190b0eaf85132309"
+  },
+  "context_1996": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br1996l2.htm",
+    "sha256": "f5d458a52cbd08eb8ea61496ac5ba4dd7c6a1b6652669f3f3a97d4872ceea92f",
+    "absent_c1996": [
+      "Democrata (G.Val.)",
+      "Ponte Preta"
+    ],
+    "ponte_retained_b1996": true,
+    "democrata_absent_b1996": true,
+    "withdrawals": [
+      "América-SP",
+      "Ferroviária",
+      "Novorizontino",
+      "Bangu"
+    ],
+    "administrative_exclusion": "Barra do Garças",
+    "replacements": [
+      "Ponte Preta",
+      "Atlético-GO",
+      "Gama",
+      "ABC",
+      "Joinville"
+    ],
+    "readmission": "América-MG",
+    "effective_sporting_descents": 1,
+    "absence_reason_not_asserted": true
+  },
+  "accepted": [
+    {
+      "club_id": "democrata_gv",
+      "origin_group": "B",
+      "position": 6,
+      "origin_campaign": [
+        5,
+        10,
+        1,
+        2,
+        7,
+        7,
+        17
+      ],
+      "destination_campaign": null
+    }
+  ]
+}

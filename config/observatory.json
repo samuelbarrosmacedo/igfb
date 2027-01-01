@@ -1772,6 +1772,19 @@
       "identity_source_ids": [
         "identidade-descenso-b1997-goiatuba_go"
       ]
+    },
+    {
+      "id": "democrata_gv",
+      "name": "Democrata-GV",
+      "official_name": "Esporte Clube Democrata",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Governador Valadares",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b1995-democrata_gv"
+      ]
     }
   ],
   "competitions": [
@@ -2951,6 +2964,13 @@
       "publisher": "Prefeitura de Goiatuba, laudo publicado pela FGF",
       "checked_on": "2027-01-01",
       "note": "Identidade territorial do evento de descenso 1997, sem equivalência global nem pontuação."
+    },
+    {
+      "id": "identidade-descenso-b1995-democrata_gv",
+      "url": "https://fmf.com.br/Competicoes/DetalheEquipe.aspx?e=910DF45E1763D42789265F94815F9853",
+      "publisher": "Federação Mineira de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Identidade territorial do evento de descenso 1995, sem equivalência global nem pontuação."
     }
   ],
   "records": [
