@@ -20,6 +20,18 @@ class M07ClosureMatrixTests(unittest.TestCase):
 
         self.assertEqual("69 de 69 transições de 2009–2025 com aceite interno", rows["relegation_c_d"]["state"])
 
+    def test_current_historical_gates_are_linked_without_promotion(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        row = next(r for r in build_matrix()["families"] if r["id"] == "brasileirao")
+        self.assertNotIn("1975 sem tabela no acervo", row["next_check"])
+        for filename in ("REPLAY_COLOCACOES_SERIE_A_1973_1974.md",
+                         "REPLAY_SEMIFINALISTAS_SERIE_A_1975.md",
+                         "REPLAY_SEMIFINALISTAS_SERIE_A_1977.md",
+                         "REPLAY_SEMIFINALISTAS_SERIE_A_1982.md"):
+            self.assertIn(filename, row["next_check"])
+            self.assertTrue((root / filename).is_file())
+        self.assertIn("Preservar candidatos sem promoção", row["next_check"])
+
     def test_versioned_matrix_and_sources(self):
         root = Path(__file__).resolve().parents[1] / "docs/evidence"
         report = build_matrix()
