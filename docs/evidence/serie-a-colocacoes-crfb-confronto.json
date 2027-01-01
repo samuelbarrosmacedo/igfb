@@ -1,0 +1,244 @@
+{
+  "scope": "crfb_candidate_corrobation_not_acceptance",
+  "date": "2027-01-01",
+  "index": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro/",
+  "independence": "not_established",
+  "editions": [
+    {
+      "year": 1971,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1971/",
+      "role_candidates": [
+        "botafogo",
+        null
+      ],
+      "archive_sha256": "3b82e3014a146fb6807d0c7f403f741824209cddc0cdb06e4ae8508d8b79e6ce",
+      "status": "third_only_in_crfb"
+    },
+    {
+      "year": 1972,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1972/",
+      "role_candidates": [
+        "internacional",
+        "corinthians"
+      ],
+      "archive_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1973,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1973/",
+      "role_candidates": [
+        "cruzeiro",
+        "internacional"
+      ],
+      "archive_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1974,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1974/",
+      "role_candidates": [
+        "santos",
+        "internacional"
+      ],
+      "archive_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1975,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1975/",
+      "role_candidates": [
+        "fluminense",
+        "santa_cruz"
+      ],
+      "archive_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "status": "order_only_in_retrospective_sources"
+    },
+    {
+      "year": 1976,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1976/",
+      "role_candidates": [
+        "atletico_mg",
+        "fluminense"
+      ],
+      "archive_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1977,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1977/",
+      "role_candidates": [
+        "operario_campo_grande",
+        "londrina"
+      ],
+      "archive_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1978,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1978/",
+      "role_candidates": [
+        "internacional",
+        "vasco"
+      ],
+      "archive_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1979,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1979/",
+      "role_candidates": [
+        "coritiba",
+        "palmeiras"
+      ],
+      "archive_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1980,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1980/",
+      "role_candidates": [
+        "internacional",
+        "coritiba"
+      ],
+      "archive_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1981,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1981/",
+      "role_candidates": [
+        "ponte_preta",
+        "botafogo"
+      ],
+      "archive_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1982,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1982/",
+      "role_candidates": [
+        "atletico_mg",
+        "athletico_pr"
+      ],
+      "archive_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "status": "conflict_blocked"
+    },
+    {
+      "year": 1983,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1983/",
+      "role_candidates": [
+        "atletico_mg",
+        "athletico_pr"
+      ],
+      "archive_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1984,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1984/",
+      "role_candidates": [
+        "gremio",
+        "corinthians"
+      ],
+      "archive_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1985,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1985/",
+      "role_candidates": [
+        "brasil_pelotas",
+        "atletico_mg"
+      ],
+      "archive_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1986,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1986/",
+      "role_candidates": [
+        "atletico_mg",
+        "america_gb"
+      ],
+      "archive_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1988,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1988/",
+      "role_candidates": [
+        "fluminense",
+        "gremio"
+      ],
+      "archive_sha256": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1989,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1989/",
+      "role_candidates": [
+        "cruzeiro",
+        "botafogo"
+      ],
+      "archive_sha256": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1990,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1990/",
+      "role_candidates": [
+        "gremio",
+        "bahia"
+      ],
+      "archive_sha256": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1991,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1991/",
+      "role_candidates": [
+        "atletico_mg",
+        "fluminense"
+      ],
+      "archive_sha256": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1992,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1992/",
+      "role_candidates": [
+        "vasco",
+        "bragantino"
+      ],
+      "archive_sha256": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+      "status": "matches_archive_order"
+    },
+    {
+      "year": 1993,
+      "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1993/",
+      "role_candidates": [
+        "corinthians",
+        "sao_paulo"
+      ],
+      "archive_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "status": "matches_archive_order"
+    }
+  ],
+  "counts": {
+    "third_only_in_crfb": 1,
+    "matches_archive_order": 19,
+    "order_only_in_retrospective_sources": 1,
+    "conflict_blocked": 1
+  },
+  "control_1998": {
+    "source": "https://acervo.museudofutebol.org.br/campeonatos/campeonato-brasileiro-de-1998/",
+    "role_candidates": [
+      "santos",
+      "portuguesa"
+    ],
+    "matches_accepted_rule": true
+  },
+  "approved_results": 0,
+  "ranking_authorized": false
+}
