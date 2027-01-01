@@ -11,7 +11,7 @@ from .serie_c_descent_2012_acceptance import campaign, facts as c2012_facts
 ROOT=Path(__file__).resolve().parents[1]
 AID='cbf-descenso-c2011-recibo'
 URL='https://futebolcearense.com.br/2010/downloads/arquivos/arquivo_1074.pdf'
-DIGEST='211f282538ee7172c935ae27dc868444d101a33d313dd43d4fb95b16ce5d376b'
+DIGEST='de1f41d8c5e6de10f08420e8f60fa4173ad1bca521f1db1e549f944619f06072'
 ARCHIVES={'rsssf-serie-c-2011-original':'0a237b31fe4c2361fdfcaec256ebe46d6d989e1e32a76d696bf6f9bada59938d','rsssf-serie-d-2012-original':'33c3728adb632e68f4daecd5114e1c3cdb382991074defb1aba31dedbc4da691'}
 ORIGIN={
 'A':{20017:'Paysandu',20258:'Rio Branco',20782:'Águia de Marabá',21725:'Luverdense',21745:'Araguaína'},
@@ -78,14 +78,14 @@ def verify_groups(records,text,groups,origin):
 def reconcile(rec,cat,sources,origin_raw,dest_raw,c2012):
  origin=archive('rsssf-serie-c-2011-original',origin_raw).split('FIRST STAGE:',1)[1].split('SECOND STAGE:',1)[0]
  dest=archive('rsssf-serie-d-2012-original',dest_raw).split('SECOND STAGE:',1)[0]
- require(set(rec['sources'])=={'origin_rec','cbf_sanction_statement','cbf_rio_branco_statement','bola_origin','bola_destination','araguaina_identity','marilia_identity'} and all(exact_source(x) for x in rec['sources'].values()),'Fonte primária ausente')
+ require(set(rec['sources'])=={'origin_rec','destination_rec','cbf_sanction_statement','cbf_rio_branco_statement','bola_origin','bola_destination','araguaina_identity','marilia_identity'} and all(exact_source(x) for x in rec['sources'].values()),'Fonte primária ausente')
  require(rec['origin_rule']=={'article':16,'page':7,'groups':'ABCD','per_group':1,'tiebreak_article':12,'tiebreak_page':6,'criteria':['wins','goal_difference','goals_for'],'visual_review':True},'REC divergente')
  require(rec['official_disciplinary']=={'authority':'STJD','cbf_statement_date':'2012-06-15','club_id':20090,'points':-6,'reversed_interim_inclusion':True} and 'Brasil had 6 points deducted' in origin,'Sanção administrativa divergente')
  x=rec['rio_branco_context'];require(x=={'cbf_statement_date':'2012-06-28','club_id':20258,'maintained_c2012_at_statement':True,'effective_matches_c2012':0,'later_treze_observed':True,'no_d2012_participation':True,'not_counted_as_sporting_descent':True},'Contexto Rio Branco divergente')
  effective,_=c2012_facts(c2012)
  require(all(20258 not in (z['mandante'][0],z['visitante'][0]) for z in effective) and not re.search(r'^\s*Rio Branco\s',dest,re.M),'Rio Branco não deve ser confundido com descenso efetivo')
  require(c2012['replacement']['mandante'][0]==21788 and c2012['replacement']['visitante'][0]==20071 and c2012['missing_cbf']['mandante'][0]==21796,'Exceção C2012 não preservada')
- ann=rec['destination_annex_cached'];require(ann['date']=='2012-06-01' and ann['revision']==5 and ann['pages']==[11,12] and ann['raw_status']=='direct unavailable, web indexed extraction only; no raw hash' and ann['rows']==[[19,'PB','Campinense','Campinense Clube'],[31,'RS','Brasil','Grêmio Esportivo Brasil'],[37,'SP','Marília','Marília Atlético Clube'],[40,'TO','Araguaína','Araguaína Futebol e Regatas']],'Anexo indexado divergente')
+ ann=rec['destination_annex'];require(ann['date']=='2012-06-01' and ann['revision']==5 and ann['pages']==[11,12] and ann['visual_review'] is True and ann['origin']=='Série C/2011' and ann['url']==rec['sources']['destination_rec']['url'] and ann['rows']==[[19,'PB','Campinense','Campinense Clube'],[31,'RS','Brasil','Grêmio Esportivo Brasil'],[37,'SP','Marília','Marília Atlético Clube'],[40,'TO','Araguaína','Araguaína Futebol e Regatas']],'Anexo nominal original divergente')
  for cid,it in rec['identity'].items():
   c=cat.get(cid,{});sid='identidade-descenso-c2011-'+cid
   require((c.get('official_name'),c.get('state'),c.get('city'))==(it['name'],it['state'],it['city']) and sid in c.get('identity_source_ids',[]) and sources.get(sid)==rec['sources'][cid.split('_')[0]+'_identity']['url'],'Identidade oficial divergente')

@@ -28,6 +28,10 @@
     "marilia_identity": {
       "url": "https://www.cbf.com.br/a-cbf/drt/clubes-formadores",
       "sha256": "b414b21f84c8524a791c242ca7e99371a03bff95dee37e6b8092a9edf4dcaf2f"
+    },
+    "destination_rec": {
+      "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried_2012.pdf",
+      "sha256": "ba534a123ae76e5f9d264a9458e0de144e0ecb1ebf21d0b57ae7647dce946c61"
     }
   },
   "origin_rule": {
@@ -3264,42 +3268,6 @@
     "no_d2012_participation": true,
     "not_counted_as_sporting_descent": true
   },
-  "destination_annex_cached": {
-    "url": "https://www.campeoesdofutebol.com.br/anexos/regulamento_seried_2012.pdf",
-    "date": "2012-06-01",
-    "revision": 5,
-    "pages": [
-      11,
-      12
-    ],
-    "raw_status": "direct unavailable, web indexed extraction only; no raw hash",
-    "rows": [
-      [
-        19,
-        "PB",
-        "Campinense",
-        "Campinense Clube"
-      ],
-      [
-        31,
-        "RS",
-        "Brasil",
-        "Grêmio Esportivo Brasil"
-      ],
-      [
-        37,
-        "SP",
-        "Marília",
-        "Marília Atlético Clube"
-      ],
-      [
-        40,
-        "TO",
-        "Araguaína",
-        "Araguaína Futebol e Regatas"
-      ]
-    ]
-  },
   "identity": {
     "araguaina_to": {
       "name": "Araguaína Futebol e Regatas",
@@ -3406,5 +3374,42 @@
     "joinville_rsssf_table_gf": 16,
     "cbf_and_rsssf_all_scores_agree": true,
     "affects_descent": false
+  },
+  "destination_annex": {
+    "url": "https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried_2012.pdf",
+    "date": "2012-06-01",
+    "revision": 5,
+    "pages": [
+      11,
+      12
+    ],
+    "rows": [
+      [
+        19,
+        "PB",
+        "Campinense",
+        "Campinense Clube"
+      ],
+      [
+        31,
+        "RS",
+        "Brasil",
+        "Grêmio Esportivo Brasil"
+      ],
+      [
+        37,
+        "SP",
+        "Marília",
+        "Marília Atlético Clube"
+      ],
+      [
+        40,
+        "TO",
+        "Araguaína",
+        "Araguaína Futebol e Regatas"
+      ]
+    ],
+    "visual_review": true,
+    "origin": "Série C/2011"
   }
 }

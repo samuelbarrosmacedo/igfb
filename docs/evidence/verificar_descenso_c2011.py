@@ -1,6 +1,6 @@
 from pathlib import Path
 from hashlib import sha256
-import json,html,re
+import json,html,re,subprocess
 from html.parser import HTMLParser
 class Text(HTMLParser):
  def __init__(self):super().__init__();self.data=[]
@@ -16,6 +16,7 @@ sources={
  'bola_destination':source('bola-d2012.html','https://www.bolanaarea.com/serie_d_2012.htm'),
  'araguaina_identity':source('cbf-araguaina-2026.html','https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2026/araguaina-futebol-e-regatas-x-nacional/834889'),
  'marilia_identity':source('cbf-marilia-formador.html','https://www.cbf.com.br/a-cbf/drt/clubes-formadores'),
+ 'destination_rec':source('rec-d2012-restored.pdf','https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried_2012.pdf'),
 }
 assert 'perda de seis pontos' in text('ferj-cbf-brasil2012.html')
 assert 'manutenção do Rio Branco F.C. na Série' in text('ferj-rio-branco2012.html')
@@ -27,7 +28,6 @@ data={'scope':'C2011 -> D2012 documentary internal only','sources':sources,
 'origin_matches':o,'destination_matches':d,
 'official_disciplinary':{'authority':'STJD','cbf_statement_date':'2012-06-15','club_id':20090,'points':-6,'reversed_interim_inclusion':True},
 'rio_branco_context':{'cbf_statement_date':'2012-06-28','club_id':20258,'maintained_c2012_at_statement':True,'effective_matches_c2012':0,'later_treze_observed':True,'no_d2012_participation':True,'not_counted_as_sporting_descent':True},
-'destination_annex_cached':{'url':'https://www.campeoesdofutebol.com.br/anexos/regulamento_seried_2012.pdf','date':'2012-06-01','revision':5,'pages':[11,12],'raw_status':'direct unavailable, web indexed extraction only; no raw hash','rows':[[19,'PB','Campinense','Campinense Clube'],[31,'RS','Brasil','Grêmio Esportivo Brasil'],[37,'SP','Marília','Marília Atlético Clube'],[40,'TO','Araguaína','Araguaína Futebol e Regatas']]},
 'identity':{'araguaina_to':{'name':'Araguaína Futebol e Regatas','state':'TO','city':'Araguaína','cbf_id':21745},'marilia_sp':{'name':'Marília Atlético Clube','state':'SP','city':'Marília','cbf_id':20383}},
 'secondary_origin':{},'secondary_destination':{}}
 for label,uf,cid,pos,dp in [('Araguaína','TO','araguaina_to',20,40),('Campinense','PB','campinense_pb',17,7),('Marília','SP','marilia_sp',18,31),('Brasil','RS','brasil_pelotas',19,25)]:
@@ -37,5 +37,11 @@ for label,uf,cid,pos,dp in [('Araguaína','TO','araguaina_to',20,40),('Campinens
   assert m,(k,label)
   data[k][cid]=[p,*list(map(int,m.groups()))[:7]]
 data['origin_table_discrepancy']={'group': 'D', 'chapecoense_cbf_ga': 7, 'chapecoense_rsssf_table_ga': 6, 'joinville_cbf_gf': 17, 'joinville_rsssf_table_gf': 16, 'cbf_and_rsssf_all_scores_agree': True, 'affects_descent': False}
+t=subprocess.check_output(['pdftotext','-f','11','-l','12','-layout','rec-d2012-restored.pdf','-'],text=True)
+rows=[]
+for n,uf,label,name in re.findall(r'^\s*(\d+)\.\s+([A-Z]{2})\s+(.*?)\s{2,}(.*?)\s{2,}Série C/2011\s*$',t,re.M):
+ rows.append([int(n),uf,label.strip(),name.strip()])
+assert rows==[[19,'PB','Campinense','Campinense Clube'],[31,'RS','Brasil','Grêmio Esportivo Brasil'],[37,'SP','Marília','Marília Atlético Clube'],[40,'TO','Araguaína','Araguaína Futebol e Regatas']]
+data['destination_annex']={'url':sources['destination_rec']['url'],'date':'2012-06-01','revision':5,'pages':[11,12],'rows':rows,'visual_review':True,'origin':'Série C/2011'}
 Path('cbf-descenso-c2011-recibo.bin').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 print('80/80 + 80/80 CBF factual records; receipt prepared',sha256(Path('cbf-descenso-c2011-recibo.bin').read_bytes()).hexdigest())

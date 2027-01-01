@@ -30,8 +30,8 @@ class C2011Acceptance(unittest.TestCase):
  def test_identity_not_homonymous(self):
   c=copy.deepcopy(self.cat);c['marilia_sp']['state']='MG'
   with self.assertRaises(ValueError):self.check(c=c)
- def test_annex_no_fake_hash(self):
-  r=copy.deepcopy(self.rec);r['destination_annex_cached']['raw_status']='downloaded'
+ def test_annex_visual_review_required(self):
+  r=copy.deepcopy(self.rec);r['destination_annex']['visual_review']=False
   with self.assertRaises(ValueError):self.check(r)
  def test_public_stays_unranked(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertEqual(p['ranking.json']['ranking'],[]);self.assertFalse(p['ranking.json']['publication_authorized'])
