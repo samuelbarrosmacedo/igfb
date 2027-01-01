@@ -1,0 +1,684 @@
+{
+  "status": "documentation_only",
+  "source_sha256": {
+    "b1991": "89cddbf9862db22db036c73cfb487b04ffa85cbdd0e6a67c8e748124adb4b87a",
+    "b1992": "f13df70788adccad9ed9819cea798e9c4e08bd066d404e6bbcf90928b16aae03",
+    "c1992": "0d17581f9f1a431cbd693ade8dfe16a913943b9d2ab0cf7b90c4b75d7a7ce5a4"
+  },
+  "first_phase_matches": 448,
+  "points_per_win": 2,
+  "groups": {
+    "1": {
+      "campaigns": {
+        "Sampaio Corrêa": [
+          23,
+          14,
+          11,
+          1,
+          2,
+          18,
+          6
+        ],
+        "Paysandu": [
+          23,
+          14,
+          10,
+          3,
+          1,
+          27,
+          8
+        ],
+        "Remo": [
+          19,
+          14,
+          8,
+          3,
+          3,
+          18,
+          7
+        ],
+        "Tuna Luso": [
+          16,
+          14,
+          6,
+          4,
+          4,
+          13,
+          12
+        ],
+        "Maranhão": [
+          9,
+          14,
+          4,
+          1,
+          9,
+          15,
+          20
+        ],
+        "Rio Branco-AC": [
+          8,
+          14,
+          1,
+          6,
+          7,
+          7,
+          19
+        ],
+        "Rio Negro": [
+          7,
+          14,
+          2,
+          3,
+          9,
+          11,
+          21
+        ],
+        "Independência": [
+          7,
+          14,
+          1,
+          5,
+          8,
+          6,
+          22
+        ]
+      },
+      "qualified": [
+        "Sampaio Corrêa",
+        "Paysandu"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "2": {
+      "campaigns": {
+        "Ceará": [
+          19,
+          14,
+          6,
+          7,
+          1,
+          14,
+          4
+        ],
+        "ABC": [
+          18,
+          14,
+          4,
+          10,
+          0,
+          20,
+          10
+        ],
+        "Fortaleza": [
+          17,
+          14,
+          5,
+          7,
+          2,
+          17,
+          11
+        ],
+        "América-RN": [
+          15,
+          14,
+          4,
+          7,
+          3,
+          16,
+          17
+        ],
+        "Auto Esporte-PI": [
+          14,
+          14,
+          7,
+          0,
+          7,
+          18,
+          19
+        ],
+        "Ferroviário-CE": [
+          12,
+          14,
+          3,
+          6,
+          5,
+          10,
+          11
+        ],
+        "Parnaíba": [
+          9,
+          14,
+          2,
+          5,
+          7,
+          13,
+          28
+        ],
+        "Moto Club": [
+          8,
+          14,
+          2,
+          4,
+          8,
+          15,
+          23
+        ]
+      },
+      "qualified": [
+        "Ceará",
+        "ABC"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "3": {
+      "campaigns": {
+        "Santa Cruz": [
+          21,
+          14,
+          8,
+          5,
+          1,
+          22,
+          6
+        ],
+        "CSA": [
+          17,
+          14,
+          6,
+          5,
+          3,
+          13,
+          8
+        ],
+        "Central": [
+          16,
+          14,
+          4,
+          8,
+          2,
+          10,
+          7
+        ],
+        "Auto Esporte-PB": [
+          14,
+          14,
+          3,
+          8,
+          3,
+          13,
+          11
+        ],
+        "Estudantes": [
+          13,
+          14,
+          4,
+          5,
+          5,
+          11,
+          16
+        ],
+        "Treze": [
+          12,
+          14,
+          3,
+          6,
+          5,
+          10,
+          12
+        ],
+        "CRB": [
+          11,
+          14,
+          2,
+          7,
+          5,
+          10,
+          20
+        ],
+        "América-PE": [
+          8,
+          14,
+          1,
+          6,
+          7,
+          4,
+          13
+        ]
+      },
+      "qualified": [
+        "Santa Cruz",
+        "CSA"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "4": {
+      "campaigns": {
+        "Americano": [
+          19,
+          14,
+          8,
+          3,
+          3,
+          17,
+          9
+        ],
+        "Desportiva": [
+          19,
+          14,
+          8,
+          3,
+          3,
+          21,
+          20
+        ],
+        "Itaperuna": [
+          14,
+          14,
+          6,
+          2,
+          6,
+          14,
+          13
+        ],
+        "Catuense": [
+          14,
+          14,
+          5,
+          4,
+          5,
+          18,
+          14
+        ],
+        "Colatina": [
+          14,
+          14,
+          5,
+          4,
+          5,
+          17,
+          19
+        ],
+        "América-RJ": [
+          11,
+          14,
+          3,
+          5,
+          6,
+          13,
+          15
+        ],
+        "Fluminense-BA": [
+          11,
+          14,
+          3,
+          5,
+          6,
+          14,
+          20
+        ],
+        "Confiança": [
+          10,
+          14,
+          2,
+          6,
+          6,
+          11,
+          15
+        ]
+      },
+      "qualified": [
+        "Americano",
+        "Desportiva"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "5": {
+      "campaigns": {
+        "Novorizontino": [
+          19,
+          14,
+          7,
+          5,
+          2,
+          26,
+          12
+        ],
+        "Guarani": [
+          18,
+          14,
+          6,
+          6,
+          2,
+          19,
+          11
+        ],
+        "Anapolina": [
+          17,
+          14,
+          5,
+          7,
+          2,
+          17,
+          16
+        ],
+        "Goiânia": [
+          13,
+          14,
+          3,
+          7,
+          4,
+          20,
+          20
+        ],
+        "Gama": [
+          12,
+          14,
+          4,
+          4,
+          6,
+          18,
+          20
+        ],
+        "Taguatinga": [
+          12,
+          14,
+          4,
+          4,
+          6,
+          14,
+          22
+        ],
+        "Atlético-GO": [
+          12,
+          14,
+          3,
+          6,
+          5,
+          12,
+          16
+        ],
+        "Vila Nova": [
+          9,
+          14,
+          1,
+          7,
+          6,
+          6,
+          15
+        ]
+      },
+      "qualified": [
+        "Novorizontino",
+        "Guarani"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "6": {
+      "campaigns": {
+        "Botafogo-SP": [
+          21,
+          14,
+          8,
+          5,
+          1,
+          18,
+          6
+        ],
+        "Noroeste": [
+          18,
+          14,
+          8,
+          2,
+          4,
+          23,
+          15
+        ],
+        "Ponte Preta": [
+          16,
+          14,
+          5,
+          6,
+          3,
+          13,
+          8
+        ],
+        "América-MG": [
+          13,
+          14,
+          3,
+          7,
+          4,
+          14,
+          16
+        ],
+        "Internacional-SP": [
+          13,
+          14,
+          3,
+          7,
+          4,
+          12,
+          15
+        ],
+        "XV de Piracicaba": [
+          11,
+          14,
+          3,
+          5,
+          6,
+          10,
+          17
+        ],
+        "Esportivo-MG": [
+          11,
+          14,
+          2,
+          7,
+          5,
+          6,
+          11
+        ],
+        "Rio Branco-MG": [
+          9,
+          14,
+          2,
+          5,
+          7,
+          10,
+          18
+        ]
+      },
+      "qualified": [
+        "Botafogo-SP",
+        "Noroeste"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "7": {
+      "campaigns": {
+        "Londrina": [
+          21,
+          14,
+          8,
+          5,
+          1,
+          26,
+          14
+        ],
+        "Bangu": [
+          17,
+          14,
+          6,
+          5,
+          3,
+          13,
+          9
+        ],
+        "Juventus-SP": [
+          17,
+          14,
+          4,
+          9,
+          1,
+          14,
+          12
+        ],
+        "Operário-PR": [
+          14,
+          14,
+          5,
+          4,
+          5,
+          21,
+          18
+        ],
+        "Campo Grande": [
+          14,
+          14,
+          4,
+          6,
+          4,
+          14,
+          14
+        ],
+        "Grêmio Maringá": [
+          14,
+          14,
+          3,
+          8,
+          3,
+          14,
+          14
+        ],
+        "São José-SP": [
+          8,
+          14,
+          2,
+          4,
+          8,
+          12,
+          23
+        ],
+        "Ubiratan": [
+          7,
+          14,
+          1,
+          5,
+          8,
+          12,
+          22
+        ]
+      },
+      "qualified": [
+        "Londrina",
+        "Bangu"
+      ],
+      "explicit_relegation_labels": []
+    },
+    "8": {
+      "campaigns": {
+        "Coritiba": [
+          18,
+          14,
+          7,
+          4,
+          3,
+          23,
+          12
+        ],
+        "Paraná": [
+          17,
+          14,
+          6,
+          5,
+          3,
+          15,
+          7
+        ],
+        "Joinville": [
+          16,
+          14,
+          5,
+          6,
+          3,
+          16,
+          15
+        ],
+        "Figueirense": [
+          14,
+          14,
+          3,
+          8,
+          3,
+          8,
+          10
+        ],
+        "Criciúma": [
+          13,
+          14,
+          5,
+          3,
+          6,
+          22,
+          16
+        ],
+        "Caxias": [
+          13,
+          14,
+          4,
+          5,
+          5,
+          14,
+          19
+        ],
+        "Juventude": [
+          13,
+          14,
+          4,
+          5,
+          5,
+          10,
+          15
+        ],
+        "Blumenau": [
+          8,
+          14,
+          1,
+          6,
+          7,
+          8,
+          22
+        ]
+      },
+      "qualified": [
+        "Coritiba",
+        "Paraná"
+      ],
+      "explicit_relegation_labels": []
+    }
+  },
+  "differences": [],
+  "canonical_results": [],
+  "context": {
+    "announced_b1992_places": {
+      "from_a1991": 2,
+      "from_b1991": 22,
+      "federation_indications": 8
+    },
+    "sampaio_corrêa": {
+      "b1991_group": 1,
+      "b1991_position": 1,
+      "b1992_withdrawal_reported": true,
+      "c1992_fixture": "Sampaio Corrêa 1-1 Izabelense"
+    },
+    "ordinary_descent_inferred": false
+  },
+  "sources": {
+    "b1991": "https://www.rsssfbrasil.com/tablesae/br1991l2.htm",
+    "b1992": "https://www.rsssfbrasil.com/tablesae/br1992l2.htm",
+    "c1992": "https://www.rsssfbrasil.com/tablesae/br1992l3.htm",
+    "context": "https://www.bolanaarea.com/serie_b_1991.htm",
+    "contemporary_format": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1991/01/DIARIO_DA_MANHA_1991_01_27.pdf#page=10",
+    "contemporary_reorganization": "https://acervohistorico.campolargo.pr.gov.br/Folha%20de%20Campo%20Largo/1992/Folha%20de%20Campo%20Largo%20-%20Janeiro%20%C3%A0%20Dezembro%201992/Folha%20de%20Campo%20Largo%20-%20Janeiro%20%C3%A0%20Dezembro%201992%20-%20001%20a%20100_Part37.pdf#page=1"
+  }
+}

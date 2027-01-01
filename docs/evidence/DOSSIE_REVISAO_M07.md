@@ -470,6 +470,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 
 **Aceite interno posterior — Série B 2006:** [quatro descensos](ACEITE_DESCENSOS_B_C_2006.md) reconstituídos de 380 partidas, fonte institucional FGF e 48 de destino. Ofício CBF DT-0475/06 e referência FIFA 050548 visualmente conferidos, com desconto de três pontos do Guarani e data impressa divergente preservada. Ituano–Vila Nova, rodada 22, placar 1–1 corroborado; original RSSSF preservado. São Raimundo-AM identificado separadamente de PA e RR; não publicar pontuação.
 
+**Contexto documental — Série B 1991/1992:** [reorganização e indicações](CONTEXTO_SERIE_B_1991_1992.md), 448 jogos, 64 campanhas exatas e 16 classificados. Sampaio Corrêa: liderança de grupo, desistência do segundo nível e participação no terceiro nível de 1992; não inferir descenso. Sem novo resultado.
+
 **Contexto documental — Série B 1992/1993:** [sem descenso efetivo](CONTEXTO_SERIE_B_1992_1993.md), ausência de divisão de destino; 224 jogos da primeira fase e uma divergência de gols em Itaperuna, sem efeito na conclusão. Seletiva para B1994 não equivale a divisão em 1993. Sem novos resultados.
 
 **Aceite interno posterior — Série B 1994:** [dois descensos](ACEITE_DESCENSOS_B_C_1994.md), Fortaleza e Tiradentes-DF. Ambos presentes na C1995; regra de dois pontos por vitória na origem.
