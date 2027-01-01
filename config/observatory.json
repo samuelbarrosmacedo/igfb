@@ -1486,6 +1486,19 @@
       "identity_source_ids": [
         "identidade-descenso-c2013-rio_branco_ac"
       ]
+    },
+    {
+      "id": "crb",
+      "name": "CRB",
+      "official_name": "Clube de Regatas Brasil",
+      "abbreviation": null,
+      "state": "AL",
+      "city": "Maceió",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2012-crb"
+      ]
     }
   ],
   "competitions": [
@@ -2511,6 +2524,13 @@
       "publisher": "FFAC",
       "note": "Identidade corroborada pelo Anexo A do REC D2014; não funde homônimos nem homologa participações ou pontos públicos.",
       "checked_on": "2027-01-01"
+    },
+    {
+      "id": "identidade-descenso-b2012-crb",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/crb-celebra-112-anos-de-fundacao",
+      "publisher": "CBF",
+      "checked_on": "2027-01-01",
+      "note": "Identidade de CRB no Anexo A C2013 e origem B2012; sem homologar presenças antigas, escudo ou pontuação."
     }
   ],
   "records": [
