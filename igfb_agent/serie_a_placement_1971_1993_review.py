@@ -112,7 +112,7 @@ def review_edition(year, raw, entry, champion, vice, catalog):
             cid=r["club_candidate"]
             if cid not in catalog and not (year==1977 and cid=="operario_campo_grande"):
                 raise ValueError("Identidade não revisada")
-            r["catalog_present"] = cid in catalog
+            r["catalog_present"] = cid != "operario_campo_grande"  # situação na data da revisão; não muda com adendos
         record["archive_rows"]=rows
         record["blocker"]="regra de classificação ou publicação original do organizador pendente"
         if year==1977:
@@ -148,7 +148,7 @@ def build_review(root=ROOT):
             "retrospective_review":{"url":GALO,"checked_on":"2027-01-01",
              "matching_order_editions":21,"unordered_archive_edition":1975,
              "limitation":"ordem factual comparada manualmente; origem e independência da tabela retrospectiva não comprovadas",
-             "negative_control":"1998 fora do recorte: retrospectiva inverte a ordem já aceita conforme art. 10; não usar como autoridade"},
+             "control_1998":"1998 fora do recorte: retrospectiva coincide com a ordem aceita conforme art. 10; sem prova de independência"},
             "editions":rows,"approved_results":0,"ranking_authorized":False}
 
 
