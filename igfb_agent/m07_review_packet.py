@@ -399,6 +399,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 
 **Aceite interno posterior — Série B 1998:** [seis descensos](ACEITE_DESCENSOS_B_C_1998.md), 120 partidas de origem e 120 de destino. UOL e Folha confirmam os seis clubes; quatro divergências GF/GA no destino não mudam presença nem descenso. Juventus-SP cadastrado sem pontos/escudo.
 
+**Contexto documental — Série B 1999/2000:** [módulos excepcionais](CONTEXTO_SERIE_B_1999_2000.md). 231 pares, 22 campanhas exatas; cinco dos seis marcados em 1999 jogaram no Amarelo e Tuna Luso no Verde. Nenhuma equivalência ordinária inferida e nenhum novo resultado.
+
 **Aceite interno posterior — Série B 2001:** [seis descensos](ACEITE_DESCENSOS_B_C_2001.md), quatro diretos e dois em repescagem. 364 partidas de grupos, quatro jogos de repescagem, 62 partidas de destino/contexto. Desportiva desistente, Serra sem presença em 2002. Sem equiparar módulos de 2000 ou inferir participação.
 
 **Aceite interno posterior — Série B 2002:** [seis descensos esportivos](ACEITE_DESCENSOS_B_C_2002.md) reconstruídos em 325 partidas e 42 de destino. Náutico e Americano iguais em pontos e vitórias, saldo +3 contra −2. Malutrom desistente anterior ao início, Guarany substituto; não inferir sétimo descenso. Duas fichas sem pontos/escudo.
