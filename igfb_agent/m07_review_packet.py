@@ -388,6 +388,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 **Aceite interno posterior — Série B 2007:** [quatro descensos](ACEITE_DESCENSOS_B_C_2007.md) reproduzidos a partir de 380 partidas, corroboração institucional FGF e 48 partidas em quatro grupos efetivos da Série C 2008. Marília teve seis pontos descontados; tabela impressa RSSSF do Ituano registra 20 derrotas, enquanto os placares geram 21, sem mudança de pontos ou corte. Sem original REC, sem novo ranking e sem confundir C2008 com a C2009.
 
 **Aceite interno posterior — Série B 2006:** [quatro descensos](ACEITE_DESCENSOS_B_C_2006.md) reconstituídos de 380 partidas, fonte institucional FGF e 48 de destino. Ofício CBF DT-0475/06 e referência FIFA 050548 visualmente conferidos, com desconto de três pontos do Guarani e data impressa divergente preservada. Ituano–Vila Nova, rodada 22, placar 1–1 corroborado; original RSSSF preservado. São Raimundo-AM identificado separadamente de PA e RR; não publicar pontuação.
+
+**Aceite interno posterior — Série B 2005:** [seis descensos da primeira fase](ACEITE_DESCENSOS_B_C_2005.md), com 22 clubes em turno único, 231 partidas, 72 nos seis grupos de destino e confirmação nominal FGF/imprensa; empate Sport–Vitória a 27 pontos resolvido por 8 contra 7 vitórias. Associação histórica Anapolina não confundida com a SAF. Sem extrapolar formato, inferir elegibilidade ou publicar pontos.
 """
 
 

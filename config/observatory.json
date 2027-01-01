@@ -1629,6 +1629,32 @@
       "identity_source_ids": [
         "identidade-descenso-b2006-sao_raimundo_am"
       ]
+    },
+    {
+      "id": "anapolina_go_historico",
+      "name": "Anapolina (histórica)",
+      "official_name": "Associação Atlética Anapolina",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Anápolis",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2005-anapolina_go_historico"
+      ]
+    },
+    {
+      "id": "uniao_barbarense",
+      "name": "União Barbarense",
+      "official_name": "União Agrícola Barbarense Futebol Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Santa Bárbara d'Oeste",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "identidade-descenso-b2005-uniao_barbarense"
+      ]
     }
   ],
   "competitions": [
@@ -2731,6 +2757,20 @@
       "publisher": "Prefeitura de Manaus",
       "checked_on": "2027-01-01",
       "note": "Nome, sede Manaus e Série B 2000–2006 confirmados; entidade distinta de São Raimundo-PA e RR, sem brasão ou pontos."
+    },
+    {
+      "id": "identidade-descenso-b2005-anapolina_go_historico",
+      "url": "https://fgf.esp.br/pt/clubes/view.php?q=226",
+      "publisher": "Federação Goiana de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Registro federativo da associação inativa, distinta da Anapolina SAF (q=323). Vinculada ao descenso de 2005, sem presumir equivalência histórica global."
+    },
+    {
+      "id": "identidade-descenso-b2005-uniao_barbarense",
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/30576/30576_0.pdf#page=3",
+      "publisher": "Federação Paulista de Futebol",
+      "checked_on": "2027-01-01",
+      "note": "Nome e município no REC estadual; distinta de União São João de Araras. Sem pontos ou escudo."
     }
   ],
   "records": [

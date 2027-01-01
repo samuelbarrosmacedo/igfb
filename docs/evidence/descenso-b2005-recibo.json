@@ -1,0 +1,711 @@
+{
+  "scope": "factual_transition_first_stage_six_descents_not_modern_format",
+  "origin_rec_original_recovered": false,
+  "destination_rec_original_recovered": false,
+  "sources": {
+    "fgf": {
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=23609",
+      "sha256": "2190d72e80eec5b9729d88b0296ea4575583f3df9dc57a064fec0c7b799ce52a",
+      "publisher": "Federação Goiana de Futebol",
+      "confirmed_descents": [
+        "vitoria",
+        "bahia",
+        "anapolina_go_historico",
+        "uniao_barbarense",
+        "criciuma",
+        "caxias"
+      ]
+    },
+    "rule": {
+      "url": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileiro/2005/serieb/regulamento.jhtm",
+      "sha256": "6c23ad2db5fd66d410cd435e5043e4f3571ae7928f8dc99b1182252b6f114b37",
+      "22_single_round": true,
+      "six_bottom_first_phase": true,
+      "not_original_rec": true
+    },
+    "press": {
+      "url": "https://www1.folha.uol.com.br/folha/esporte/ult92u93294.shtml",
+      "sha256": "ea4046943c7edbb671d7a00d0a89e42fac45c4cb63899eab21bf88bb9d50a0d0",
+      "confirmed_descents": [
+        "vitoria",
+        "bahia",
+        "anapolina_go_historico",
+        "uniao_barbarense",
+        "criciuma",
+        "caxias"
+      ]
+    },
+    "anapolina": {
+      "url": "https://fgf.esp.br/pt/clubes/view.php?q=226",
+      "sha256": "f6a3bf322a4465408b0890c5896decfe2b6b23a35af5703dd04b46a87f1a6c2b",
+      "name": "Associação Atlética Anapolina",
+      "city": "Anápolis",
+      "uf": "GO",
+      "historical_inactive_association_not_saf": true,
+      "saf_separate_url": "https://www.fgf.esp.br/pt/clubes/view.php?q=323",
+      "saf_separate_sha256": "6c8af1075445c2d5f9a7b38a59225ec21a7fa836dcfd79633d8fbdc26c457626"
+    },
+    "barbarense": {
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/30576/30576_0.pdf#page=3",
+      "publisher": "Federação Paulista de Futebol",
+      "method": "public indexed PDF; direct retrieval 403",
+      "name": "União Agrícola Barbarense Futebol Clube",
+      "city": "Santa Bárbara d'Oeste",
+      "uf": "SP",
+      "municipal_corroboration": "https://www.santabarbara.sp.gov.br/portal/leis_decretos/11980/",
+      "municipal_direct": "403; no raw hash"
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2005l2.htm",
+    "sha256": "f711c6eed4f252bcebbdf810d8696ee9daff44068c0cb876b53c59c6a43b1867",
+    "first_stage_matches": 231,
+    "rounds": 21,
+    "teams": 22,
+    "scoped_aliases": {
+      "Sport": "Sport Recife",
+      "São Raimundo": "São Raimundo-AM",
+      "União Barbarense": "União Agrícola Barbarense",
+      "Caxias": "Caxias-RS"
+    },
+    "table": [
+      {
+        "position": 1,
+        "name": "Santa Cruz",
+        "campaign": [
+          41,
+          21,
+          12,
+          5,
+          4,
+          32,
+          21
+        ]
+      },
+      {
+        "position": 2,
+        "name": "Marília",
+        "campaign": [
+          35,
+          21,
+          11,
+          2,
+          8,
+          38,
+          28
+        ]
+      },
+      {
+        "position": 3,
+        "name": "Guarani",
+        "campaign": [
+          35,
+          21,
+          10,
+          5,
+          6,
+          30,
+          23
+        ]
+      },
+      {
+        "position": 4,
+        "name": "Grêmio",
+        "campaign": [
+          35,
+          21,
+          9,
+          8,
+          4,
+          32,
+          26
+        ]
+      },
+      {
+        "position": 5,
+        "name": "Santo André",
+        "campaign": [
+          34,
+          21,
+          10,
+          4,
+          7,
+          34,
+          25
+        ]
+      },
+      {
+        "position": 6,
+        "name": "Portuguesa",
+        "campaign": [
+          34,
+          21,
+          10,
+          4,
+          7,
+          35,
+          27
+        ]
+      },
+      {
+        "position": 7,
+        "name": "Náutico",
+        "campaign": [
+          33,
+          21,
+          10,
+          3,
+          8,
+          35,
+          34
+        ]
+      },
+      {
+        "position": 8,
+        "name": "Avaí",
+        "campaign": [
+          32,
+          21,
+          10,
+          2,
+          9,
+          34,
+          28
+        ]
+      },
+      {
+        "position": 9,
+        "name": "Vila Nova",
+        "campaign": [
+          32,
+          21,
+          10,
+          2,
+          9,
+          28,
+          29
+        ]
+      },
+      {
+        "position": 10,
+        "name": "Ituano",
+        "campaign": [
+          31,
+          21,
+          9,
+          4,
+          8,
+          33,
+          26
+        ]
+      },
+      {
+        "position": 11,
+        "name": "Ceará",
+        "campaign": [
+          29,
+          21,
+          8,
+          5,
+          8,
+          27,
+          22
+        ]
+      },
+      {
+        "position": 12,
+        "name": "CRB",
+        "campaign": [
+          29,
+          21,
+          8,
+          5,
+          8,
+          28,
+          37
+        ]
+      },
+      {
+        "position": 13,
+        "name": "Gama",
+        "campaign": [
+          28,
+          21,
+          8,
+          4,
+          9,
+          28,
+          33
+        ]
+      },
+      {
+        "position": 14,
+        "name": "São Raimundo-AM",
+        "campaign": [
+          28,
+          21,
+          8,
+          4,
+          9,
+          22,
+          28
+        ]
+      },
+      {
+        "position": 15,
+        "name": "Paulista",
+        "campaign": [
+          28,
+          21,
+          7,
+          7,
+          7,
+          39,
+          35
+        ]
+      },
+      {
+        "position": 16,
+        "name": "Sport Recife",
+        "campaign": [
+          27,
+          21,
+          8,
+          3,
+          10,
+          29,
+          32
+        ]
+      },
+      {
+        "position": 17,
+        "name": "Vitória",
+        "campaign": [
+          27,
+          21,
+          7,
+          6,
+          8,
+          35,
+          35
+        ]
+      },
+      {
+        "position": 18,
+        "name": "Bahia",
+        "campaign": [
+          25,
+          21,
+          7,
+          4,
+          10,
+          28,
+          33
+        ]
+      },
+      {
+        "position": 19,
+        "name": "Anapolina",
+        "campaign": [
+          25,
+          21,
+          7,
+          4,
+          10,
+          25,
+          31
+        ]
+      },
+      {
+        "position": 20,
+        "name": "União Agrícola Barbarense",
+        "campaign": [
+          24,
+          21,
+          6,
+          6,
+          9,
+          20,
+          24
+        ]
+      },
+      {
+        "position": 21,
+        "name": "Criciúma",
+        "campaign": [
+          19,
+          21,
+          6,
+          1,
+          14,
+          24,
+          45
+        ]
+      },
+      {
+        "position": 22,
+        "name": "Caxias-RS",
+        "campaign": [
+          16,
+          21,
+          4,
+          4,
+          13,
+          19,
+          33
+        ]
+      }
+    ],
+    "printed_discrepancies": [],
+    "cut": {
+      "sport_recife_points_wins": [
+        27,
+        8
+      ],
+      "vitoria_points_wins": [
+        27,
+        7
+      ]
+    }
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2006l3.htm",
+    "sha256": "32ac5a8b10a041d1e5505643add459af38c4e0931ae55defe8056582cfa8c99a",
+    "selected_matches": 72,
+    "group_campaigns": {
+      "7": {
+        "Bahia": [
+          13,
+          6,
+          4,
+          1,
+          1,
+          12,
+          7
+        ],
+        "Colo-Colo": [
+          5,
+          6,
+          1,
+          2,
+          3,
+          8,
+          12
+        ],
+        "Confiança-SE": [
+          9,
+          6,
+          2,
+          3,
+          1,
+          8,
+          7
+        ],
+        "CSA": [
+          5,
+          6,
+          1,
+          2,
+          3,
+          8,
+          10
+        ]
+      },
+      "8": {
+        "Coruripe": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          9,
+          7
+        ],
+        "Ipitanga": [
+          4,
+          6,
+          1,
+          1,
+          4,
+          5,
+          11
+        ],
+        "Olímpico Pirambu": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          8,
+          9
+        ],
+        "Vitória-BA": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          11,
+          6
+        ]
+      },
+      "9": {
+        "Anapolina": [
+          10,
+          6,
+          2,
+          4,
+          0,
+          13,
+          6
+        ],
+        "Coxim": [
+          4,
+          6,
+          0,
+          4,
+          2,
+          4,
+          7
+        ],
+        "Jataiense": [
+          12,
+          6,
+          3,
+          3,
+          0,
+          12,
+          6
+        ],
+        "Luziânia": [
+          4,
+          6,
+          1,
+          1,
+          4,
+          5,
+          15
+        ]
+      },
+      "13": {
+        "Cabofriense": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          10,
+          6
+        ],
+        "Madureira": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          8,
+          7
+        ],
+        "Rio Branco-SP": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          13,
+          8
+        ],
+        "União Agrícola Barbarense": [
+          6,
+          6,
+          2,
+          0,
+          4,
+          5,
+          15
+        ]
+      },
+      "15": {
+        "Caxias-RS": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          8,
+          7
+        ],
+        "Joinville": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          8,
+          4
+        ],
+        "Rio Branco-PR": [
+          4,
+          6,
+          1,
+          1,
+          4,
+          3,
+          10
+        ],
+        "Ulbra-RS": [
+          10,
+          6,
+          2,
+          4,
+          0,
+          7,
+          5
+        ]
+      },
+      "16": {
+        "Brasil (Pelotas)": [
+          15,
+          6,
+          5,
+          0,
+          1,
+          10,
+          8
+        ],
+        "Criciúma": [
+          13,
+          6,
+          4,
+          1,
+          1,
+          20,
+          9
+        ],
+        "Marcílio Dias": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          7,
+          13
+        ],
+        "Novo Hamburgo": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          7,
+          14
+        ]
+      }
+    },
+    "scope": "six first-stage groups only; no C-to-D inference"
+  },
+  "accepted": [
+    {
+      "position": 17,
+      "name": "Vitória",
+      "uf": "BA",
+      "club_id": "vitoria",
+      "destination_name": "Vitória-BA",
+      "group": 8,
+      "destination_campaign": [
+        11,
+        6,
+        3,
+        2,
+        1,
+        11,
+        6
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Bahia",
+      "uf": "BA",
+      "club_id": "bahia",
+      "destination_name": "Bahia",
+      "group": 7,
+      "destination_campaign": [
+        13,
+        6,
+        4,
+        1,
+        1,
+        12,
+        7
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Anapolina",
+      "uf": "GO",
+      "club_id": "anapolina_go_historico",
+      "destination_name": "Anapolina",
+      "group": 9,
+      "destination_campaign": [
+        10,
+        6,
+        2,
+        4,
+        0,
+        13,
+        6
+      ]
+    },
+    {
+      "position": 20,
+      "name": "União Agrícola Barbarense",
+      "uf": "SP",
+      "club_id": "uniao_barbarense",
+      "destination_name": "União Agrícola Barbarense",
+      "group": 13,
+      "destination_campaign": [
+        6,
+        6,
+        2,
+        0,
+        4,
+        5,
+        15
+      ]
+    },
+    {
+      "position": 21,
+      "name": "Criciúma",
+      "uf": "SC",
+      "club_id": "criciuma",
+      "destination_name": "Criciúma",
+      "group": 16,
+      "destination_campaign": [
+        13,
+        6,
+        4,
+        1,
+        1,
+        20,
+        9
+      ]
+    },
+    {
+      "position": 22,
+      "name": "Caxias-RS",
+      "uf": "RS",
+      "club_id": "caxias",
+      "destination_name": "Caxias-RS",
+      "group": 15,
+      "destination_campaign": [
+        7,
+        6,
+        2,
+        1,
+        3,
+        8,
+        7
+      ]
+    }
+  ]
+}
