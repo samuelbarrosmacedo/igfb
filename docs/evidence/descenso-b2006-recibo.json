@@ -1,0 +1,628 @@
+{
+  "scope": "factual_transition_with_primary_sanction_not_complete_official_table",
+  "origin_rec_original_recovered": false,
+  "destination_rec_original_recovered": false,
+  "independent_official_match_collection": "not attempted after previous CBF access denial",
+  "sources": {
+    "fgf": {
+      "url": "https://fgf.esp.br/pt/noticias/view.php?q=14711",
+      "publisher": "Federação Goiana de Futebol",
+      "date": "2013-11-23",
+      "sha256": "24c03e93fef5a67970156c3d36ac5091cec4ef2891e24be3b2379c9cdc3686a8",
+      "confirmed_descents": [
+        "paysandu",
+        "guarani",
+        "sao_raimundo_am",
+        "vila_nova_go"
+      ]
+    },
+    "notice": {
+      "url": "https://www.jogosdoguarani.com/2006/determinafifa.tif.tiff",
+      "source_host": "Jogos do Guarani (historical scan, not a CBF endpoint)",
+      "sha256": "4a2afd610fc5d06ee2f011661e087e8295f738f5d40cd5d21f131f19a45b5a14",
+      "pages": 9,
+      "verification": "visual and OCR on pages 1 and 3; scan available by URL, not republished",
+      "cbf_letter": {
+        "page": 1,
+        "number": "DT-0475/06",
+        "date": "2006-08-07",
+        "recipient": "Federação Paulista de Futebol",
+        "competition": "Série B 2006",
+        "club": "Guarani FC",
+        "deduction": 3
+      },
+      "fifa_letter": {
+        "page": 3,
+        "ref": "050548",
+        "date_as_printed": "02/08/2005",
+        "fax_header_date": "06-08-02",
+        "decision_date": "2005-10-31",
+        "deduction": 3,
+        "date_inconsistency_preserved": true
+      }
+    },
+    "identity": {
+      "url": "https://www.manaus.am.gov.br/semcom/pesar-ivan-guimaraes/",
+      "publisher": "Prefeitura de Manaus",
+      "sha256": "87bd87d73720a1cc4e612fd70fd182cf9b11f02fbe9845d612827ffb85dd252b",
+      "club": "São Raimundo Esporte Clube",
+      "city": "Manaus",
+      "uf": "AM",
+      "series_b_2000_to_2006": true
+    },
+    "rule": {
+      "url": "https://esporteagil.com.br/public/conteudo/cbf_divulga_tabela_do_campeonato_brasileiro_da_serie_b_de_2006",
+      "sha256": "8b41e82bae4f2919d0222655e191063123dffe7c0047c8288d84d621a064e4f1",
+      "four_bottom": true,
+      "20_double_round_robin": true,
+      "not_original_rec": true
+    },
+    "press_final": {
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas/2006/11/25/ult59u107817.jhtm",
+      "sha256": "da8147bb57d576e878e3297f46a3fe0cb7d6458673c197b9521497a36661baa6",
+      "confirmed_guarani_vila_paysandu_and_crb_survival": true
+    },
+    "secondary_full_table": {
+      "url": "https://www.jogosdoguarani.com/2006/cbb06cla.html",
+      "sha256": "ea2f05f18aa3453ac2fbeb82651128bba5f212270ec536ec228142894fcaa031",
+      "guarani_penalty": 3,
+      "corrected_ituano_vila_campaigns": true
+    },
+    "correction_1": {
+      "url": "https://infobrasileirao.com.br/2006/serie-b/rodadas/22/",
+      "method": "web index; direct retrieval 403",
+      "round": 22,
+      "score": [
+        1,
+        1
+      ]
+    },
+    "correction_2": {
+      "url": "https://www.futebol80.com.br/links/times/vilanovago/vilanovagojg.htm",
+      "method": "web index; direct retrieval 406",
+      "date": "2006-09-09",
+      "score": [
+        1,
+        1
+      ]
+    },
+    "destination_penalty_context": {
+      "url": "https://www.reporternews.com.br/noticia/207077/STJD_volta_atras_e_retira_de_novo_12_pontos_do_Araguaina",
+      "method": "public web indexed account; no score outcome accepted",
+      "printed_araguaina_deduction": 12,
+      "reversal_then_suspensive_effect_reported": true
+    }
+  },
+  "origin": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2006l2.htm",
+    "sha256": "6e429840912478e677a072eecf64deb0aa673ed72549e5ae0a24394b0fbd614b",
+    "matches": 380,
+    "rounds": 38,
+    "scoped_aliases": {
+      "Atlético": "Atlético-MG",
+      "Sport": "Sport Recife",
+      "América": "América-RN",
+      "São Raimundo": "São Raimundo-AM"
+    },
+    "sanction": {
+      "club": "Guarani",
+      "in_field_points": 47,
+      "penalty": 3,
+      "official_points_reported": 44
+    },
+    "score_correction": {
+      "round": 22,
+      "home": "Ituano",
+      "away": "Vila Nova",
+      "printed": [
+        1,
+        0
+      ],
+      "corrected": [
+        1,
+        1
+      ],
+      "original_preserved": true,
+      "scorer_line_lists_both_goals": true
+    },
+    "table": [
+      {
+        "position": 1,
+        "name": "Atlético-MG",
+        "campaign": [
+          71,
+          38,
+          20,
+          11,
+          7,
+          70,
+          39
+        ]
+      },
+      {
+        "position": 2,
+        "name": "Sport Recife",
+        "campaign": [
+          64,
+          38,
+          18,
+          10,
+          10,
+          57,
+          36
+        ]
+      },
+      {
+        "position": 3,
+        "name": "Náutico",
+        "campaign": [
+          64,
+          38,
+          18,
+          10,
+          10,
+          64,
+          48
+        ]
+      },
+      {
+        "position": 4,
+        "name": "América-RN",
+        "campaign": [
+          61,
+          38,
+          19,
+          4,
+          15,
+          59,
+          51
+        ]
+      },
+      {
+        "position": 5,
+        "name": "Paulista",
+        "campaign": [
+          61,
+          38,
+          17,
+          10,
+          11,
+          72,
+          51
+        ]
+      },
+      {
+        "position": 6,
+        "name": "Coritiba",
+        "campaign": [
+          59,
+          38,
+          16,
+          11,
+          11,
+          64,
+          51
+        ]
+      },
+      {
+        "position": 7,
+        "name": "Santo André",
+        "campaign": [
+          56,
+          38,
+          14,
+          14,
+          10,
+          47,
+          45
+        ]
+      },
+      {
+        "position": 8,
+        "name": "Brasiliense",
+        "campaign": [
+          53,
+          38,
+          15,
+          8,
+          15,
+          66,
+          51
+        ]
+      },
+      {
+        "position": 9,
+        "name": "Marília",
+        "campaign": [
+          50,
+          38,
+          13,
+          11,
+          14,
+          58,
+          58
+        ]
+      },
+      {
+        "position": 10,
+        "name": "Ituano",
+        "campaign": [
+          50,
+          38,
+          12,
+          14,
+          12,
+          49,
+          48
+        ]
+      },
+      {
+        "position": 11,
+        "name": "Gama",
+        "campaign": [
+          48,
+          38,
+          14,
+          6,
+          18,
+          52,
+          62
+        ]
+      },
+      {
+        "position": 12,
+        "name": "Remo",
+        "campaign": [
+          46,
+          38,
+          13,
+          7,
+          18,
+          50,
+          60
+        ]
+      },
+      {
+        "position": 13,
+        "name": "Avaí",
+        "campaign": [
+          46,
+          38,
+          12,
+          10,
+          16,
+          36,
+          51
+        ]
+      },
+      {
+        "position": 14,
+        "name": "Portuguesa",
+        "campaign": [
+          45,
+          38,
+          11,
+          12,
+          15,
+          47,
+          58
+        ]
+      },
+      {
+        "position": 15,
+        "name": "Ceará",
+        "campaign": [
+          45,
+          38,
+          10,
+          15,
+          13,
+          47,
+          56
+        ]
+      },
+      {
+        "position": 16,
+        "name": "CRB",
+        "campaign": [
+          44,
+          38,
+          12,
+          8,
+          18,
+          61,
+          67
+        ]
+      },
+      {
+        "position": 17,
+        "name": "Paysandu",
+        "campaign": [
+          44,
+          38,
+          12,
+          8,
+          18,
+          51,
+          70
+        ]
+      },
+      {
+        "position": 18,
+        "name": "Guarani",
+        "campaign": [
+          44,
+          38,
+          11,
+          14,
+          13,
+          53,
+          61
+        ]
+      },
+      {
+        "position": 19,
+        "name": "São Raimundo-AM",
+        "campaign": [
+          43,
+          38,
+          11,
+          10,
+          17,
+          42,
+          59
+        ]
+      },
+      {
+        "position": 20,
+        "name": "Vila Nova",
+        "campaign": [
+          42,
+          38,
+          11,
+          9,
+          18,
+          45,
+          68
+        ]
+      }
+    ]
+  },
+  "destination": {
+    "url": "https://www.rsssfbrasil.com/tablesae/br2007l3.htm",
+    "sha256": "b8707818a71a1e926bf1ce7c6494f080787338ff95f53084f3d2c259ded056a9",
+    "selected_matches": 48,
+    "groups": {
+      "2": {
+        "Nacional-AM": [
+          11,
+          6,
+          3,
+          2,
+          1,
+          10,
+          6
+        ],
+        "Amapá": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          6,
+          8
+        ],
+        "São Raimundo-AM": [
+          5,
+          6,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "Tuna Luso": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          7,
+          7
+        ]
+      },
+      "3": {
+        "Ananindeua": [
+          9,
+          6,
+          2,
+          3,
+          1,
+          6,
+          6
+        ],
+        "Araguaína": [
+          -1,
+          6,
+          3,
+          2,
+          1,
+          8,
+          4
+        ],
+        "Imperatriz": [
+          10,
+          6,
+          2,
+          4,
+          0,
+          4,
+          2
+        ],
+        "Paysandu": [
+          1,
+          6,
+          0,
+          1,
+          5,
+          3,
+          9
+        ]
+      },
+      "10": {
+        "Vila Nova-GO": [
+          13,
+          6,
+          4,
+          1,
+          1,
+          12,
+          5
+        ],
+        "Jaciara": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          14,
+          9
+        ],
+        "Itumbiara": [
+          12,
+          6,
+          4,
+          0,
+          2,
+          11,
+          8
+        ],
+        "Esportivo Guará": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          3,
+          18
+        ]
+      },
+      "11": {
+        "América-RJ": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          10,
+          7
+        ],
+        "Jaguaré": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          12,
+          12
+        ],
+        "Guarani": [
+          10,
+          6,
+          3,
+          1,
+          2,
+          8,
+          7
+        ],
+        "Tupi": [
+          7,
+          6,
+          2,
+          1,
+          3,
+          8,
+          12
+        ]
+      }
+    },
+    "group3_printed_deduction_araguaina": 12,
+    "group3_printed_discrepancy": {
+      "club": "Ananindeua",
+      "goals_against_printed": 5,
+      "reconstructed": 6,
+      "not_decisive_for_b2006_transition": true
+    },
+    "scope": "four first-stage groups, participation only; no final C2007 placement or C-to-D outcome accepted"
+  },
+  "accepted": [
+    {
+      "position": 17,
+      "name": "Paysandu",
+      "uf": "PA",
+      "club_id": "paysandu",
+      "destination_name": "Paysandu",
+      "group": 3,
+      "destination_campaign": [
+        1,
+        6,
+        0,
+        1,
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Guarani",
+      "uf": "SP",
+      "club_id": "guarani",
+      "destination_name": "Guarani",
+      "group": 11,
+      "destination_campaign": [
+        10,
+        6,
+        3,
+        1,
+        2,
+        8,
+        7
+      ]
+    },
+    {
+      "position": 19,
+      "name": "São Raimundo-AM",
+      "uf": "AM",
+      "club_id": "sao_raimundo_am",
+      "destination_name": "São Raimundo-AM",
+      "group": 2,
+      "destination_campaign": [
+        5,
+        6,
+        1,
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Vila Nova",
+      "uf": "GO",
+      "club_id": "vila_nova_go",
+      "destination_name": "Vila Nova-GO",
+      "group": 10,
+      "destination_campaign": [
+        13,
+        6,
+        4,
+        1,
+        1,
+        12,
+        5
+      ]
+    }
+  ]
+}
