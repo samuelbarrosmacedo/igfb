@@ -1,0 +1,17 @@
+# Série C 2009 → D 2010 — primeiro descenso à quarta divisão, fato documentado
+
+| Grupo | Clube | PG, J, V, E, D, GP, GC (C2009) | D2010, PG/J |
+|---|---|---|---|
+| A | Sampaio Corrêa-MA | 9, 8, 2, 3, 3, 10, 11 | A3, 9/6 |
+| B | Confiança-SE | 6, 8, 2, 0, 6, 9, 18 | A4, 8/6 |
+| C | Mixto-MT | 7, 8, 2, 1, 5, 8, 19 | A2, 16/6 |
+| D | Marcílio Dias-SC | 3, 8, 1, 0, 7, 12, 19 | A10, 3/6 |
+
+- O original do REC C2009 não foi recuperado. [Gazeta do Povo de 18/03/2009](https://www.gazetadopovo.com.br/esportes/cbf-divulga-tabela-completa-e-regulamento-da-serie-c-2009-bhr5pw6t9e84amhnhs7ktwyfi/) registra a mudança do formato preliminar de dois grupos para quatro grupos de cinco, e critérios de desempate; [Zeca Soares de 29/06/2009](https://www.zecasoares.com/2009/06/29/o-que-diz-o-regulamento-da-serie-c/) reproduz a regra atribuída ao art. 20: queda do último de cada grupo. Isso não equivale a recuperar o original. A [FGF, 05/12/2008](https://www.fgf.esp.br/pt/noticias/view.php?q=9216) confirma as vinte participações nominais e UFs.
+- [REC CBF D2010](https://www.campeoesdofutebol.com.br/wp-content/uploads/2026/06/regulamento_seried2010.pdf), art. 2 p.2 rev.3 (17/06/2010), linhas 13, 17, 35, 36, art. 3(c) p.3 rev.2 (07/06/2010): distingue quatro descensos nominais C2009 de vagas estaduais ou desistências. Páginas visualmente conferidas. Aceite do fato de descenso, não do REC de origem.
+- **80/80 placares C2009**, confrontados com [RSSSF Brasil](https://rsssfbrasil.com/tablesae/br2009l3.htm); vinte campanhas reproduzidas. Confiança e CRB têm seis pontos e duas vitórias; saldo −9 e −4 decide. [Bola na Área](https://www.bolanaarea.com/serie_c_2009.htm) confirma os sete campos dos quatro candidatos. Fichas CBF 768676–768755.
+- Numeração CBF não é grupo inequívoco: nº 60, Marcílio Dias/Caxias, pertence ao D, não C; nº 79, Mixto/Guaratinguetá, ao C, não D. Rótulos CBF de rodada 6 nos jogos nº 6 (Paysandu/Rio Branco, 14/06) e nº 79 (26/07) são conciliados respectivamente à 3ª e 9ª do RSSSF, preservando os rótulos originais no recibo. Todas as 80 identidades e placares coincidem. ID 20803 aparece como Boa retrospectivamente; Ituiutaba usado apenas no recorte histórico, conforme [história institucional](https://boaesporte.com.br/institucional-boa/), sem alias global.
+- **48/48 placares efetivos dos quatro grupos de destino**, 24 partidas dos candidatos, conciliados com [RSSSF D2010](https://rsssfbrasil.com/tablesae/br2010l4.htm), [Bola A2/A3/A4](https://www.bolanaarea.com/serie_d_2010_fase1-a.htm) e [Bola A10](https://www.bolanaarea.com/serie_d_2010_fase1-b.htm). W.O. VEC/Nauás nº 23 é 3–0 adjudicado no arquivo e CBF. Flamengo-PI A3 tem três empates e 3 pontos pela reconstrução e Bola, mas RSSSF imprime 2; não foi encontrada explicação disciplinar, logo não se corrige a classificação oficial nem se atribui sanção. Nenhum candidato afetado.
+- Identidades: Mixto Esporte Clube de Cuiabá, MT, ID CBF 20064, [FMF Anexo A p.22 (26/11/2025)](https://www.fmfmt.com.br/assets/uploads/176461945683.pdf?v=17790363987#page=22), visualmente verificado. Clube Náutico Marcílio Dias de Itajaí, SC, ID CBF 20207, [FCF](https://fcf.com.br/marcilio-dias-celebra-aniversario-de-107-anos/). Reaproveitada chave histórica Mixto sem aceitar ocorrência de Série A. Sampaio e Confiança já catalogados.
+
+[Recibo factual com hashes](cbf-descenso-c2009-recibo.bin); cinco clubes por grupo de origem e quatro por grupo de destino, sem pontos novos, pesos ou ranking.
