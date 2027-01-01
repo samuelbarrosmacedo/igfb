@@ -389,6 +389,8 @@ ranking definitivo depende de aceite explícito adicional. Este relatório não 
 
 **Aceite interno posterior — Série B 2006:** [quatro descensos](ACEITE_DESCENSOS_B_C_2006.md) reconstituídos de 380 partidas, fonte institucional FGF e 48 de destino. Ofício CBF DT-0475/06 e referência FIFA 050548 visualmente conferidos, com desconto de três pontos do Guarani e data impressa divergente preservada. Ituano–Vila Nova, rodada 22, placar 1–1 corroborado; original RSSSF preservado. São Raimundo-AM identificado separadamente de PA e RR; não publicar pontuação.
 
+**Aceite interno posterior — Série B 2004:** [seis descensos](ACEITE_DESCENSOS_B_C_2004.md), 276 jogos de origem e 72 de destino, FGF e imprensa; Santo André 41 em campo menos 12, corte 27 contra 26, sem afirmar REC ou decisão STJD original. Continuidade esportiva do Londrina sem fusão jurídica.
+
 **Aceite interno posterior — Série B 2005:** [seis descensos da primeira fase](ACEITE_DESCENSOS_B_C_2005.md), com 22 clubes em turno único, 231 partidas, 72 nos seis grupos de destino e confirmação nominal FGF/imprensa; empate Sport–Vitória a 27 pontos resolvido por 8 contra 7 vitórias. Associação histórica Anapolina não confundida com a SAF. Sem extrapolar formato, inferir elegibilidade ou publicar pontos.
 """
 
