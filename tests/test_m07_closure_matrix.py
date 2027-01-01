@@ -16,7 +16,7 @@ class M07ClosureMatrixTests(unittest.TestCase):
                          {k: set(outcomes) for k,outcomes in WEIGHTS.items()})
         self.assertIn("54 vices, 46 terceiros/quartos recentes e 2 de 1998 com aceite interno", rows["brasileirao"]["state"])
         self.assertIn("8 edições no recorte", rows["supercopa"]["coverage"])
-        self.assertEqual("60 de 60 transições de 2011–2025 com aceite interno", rows["relegation_b_c"]["state"])
+        self.assertEqual("64 de 64 transições de 2010–2025 com aceite interno", rows["relegation_b_c"]["state"])
 
         self.assertEqual("61 de 61 transições de 2011–2025 com aceite interno", rows["relegation_c_d"]["state"])
 
