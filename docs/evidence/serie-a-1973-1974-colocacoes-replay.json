@@ -1,0 +1,1440 @@
+{
+  "statistics_order": [
+    "games",
+    "wins",
+    "draws",
+    "losses",
+    "gf",
+    "ga",
+    "points"
+  ],
+  "editions": [
+    {
+      "year": 1973,
+      "archive_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "scope": "candidate_only",
+      "records": [
+        {
+          "club": "cruzeiro",
+          "archive_position": 3,
+          "phases": [
+            {
+              "phase": "first_stage",
+              "archive_position": 2,
+              "matches": [
+                {
+                  "home": "Moto Clube",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "home": "Tiradentes",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "CEUB",
+                  "away": "Cruzeiro",
+                  "score": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "América-MG",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Figueirense",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Bahia",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Coritiba",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Guarani",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Fluminense",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Paysandu",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Nacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "home": "São Paulo",
+                  "away": "Cruzeiro",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "CRB",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "América-GB",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Botafogo",
+                  "away": "Cruzeiro",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Sport",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "home": "Fortaleza",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Corinthians",
+                  "score": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "statistics": [
+                19,
+                9,
+                7,
+                3,
+                21,
+                12,
+                25
+              ]
+            },
+            {
+              "phase": "second_stage",
+              "archive_position": 3,
+              "matches": [
+                {
+                  "home": "Cruzeiro",
+                  "away": "Atlético-MG",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Flamengo",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Olaria",
+                  "score": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "América-GB",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Vasco da Gama",
+                  "away": "Cruzeiro",
+                  "score": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "home": "América-MG",
+                  "away": "Cruzeiro",
+                  "score": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "home": "Figueirense",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Botafogo",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Fluminense",
+                  "score": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                9,
+                4,
+                3,
+                2,
+                13,
+                10,
+                11
+              ]
+            },
+            {
+              "phase": "second_phase",
+              "archive_position": 2,
+              "matches": [
+                {
+                  "home": "Cruzeiro",
+                  "away": "Fortaleza",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Goiás",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Santa Cruz",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Botafogo",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "Vitória",
+                  "score": [
+                    6,
+                    1
+                  ]
+                },
+                {
+                  "home": "Grêmio",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "São Paulo",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Guarani",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "statistics": [
+                9,
+                5,
+                4,
+                0,
+                13,
+                4,
+                14
+              ]
+            },
+            {
+              "phase": "final_group",
+              "archive_position": 3,
+              "matches": [
+                {
+                  "home": "Cruzeiro",
+                  "away": "Palmeiras",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Cruzeiro",
+                  "away": "São Paulo",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    0
+                  ]
+                }
+              ],
+              "statistics": [
+                3,
+                1,
+                0,
+                2,
+                1,
+                2,
+                2
+              ]
+            }
+          ],
+          "statistics": [
+            40,
+            19,
+            14,
+            7,
+            48,
+            28,
+            52
+          ]
+        },
+        {
+          "club": "internacional",
+          "archive_position": 4,
+          "phases": [
+            {
+              "phase": "first_stage",
+              "archive_position": 1,
+              "matches": [
+                {
+                  "home": "Paysandu",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Nacional",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Sport",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Bahia",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "CRB",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Botafogo",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Corinthians",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "América-GB",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Fortaleza",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "CEUB",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "América-MG",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Tiradentes",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Moto Clube",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "São Paulo",
+                  "score": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "home": "Figueirense",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Coritiba",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Guarani",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Fluminense",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                19,
+                10,
+                5,
+                4,
+                19,
+                11,
+                25
+              ]
+            },
+            {
+              "phase": "second_stage",
+              "archive_position": 7,
+              "matches": [
+                {
+                  "home": "Grêmio",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Palmeiras",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "São Paulo",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Coritiba",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Atlético-PR",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Guarani",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Portuguesa",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Corinthians",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "statistics": [
+                9,
+                2,
+                4,
+                3,
+                7,
+                9,
+                8
+              ]
+            },
+            {
+              "phase": "second_phase",
+              "archive_position": 2,
+              "matches": [
+                {
+                  "home": "Atlético-MG",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Vasco da Gama",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Palmeiras",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Tiradentes",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Ceará",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Coritiba",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "América-MG",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Bahia",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Corinthians",
+                  "score": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "statistics": [
+                9,
+                4,
+                4,
+                1,
+                8,
+                5,
+                12
+              ]
+            },
+            {
+              "phase": "final_group",
+              "archive_position": 4,
+              "matches": [
+                {
+                  "home": "São Paulo",
+                  "away": "Internacional",
+                  "score": [
+                    4,
+                    1
+                  ]
+                },
+                {
+                  "home": "Palmeiras",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    0
+                  ]
+                }
+              ],
+              "statistics": [
+                3,
+                1,
+                0,
+                2,
+                3,
+                6,
+                2
+              ]
+            }
+          ],
+          "statistics": [
+            40,
+            17,
+            13,
+            10,
+            37,
+            31,
+            47
+          ]
+        }
+      ],
+      "comparison": {
+        "final_points": [
+          2,
+          2
+        ],
+        "final_wins": [
+          1,
+          1
+        ],
+        "final_goal_difference": [
+          -1,
+          -3
+        ],
+        "all_points": [
+          52,
+          47
+        ],
+        "all_wins": [
+          19,
+          17
+        ],
+        "all_goal_difference": [
+          20,
+          6
+        ]
+      },
+      "organizer_placement_rule": "not_located"
+    },
+    {
+      "year": 1974,
+      "archive_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "scope": "candidate_only",
+      "records": [
+        {
+          "club": "santos",
+          "archive_position": 3,
+          "phases": [
+            {
+              "phase": "first_phase",
+              "archive_position": 5,
+              "matches": [
+                {
+                  "home": "Santos",
+                  "away": "Portuguesa",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "América-MG",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "CEUB",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "home": "Guarani",
+                  "away": "Santos",
+                  "score": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "home": "Náutico",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Sport",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Palmeiras",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    4
+                  ]
+                },
+                {
+                  "home": "Nacional",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Rio Negro",
+                  "score": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "home": "Goiás",
+                  "away": "Santos",
+                  "score": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "home": "Fortaleza",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Corinthians",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "CSA",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Ceará",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "São Paulo",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Operário/CG",
+                  "away": "Santos",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Atlético-MG",
+                  "away": "Santos",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Santa Cruz",
+                  "score": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                19,
+                8,
+                7,
+                4,
+                29,
+                17,
+                23
+              ]
+            },
+            {
+              "phase": "second_phase",
+              "archive_position": 1,
+              "matches": [
+                {
+                  "home": "América-GB",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Grêmio",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "Náutico",
+                  "away": "Santos",
+                  "score": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Fortaleza",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Coritiba",
+                  "score": [
+                    2,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                5,
+                4,
+                1,
+                0,
+                8,
+                2,
+                9
+              ]
+            },
+            {
+              "phase": "final_group",
+              "archive_position": 3,
+              "matches": [
+                {
+                  "home": "Vasco da Gama",
+                  "away": "Santos",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    3
+                  ]
+                }
+              ],
+              "statistics": [
+                3,
+                1,
+                0,
+                2,
+                4,
+                6,
+                2
+              ]
+            }
+          ],
+          "statistics": [
+            27,
+            13,
+            8,
+            6,
+            41,
+            25,
+            34
+          ]
+        },
+        {
+          "club": "internacional",
+          "archive_position": 4,
+          "phases": [
+            {
+              "phase": "first_phase",
+              "archive_position": 5,
+              "matches": [
+                {
+                  "home": "Atlético-PR",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Avaí",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Paysandu",
+                  "score": [
+                    5,
+                    1
+                  ]
+                },
+                {
+                  "home": "Itabaiana",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Grêmio",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Tiradentes",
+                  "score": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "home": "Sampaio Corrêa",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Flamengo",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Desportiva",
+                  "score": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "home": "Bahia",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "home": "Remo",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Vitória",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Botafogo",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "home": "América-GB",
+                  "away": "Internacional",
+                  "score": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Olaria",
+                  "score": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "home": "Coritiba",
+                  "away": "Internacional",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "América-RN",
+                  "score": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Fluminense",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Vasco da Gama",
+                  "away": "Internacional",
+                  "score": [
+                    3,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                19,
+                9,
+                6,
+                4,
+                30,
+                19,
+                24
+              ]
+            },
+            {
+              "phase": "second_phase",
+              "archive_position": 1,
+              "matches": [
+                {
+                  "home": "Internacional",
+                  "away": "Atlético-PR",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Fluminense",
+                  "score": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "home": "Internacional",
+                  "away": "Goiás",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Portuguesa",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "home": "São Paulo",
+                  "away": "Internacional",
+                  "score": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "statistics": [
+                5,
+                3,
+                2,
+                0,
+                6,
+                2,
+                8
+              ]
+            },
+            {
+              "phase": "final_group",
+              "archive_position": 4,
+              "matches": [
+                {
+                  "home": "Internacional",
+                  "away": "Cruzeiro",
+                  "score": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "home": "Santos",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "home": "Vasco da Gama",
+                  "away": "Internacional",
+                  "score": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "statistics": [
+                3,
+                0,
+                2,
+                1,
+                4,
+                5,
+                2
+              ]
+            }
+          ],
+          "statistics": [
+            27,
+            12,
+            10,
+            5,
+            40,
+            26,
+            34
+          ]
+        }
+      ],
+      "comparison": {
+        "final_points": [
+          2,
+          2
+        ],
+        "final_wins": [
+          1,
+          0
+        ],
+        "final_goal_difference": [
+          -2,
+          -1
+        ],
+        "all_points": [
+          34,
+          34
+        ],
+        "all_wins": [
+          13,
+          12
+        ],
+        "all_goal_difference": [
+          16,
+          14
+        ]
+      },
+      "organizer_placement_rule": "not_located"
+    }
+  ],
+  "evidence": [
+    {
+      "year": 1973,
+      "source": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1973/EST197317298.pdf#page=15",
+      "pdf_sha256": "d0d2a673f1f4dcc0b444e9f06319d290d525b5820f2ffe54f79de4c9c90e75c5",
+      "verification": "visual",
+      "scope": "preliminary_qualification_and_three_or_four_team_champion_tie_not_third_fourth"
+    },
+    {
+      "year": 1974,
+      "source": "https://placar.com.br/revista/enciclopedia-do-futebol-1974-1975/",
+      "transcription": "https://pt.scribd.com/document/703309219/Enciclopedia-do-Futebol-1974-1975-Revista-Placar-Abril",
+      "page": 15,
+      "verification": "OCR_only_primary_reader_requires_account",
+      "scope": "contemporary_report_explicit_third_fourth_and_wins_not_original_regulation"
+    }
+  ]
+}
