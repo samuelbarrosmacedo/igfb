@@ -9,10 +9,10 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
     def test_versioned_loaders_are_disjoint_and_publication_stays_closed(self):
         self.assertEqual(build_audit(), {
             "published_approved": 54,
-            "internal_approved": 484,
-            "unique_canonical_rows": 538,
-            "unique_edition_ids": 235,
-            "internal_by_competition": {"brasileirao": 102, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 126, "relegation_b_c": 32, "relegation_c_d": 32,
+            "internal_approved": 492,
+            "unique_canonical_rows": 546,
+            "unique_edition_ids": 237,
+            "internal_by_competition": {"brasileirao": 102, "conmebol_mercosul": 14, "copa_do_brasil": 74, "libertadores": 41, "recopa": 25, "relegation_a_b": 126, "relegation_b_c": 36, "relegation_c_d": 36,
                                         "world_classic": 4, "world_fifa_annual": 4, "sul_americana": 14, "supercopa": 16},
             "recovered_historical_cup_rows": 12,
             "recovered_historical_cup_editions": 6,
@@ -48,6 +48,8 @@ class M07AcceptedResultsAuditTests(unittest.TestCase):
             "c_d_2022_2023_descent_rows_replayed": 8,
             "c_d_2019_2021_descent_rows_replayed": 12,
             "c_d_2018_descent_rows_replayed": 4,
+            "b_c_2015_descent_rows_replayed": 4,
+            "c_d_2015_descent_rows_replayed": 4,
             "new_public_approvals": 0,
             "ranking_authorized": False,
         })
