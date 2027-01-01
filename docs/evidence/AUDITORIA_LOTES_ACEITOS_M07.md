@@ -64,8 +64,9 @@ Uma execução conjunta reutiliza os carregadores que verificam os lotes histór
 | Série B → C, [2007](ACEITE_DESCENSOS_B_C_2007.md) | 4 |
 | Série B → C, [2006 (sanção FIFA/CBF)](ACEITE_DESCENSOS_B_C_2006.md) | 4 |
 | Série B → C, [2005 (seis descensos)](ACEITE_DESCENSOS_B_C_2005.md) | 6 |
-| **Total canônico auditado, em 271 IDs de edição** | **731** |
+| Série B → C, [2004 (seis descensos)](ACEITE_DESCENSOS_B_C_2004.md) | 6 |
+| **Total canônico auditado, em 272 IDs de edição** | **737** |
 
 As **seis finais históricas restantes da Copa do Brasil** ganharam aceite canônico interno no [lote datado](ACEITE_FINAIS_HISTORICAS_COPA_DO_BRASIL.md), incluídas nas 37 finais. A consulta editorial já vinculava as fichas, mas esse vínculo não substituiu o confronto de datas, placares, fontes e identidade por edição. Os **oito títulos mundiais** agora têm [reprodução canônica interna](ACEITE_CANONICO_MUNDIAIS.md) com acervo íntegro e recibo da confirmação institucional. Os contextos separados de 1987 não entram no lote da Série A.
 
-Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 677 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.
+Reprodução: `python -m igfb_agent.m07_accepted_results_audit`. O comando só relata contagens; não promove candidatos nem calcula classificação ou pesos. Os 683 resultados internos não entram na publicação. Novas aprovações públicas: zero. Ranking: não autorizado.
