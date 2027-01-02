@@ -189,6 +189,9 @@ def build_editorial_cups(*, root=ROOT):
         ("sul_mato_grossense", 2024, "Fundesporte MS", "https://www.fundesporte.ms.gov.br/com-apoio-do-governo-campeonato-estadual-2024-termina-com-titulo-do-operario/", ("operario_campo_grande", None), ("dourados_ms", None)),
         ("sul_mato_grossense", 2025, "CBF", "https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/operario-vence-ivinhema-fora-de-casa-e-conquista-o-bicampeonato-sul-mato-grossense", ("operario_campo_grande", None), ("ivinhema_ms", None)),
         ("sul_mato_grossense", 2026, "ge", "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/jogo/02-04-2026/operario-ms-bataguassu.ghtml", ("operario_campo_grande", None), ("bataguassu_ms", None)),
+        ("acreano", 2024, "FFAC", "https://www.ffac.com.br/noticia/especial-futebol-profissional", ("independencia_ac", None), ("humaita_ac", None)),
+        ("acreano", 2025, "FFAC", "https://ffac.com.br/noticia/independencia-supera-o-galvez-e-conquista-o-seu-2o-bicampeonato", ("independencia_ac", None), ("galvez_ac", None)),
+        ("acreano", 2026, "FFAC", "https://ffac.com.br/noticia/santa-cruz-bate-o-rio-branco-e-conquista-titulo-inedito-do-estadual-2026", ("santa_cruz_ac", None), ("rio_branco_ac", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
