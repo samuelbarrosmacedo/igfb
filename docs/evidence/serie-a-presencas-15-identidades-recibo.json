@@ -1,0 +1,421 @@
+{
+  "scope": "rehearsal_identity_corroboration_not_approval",
+  "checked_on": "2027-01-02",
+  "source_digest_scope": "observed_html_bytes_not_archived",
+  "sources": {
+    "fig_history": {
+      "publisher": "Figueirense FC",
+      "url": "https://figueirense.com.br/institucional/historia/",
+      "observed_html_sha256": "96f9b4f7620660fef2c80ce1ba005e4e8a6df7e16fe4da4dfa8adb5cbda50128",
+      "fact": "Acesso em 2001 para 2002; sete temporadas consecutivas na elite até a queda de 2008; técnicos em 2003/04 e 2005/06, Edmundo 2005, sétimo na A de 2006."
+    },
+    "cbf_2003": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/cruzeiro-encerrou-brasileirao-2026-com-2-maior-sequencia-de-vitorias-na-era-dos-pontos-corridos",
+      "observed_html_sha256": "20b34f85afcaf9f99496642173299164e948373dc3b47fb506ebecce8ea30f34",
+      "fact": "Cruzeiro 1–0 Figueirense, 39ª rodada, e Cruzeiro 1–3 Paysandu, 44ª, edição 2003. A descrição da sequência de vitórias é inconsistente; somente os confrontos identificam as presenças."
+    },
+    "spfc_2004": {
+      "publisher": "São Paulo FC",
+      "url": "https://www.saopaulofc.net/enciclopedia-campeonato-brasileiro-2/",
+      "observed_html_sha256": "8c09260b6aca085c459e9ffb4341a8f1fbb56c5f62aed4c19ef853b86bd74e0d",
+      "fact": "Campeonato Brasileiro 2004: São Paulo 7–0 Paysandu SC (PA), 28/09/2004. Em 2006, Figueirense FC (SC) 6–1 Palmeiras, 22/04."
+    },
+    "fpf_2009": {
+      "publisher": "FPF",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32243",
+      "observed_html_sha256": "613fc1768abfe81b443ea8f11524e3c9886e0a609245130f6d0272c24aac2ac4",
+      "fact": "Primeira participação nacional na elite do Grêmio Barueri em 2009; não o clube moderno de Presidente Prudente."
+    },
+    "cbf_2007_figueirense": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2007/figueirense-x-sao-paulo/755268?view=escala-de-arbitros",
+      "observed_html_sha256": "2788d0efb48b635c21381149c751b677609f7d1fff263be6e919d958f51da615",
+      "fact": "Série A 2007; 2007-06-28, figueirense 0–0 São Paulo, Orlando Scarpelli, Florianópolis-SC.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2007/20040",
+      "cbf_id": "20040"
+    },
+    "cbf_2011_figueirense": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2011/figueirense-x-santos-fc/756779",
+      "observed_html_sha256": "3ba5ec2442bf89edc16d28b1b289225149855127f1e5c2003f768149d5b4f038",
+      "fact": "Série A 2011; 2011-06-29, figueirense 2–1 Santos, Orlando Scarpelli, Florianópolis-SC.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2011/20040",
+      "cbf_id": "20040"
+    },
+    "cbf_2014_figueirense": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/figueirense-x-chapecoense/802469?view=escalacao",
+      "observed_html_sha256": "1d1639cfb3dbe52bf55dfac3026b0c9dc8e4f88cf3d5da9dd3ace97e27ff5fe1",
+      "fact": "Série A 2014; 2014-11-09, figueirense 1–0 Chapecoense, Orlando Scarpelli, Florianópolis-SC.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2014/20040",
+      "cbf_id": "20040"
+    },
+    "cbf_2015_figueirense": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2015/figueirense-x-corinthians/805249?view=escalacao",
+      "observed_html_sha256": "b5316068e2d37ad5badcadad025a71ced8fb5fc8a2533b26c7c9b148de85f455",
+      "fact": "Série A 2015; 2015-09-27, figueirense 1–3 Corinthians, Orlando Scarpelli, Florianópolis-SC.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2015/53853",
+      "cbf_id": "53853"
+    },
+    "cbf_2007_nautico": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2007/nautico-x-sport-recife/755460?view=escalacao",
+      "observed_html_sha256": "acb6cb39aba61b6c91e9ddcb62a57637052a4100ba45beaf01c203131880c83a",
+      "fact": "Série A 2007; 2007-09-23, nautico 2–0 Sport Recife, Aflitos, Recife-PE.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2007/20023",
+      "cbf_id": "20023"
+    },
+    "cbf_2008_nautico": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2008/nautico-x-internacional/755702",
+      "observed_html_sha256": "eca4095c4e26758f638f90904dc1982cf7fd2471cf695c72e7aec73fb13dca15",
+      "fact": "Série A 2008; 2008-07-20, nautico 1–1 Internacional, Aflitos, Recife-PE.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2008/20023",
+      "cbf_id": "20023"
+    },
+    "cbf_2012_nautico": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2012/nautico-x-corinthians/757374?view=escalacao",
+      "observed_html_sha256": "6fa272d55114b8d7c3218a7e20a6c2b5c456ee93fe5fa8535bd171add4d018e6",
+      "fact": "Série A 2012; 2012-10-06, nautico 2–1 Corinthians, Aflitos, Recife-PE.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2012/20023",
+      "cbf_id": "20023"
+    },
+    "cbf_2013_nautico": {
+      "publisher": "CBF",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2013/nautico-x-santos-fc/800610",
+      "observed_html_sha256": "b1c4b0335c223629049d80147f827245251c026d56e5d1e8cd48b75c6148b20a",
+      "fact": "Série A 2013; 2013-10-19, nautico 1–5 Santos, Arena Pernambuco, São Lourenço da Mata-PE.",
+      "team_link": "/futebol-brasileiro/times/campeonato-brasileiro/serie-a/2013/20023",
+      "cbf_id": "20023"
+    }
+  },
+  "rows": [
+    {
+      "year": 2003,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 11,
+      "archive_evidence_id": "rsssf-a-2003",
+      "archive_sha256": "0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f",
+      "ledger": "serie-a-2003-2005-presencas-e-transicoes-2006.json",
+      "ledger_sha256": "b055c83e3b9882ecbcada145a56ff412c8c458c5277f2727b381e3c504fae74b",
+      "ledger_source_key": "a2003_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "normalized_schedule_label": "Figueirense",
+        "pair_position_in_normalized_source": 9,
+        "played_in_archived_table": 46
+      },
+      "source_ids": [
+        "fig_history",
+        "cbf_2003"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2003,
+      "club_id": "paysandu",
+      "source_club": "Paysandu",
+      "position": 22,
+      "archive_evidence_id": "rsssf-a-2003",
+      "archive_sha256": "0bde7e49ae8fc48534fe0cf918b95227e6a8f0941f77bf05d84a1212d39c351f",
+      "ledger": "serie-a-2003-2005-presencas-e-transicoes-2006.json",
+      "ledger_sha256": "b055c83e3b9882ecbcada145a56ff412c8c458c5277f2727b381e3c504fae74b",
+      "ledger_source_key": "a2003_schedule",
+      "ledger_club": {
+        "club_id": "paysandu",
+        "normalized_schedule_label": "Paysandu",
+        "pair_position_in_normalized_source": 2,
+        "played_in_archived_table": 46
+      },
+      "source_ids": [
+        "cbf_2003"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2004,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 11,
+      "archive_evidence_id": "rsssf-a-2004",
+      "archive_sha256": "355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f",
+      "ledger": "serie-a-2003-2005-presencas-e-transicoes-2006.json",
+      "ledger_sha256": "b055c83e3b9882ecbcada145a56ff412c8c458c5277f2727b381e3c504fae74b",
+      "ledger_source_key": "a2004_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "normalized_schedule_label": "Figueirense",
+        "pair_position_in_normalized_source": 1,
+        "played_in_archived_table": 46
+      },
+      "source_ids": [
+        "fig_history"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2004,
+      "club_id": "paysandu",
+      "source_club": "Paysandu",
+      "position": 14,
+      "archive_evidence_id": "rsssf-a-2004",
+      "archive_sha256": "355e5e7a991179816be15e3b8665135def4c6837000bd7adc5d713a96973d17f",
+      "ledger": "serie-a-2003-2005-presencas-e-transicoes-2006.json",
+      "ledger_sha256": "b055c83e3b9882ecbcada145a56ff412c8c458c5277f2727b381e3c504fae74b",
+      "ledger_source_key": "a2004_schedule",
+      "ledger_club": {
+        "club_id": "paysandu",
+        "normalized_schedule_label": "Paysandu",
+        "pair_position_in_normalized_source": 5,
+        "played_in_archived_table": 46
+      },
+      "source_ids": [
+        "spfc_2004"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2005,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 16,
+      "archive_evidence_id": "rsssf-a-2005",
+      "archive_sha256": "af01cb9741fba0c210a229184fd28e78f4961d0d82edf1ddbbbf6f8b54161e65",
+      "ledger": "serie-a-2003-2005-presencas-e-transicoes-2006.json",
+      "ledger_sha256": "b055c83e3b9882ecbcada145a56ff412c8c458c5277f2727b381e3c504fae74b",
+      "ledger_source_key": "a2005_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "normalized_schedule_label": "Figueirense",
+        "pair_position_in_normalized_source": 11,
+        "played_in_archived_table": 42
+      },
+      "source_ids": [
+        "fig_history"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2006,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 7,
+      "archive_evidence_id": "rsssf-a-2006",
+      "archive_sha256": "5e337da963f54a200829f045945ada5fbc96e542f58fb598c71be79b98378056",
+      "ledger": "serie-a-2006-2007-presencas-e-transicoes-2008.json",
+      "ledger_sha256": "f30db96a5524cc90009f9739f29e3a0509df651c6bcace539c175c89db63a1d3",
+      "ledger_source_key": "a2006_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "schedule_label": "Figueirense",
+        "pair_position_in_source": 2,
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "fig_history",
+        "spfc_2004"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2007,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 13,
+      "archive_evidence_id": "rsssf-a-2007",
+      "archive_sha256": "5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef",
+      "ledger": "serie-a-2006-2007-presencas-e-transicoes-2008.json",
+      "ledger_sha256": "f30db96a5524cc90009f9739f29e3a0509df651c6bcace539c175c89db63a1d3",
+      "ledger_source_key": "a2007_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "schedule_label": "Figueirense",
+        "pair_position_in_source": 1,
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2007_figueirense"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2007,
+      "club_id": "nautico",
+      "source_club": "Náutico",
+      "position": 15,
+      "archive_evidence_id": "rsssf-a-2007",
+      "archive_sha256": "5773667f67e8e30fbabef6a10c7a003e54f33cf52ad25d58165f660d0c12b8ef",
+      "ledger": "serie-a-2006-2007-presencas-e-transicoes-2008.json",
+      "ledger_sha256": "f30db96a5524cc90009f9739f29e3a0509df651c6bcace539c175c89db63a1d3",
+      "ledger_source_key": "a2007_schedule",
+      "ledger_club": {
+        "club_id": "nautico",
+        "schedule_label": "Náutico",
+        "pair_position_in_source": 4,
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2007_nautico"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2008,
+      "club_id": "nautico",
+      "source_club": "Náutico",
+      "position": 16,
+      "archive_evidence_id": "rsssf-a-2008",
+      "archive_sha256": "2bcb21a2d0fb71a148595b5897750fc94b3cf4e90790d713d290290ec6870a62",
+      "ledger": "serie-a-2008-2009-presencas-e-transicoes-2010.json",
+      "ledger_sha256": "37bb7c9bfbf3f62c37dff60a1d1878b6cec596f1beea2929ad4679b09e374e41",
+      "ledger_source_key": "a2008_schedule",
+      "ledger_club": {
+        "club_id": "nautico",
+        "schedule_label": "Náutico",
+        "pair_position_in_source": 3,
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2008_nautico"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2009,
+      "club_id": "gremio_barueri",
+      "source_club": "Barueri",
+      "position": 11,
+      "archive_evidence_id": "rsssf-a-2009",
+      "archive_sha256": "22dec168e3c0e531b07fe24cc39027b109882e6aaf8c51595b60254cb8bccaed",
+      "ledger": "serie-a-2008-2009-presencas-e-transicoes-2010.json",
+      "ledger_sha256": "37bb7c9bfbf3f62c37dff60a1d1878b6cec596f1beea2929ad4679b09e374e41",
+      "ledger_source_key": "a2009_schedule",
+      "ledger_club": {
+        "club_id": "gremio_barueri",
+        "schedule_label": "Barueri",
+        "pair_position_in_source": 8,
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "fpf_2009"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2011,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 7,
+      "archive_evidence_id": "rsssf-a-2011",
+      "archive_sha256": "c51f30f81bda7e458816945719b4afec944962d0428e6f333fd0c1584f14842f",
+      "ledger": "serie-a-2010-2011-presencas-e-transicoes-2012.json",
+      "ledger_sha256": "ef80fe59859624ded85ee305aafefe0a1b3e609f907021d774b2a47534fb8232",
+      "ledger_source_key": "a2011_schedule",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "schedule_label": "Figueirense",
+        "uf_printed_in_fixture": "SC",
+        "first_round_ref": "008",
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2011_figueirense"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2012,
+      "club_id": "nautico",
+      "source_club": "Náutico",
+      "position": 12,
+      "archive_evidence_id": "rsssf-a-2012",
+      "archive_sha256": "8d488e72740fd32971aa0de68c6334bc4e59210b09f406dd53c824b7fa1cf27e",
+      "ledger": "serie-a-2012-2013-presencas-e-transicoes-2014.json",
+      "ledger_sha256": "5db8799f04466b1dfbda3a9f41d4efc2bf6f780220f984135a00a4ba4acdf117",
+      "ledger_source_key": "a2012",
+      "ledger_club": {
+        "club_id": "nautico",
+        "source_label": "Náutico",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2012_nautico"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2013,
+      "club_id": "nautico",
+      "source_club": "Náutico",
+      "position": 20,
+      "archive_evidence_id": "rsssf-a-2013",
+      "archive_sha256": "d7631d3a9ab62bd27d96772e8d56f35875a372cfe1b51be7f1ab646548d1a9de",
+      "ledger": "serie-a-2012-2013-presencas-e-transicoes-2014.json",
+      "ledger_sha256": "5db8799f04466b1dfbda3a9f41d4efc2bf6f780220f984135a00a4ba4acdf117",
+      "ledger_source_key": "a2013",
+      "ledger_club": {
+        "club_id": "nautico",
+        "source_label": "Náutico",
+        "uf": "PE",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2013_nautico"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2014,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 13,
+      "archive_evidence_id": "rsssf-a-2014",
+      "archive_sha256": "f0d5de57077cc6af00e0d535f045224a97b5562ee42e5b3e54fd3e8dc2460116",
+      "ledger": "serie-a-2014-presencas-e-transicao-2015.json",
+      "ledger_sha256": "105ae14537996eeda18b6b86cdca0bcbab0af42a40694f5b75d35a39291f71eb",
+      "ledger_source_key": "a2014",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "B",
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2014_figueirense"
+      ],
+      "participation_approved": false
+    },
+    {
+      "year": 2015,
+      "club_id": "figueirense",
+      "source_club": "Figueirense",
+      "position": 16,
+      "archive_evidence_id": "rsssf-a-2015",
+      "archive_sha256": "9c7217d7c0ed03858fbb791cb99211b28cdc372e280acce750bbb5c4dde5f3e5",
+      "ledger": "serie-a-2015-presencas-e-transicao-2016.json",
+      "ledger_sha256": "1e03b6ea9915b1a3840be1205f46cafe6da0e023e257af6e875fe5b3937f807d",
+      "ledger_source_key": "a2015",
+      "ledger_club": {
+        "club_id": "figueirense",
+        "source_label": "Figueirense",
+        "uf": "SC",
+        "prior_division_as_printed_in_annex": "A",
+        "played_in_archived_table": 38
+      },
+      "source_ids": [
+        "cbf_2015_figueirense"
+      ],
+      "participation_approved": false
+    }
+  ],
+  "approved_results": 0,
+  "ranking_authorized": false
+}
