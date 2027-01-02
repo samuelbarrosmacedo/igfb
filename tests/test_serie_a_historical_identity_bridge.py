@@ -1,0 +1,75 @@
+from copy import deepcopy
+import json
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from igfb_agent.serie_a_historical_identity_bridge import build_bridge, verify_receipt, GROUPS
+from igfb_agent.m07_documentary_summary import overlay_71, overlay_75, overlay_77, overlay_79, overlay_88, overlay_91, overlay_97, overlay_01
+from igfb_agent.candidates import ROOT
+
+
+class HistoricalIdentityBridgeTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.reports = [f() for f in (overlay_71, overlay_75, overlay_77, overlay_79,
+                       overlay_88, overlay_91, overlay_97, overlay_01)]
+        cls.clubs = json.loads((ROOT/"config/observatory.json").read_text())["clubs"]
+        cls.inventory = json.loads((ROOT/"config/evidence_inventory.json").read_text())["evidence"]
+
+    def make(self,reports=None,clubs=None,inventory=None):
+        return build_bridge(self.reports if reports is None else reports,
+                            self.clubs if clubs is None else clubs,
+                            self.inventory if inventory is None else inventory,ROOT)
+
+    def test_receipt_and_scope(self):
+        actual=verify_receipt()
+        self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,20,497,13))
+        self.assertEqual(actual["approved_results"],0)
+        self.assertFalse(actual["eligibility_decided"])
+        self.assertFalse(actual["ranking_authorized"])
+        self.assertEqual({x["catalog_id"] for x in actual["links"]},set(GROUPS))
+        self.assertNotIn(1987,[x["year"] for x in actual["links"]])
+        self.assertNotIn(2000,[x["year"] for x in actual["links"]])
+
+    def test_homonym_rejected(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="abc_rn")
+        row["source_uf"]="SP"
+        with self.assertRaisesRegex(ValueError,"Local histórico"):
+            self.make(reports=reports)
+
+    def test_duplicate_rejected(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="abc_rn")
+        reports[0]["rows"].append(deepcopy(row))
+        with self.assertRaises(ValueError): self.make(reports=reports)
+
+    def test_archive_mismatch(self):
+        evidence=deepcopy(self.inventory)
+        next(r for r in evidence if r["evidence_id"]=="rsssf-a-1972")["sha256"]="0"*64
+        with self.assertRaisesRegex(ValueError,"Inventário"):
+            self.make(inventory=evidence)
+
+    def test_wrong_catalog_city(self):
+        clubs=deepcopy(self.clubs)
+        next(r for r in clubs if r["id"]=="botafogo_sp")["city"]="Rio de Janeiro"
+        with self.assertRaisesRegex(ValueError,"Identidade de destino"):
+            self.make(clubs=clubs)
+
+    def test_missing_1999_witness(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[6]["proposals"] if r.get("club_id_candidate")=="historical:botafogo_sp")
+        row["played_witness"]="Botafogo 4-2 Portuguesa"
+        with self.assertRaisesRegex(ValueError,"Testemunho específico de 1999"):
+            self.make(reports=reports)
+
+    def test_unapproved_preserved(self):
+        before=deepcopy(self.reports)
+        self.make()
+        self.assertEqual(self.reports,before)
+        reports=deepcopy(self.reports)
+        reports[0]["approved_results"]=1
+        with self.assertRaisesRegex(ValueError,"deixou de ser candidato"):
+            self.make(reports=reports)

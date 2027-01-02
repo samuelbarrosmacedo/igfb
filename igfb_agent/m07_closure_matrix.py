@@ -73,12 +73,16 @@ from .world_champion_acceptance import load_accepted_world_titles
 from .world_champion_review import build_review as world_review
 
 
+from .serie_a_historical_identity_bridge import verify_receipt as verify_historical_bridge
+
+
 def build_matrix():
     copa_semis = load_accepted_copa_semifinals()
     doc = build_summary()
     w = world_review()
     wc = Counter(r["competition"] for r in load_accepted_world_titles())
     historical = doc["historical_participations"]
+    bridge = verify_historical_bridge()
     transitions = doc["transitions"]
     exception_1996 = relegation_cancellation_1996()
     context_2000 = module_transition_2000()
@@ -114,7 +118,7 @@ def build_matrix():
     identity_next = (
         f"Resolver {historical['unresolved']} lacunas e testar as {historical['identity_proposals']} propostas de identidade"
         if historical["unresolved"] else
-        f"Identidades sem lacunas neste recorte; auditar as {historical['identity_proposals']} propostas antes do aceite e conferir elegibilidade à parte"
+        f"[Ponte histórica](AUDITORIA_ACERVO_IDENTIDADES_M07.md): {bridge['corroborated_links']} de {historical['identity_proposals']} propostas com vínculo por ocorrência; {bridge['remaining_proposals']} ainda requerem esse cruzamento; conferir elegibilidade à parte"
     )
     # Coverage is descriptive and can mix units, never a completion denominator.
     specs = {
