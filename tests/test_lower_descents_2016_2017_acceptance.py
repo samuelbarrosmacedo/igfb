@@ -67,7 +67,7 @@ class LowerDescents1617Test(unittest.TestCase):
         self.assertFalse(p['ranking.json']['publication_authorized'])
         self.assertEqual(p['ranking.json']['ranking'],[])
         clubs={c['id']:c for c in p['clubs.json']['clubs']}
-        self.assertEqual(len(clubs),138)
+        self.assertEqual(len(clubs),141)
         for key in ('river_pi','guaratingueta','moto_club','asa'):
             self.assertIsNone(clubs[key].get('crest'));self.assertIsNone(clubs[key].get('score'))
         self.assertNotIn('moto_club_ma',clubs)

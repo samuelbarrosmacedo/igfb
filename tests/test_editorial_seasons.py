@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 133)
+        self.assertEqual(len(index), 136)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -73,6 +73,7 @@ class EditorialSeasonsTests(TestCase):
             "goiano": ("GO", "Goiás", "Atlético Goianiense", "www.fgf.esp.br"),
             "alagoano": ("AL", "CRB", "ASA", "www.futeboldealagoas.net"),
             "amazonense": ("AM", "Nacional-AM", "Amazonas SAF", "fafamazonas.com.br"),
+            "candangao": ("DF", "Gama", "Sobradinho", "www.ffdf.com.br"),
         }
         self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho","paraense", *expected})
         self.assertEqual(states["paraense"]["state"], "PA")
@@ -85,7 +86,7 @@ class EditorialSeasonsTests(TestCase):
             self.assertEqual(urlparse(entry["source"]["url"]).hostname, domain)
         self.assertTrue(all(states[x]["scoring_category"] is None for x in states if x != "carioca"))
 
-    def test_thirteen_state_competitions_show_both_recent_editions(self):
+    def test_fourteen_state_competitions_show_both_recent_editions(self):
         state_finals = {
             "carioca": (("flamengo", "fluminense"), "www.fferj.com.br"),
             "paulista": (("corinthians", "palmeiras"), "www.futebolpaulista.com.br"),
@@ -100,6 +101,7 @@ class EditorialSeasonsTests(TestCase):
             "goiano": (("vila_nova_go", "anapolis_go"), "www.fgf.esp.br"),
             "alagoano": (("crb", "asa"), "futeboldealagoas.net"),
             "amazonense": (("amazonas_saf", "nacional_am"), "www.fafamazonas.com.br"),
+            "candangao": (("gama_df", "capital_df"), "www.ffdf.com.br"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
         for cid, (expected, domain) in state_finals.items():
@@ -110,7 +112,7 @@ class EditorialSeasonsTests(TestCase):
                 self.assertEqual(tuple(r["role"] for r in a["rows"]), ("Campeão", "Vice-campeão"))
                 self.assertEqual(urlparse(a["source"]["url"]).hostname, domain)
 
-    def test_twelve_state_competitions_show_2024_finals(self):
+    def test_thirteen_state_competitions_show_2024_finals(self):
         expected = {
             "carioca": ("flamengo", "nova_iguacu"),
             "paulista": ("palmeiras", "santos"),
@@ -124,6 +126,7 @@ class EditorialSeasonsTests(TestCase):
             "goiano": ("atletico_go", "vila_nova_go"),
             "alagoano": ("crb", "asa"),
             "amazonense": ("manaus", "amazonas_saf"),
+            "candangao": ("ceilandia_df", "capital_df"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
         for cid, clubs in expected.items():
