@@ -2325,6 +2325,62 @@
         "ffac-sao-francisco-ac",
         "ffac-ac-2026-rec"
       ]
+    },
+    {
+      "id": "trem_ap",
+      "name": "Trem",
+      "official_name": "Trem Desportivo Clube",
+      "abbreviation": null,
+      "state": "AP",
+      "city": "Macapá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "faf-ap-trem",
+        "faf-ap-2024-agenda"
+      ]
+    },
+    {
+      "id": "oratorio_ap",
+      "name": "Oratório",
+      "official_name": "Oratório Recreativo Clube",
+      "abbreviation": null,
+      "state": "AP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2026-rec"
+      ]
+    },
+    {
+      "id": "santos_ap",
+      "name": "Santos-AP",
+      "official_name": "Santos Futebol Clube do Amapá",
+      "abbreviation": null,
+      "state": "AP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-rec"
+      ]
+    },
+    {
+      "id": "sao_jose_ap",
+      "name": "São José-AP",
+      "official_name": "Sociedade Esportiva e Recreativa São José",
+      "abbreviation": null,
+      "state": "AP",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-rec"
+      ]
     }
   ],
   "competitions": [
@@ -2940,6 +2996,25 @@
         "ffac-ac-2024-historia",
         "ffac-ac-2025-final",
         "ffac-ac-2026-rec"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "amapaense",
+      "name": "Campeonato Amapaense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "AP",
+      "organizer": "Federação Amapaense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2026-rec",
+        "faf-ap-2026-tabela"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -4060,6 +4135,56 @@
         "portalacre-ac-2026-agenda"
       ],
       "updated_at": "2027-01-02T08:33:00Z"
+    },
+    {
+      "id": "amapaense:2024",
+      "competition_id": "amapaense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2024-arbitragem",
+        "ge-ap-2024-final",
+        "fi-ap-2024-final",
+        "faf-ap-2024-semis"
+      ],
+      "updated_at": "2027-01-02T09:05:00Z"
+    },
+    {
+      "id": "amapaense:2025",
+      "competition_id": "amapaense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "trem-ap-2025-final",
+        "ge-ap-2025-agenda",
+        "ge-ap-2025-ida",
+        "ge-ap-2025-final",
+        "ogol-ap-2025-volta"
+      ],
+      "updated_at": "2027-01-02T09:05:00Z"
+    },
+    {
+      "id": "amapaense:2026",
+      "competition_id": "amapaense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-ap-2026-rec",
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-final",
+        "ge-ap-2026-final"
+      ],
+      "updated_at": "2027-01-02T09:05:00Z"
     }
   ],
   "sources": [
@@ -6980,6 +7105,111 @@
       "url": "https://www.ffac.com.br/equipe/sao-francisco-fc",
       "publisher": "FFAC",
       "note": "São Francisco Futebol Clube, Rio Branco.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2024-agenda",
+      "url": "https://fafamapa.com.br/faf-define-datas-e-locais-das-finais-do-amapazao-2024-trem-e-oratorio-se-enfrentam-no-zerao/",
+      "publisher": "FAF",
+      "note": "Datas, horários, local, finalistas e desistência do Santos após decisão de refazer semifinal.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2024-arbitragem",
+      "url": "https://fafamapa.com.br/arbitragem-definida-para-as-finais-do-amapazao-sicredi-2024/",
+      "publisher": "FAF",
+      "note": "Confirma programação da ida e volta no Zerão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ap-2024-final",
+      "url": "https://ge.globo.com/ap/noticia/2024/07/24/trem-vence-o-oratorio-e-conquista-o-tetra-do-amapazao.ghtml",
+      "publisher": "ge",
+      "note": "Trem campeão, 2–1 na volta e 3–1 agregado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-ap-2024-final",
+      "url": "https://www.futebolinterior.com.br/amapaense-trem-volta-a-vencer-o-oratorio-e-e-tretracampeao/",
+      "publisher": "Futebol Interior",
+      "note": "Corrobora partidas decisivas e título.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2024-semis",
+      "url": "https://fafamapa.com.br/federacao-amapaense-de-futebol-anuncia-datas-das-partidas-semifinais-do-amapazao-2024/",
+      "publisher": "FAF",
+      "note": "Contexto administrativo das semifinais; não confundir com a final efetiva.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-trem",
+      "url": "https://fafamapa.com.br/trem-campeao-do-campeonato-amapaense-pelo-terceiro-ano-consecutivo/",
+      "publisher": "FAF",
+      "note": "Trem Desportivo Clube de Macapá.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "trem-ap-2025-final",
+      "url": "https://tremdesportivoclub.com/trem-e-pentacampeao-amapense/",
+      "publisher": "Trem Desportivo Clube",
+      "note": "Relato direto do campeão: 1–0 e 1–1, agregado 2–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ap-2025-agenda",
+      "url": "https://ge.globo.com/ap/noticia/2025/05/07/faf-confirma-finais-do-estadual-no-estadio-zerao.ghtml",
+      "publisher": "ge",
+      "note": "FAF confirma 10 e 17 de maio às 16h, Zerão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ap-2025-ida",
+      "url": "https://ge.globo.com/ap/noticia/2025/05/10/trem-sai-na-frente-na-disputa-pelo-titulo-do-amapazao-2025.ghtml",
+      "publisher": "ge",
+      "note": "Confirma 1–0 na ida.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ap-2025-final",
+      "url": "https://ge.globo.com/ap/noticia/2025/05/17/trem-conquista-o-penta-do-amapazao.ghtml",
+      "publisher": "ge",
+      "note": "Corrobora título e empate na volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ogol-ap-2025-volta",
+      "url": "https://www.ogol.com.br/jogo/2025-05-17-oratorio-trem/10914084",
+      "publisher": "oGol",
+      "note": "Oratório mandante na volta, 1–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2026-rec",
+      "url": "https://fafamapa.com.br/reuniao-tecnica-define-diretrizes-do-amapazao-2026-e-confirma-abertura-no-augusto-antunes/",
+      "publisher": "FAF",
+      "note": "Clubes participantes e final geral em jogo único.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2026-tabela",
+      "url": "https://fafamapa.com.br/wp-content/uploads/2026/02/TABELA-CAMPEONATO-PROFISSIONAL_AMAPAZAO-SERIE-A-2026.pdf",
+      "publisher": "FAF",
+      "note": "Tabela e nomes dos clubes, Santos Futebol Clube do Amapá e Sociedade Esportiva e Recreativa São José.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-ap-2026-final",
+      "url": "https://fafamapa.com.br/wp-content/uploads/2026/05/Sao-Jose-x-Santos.pdf",
+      "publisher": "FAF",
+      "note": "Súmula jogo 33: São José 0–4 Santos, 28/03/2026, 16h, Augusto Antunes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ap-2026-final",
+      "url": "https://ge.globo.com/ap/noticia/2026/03/30/santos-empata-com-trem-na-vice-lideranca-do-ranking-de-campeoes-do-amapazao-veja-lista.ghtml",
+      "publisher": "ge",
+      "note": "Confirma final de 28/03, título do Santos e placar 4–0.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -14249,6 +14479,305 @@
       "away_score": 1,
       "played_at": "2026-03-21T20:00:00-05:00",
       "revision_note": "Placar de campo; horário programado do Acre (UTC−05:00): Tonicão, Rio Branco. Sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2024:standing:trem_ap",
+      "edition_id": "amapaense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2024-arbitragem",
+        "ge-ap-2024-final",
+        "fi-ap-2024-final",
+        "faf-ap-2024-semis"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "trem_ap"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–1. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2024:standing:oratorio_ap",
+      "edition_id": "amapaense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2024-arbitragem",
+        "ge-ap-2024-final",
+        "fi-ap-2024-final",
+        "faf-ap-2024-semis"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "oratorio_ap"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–1. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2024:match:final-1",
+      "edition_id": "amapaense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2024-arbitragem",
+        "ge-ap-2024-final",
+        "fi-ap-2024-final",
+        "faf-ap-2024-semis"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "oratorio_ap",
+        "trem_ap"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-07-17T20:15:00-03:00",
+      "revision_note": "Placar de campo; horário programado, Zerão, Macapá. Sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2024:match:final-2",
+      "edition_id": "amapaense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2024-agenda",
+        "faf-ap-2024-arbitragem",
+        "ge-ap-2024-final",
+        "fi-ap-2024-final",
+        "faf-ap-2024-semis"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "trem_ap",
+        "oratorio_ap"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2024-07-24T20:15:00-03:00",
+      "revision_note": "Placar de campo; horário programado, Zerão, Macapá. Sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2025:standing:trem_ap",
+      "edition_id": "amapaense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "trem-ap-2025-final",
+        "ge-ap-2025-agenda",
+        "ge-ap-2025-ida",
+        "ge-ap-2025-final",
+        "ogol-ap-2025-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "trem_ap"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 2–1. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2025:standing:oratorio_ap",
+      "edition_id": "amapaense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "trem-ap-2025-final",
+        "ge-ap-2025-agenda",
+        "ge-ap-2025-ida",
+        "ge-ap-2025-final",
+        "ogol-ap-2025-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "oratorio_ap"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 2–1. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2025:match:final-1",
+      "edition_id": "amapaense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "trem-ap-2025-final",
+        "ge-ap-2025-agenda",
+        "ge-ap-2025-ida",
+        "ge-ap-2025-final",
+        "ogol-ap-2025-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "trem_ap",
+        "oratorio_ap"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2025-05-10T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado, Zerão, Macapá. Sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2025:match:final-2",
+      "edition_id": "amapaense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "trem-ap-2025-final",
+        "ge-ap-2025-agenda",
+        "ge-ap-2025-ida",
+        "ge-ap-2025-final",
+        "ogol-ap-2025-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "oratorio_ap",
+        "trem_ap"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-05-17T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado, Zerão, Macapá. Sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2026:standing:santos_ap",
+      "edition_id": "amapaense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2026-rec",
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-final",
+        "ge-ap-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "santos_ap"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final em jogo único. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2026:standing:sao_jose_ap",
+      "edition_id": "amapaense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2026-rec",
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-final",
+        "ge-ap-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sao_jose_ap"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final em jogo único. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "amapaense:2026:match:final-1",
+      "edition_id": "amapaense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-ap-2026-rec",
+        "faf-ap-2026-tabela",
+        "faf-ap-2026-final",
+        "ge-ap-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sao_jose_ap",
+        "santos_ap"
+      ],
+      "label": "Final geral — Jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 4,
+      "played_at": "2026-03-28T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário da súmula, Augusto Antunes, Santana. Sem pontos IGFB."
     }
   ]
 }

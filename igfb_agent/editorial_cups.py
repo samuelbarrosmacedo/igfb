@@ -192,6 +192,9 @@ def build_editorial_cups(*, root=ROOT):
         ("acreano", 2024, "FFAC", "https://www.ffac.com.br/noticia/especial-futebol-profissional", ("independencia_ac", None), ("humaita_ac", None)),
         ("acreano", 2025, "FFAC", "https://ffac.com.br/noticia/independencia-supera-o-galvez-e-conquista-o-seu-2o-bicampeonato", ("independencia_ac", None), ("galvez_ac", None)),
         ("acreano", 2026, "FFAC", "https://ffac.com.br/noticia/santa-cruz-bate-o-rio-branco-e-conquista-titulo-inedito-do-estadual-2026", ("santa_cruz_ac", None), ("rio_branco_ac", None)),
+        ("amapaense", 2024, "ge", "https://ge.globo.com/ap/noticia/2024/07/24/trem-vence-o-oratorio-e-conquista-o-tetra-do-amapazao.ghtml", ("trem_ap", None), ("oratorio_ap", None)),
+        ("amapaense", 2025, "Trem Desportivo Clube", "https://tremdesportivoclub.com/trem-e-pentacampeao-amapense/", ("trem_ap", None), ("oratorio_ap", None)),
+        ("amapaense", 2026, "FAF", "https://fafamapa.com.br/wp-content/uploads/2026/05/Sao-Jose-x-Santos.pdf", ("santos_ap", None), ("sao_jose_ap", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
