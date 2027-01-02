@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 121)
+        self.assertEqual(len(index), 123)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -71,7 +71,9 @@ class EditorialSeasonsTests(TestCase):
             "paranaense": ("PR", "Operário Ferroviário", "Londrina", "federacaopr.com.br"),
             "catarinense": ("SC", "Barra FC", "Chapecoense", "fcf.com.br"),
         }
-        self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho", *expected})
+        self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho","paraense", *expected})
+        self.assertEqual(states["paraense"]["state"], "PA")
+        self.assertIsNone(states["paraense"]["scoring_category"])
         for competition, (uf, winner, runner, domain) in expected.items():
             entry = sources[competition, 2026]
             self.assertEqual(states[competition]["state"], uf)
@@ -80,7 +82,7 @@ class EditorialSeasonsTests(TestCase):
             self.assertEqual(urlparse(entry["source"]["url"]).hostname, domain)
         self.assertTrue(all(states[x]["scoring_category"] is None for x in states if x != "carioca"))
 
-    def test_nine_state_competitions_show_both_recent_editions(self):
+    def test_ten_state_competitions_show_both_recent_editions(self):
         state_finals = {
             "carioca": (("flamengo", "fluminense"), "www.fferj.com.br"),
             "paulista": (("corinthians", "palmeiras"), "www.futebolpaulista.com.br"),
@@ -91,6 +93,7 @@ class EditorialSeasonsTests(TestCase):
             "cearense": (("ceara", "fortaleza"), "futebolcearense.com.br"),
             "paranaense": (("Operário Ferroviário", "Maringá"), "federacaopr.com.br"),
             "catarinense": (("avai", "chapecoense"), "fcf.com.br"),
+            "paraense": (("remo", "paysandu"), "www.fpfpara.com.br"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
         for cid, (expected, domain) in state_finals.items():

@@ -150,6 +150,8 @@ def build_editorial_cups(*, root=ROOT):
         ('cearense', 2026, 'FCF-CE', 'https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3', ('fortaleza', None), ('ceara', None)),
         ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', (None, 'Operário Ferroviário'), (None, 'Londrina')),
         ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', (None, 'Barra FC'), (None, 'Chapecoense')),
+        ("paraense", 2025, "FPF-PA", "https://www.fpfpara.com.br/noticia/4200", ("remo", None), ("paysandu", None)),
+        ("paraense", 2026, "FPF-PA", "https://www.fpfpara.com.br/noticia/4289", ("paysandu", None), ("remo", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

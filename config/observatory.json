@@ -2226,6 +2226,24 @@
       "colors": [],
       "identity_source_ids": [],
       "eligibility_note": "Resultados disponíveis para consulta. O estadual ainda não integra a pontuação do IGFB."
+    },
+    {
+      "id": "paraense",
+      "name": "Campeonato Paraense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "PA",
+      "organizer": "Federação Paraense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2025-ida"
+      ],
+      "eligibility_note": "Campeonato Paraense Série A profissional masculino. Consulta editorial; sem categoria pontuável IGFB."
     }
   ],
   "editions": [
@@ -2346,6 +2364,84 @@
         "ge-mineiro-2026-final"
       ],
       "updated_at": "2027-01-01T23:03:00Z"
+    },
+    {
+      "id": "mineiro:2025",
+      "competition_id": "mineiro",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmf-mineiro-2025-ida",
+        "fmf-mineiro-2025-volta",
+        "fmf-mineiro-2025-datas",
+        "ge-mineiro-2025-final"
+      ],
+      "updated_at": "2027-01-01T23:33:00Z"
+    },
+    {
+      "id": "baiano:2025",
+      "competition_id": "baiano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fbf-baiano-2025-ida",
+        "fbf-baiano-2025-tabela",
+        "fbf-baiano-2025-final"
+      ],
+      "updated_at": "2027-01-01T23:33:00Z"
+    },
+    {
+      "id": "baiano:2026",
+      "competition_id": "baiano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fbf-baiano-2026-final",
+        "fbf-baiano-2026-format",
+        "ge-baiano-2026-final"
+      ],
+      "updated_at": "2027-01-01T23:33:00Z"
+    },
+    {
+      "id": "paraense:2025",
+      "competition_id": "paraense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpfpa-paraense-2025-ida",
+        "fpfpa-paraense-2025-volta",
+        "ge-paraense-2025-final",
+        "ge-paraense-2025-datas"
+      ],
+      "updated_at": "2027-01-01T23:33:00Z"
+    },
+    {
+      "id": "paraense:2026",
+      "competition_id": "paraense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2026-ida",
+        "fpfpa-paraense-2026-volta",
+        "ge-paraense-2026-final"
+      ],
+      "updated_at": "2027-01-01T23:33:00Z"
     }
   ],
   "sources": [
@@ -3307,6 +3403,132 @@
       "publisher": "ge MG",
       "note": "Final única; Cruzeiro campeão, Atlético-MG vice.",
       "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fmf-mineiro-2025-ida",
+      "url": "https://sge.fmf.com.br/sumulas/Retificadas/Sumula_Jogo_42111_F10_3.pdf#page=1",
+      "publisher": "FMF",
+      "note": "Súmula retificada: Atlético-MG 4–0 América-MG, ida 08/03; texto indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fmf-mineiro-2025-volta",
+      "url": "https://sge.fmf.com.br/sumulas/Sumula_Jogo_42112_F10.pdf#page=1",
+      "publisher": "FMF",
+      "note": "Súmula da volta: América-MG 1–0 Atlético-MG, 15/03, Mineirão; texto indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fmf-mineiro-2025-datas",
+      "url": "https://esumula.fmf.com.br/Arquivos/ArquivosCompeticao/1779/Arquivo_17792549.pdf#page=1",
+      "publisher": "FMF",
+      "note": "Datas e horários programados das finais; local da volta foi atualizado na súmula.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-mineiro-2025-final",
+      "url": "https://ge.globo.com/google/amp/mg/futebol/campeonato-mineiro/noticia/2025/03/15/todos-os-campeoes-do-campeonato-mineiro-atletico-mg-conquista-o-50o-titulo-estadual.ghtml",
+      "publisher": "ge MG",
+      "note": "Atlético-MG campeão apesar da derrota na volta.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fbf-baiano-2025-ida",
+      "url": "https://www.fbf.org.br/noticias/detalhe/12293",
+      "publisher": "FBF",
+      "note": "Ida 16/03, Bahia 2–0 Vitória; volta programada para 23/03 às 16h.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fbf-baiano-2025-tabela",
+      "url": "https://fbf.org.br/documentos/geral/202503242015tab_seriea_2025_final_240325.pdf#page=6",
+      "publisher": "FBF",
+      "note": "Tabela final, ida 16/03 às 18h; texto indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fbf-baiano-2025-final",
+      "url": "https://www.fbf.org.br/noticias/detalhe/12307",
+      "publisher": "FBF",
+      "note": "Bahia campeão, volta 1–1, agregado 3–1.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fbf-baiano-2026-final",
+      "url": "https://www.fbf.org.br/noticias/detalhe/12818",
+      "publisher": "FBF",
+      "note": "Bahia campeão da edição 2026, final única 2–1 em 07/03.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fbf-baiano-2026-format",
+      "url": "https://fbf.org.br/index.php/noticias/detalhe/12808",
+      "publisher": "FBF",
+      "note": "Final única às 17h, 07/03, mando do Bahia.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-baiano-2026-final",
+      "url": "https://ge.globo.com/ba/futebol/campeonato-baiano/jogo/07-03-2026/bahia-vitoria.ghtml",
+      "publisher": "ge BA",
+      "note": "Corrobora final única Bahia 2–1 Vitória.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpfpa-paraense-2025-ida",
+      "url": "https://www.fpfpara.com.br/files/sumulas/PAYSANDU%20X%20REMO%20FINAL.pdf#page=1",
+      "publisher": "FPF-PA",
+      "note": "Jogo 55, Paysandu 2–3 Remo, 07/05 às 21h; texto indexado agora; hash histórico do PR #294.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpfpa-paraense-2025-volta",
+      "url": "https://www.fpfpara.com.br/files/sumulas/43099.pdf#page=1",
+      "publisher": "FPF-PA",
+      "note": "Jogo 56, Remo 0–1 Paysandu, pênaltis 6–5; hash 3b40a62886ac5812efdb8e619c553b5c05e4f421a3e30f99304b26ec4b6d5043 revalidado no PR #294 em 31/12/2026.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-paraense-2025-final",
+      "url": "https://ge.globo.com/pa/futebol/times/remo/noticia/2025/05/11/tecnico-do-remo-daniel-paulista-dedica-titulo-do-parazao-para-a-mae.ghtml",
+      "publisher": "ge PA",
+      "note": "Resultado e pênaltis coincidem com as súmulas do dossiê anterior.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-paraense-2025-datas",
+      "url": "https://ge.globo.com/pa/futebol/campeonato-paraense/noticia/2025/05/10/remo-x-paysandu-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+      "publisher": "ge PA",
+      "note": "Volta 11/05, 17h.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpfpa-paraense-2026-final",
+      "url": "https://www.fpfpara.com.br/noticia/4289",
+      "publisher": "FPF-PA",
+      "note": "Paysandu campeão, 2–1 na ida, 0–0 na volta.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpfpa-paraense-2026-ida",
+      "url": "https://www.fpfpara.com.br/files/sumulas/Remo%20%20PA%20X%20Paysandu.pdf#page=1",
+      "publisher": "FPF-PA",
+      "note": "Súmula rodada 1, 01/03 às 17h, Remo x Paysandu, texto indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fpfpa-paraense-2026-volta",
+      "url": "https://www.fpfpara.com.br/files/sumulas/Paysandu%20x%20Remoo.pdf#page=1",
+      "publisher": "FPF-PA",
+      "note": "Súmula rodada 2, 08/03 às 17h, Paysandu x Remo, texto indexado.",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "ge-paraense-2026-final",
+      "url": "https://ge.globo.com/pa/futebol/campeonato-paraense/jogo/08-03-2026/paysandu-remo.ghtml",
+      "publisher": "ge PA",
+      "note": "Corrobora campeão e agregado 2–1.",
+      "checked_on": "2027-01-01"
     }
   ],
   "records": [
@@ -4147,6 +4369,502 @@
       "updated_at": "2027-01-01T23:03:00Z",
       "revision": 1,
       "revision_note": "Placar de campo conforme FMF. Ordem da súmula; mando da federação. Sem pontuação IGFB."
+    },
+    {
+      "id": "mineiro:2025:standing:atletico_mg",
+      "edition_id": "mineiro:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "atletico_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2025-ida",
+        "fmf-mineiro-2025-volta",
+        "fmf-mineiro-2025-datas",
+        "ge-mineiro-2025-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FMF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2025:standing:america_mg",
+      "edition_id": "mineiro:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "america_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2025-ida",
+        "fmf-mineiro-2025-volta",
+        "fmf-mineiro-2025-datas",
+        "ge-mineiro-2025-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FMF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2025:match:final-1",
+      "edition_id": "mineiro:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "atletico_mg",
+        "america_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2025-ida",
+        "fmf-mineiro-2025-volta",
+        "fmf-mineiro-2025-datas",
+        "ge-mineiro-2025-final"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 4,
+      "away_score": 0,
+      "played_at": "2025-03-08T16:30:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FMF. Sem pontuação IGFB."
+    },
+    {
+      "id": "mineiro:2025:match:final-2",
+      "edition_id": "mineiro:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "america_mg",
+        "atletico_mg"
+      ],
+      "source_ids": [
+        "fmf-mineiro-2025-ida",
+        "fmf-mineiro-2025-volta",
+        "fmf-mineiro-2025-datas",
+        "ge-mineiro-2025-final"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2025-03-15T16:30:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FMF. Sem pontuação IGFB."
+    },
+    {
+      "id": "baiano:2025:standing:bahia",
+      "edition_id": "baiano:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "bahia"
+      ],
+      "source_ids": [
+        "fbf-baiano-2025-ida",
+        "fbf-baiano-2025-tabela",
+        "fbf-baiano-2025-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2025:standing:vitoria",
+      "edition_id": "baiano:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "vitoria"
+      ],
+      "source_ids": [
+        "fbf-baiano-2025-ida",
+        "fbf-baiano-2025-tabela",
+        "fbf-baiano-2025-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2025:match:final-1",
+      "edition_id": "baiano:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "bahia",
+        "vitoria"
+      ],
+      "source_ids": [
+        "fbf-baiano-2025-ida",
+        "fbf-baiano-2025-tabela",
+        "fbf-baiano-2025-final"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2025-03-16T18:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FBF. Sem pontuação IGFB."
+    },
+    {
+      "id": "baiano:2025:match:final-2",
+      "edition_id": "baiano:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "vitoria",
+        "bahia"
+      ],
+      "source_ids": [
+        "fbf-baiano-2025-ida",
+        "fbf-baiano-2025-tabela",
+        "fbf-baiano-2025-final"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-03-23T16:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FBF. Sem pontuação IGFB."
+    },
+    {
+      "id": "baiano:2026:standing:bahia",
+      "edition_id": "baiano:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "bahia"
+      ],
+      "source_ids": [
+        "fbf-baiano-2026-final",
+        "fbf-baiano-2026-format",
+        "ge-baiano-2026-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2026:standing:vitoria",
+      "edition_id": "baiano:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "vitoria"
+      ],
+      "source_ids": [
+        "fbf-baiano-2026-final",
+        "fbf-baiano-2026-format",
+        "ge-baiano-2026-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2026:match:final-1",
+      "edition_id": "baiano:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "bahia",
+        "vitoria"
+      ],
+      "source_ids": [
+        "fbf-baiano-2026-final",
+        "fbf-baiano-2026-format",
+        "ge-baiano-2026-final"
+      ],
+      "label": "Final única",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2026-03-07T17:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FBF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2025:standing:remo",
+      "edition_id": "paraense:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "remo"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2025-ida",
+        "fpfpa-paraense-2025-volta",
+        "ge-paraense-2025-final",
+        "ge-paraense-2025-datas"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2025:standing:paysandu",
+      "edition_id": "paraense:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "paysandu"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2025-ida",
+        "fpfpa-paraense-2025-volta",
+        "ge-paraense-2025-final",
+        "ge-paraense-2025-datas"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2025:match:final-1",
+      "edition_id": "paraense:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "paysandu",
+        "remo"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2025-ida",
+        "fpfpa-paraense-2025-volta",
+        "ge-paraense-2025-final",
+        "ge-paraense-2025-datas"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 2,
+      "away_score": 3,
+      "played_at": "2025-05-07T21:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2025:match:final-2",
+      "edition_id": "paraense:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "remo",
+        "paysandu"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2025-ida",
+        "fpfpa-paraense-2025-volta",
+        "ge-paraense-2025-final",
+        "ge-paraense-2025-datas"
+      ],
+      "label": "Final — volta — Pênaltis 6–5 (Remo–Paysandu)",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-05-11T17:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF-PA. Pênaltis 6–5 (Remo–Paysandu). Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2026:standing:paysandu",
+      "edition_id": "paraense:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "paysandu"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2026-ida",
+        "fpfpa-paraense-2026-volta",
+        "ge-paraense-2026-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2026:standing:remo",
+      "edition_id": "paraense:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "remo"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2026-ida",
+        "fpfpa-paraense-2026-volta",
+        "ge-paraense-2026-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2026:match:final-1",
+      "edition_id": "paraense:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "remo",
+        "paysandu"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2026-ida",
+        "fpfpa-paraense-2026-volta",
+        "ge-paraense-2026-final"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2026-03-01T17:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2026:match:final-2",
+      "edition_id": "paraense:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "paysandu",
+        "remo"
+      ],
+      "source_ids": [
+        "fpfpa-paraense-2026-final",
+        "fpfpa-paraense-2026-ida",
+        "fpfpa-paraense-2026-volta",
+        "ge-paraense-2026-final"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-08T17:00:00-03:00",
+      "updated_at": "2027-01-01T23:33:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
     }
   ]
 }
