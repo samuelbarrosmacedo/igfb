@@ -2131,6 +2131,63 @@
         "fpf-pb-2026-rec",
         "cbf-sousa-2025-historia"
       ]
+    },
+    {
+      "id": "parnahyba_pi",
+      "name": "Parnahyba",
+      "official_name": "Parnahyba Sport Club",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Parnaíba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffp-pi-parnahyba",
+        "ffp-pi-clubes-2024",
+        "ffp-pi-2026-rec"
+      ]
+    },
+    {
+      "id": "piaui_ec",
+      "name": "Piauí",
+      "official_name": "Piauí Esporte Clube",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Teresina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffp-pi-piaui-identidade",
+        "ffp-pi-2026-rec"
+      ]
+    },
+    {
+      "id": "fluminense_pi",
+      "name": "Fluminense-PI",
+      "official_name": "Fluminense Esporte Clube",
+      "abbreviation": null,
+      "state": "PI",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffp-pi-clubes-2024",
+        "ffp-pi-2026-rec"
+      ]
+    },
+    {
+      "id": "atletico_piauiense",
+      "name": "Atlético-PI",
+      "official_name": "Clube Atlético Piauiense",
+      "abbreviation": null,
+      "state": "PI",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-final"
+      ]
     }
   ],
   "competitions": [
@@ -2670,6 +2727,25 @@
         "fpf-pb-2024-rec",
         "fpf-pb-2026-rec",
         "fpf-pb-2025-final-tabela"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "piauiense",
+      "name": "Campeonato Piauiense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "PI",
+      "organizer": "Federação de Futebol do Piauí",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "ffp-pi-2024-final",
+        "ffp-pi-2025-premiacao",
+        "ffp-pi-2026-rec"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3584,6 +3660,52 @@
         "ge-pb-2026-contagem"
       ],
       "updated_at": "2027-01-02T06:33:00Z"
+    },
+    {
+      "id": "piauiense:2024",
+      "competition_id": "piauiense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffp-pi-2024-final",
+        "portalaz-pi-2024-ida",
+        "odia-pi-2024-agenda"
+      ],
+      "updated_at": "2027-01-02T07:03:00Z"
+    },
+    {
+      "id": "piauiense:2025",
+      "competition_id": "piauiense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffp-pi-2025-agenda",
+        "ffp-pi-2025-premiacao",
+        "ge-pi-2025-placares"
+      ],
+      "updated_at": "2027-01-02T07:03:00Z"
+    },
+    {
+      "id": "piauiense:2026",
+      "competition_id": "piauiense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-agenda",
+        "ffp-pi-2026-final",
+        "ge-pi-2026-agenda"
+      ],
+      "updated_at": "2027-01-02T07:03:00Z"
     }
   ],
   "sources": [
@@ -6007,6 +6129,97 @@
       "url": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/03/21/31-ou-32-entenda-a-polemica-da-contagem-dos-titulos-estaduais-do-botafogo-pb.ghtml",
       "publisher": "ge",
       "note": "FPF 31 títulos, clube 32; controvérsia 2002 não altera vencedor de 2026.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2024-final",
+      "url": "https://ffp-pi.com.br/noticias/view.php?id=1141",
+      "publisher": "FFP",
+      "note": "Altos campeão, 0–0 na volta, pênaltis 4–3.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "portalaz-pi-2024-ida",
+      "url": "https://ww1.portalaz.com.br/noticia/az-esporte/68086/parnahyba-e-altos-fica-no-empate-no-primeiro-jogo-da-final-do-campeonato-piauien/",
+      "publisher": "Portal AZ",
+      "note": "Ida 1–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "odia-pi-2024-agenda",
+      "url": "https://portalodia.com/odia-esportes/campeonato-piauiense-federacao-define-datas-de-confrontos-da-final-confira-404045.html",
+      "publisher": "O Dia",
+      "note": "Horários programados e estádios das finais 2024.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2025-agenda",
+      "url": "https://www.ffp-pi.com.br/noticias/v/1264",
+      "publisher": "FFP",
+      "note": "22 e 29 de março, 16h, Albertão; Fluminense mandante na ida.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2025-premiacao",
+      "url": "https://www.ffp-pi.com.br/noticias/v/1272",
+      "publisher": "FFP",
+      "note": "Piauí campeão e Fluminense-PI vice, premiação oficial.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pi-2025-placares",
+      "url": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/03/14/fluminense-pi-precisa-quebrar-tabu-historico-contra-o-piaui-em-busca-da-vaga-na-final-do-campeonato-piauiense-2026.ghtml",
+      "publisher": "ge",
+      "note": "2025 ida 2–2 e volta 2–0 para Piauí.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2026-rec",
+      "url": "https://ffp-pi.com.br/assets/uploads/176765942680.pdf",
+      "publisher": "FFP",
+      "note": "REC de 2026, art. 3º identifica clubes; lapso textual 2025 na seção final não altera o ano do documento.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2026-agenda",
+      "url": "https://www.ffp-pi.com.br/noticias/v/1488",
+      "publisher": "FFP",
+      "note": "Datas e locais dos confrontos, campeonato 2026.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-2026-final",
+      "url": "https://ffp-pi.com.br/noticias/view.php?id=1492",
+      "publisher": "FFP",
+      "note": "Piauí campeão, ida 1–0 e volta 0–0 contra CAP.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pi-2026-agenda",
+      "url": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/03/14/finais-do-campeonato-piauiense-2026-veja-data-horario-e-locais-dos-jogos.ghtml",
+      "publisher": "ge",
+      "note": "18/03 19h Albertão; 21/03 17h Lindolfo Monteiro, CAP mandante na volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-parnahyba",
+      "url": "https://www.ffp-pi.com.br/noticias/v/592",
+      "publisher": "FFP",
+      "note": "Nome oficial Parnahyba Sport Club, Liga Parnaibana.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-piaui-identidade",
+      "url": "https://www.ffp-pi.com.br/noticias/view.php?id=891",
+      "publisher": "FFP",
+      "note": "Piauí Esporte Clube, sede Teresina.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffp-pi-clubes-2024",
+      "url": "https://ffp-pi.com.br/assets/uploads/170983592295.pdf?v=17306020174#page=2",
+      "publisher": "FFP",
+      "note": "Boletim 001/2024, nomes oficiais Parnahyba, Fluminense e Piauí.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -12003,6 +12216,316 @@
       "away_score": 0,
       "played_at": "2026-03-21T16:45:00-03:00",
       "revision_note": "Placar de campo; horário programado local: Almeidão, João Pessoa. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2024:standing:altos",
+      "edition_id": "piauiense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2024-final",
+        "portalaz-pi-2024-ida",
+        "odia-pi-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "altos"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2024:standing:parnahyba_pi",
+      "edition_id": "piauiense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2024-final",
+        "portalaz-pi-2024-ida",
+        "odia-pi-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "parnahyba_pi"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2024:match:final-1",
+      "edition_id": "piauiense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2024-final",
+        "portalaz-pi-2024-ida",
+        "odia-pi-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "parnahyba_pi",
+        "altos"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-03-30T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Pedro Alelaf, Parnaíba. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2024:match:final-2",
+      "edition_id": "piauiense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2024-final",
+        "portalaz-pi-2024-ida",
+        "odia-pi-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "altos",
+        "parnahyba_pi"
+      ],
+      "label": "Final geral — Volta (Pênaltis 4–3)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-04-06T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Albertão, Teresina. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2025:standing:piaui_ec",
+      "edition_id": "piauiense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2025-agenda",
+        "ffp-pi-2025-premiacao",
+        "ge-pi-2025-placares"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "piaui_ec"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2025:standing:fluminense_pi",
+      "edition_id": "piauiense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2025-agenda",
+        "ffp-pi-2025-premiacao",
+        "ge-pi-2025-placares"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "fluminense_pi"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2025:match:final-1",
+      "edition_id": "piauiense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2025-agenda",
+        "ffp-pi-2025-premiacao",
+        "ge-pi-2025-placares"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "fluminense_pi",
+        "piaui_ec"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 2,
+      "played_at": "2025-03-22T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Albertão, Teresina. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2025:match:final-2",
+      "edition_id": "piauiense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2025-agenda",
+        "ffp-pi-2025-premiacao",
+        "ge-pi-2025-placares"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "piaui_ec",
+        "fluminense_pi"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2025-03-29T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Albertão, Teresina. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2026:standing:piaui_ec",
+      "edition_id": "piauiense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-agenda",
+        "ffp-pi-2026-final",
+        "ge-pi-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "piaui_ec"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2026:standing:atletico_piauiense",
+      "edition_id": "piauiense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-agenda",
+        "ffp-pi-2026-final",
+        "ge-pi-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "atletico_piauiense"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFP; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2026:match:final-1",
+      "edition_id": "piauiense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-agenda",
+        "ffp-pi-2026-final",
+        "ge-pi-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "piaui_ec",
+        "atletico_piauiense"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2026-03-18T19:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Albertão, Teresina. Sem pontos IGFB."
+    },
+    {
+      "id": "piauiense:2026:match:final-2",
+      "edition_id": "piauiense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffp-pi-2026-rec",
+        "ffp-pi-2026-agenda",
+        "ffp-pi-2026-final",
+        "ge-pi-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "atletico_piauiense",
+        "piaui_ec"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-21T17:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Lindolfo Monteiro, Teresina. Sem pontos IGFB."
     }
   ]
 }
