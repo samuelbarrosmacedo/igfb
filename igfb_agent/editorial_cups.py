@@ -162,6 +162,9 @@ def build_editorial_cups(*, root=ROOT):
         ("amazonense", 2024, "FAF-AM", "https://fafamazonas.com.br/site/noticia/manaus-vence-o-amazonas-nos-penaltis-e-conquista-o-titulo-do-barezao-2024/", ("manaus", None), ("amazonas_saf", None)),
         ("amazonense", 2025, "FAF-AM", "https://www.fafamazonas.com.br/site/noticia/onca-campea--amazonas-vence-o-nacional-e-conquista-titulo-do-barezao-2025/", ("amazonas_saf", None), ("nacional_am", None)),
         ("amazonense", 2026, "FAF-AM", "https://fafamazonas.com.br/site/noticia/e-campeao--nacional-vence-amazonas-por-2-a-1-e-conquista-o-barezao-sicredi-2026/", ("nacional_am", None), ("amazonas_saf", None)),
+        ("candangao", 2024, "FFDF", "https://www.ffdf.com.br/assets/uploads/171330798197.pdf?v=17178611528#page=1", ("ceilandia_df", None), ("capital_df", None)),
+        ("candangao", 2025, "FFDF", "https://www.ffdf.com.br/assets/uploads/176184148233.pdf?v=176327164249#page=1", ("gama_df", None), ("capital_df", None)),
+        ("candangao", 2026, "FFDF", "https://www.ffdf.com.br/pt/noticias/view.php?q=1187", ("gama_df", None), ("sobradinho_df", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

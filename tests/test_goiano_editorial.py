@@ -7,7 +7,7 @@ class GoianoEditorial(unittest.TestCase):
         pub=build_public_data(current_year=2027)
         doc=pub["observatory.json"]
         clubs={c["id"]:c for c in doc["clubs"]}
-        self.assertEqual(len(clubs),138)
+        self.assertEqual(len(clubs),141)
         self.assertEqual((clubs["anapolis_go"]["official_name"],clubs["anapolis_go"]["state"],clubs["anapolis_go"]["city"]),("Anápolis Futebol Clube","GO","Anápolis"))
         self.assertNotEqual(clubs["anapolis_go"]["id"],clubs["anapolina_go_historico"]["id"])
         comp=next(c for c in doc["competitions"] if c["id"]=="goiano")

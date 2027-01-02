@@ -161,7 +161,7 @@ SERIE_A_EDITORIAL_ONLY = frozenset({
     "nautico", "paysandu", "santa_cruz", "america_rn", "gremio_barueri", "ipatinga", "joinville", "abc_rn", "ferroviaria_sp", "volta_redonda",
     "operario_pr", "sampaio_correa_ma", "londrina", "ferroviario_ce",
     "sao_bento_sorocaba", "vila_nova_go", "botafogo_sp", "oeste_sp", "confianca", "brasil_pelotas",
-    "sao_jose_sp", "inter_limeira", "desportiva_es", "america_gb",
+    "sao_jose_sp", "inter_limeira", "desportiva_es", "america_gb", "sobradinho_df",
 })
 # Fichas admitidas por descensos de 2015 não homologam presenças anteriores.
 LOWER_DESCENT_2015_CATALOG_ONLY = frozenset({"macae_efc", "mogi_mirim", "aguia_de_maraba", "icasa", "caxias"})
