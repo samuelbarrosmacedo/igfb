@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,155,362,27))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,269,248,27))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -135,5 +135,27 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         reports=deepcopy(self.reports)
         row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="nacional_am")
         row["source_location"]="São Paulo-SP"
+        with self.assertRaisesRegex(ValueError,"Local histórico"):
+            self.make(reports=reports)
+
+    def test_additional_groups_scoped(self):
+        keys={(r["catalog_id"],r["year"]) for r in verify_receipt()["links"]}
+        self.assertIn(("operario_campo_grande",1979),keys)
+        self.assertNotIn(("operario_campo_grande",1978),keys)
+        self.assertIn(("mixto",1976),keys)
+        self.assertIn(("brasil_pelotas",1985),keys)
+        self.assertIn(("parana",1997),keys)
+
+    def test_parana_late_witness(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[6]["proposals"] if r.get("club_id_candidate")=="historical:parana" and r["year"]==1997)
+        row["played_witness"]="Parana 2-1 Sport"
+        with self.assertRaisesRegex(ValueError,"Testemunho adicional"):
+            self.make(reports=reports)
+
+    def test_vila_nova_wrong_uf(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[3]["proposals"] if r.get("proposed_identity_id",r.get("club_id_candidate"))=="historical:vila_nova_go" and r["year"]==1979)
+        row["source_uf"]="MG"
         with self.assertRaisesRegex(ValueError,"Local histórico"):
             self.make(reports=reports)

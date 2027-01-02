@@ -9,6 +9,66 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'alecrim': ('Natal', 'RN', (1986,),
+        {'historical:alecrim'}, {'Alecrim'}),
+    'asa': ('Arapiraca', 'AL', (1979,),
+        {'historical:asa'}, {'ASA'}),
+    'bangu': ('Rio de Janeiro', 'RJ', (1978,),
+        {'bangu'}, {'Bangu'}),
+    'botafogo_pb': ('João Pessoa', 'PB', (1976, 1977, 1978, 1979, 1980, 1985, 1986),
+        {'botafogo_pb', 'historical:botafogo_pb'}, {'Botafogo-PB'}),
+    'brasil_pelotas': ('Pelotas', 'RS', (1978, 1979, 1984, 1985),
+        {'brasil_pelotas', 'historical:brasil_pelotas'}, {'Brasil', 'Brasil (Pelotas)'}),
+    'caxias': ('Caxias do Sul', 'RS', (1976, 1977, 1978, 1979),
+        {'caxias', 'historical:caxias'}, {'Caxias'}),
+    'confianca': ('Aracaju', 'SE', (1976, 1977, 1978, 1979, 1984),
+        {'confianca', 'historical:confianca'}, {'Confiança'}),
+    'crb': ('Maceió', 'AL', (1972, 1973, 1976, 1977, 1978, 1979, 1980, 1981, 1984),
+        {'crb', 'historical:crb'}, {'CRB'}),
+    'ferroviario_ce': ('Fortaleza', 'CE', (1979, 1980, 1981, 1982, 1983, 1984),
+        {'historical:ferroviario_ce'}, {'Ferroviário'}),
+    'figueirense': ('Florianópolis', 'SC', (1973, 1975, 1976, 1978, 1979, 2002),
+        {'figueirense', 'historical:figueirense'}, {'Figueirense'}),
+    'inter_limeira': ('Limeira', 'SP', (1979, 1981, 1982, 1986),
+        {'historical:inter_limeira'}, {'Internacional-SP'}),
+    'itabaiana_se': ('Itabaiana', 'SE', (1974,),
+        {'itabaiana_se'}, {'Itabaiana'}),
+    'joinville': ('Joinville', 'SC', (1978, 1979, 1980, 1981, 1982, 1983, 1985),
+        {'historical:joinville', 'joinville'}, {'Joinville'}),
+    'juventus_sp': ('São Paulo', 'SP', (1983,),
+        {'historical:juventus_sp'}, {'Juventus'}),
+    'londrina': ('Londrina', 'PR', (1978, 1979, 1981, 1982),
+        {'historical:londrina', 'londrina'}, {'Londrina'}),
+    'maranhao_ac': ('São Luís', 'MA', (1979, 1980),
+        {'historical:maranhao_ac'}, {'Maranhão'}),
+    'mixto': ('Cuiabá', 'MT', (1976, 1978, 1979, 1980, 1981, 1982, 1983, 1985),
+        {'historical:mixto', 'mixto'}, {'Mixto'}),
+    'operario_campo_grande': ('Campo Grande', 'MS', (1979, 1980, 1981, 1982, 1984, 1986),
+        {'historical:operario_campo_grande'}, {'Operário-MS'}),
+    'parana': ('Curitiba', 'PR', (1997, 2001, 2002),
+        {'historical:parana'}, {'Paraná'}),
+    'piaui_ec': ('Teresina', 'PI', (1979, 1986),
+        {'historical:piaui_ec'}, {'Piauí'}),
+    'river_pi': ('Teresina', 'PI', (1977, 1978, 1979, 1981, 1982),
+        {'historical:river_pi', 'river_pi'}, {'River', 'Ríver'}),
+    'sampaio_correa_ma': ('São Luís', 'MA', (1974,),
+        {'sampaio_correa_ma'}, {'Sampaio Correa'}),
+    'sao_bento_sorocaba': ('Sorocaba', 'SP', (1979,),
+        {'historical:sao_bento_sorocaba'}, {'São Bento'}),
+    'sao_jose_sp': ('São José dos Campos', 'SP', (1982,),
+        {'historical:sao_jose_sp'}, {'São José'}),
+    'sergipe': ('Aracaju', 'SE', (1972, 1973, 1975, 1977, 1978, 1979, 1983, 1985, 1986),
+        {'historical:sergipe', 'sergipe'}, {'Sergipe'}),
+    'sobradinho_df': ('Brasília', 'DF', (1986,),
+        {'historical:sobradinho_df'}, {'Sobradinho'}),
+    'tuna_luso': ('Belém', 'PA', (1979, 1984, 1986),
+        {'historical:tuna_luso'}, {'Tuna Luso'}),
+    'vila_nova_go': ('Goiânia', 'GO', (1977, 1978, 1979, 1980, 1981, 1983, 1985),
+        {'historical:vila_nova_go', 'vila_nova_go'}, {'Vila Nova', 'Vila Nova-GO'}),
+    'volta_redonda': ('Volta Redonda', 'RJ', (1978,),
+        {'volta_redonda'}, {'Volta Redonda'}),
+    'xv_piracicaba': ('Piracicaba', 'SP', (1977, 1978, 1979),
+        {'historical:xv_piracicaba', 'xv_piracicaba'}, {'XV de Novembro (Pir.)', 'XV de Novembro/P', 'XV/Novembro (P)'}),
     'csa': ('Maceió', 'AL', (1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1985, 1986),
         {'csa', 'historical:csa'}, {'CSA'}),
     'desportiva_es': ('Cariacica', 'ES', (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1985),
@@ -41,7 +101,8 @@ EXPECTED = {(year, alias): cid for cid, (_, _, years, aliases, _) in GROUPS.item
             for year in years for alias in aliases}
 PREVIOUS_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-20.json"
 SECOND_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
+THIRD_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-269.json"
 
 ROSTER_ONLY = {
     **{("nautico", y): "Clube NÁUTICO Capibaribe (Recife-PE)" for y in (1991,1992,1993,1994)},
@@ -50,6 +111,11 @@ ROSTER_ONLY = {
     **{("remo", y): "Clube do REMO (Belém-PA)" for y in (1993,1994)},
 }
 LATE_WITNESSES = {
+    ('figueirense', 2002): 'Vasco da Gama  2-0  Figueirense',
+    ('parana', 1997): 'Parana         2-1 Sport          [Jul 6]',
+    ('parana', 2001): 'Paraná         1-0  Cruzeiro',
+    ('parana', 2002): 'Paraná         2-1  São Caetano',
+
     ("america_rn", 1997): "America        1-1 Criciuma",
     ("ponte_preta", 2001): "Flamengo       0-0  Ponte Preta",
     ("ponte_preta", 2002): "Juventude      1-0  Ponte Preta",
@@ -180,7 +246,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
