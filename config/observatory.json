@@ -1934,6 +1934,20 @@
         "fcf-barra-fc-identidade",
         "fcf-barra-fc-sede"
       ]
+    },
+    {
+      "id": "anapolis_go",
+      "name": "Anápolis",
+      "official_name": "Anápolis Futebol Clube",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Anápolis",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgfgo-anapolis-identidade",
+        "cbf-anapolis-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -2301,6 +2315,25 @@
         "fpfpa-paraense-2025-ida"
       ],
       "eligibility_note": "Campeonato Paraense Série A profissional masculino. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "goiano",
+      "name": "Campeonato Goiano",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "GO",
+      "organizer": "Federação Goiana de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fgfgo-goiano-2024-volta",
+        "fgfgo-goiano-2025-titulo",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "eligibility_note": "Primeira divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
   ],
   "editions": [
@@ -2788,6 +2821,50 @@
         "fcf-ce-2024-volta"
       ],
       "updated_at": "2027-01-02T02:35:00Z"
+    },
+    {
+      "id": "goiano:2024",
+      "competition_id": "goiano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fgfgo-goiano-2024-ida",
+        "ge-goiano-2024-ida",
+        "fgfgo-goiano-2024-volta"
+      ],
+      "updated_at": "2027-01-02T03:04:00Z"
+    },
+    {
+      "id": "goiano:2025",
+      "competition_id": "goiano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fgfgo-goiano-2025-ida",
+        "fgfgo-goiano-2025-volta",
+        "fgfgo-goiano-2025-titulo"
+      ],
+      "updated_at": "2027-01-02T03:04:00Z"
+    },
+    {
+      "id": "goiano:2026",
+      "competition_id": "goiano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fgfgo-goiano-2026-ida",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "updated_at": "2027-01-02T03:04:00Z"
     }
   ],
   "sources": [
@@ -4357,6 +4434,76 @@
       "url": "https://www.futebolcearense.com.br/2011/partida.asp?id=10725",
       "publisher": "FCF-CE",
       "note": "Ficha técnica final volta: Ceará 1–1 Fortaleza, pênaltis 3–2, 06/04 16h40.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-anapolis-identidade",
+      "url": "https://www.fgf.esp.br/pt/clubes/view.php?q=229",
+      "publisher": "FGF-GO",
+      "note": "Perfil institucional: Anápolis Futebol Clube, Anápolis/GO, fundação em 1946; distinto de Anapolina e Grêmio Anápolis.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-anapolis-identidade",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/serie-d-anapolis-e-retro-se-enfrentam-pelo-jogo-de-ida-da-final-neste-domingo",
+      "publisher": "CBF",
+      "note": "Identifica Anápolis-GO, clube fundado em 01/05/1946 e finalista da Série D 2024.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2024-ida",
+      "url": "https://fgf.esp.br/pt/noticias/view.php?q=24276",
+      "publisher": "FGF-GO",
+      "note": "Confirma vitória do Atlético por 2–0 na ida, no OBA.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-goiano-2024-ida",
+      "url": "https://ge.globo.com/google/amp/go/futebol/campeonato-goiano/noticia/2024/03/31/vila-nova-e-atletico-go-se-enfrentam-no-oba-em-duelo-que-abre-a-final-do-goianao.ghtml",
+      "publisher": "ge",
+      "note": "Agenda de ida: Vila Nova mandante, 31/03/2024 às 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2024-volta",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=24282",
+      "publisher": "FGF-GO",
+      "note": "Final volta: Atlético 3–1 Vila Nova, 07/04/2024 16h, Atlético campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2025-ida",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=24783",
+      "publisher": "FGF-GO",
+      "note": "Final ida: Anápolis 2–0 Vila Nova, 23/03/2025 17h; próxima partida 30/03 17h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2025-volta",
+      "url": "https://fgf.esp.br/pt/noticias/view.php?q=24791",
+      "publisher": "FGF-GO",
+      "note": "Vila Nova 3–0 Anápolis, 30/03/2025 17h, campeão. Cabeçalho da ficha contém lapso de ida; relato e data confirmam volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2025-titulo",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=24793",
+      "publisher": "FGF-GO",
+      "note": "Confirma campeão Vila Nova, agregado 3–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2026-ida",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=25203",
+      "publisher": "FGF-GO",
+      "note": "Final ida: Atlético 0–2 Goiás, 07/03/2026 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgfgo-goiano-2026-volta",
+      "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=25209",
+      "publisher": "FGF-GO",
+      "note": "Final volta: Goiás 0–0 Atlético, 15/03/2026 16h, Goiás campeão 2–0 agregado.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -7648,6 +7795,308 @@
       "away_score": 1,
       "played_at": "2024-04-06T16:40:00-03:00",
       "revision_note": "Placar de campo conforme FCF-CE. Sem pontuação IGFB. Desempate: Pênaltis 3–2 (Ceará–Fortaleza)."
+    },
+    {
+      "id": "goiano:2024:standing:atletico_go",
+      "edition_id": "goiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2024-ida",
+        "ge-goiano-2024-ida",
+        "fgfgo-goiano-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "atletico_go"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2024:standing:vila_nova_go",
+      "edition_id": "goiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2024-ida",
+        "ge-goiano-2024-ida",
+        "fgfgo-goiano-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "vila_nova_go"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2024:match:final-1",
+      "edition_id": "goiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2024-ida",
+        "ge-goiano-2024-ida",
+        "fgfgo-goiano-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "vila_nova_go",
+        "atletico_go"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 2,
+      "played_at": "2024-03-31T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "goiano:2024:match:final-2",
+      "edition_id": "goiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2024-ida",
+        "ge-goiano-2024-ida",
+        "fgfgo-goiano-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "atletico_go",
+        "vila_nova_go"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 1,
+      "played_at": "2024-04-07T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "goiano:2025:standing:vila_nova_go",
+      "edition_id": "goiano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2025-ida",
+        "fgfgo-goiano-2025-volta",
+        "fgfgo-goiano-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "vila_nova_go"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2025:standing:anapolis_go",
+      "edition_id": "goiano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2025-ida",
+        "fgfgo-goiano-2025-volta",
+        "fgfgo-goiano-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "anapolis_go"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2025:match:final-1",
+      "edition_id": "goiano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2025-ida",
+        "fgfgo-goiano-2025-volta",
+        "fgfgo-goiano-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "anapolis_go",
+        "vila_nova_go"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2025-03-23T17:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "goiano:2025:match:final-2",
+      "edition_id": "goiano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2025-ida",
+        "fgfgo-goiano-2025-volta",
+        "fgfgo-goiano-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "vila_nova_go",
+        "anapolis_go"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 0,
+      "played_at": "2025-03-30T17:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "goiano:2026:standing:goias",
+      "edition_id": "goiano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2026-ida",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "goias"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2026:standing:atletico_go",
+      "edition_id": "goiano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2026-ida",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "atletico_go"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF-GO; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "goiano:2026:match:final-1",
+      "edition_id": "goiano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2026-ida",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "atletico_go",
+        "goias"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 2,
+      "played_at": "2026-03-07T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "goiano:2026:match:final-2",
+      "edition_id": "goiano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fgfgo-goiano-2026-ida",
+        "fgfgo-goiano-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "goias",
+        "atletico_go"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-15T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
     }
   ]
 }
