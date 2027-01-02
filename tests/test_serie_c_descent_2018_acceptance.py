@@ -38,7 +38,7 @@ class SerieCDescent2018Tests(unittest.TestCase):
     def test_three_new_public_cards_have_no_points_crest_or_relegation(self):
         data = build_public_data(current_year=2026)
         cards = {x["id"]: x for x in data["clubs.json"]["clubs"]}
-        self.assertEqual(len(cards), 150)
+        self.assertEqual(len(cards), 154)
         for club, uf, city in (("juazeirense_ba", "BA", "Juazeiro"),
                                ("salgueiro_pe", "PE", "Salgueiro"),
                                ("tupi_mg", "MG", "Juiz de Fora")):

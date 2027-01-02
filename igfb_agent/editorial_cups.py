@@ -180,6 +180,9 @@ def build_editorial_cups(*, root=ROOT):
         ("paraibano", 2024, "CBF", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/sousa-completa-34-anos-de-historia", ("sousa_pb", None), ("botafogo_pb", None)),
         ("paraibano", 2025, "CBF", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/sousa-completa-34-anos-de-historia", ("sousa_pb", None), ("botafogo_pb", None)),
         ("paraibano", 2026, "A União", "https://www.auniao.pb.gov.br/noticias/caderno_esporte/sousa-estreia-diante-do-confianca/", ("botafogo_pb", None), ("sousa_pb", None)),
+        ("piauiense", 2024, "FFP", "https://ffp-pi.com.br/noticias/view.php?id=1141", ("altos", None), ("parnahyba_pi", None)),
+        ("piauiense", 2025, "FFP", "https://www.ffp-pi.com.br/noticias/v/1272", ("piaui_ec", None), ("fluminense_pi", None)),
+        ("piauiense", 2026, "FFP", "https://ffp-pi.com.br/noticias/view.php?id=1492", ("piaui_ec", None), ("atletico_piauiense", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

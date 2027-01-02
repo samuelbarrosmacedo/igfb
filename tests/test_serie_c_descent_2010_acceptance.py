@@ -35,5 +35,5 @@ class C2010Acceptance(unittest.TestCase):
   with self.assertRaises(ValueError):self.check(r)
  def test_public_stays_unranked(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertEqual(p['ranking.json']['ranking'],[]);self.assertFalse(p['ranking.json']['publication_authorized'])
-  cards={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(cards),150)
+  cards={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(cards),154)
   for cid in ('alecrim','sao_raimundo_pa'):self.assertIsNone(cards[cid]['score']);self.assertIsNone(cards[cid]['crest'])
