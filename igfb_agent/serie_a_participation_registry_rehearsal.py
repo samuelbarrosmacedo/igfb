@@ -14,6 +14,7 @@ from .scoring import Result
 from .serie_a_documentary_presence_coverage import summarize_documentary_presence_coverage
 from .serie_a_identity_review import build_identity_review, CATALOG_ALIASES, PROPOSED_ALIASES
 from .serie_a_runner_up_packet import SUPPLEMENT, verified_supplement_final_section
+from .serie_a_participation_identity_bridge import build_identity_bridge
 from .serie_a_standings_review import ARCHIVE, ROOT, build_review
 
 
@@ -71,7 +72,7 @@ def verify_supplement_presence(year, raw, candidates, table):
             "digest_scope": "archived_original_bytes"}
 
 
-def _canonical_records(candidates, tables, zip_path, archive_root, supplement_path):
+def _canonical_records(candidates, tables, zip_path, archive_root, supplement_path, bridge):
 
     records, evidence = [], {}
     withheld = Counter()
@@ -87,7 +88,7 @@ def _canonical_records(candidates, tables, zip_path, archive_root, supplement_pa
         for row in candidates:
             if row["status"] not in {"catalog_candidate", "proposed_identity_candidate"} or row["approved"] is not False:
                 raise ValueError("Estado inesperado no ensaio de presença")
-            if row["status"] == "proposed_identity_candidate":
+            if row["status"] == "proposed_identity_candidate" and (row["year"], row["club_id_candidate"]) not in bridge:
                 withheld["identity_proposal"] += 1
                 continue
             y = row["year"]
@@ -114,10 +115,11 @@ def build_registry_rehearsal(root=ROOT):
     coverage = summarize_documentary_presence_coverage(root)
     candidates = build_identity_review(root)["rows"]
     tables = {x["year"]:x for x in build_review(root)["tables"]}
+    bridge = build_identity_bridge(root, candidates, tables)
     editions = participation_editions(2003, 2025)
     with TemporaryDirectory() as tmp:
         archive = Path(tmp)
-        records, evidence, withheld, supplements = _canonical_records(candidates,tables,root/ARCHIVE,archive,root/SUPPLEMENT)
+        records, evidence, withheld, supplements = _canonical_records(candidates,tables,root/ARCHIVE,archive,root/SUPPLEMENT,bridge)
         verified = verify_archive(evidence,archive,strict=True)
         checked = validate_dataset(records,editions,evidence,require_approved=False)
         if (len(checked)+sum(withheld.values()) != coverage["occurrences"]
@@ -137,6 +139,7 @@ def build_registry_rehearsal(root=ROOT):
         "checked_original_evidence":len(verified),
         "withheld_before_registry":dict(sorted(withheld.items())),
         "supplemental_source_comparisons": supplements,
+        "scoped_identity_bridge": list(bridge.values()),
         "score_rejected_for_unapproved_rows":True,
         "eligibility_decided":False,
         "approved_results":0,
