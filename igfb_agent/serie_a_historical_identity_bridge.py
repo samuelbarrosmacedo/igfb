@@ -9,6 +9,15 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'rio_negro_am': ('Manaus','AM',(1973,1974,1975,1976,1979,1983),
+        {'rio_negro_am','historical:rio_negro_am'}, {'Rio Negro'}),
+    'colorado_curitiba': ('Curitiba','PR',(1978,1979,1980,1981,1983),
+        {'colorado_curitiba','historical:colorado_curitiba'}, {'Colorado'}),
+    'uberlandia': ('Uberlândia','MG',(1978,1979,1984,1985),
+        {'uberlandia','historical:uberlandia'}, {'Uberlândia'}),
+    'fast_am': ('Manaus','AM',(1977,1978,1979),
+        {'fast_am','historical:fast_am'}, {'Fast'}),
+
     'anapolina_go_historico': ('Anápolis','GO',(1978,1979,1982,1984),
         {'anapolina','historical:anapolina'}, {'Anapolina'}),
     'america_sp': ('São José do Rio Preto','SP',(1978,1980),
@@ -140,7 +149,10 @@ FOURTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-269.json"
 FIFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
 SIXTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
 SEVENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
+EIGHTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-400.json"
+
+NEW_CARD_ANCHORS = {'rio_negro_am': 'https://www.manaus.am.gov.br/noticia/manaus/prefeito-tomba-predio-do-rio-negro-como-patrimonio-historico/', 'colorado_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565', 'uberlandia': 'https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/', 'fast_am': 'https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/'}
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -329,6 +341,8 @@ def build_bridge(reports, catalog, inventory, root):
                 py = int(p["edition_id"].split(":")[-1])
                 original(p, py)
                 anchors.append(p["identity_evidence_url"])
+            if target in NEW_CARD_ANCHORS:
+                anchors.append(NEW_CARD_ANCHORS[target])
             if not anchors or any(not a.startswith("https://") for a in anchors):
                 raise ValueError("Âncora institucional ou precedente ausente")
             mapped[key] = {"year": year, "edition_id": f"brasileirao:{year}",
@@ -361,7 +375,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
