@@ -2583,6 +2583,85 @@
       "identity_source_ids": [
         "faf-nacional-fast-clube"
       ]
+    },
+    {
+      "id": "brasilia_ec",
+      "name": "Brasília",
+      "official_name": "Brasília Esporte Clube",
+      "abbreviation": null,
+      "state": "DF",
+      "city": "Brasília",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "dodf-brasilia-ec-1978"
+      ]
+    },
+    {
+      "id": "uberaba",
+      "name": "Uberaba",
+      "official_name": "Uberaba Sport Club",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Uberaba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-uberaba-lei10203"
+      ]
+    },
+    {
+      "id": "fluminense_feira",
+      "name": "Fluminense de Feira",
+      "official_name": "Fluminense de Feira Futebol Clube",
+      "abbreviation": null,
+      "state": "BA",
+      "city": "Feira de Santana",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fbf-fluminense-feira-83"
+      ]
+    },
+    {
+      "id": "goytacaz",
+      "name": "Goytacaz",
+      "official_name": "Goytacaz Futebol Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Campos dos Goytacazes",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-campos-goytacaz-centenario"
+      ]
+    },
+    {
+      "id": "comercial_ribeirao_preto",
+      "name": "Comercial-SP",
+      "official_name": "Comercial Futebol Clube",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Ribeirão Preto",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-comercial-ribeirao-2025"
+      ]
+    },
+    {
+      "id": "comercial_campo_grande",
+      "name": "Comercial-MS",
+      "official_name": "Esporte Clube Comercial",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Campo Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "gov-ms-comercial-2023",
+        "ffms-operario-campo-grande-filiacao"
+      ]
     }
   ],
   "competitions": [
@@ -8073,6 +8152,48 @@
       "publisher": "Federação Amazonense de Futebol",
       "checked_on": "2027-01-02",
       "note": "Ficha federativa com nome, sede em Manaus e origem distinta do Nacional."
+    },
+    {
+      "id": "dodf-brasilia-ec-1978",
+      "url": "https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15",
+      "publisher": "Diário Oficial do Distrito Federal",
+      "checked_on": "2027-01-02",
+      "note": "Termo de ocupação de 1978 registra a sede do Brasília Esporte Clube na capital."
+    },
+    {
+      "id": "prefeitura-uberaba-lei10203",
+      "url": "https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1",
+      "publisher": "Município de Uberaba",
+      "checked_on": "2027-01-02",
+      "note": "Lei municipal 10.203 distingue Uberaba Sport Club das outras instituições locais."
+    },
+    {
+      "id": "fbf-fluminense-feira-83",
+      "url": "https://fbf.org.br/noticias/detalhe/11502",
+      "publisher": "Federação Bahiana de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Histórico federativo confirma fundação em Feira de Santana em 1941 e identidade do clube."
+    },
+    {
+      "id": "prefeitura-campos-goytacaz-centenario",
+      "url": "https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090",
+      "publisher": "Prefeitura de Campos dos Goytacazes",
+      "checked_on": "2027-01-02",
+      "note": "Centenário em 2012 identifica Goytacaz FC como clube de Campos, distinto do Americano."
+    },
+    {
+      "id": "fpf-comercial-ribeirao-2025",
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1",
+      "publisher": "Federação Paulista de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Lista de participantes sub-11 2025 explicita clube e município, distinta do Comercial de Campo Grande."
+    },
+    {
+      "id": "gov-ms-comercial-2023",
+      "url": "https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/",
+      "publisher": "Governo de Mato Grosso do Sul",
+      "checked_on": "2027-01-02",
+      "note": "Perfil institucional do Esporte Clube Comercial em Campo Grande; lista de filiados FFMS de 06/08/2024 item 9 corrobora o clube."
     }
   ],
   "records": [

@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,400,117,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,422,95,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -280,4 +280,38 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="rio_negro_am")
         row["source_table_name"]="Nacional"
         with self.assertRaisesRegex(ValueError,"Nome histórico"):
+            self.make(reports=reports)
+
+    def test_six_additional_cards_scope(self):
+        from igfb_agent.public_export import build_public_data
+        from igfb_agent.serie_a_historical_identity_bridge import NEW_CARD_ANCHORS
+        public=build_public_data(current_year=2027)
+        cards={r["id"]:r for r in public["clubs.json"]["clubs"]}
+        groups={"brasilia_ec":{1978,1979,1981,1983,1985},"uberaba":{1978,1979,1981,1983},
+                "fluminense_feira":{1976,1977,1979},"goytacaz":{1977,1978,1979},
+                "comercial_ribeirao_preto":{1978,1979},"comercial_campo_grande":{1975,1978,1979,1983,1986}}
+        links=verify_receipt()["links"]
+        for cid,years in groups.items():
+            selected=[r for r in links if r["catalog_id"]==cid]
+            self.assertEqual({r["year"] for r in selected},years)
+            self.assertTrue(all(not r["approved_result"] and NEW_CARD_ANCHORS[cid] in r["identity_anchors"] for r in selected))
+            self.assertIsNone(cards[cid]["score"])
+            self.assertIsNone(cards[cid]["crest"])
+        self.assertNotEqual(cards["comercial_campo_grande"]["id"],cards["comercial_ribeirao_preto"]["id"])
+        self.assertNotEqual(cards["goytacaz"]["id"],cards["americano_campos"]["id"])
+        self.assertNotEqual(cards["brasilia_ec"]["id"],cards["gama_df"]["id"])
+        self.assertEqual(public["manifest.json"]["approved_results"],54)
+        self.assertFalse(public["ranking.json"]["publication_authorized"])
+
+    def test_comercial_historical_jurisdictions_and_unresolved(self):
+        r={(v["catalog_id"],v["year"]):v for v in verify_receipt()["links"]}
+        self.assertEqual(r[("comercial_campo_grande",1975)]["source_uf"],"MT")
+        self.assertEqual(r[("comercial_campo_grande",1978)]["source_uf"],"MT")
+        self.assertNotIn(("comercial_campo_grande",1973),r)
+        for key in (("brasilia_ec",1977),("brasilia_ec",1984),("uberaba",1976),("uberaba",1977)):
+            self.assertNotIn(key,r)
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[1]["rows"] if r["year"]==1975 and r.get("club_id_candidate")=="comercial_campo_grande")
+        row["source_uf"]="MS"
+        with self.assertRaisesRegex(ValueError,"Exceção geográfica"):
             self.make(reports=reports)
