@@ -448,7 +448,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "GO",
-      "city": null,
+      "city": "Goiânia",
       "colors": [],
       "crest": {
         "path": "assets/identities/goias-0cbf7092d042.svg",
@@ -459,7 +459,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2022-lista-clubes"
+        "cbf-serie-a-2022-lista-clubes",
+        "club-goias-historia-cidade"
       ]
     },
     {
@@ -468,7 +469,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "GO",
-      "city": null,
+      "city": "Goiânia",
       "colors": [],
       "crest": {
         "path": "assets/identities/atletico_go-de01bd5c5f6d.svg",
@@ -479,7 +480,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2022-lista-clubes"
+        "cbf-serie-a-2022-lista-clubes",
+        "club-atletico-go-sede-2025"
       ]
     },
     {
@@ -488,7 +490,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "SC",
-      "city": null,
+      "city": "Chapecó",
       "colors": [],
       "crest": {
         "path": "assets/identities/editorial-chapecoense-26ecc3ee650e.svg",
@@ -499,7 +501,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Arquivo sem alterações."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2021-jogos-chapecoense"
+        "cbf-serie-a-2021-jogos-chapecoense",
+        "club-chapecoense-sede-2024"
       ]
     },
     {
@@ -508,7 +511,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "SC",
-      "city": null,
+      "city": "Florianópolis",
       "colors": [],
       "crest": {
         "path": "assets/identities/avai-e987ee4cc0e4.svg",
@@ -519,7 +522,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2022-lista-clubes"
+        "cbf-serie-a-2022-lista-clubes",
+        "club-avai-historia-cidade"
       ]
     },
     {
@@ -528,7 +532,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "SC",
-      "city": null,
+      "city": "Criciúma",
       "colors": [],
       "crest": {
         "path": "assets/identities/criciuma-b3b16b0d5747.svg",
@@ -539,7 +543,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2024-lista-clubes"
+        "cbf-serie-a-2024-lista-clubes",
+        "club-criciuma-estatuto-sede"
       ]
     },
     {
@@ -568,7 +573,7 @@
       "official_name": null,
       "abbreviation": null,
       "state": "MG",
-      "city": null,
+      "city": "Belo Horizonte",
       "colors": [],
       "crest": {
         "path": "assets/identities/america_mg-29f0d85c7530.svg",
@@ -579,7 +584,8 @@
         "usage_note": "Uso editorial de identificação; sem endosso. Normalizados somente finais de linha e espaços finais, sem alterar o desenho."
       },
       "identity_source_ids": [
-        "cbf-serie-a-2022-lista-clubes"
+        "cbf-serie-a-2022-lista-clubes",
+        "club-america-mg-contato"
       ]
     },
     {
@@ -7944,6 +7950,48 @@
       "url": "https://ocoletivo.com.br/tocantinopolis-vence-uniao-de-virada-com-dois-gols-de-romulo-e-conquista-o-campeonato-tocantinense-202/",
       "publisher": "O Coletivo",
       "note": "Tocantinópolis 2–1 União em 05/04, agregado 3–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-goias-historia-cidade",
+      "url": "https://antigo.goiasec.com.br/o-clube/goias-esporte-clube/apresentacao/",
+      "publisher": "Goiás Esporte Clube",
+      "note": "História institucional: fundação em Goiânia em 1943.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-atletico-go-sede-2025",
+      "url": "https://atleticogoianiense.com.br/up/TRANSPARENCIA-26/balanao_patrimonial_e_demosntraaoes_de_resultado_do_exerccio_dre_2025_2024.pdf#page=43",
+      "publisher": "Atlético Clube Goianiense",
+      "note": "Demonstrações financeiras, p. 43: fundação em 1937 e sede em Goiânia; associação e SAF distintas.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-chapecoense-sede-2024",
+      "url": "https://chapecoense.com/wp-content/uploads/2025/05/2024-Publicacao-Site.pdf#page=13",
+      "publisher": "Associação Chapecoense de Futebol",
+      "note": "Relatório de 2024, p. 13: sede em Chapecó.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-avai-historia-cidade",
+      "url": "https://avai.com.br/clube/historia/",
+      "publisher": "Avaí Futebol Clube",
+      "note": "História institucional: fundação em Florianópolis em 1923.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-criciuma-estatuto-sede",
+      "url": "https://www.criciuma.com.br/upload/atas_conselho/2024-versao-final-alteracoes-estatuto-social--20240919122226.pdf#page=3",
+      "publisher": "Criciúma Esporte Clube",
+      "note": "Estatuto social, art. 1, p. 3: sede em Criciúma.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "club-america-mg-contato",
+      "url": "https://www.americafc.com.br/fale-conosco",
+      "publisher": "América Futebol Clube",
+      "note": "Endereço institucional em Belo Horizonte.",
       "checked_on": "2027-01-02"
     }
   ],
