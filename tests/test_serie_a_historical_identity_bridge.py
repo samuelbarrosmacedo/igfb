@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,370,147,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,382,135,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -231,3 +231,20 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row["source_roster"]="SE Gama (Goiânia-GO)"
         with self.assertRaisesRegex(ValueError,"Exceção geográfica histórica"):
             self.make(reports=reports)
+
+    def test_venue_context_does_not_change_club_city(self):
+        r=verify_receipt()
+        links=[v for v in r["links"] if v["catalog_id"]=="rio_branco_es"]
+        self.assertEqual({v["year"] for v in links},{1976,1978,1979,1983,1984,1986})
+        self.assertTrue(all(v["source_location"]=="Cariacica-ES" or
+                            v["source_city"]=="Cariacica" for v in links))
+        reports=deepcopy(self.reports)
+        row=next(x for x in reports[1]["rows"] if x.get("club_id_candidate")=="rio_branco_es")
+        row["source_location"]="Vitória-ES"
+        with self.assertRaisesRegex(ValueError,"Exceção geográfica"):
+            self.make(reports=reports)
+
+    def test_anapolina_occurrence_links_are_association_only(self):
+        links=[v for v in verify_receipt()["links"] if v["catalog_id"]=="anapolina_go_historico"]
+        self.assertEqual({v["year"] for v in links},{1978,1979,1982,1984})
+        self.assertTrue(all("https://fgf.esp.br/pt/clubes/view.php?q=226" in v["identity_anchors"] for v in links))
