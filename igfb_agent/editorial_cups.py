@@ -201,6 +201,9 @@ def build_editorial_cups(*, root=ROOT):
         ("roraimense", 2024, "Folha BV", "https://www.folhabv.com.br/esporte/sampaio-vence-sao-raimundo-por-3-a-2-e-conquista-roraimao-2024/", ("gas_rr", None), ("sao_raimundo_rr", None)),
         ("roraimense", 2025, "Futebol Interior", "https://www.futebolinterior.com.br/roraimense-gas-monte-roraima/", ("gas_rr", None), ("monte_roraima_rr", None)),
         ("roraimense", 2026, "Folha BV", "https://www.folhabv.com.br/esporte/gas-supera-bare-com-um-a-menos-e-conquista-o-tricampeonato-roraimense/", ("gas_rr", None), ("bare_rr", None)),
+        ("tocantinense", 2024, "Jornal do Tocantins", "https://www.jornaldotocantins.com.br/editorias/esporte/uni%C3%A3o-vence-o-tocantin%C3%B3polis-e-conquista-o-bicampeonato-30-anos-depois-1.2782266", ("uniao_to", None), ("tocantinopolis_to", None)),
+        ("tocantinense", 2025, "ge", "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2025/12/30/confira-como-fica-o-ranking-de-campeoes-tocantinense-apos-a-conquista-do-araguaina.ghtml", ("araguaina_to", None), ("tocantinopolis_to", None)),
+        ("tocantinense", 2026, "O Coletivo", "https://ocoletivo.com.br/tocantinopolis-vence-uniao-de-virada-com-dois-gols-de-romulo-e-conquista-o-campeonato-tocantinense-202/", ("tocantinopolis_to", None), ("uniao_to", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

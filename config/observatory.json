@@ -2496,6 +2496,35 @@
         "frf-rr-clubes",
         "frf-rr-2027-clubes"
       ]
+    },
+    {
+      "id": "uniao_to",
+      "name": "União-TO",
+      "official_name": "União Atlético Clube",
+      "abbreviation": null,
+      "state": "TO",
+      "city": "Araguaína",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-to-uniao",
+        "pref-to-2024",
+        "gov-to-identidades"
+      ]
+    },
+    {
+      "id": "tocantinopolis_to",
+      "name": "Tocantinópolis",
+      "official_name": "Tocantinópolis Esporte Clube",
+      "abbreviation": null,
+      "state": "TO",
+      "city": "Tocantinópolis",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "gov-to-identidades",
+        "rsssf-to-2026"
+      ]
     }
   ],
   "competitions": [
@@ -3167,6 +3196,25 @@
       "identity_source_ids": [
         "frf-rr-clubes",
         "frf-rr-2026-reg"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "tocantinense",
+      "name": "Campeonato Tocantinense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "TO",
+      "organizer": "Federação Tocantinense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "folha-to-2024-agenda",
+        "ge-to-2026-agenda",
+        "rsssf-to-2026"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -4438,6 +4486,61 @@
         "folha-rr-2026-agenda"
       ],
       "updated_at": "2027-01-02T10:34:00Z"
+    },
+    {
+      "id": "tocantinense:2024",
+      "competition_id": "tocantinense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "pref-to-2024",
+        "folha-to-2024-agenda",
+        "ig-to-2024-ida",
+        "jt-to-2024-volta"
+      ],
+      "updated_at": "2027-01-02T11:02:00Z"
+    },
+    {
+      "id": "tocantinense:2025",
+      "competition_id": "tocantinense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "stjd-to-2025-decisao",
+        "ge-to-2025-stjd",
+        "metro-to-2025-stjd",
+        "ge-to-2025-ida",
+        "atitude-to-2025-agenda",
+        "ge-to-2025-agenda-volta",
+        "fi-to-2025-volta",
+        "ge-to-2025-campeao",
+        "ge-to-2026-retro"
+      ],
+      "updated_at": "2027-01-02T11:02:00Z"
+    },
+    {
+      "id": "tocantinense:2026",
+      "competition_id": "tocantinense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "rsssf-to-2026",
+        "ajax-to-2026-ida",
+        "ge-to-2026-agenda",
+        "ge-to-2026-campeao",
+        "coletivo-to-2026-volta",
+        "ge-to-2026-retro"
+      ],
+      "updated_at": "2027-01-02T11:02:00Z"
     }
   ],
   "sources": [
@@ -7701,6 +7804,146 @@
       "url": "https://www.folhabv.com.br/esporte/gas-e-bare-decidem-campeonato-roraimense-em-final-historica/",
       "publisher": "Folha BV",
       "note": "Data, horário, mando, final única.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-to-uniao",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/undefined/uniao-atletico-clube-x-america-fc-saf/828954",
+      "publisher": "CBF",
+      "note": "Denominação União Atlético Clube.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "pref-to-2024",
+      "url": "https://araguaina.to.gov.br/noticias/2024/201ceu-tenho-muito-orgulho-de-araguaina-e-a-cidade-precisa-ter-orgulho-deste-titulo201d-disse-o-tecnico-do-uniao-campeao-tocantinense-2024",
+      "publisher": "Prefeitura de Araguaína",
+      "note": "União bicampeão, placares e identidade; data de retorno indicada 7/04 sábado é divergente: agenda e imprensa de 6/04 confirmam sábado 6.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "gov-to-identidades",
+      "url": "https://conexaoto.com.br/2025/02/24/governador-anuncia-apoio-financeiro-aos-clubes-de-futebol-da-serie-a-do-tocantins",
+      "publisher": "Conexão TO",
+      "note": "Denominações e municípios dos clubes estaduais citados.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-to-2024-agenda",
+      "url": "https://folhadobico.com.br/federacao-confirma-datas-e-horarios-das-finais-entre-tocantinopolis-e-uniao/",
+      "publisher": "Folha do Bico",
+      "note": "Agenda federativa reproduzida: ida 30/03 17h, volta 06/04 18h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ig-to-2024-ida",
+      "url": "https://esporte.ig.com.br/parceiros/esporte-news-mundo/2024-03-30/uniao-vence-tocantinopolis-e-abre-vantagem-para-o-jogo-da-volta-da-final-do-estadual.html.amp",
+      "publisher": "iG / Esporte News Mundo",
+      "note": "Tocantinópolis 1–2 União em 30/03.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "jt-to-2024-volta",
+      "url": "https://www.jornaldotocantins.com.br/editorias/esporte/uni%C3%A3o-vence-o-tocantin%C3%B3polis-e-conquista-o-bicampeonato-30-anos-depois-1.2782266",
+      "publisher": "Jornal do Tocantins",
+      "note": "União 2–1 Tocantinópolis, bicampeão em 06/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "stjd-to-2025-decisao",
+      "url": "https://clebertoledo.com.br/wp-content/uploads/2025/09/FTF.pdf",
+      "publisher": "STJD (espelho Cleber Toledo)",
+      "note": "Decisão 05/09; posteriormente modificada em 10/10. Não implica rebaixamento final.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2025-stjd",
+      "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2025/09/10/stjd-publica-resultado-de-julgamento-com-determinacao-de-nova-semifinal-do-estadual-veja-na-integra.ghtml",
+      "publisher": "ge",
+      "note": "Resultado do julgamento inicial, determinação de nova semifinal.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "metro-to-2025-stjd",
+      "url": "https://www.metropoles.com/esportes/stjd-revoga-rebaixamento-do-uniao-to-e-define-nova-semifinal-entenda",
+      "publisher": "Metrópoles",
+      "note": "10/10 redução da perda de pontos a três, rebaixamento revogado, semifinal refeita.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2025-ida",
+      "url": "https://ge.globo.com/google/amp/to/futebol/campeonato-tocantinense/noticia/2025/12/27/araguaina-vence-o-tocantinopolis-em-casa-e-vai-para-segundo-jogo-com-vantagem.ghtml",
+      "publisher": "ge",
+      "note": "27/12 Araguaína 2–1 Tocantinópolis, Mirandão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "atitude-to-2025-agenda",
+      "url": "https://atitudeto.com.br/esporte/futebol/gurupi-vence-a-segunda-partida-da-semifinal-do-tocantinense-mas-cai-nos-penaltis-para-o-tocantinopolis/",
+      "publisher": "Atitude TO",
+      "note": "Finais de dezembro 27 e 30 às 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2025-agenda-volta",
+      "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2025/12/29/tocantinopolis-x-araguaia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-de-ida-do-titulo.ghtml",
+      "publisher": "ge",
+      "note": "Agenda da volta apesar do trecho contraditório do slug.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-to-2025-volta",
+      "url": "https://www.futebolinterior.com.br/tocantinense-araguaina-empata-fora-com-tec-e-e-campeao/",
+      "publisher": "Futebol Interior",
+      "note": "30/12 Tocantinópolis 1–1 Araguaína, campeão agregado 3–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2025-campeao",
+      "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2025/12/30/confira-como-fica-o-ranking-de-campeoes-tocantinense-apos-a-conquista-do-araguaina.ghtml",
+      "publisher": "ge",
+      "note": "Título de Araguaína em dezembro, substitui decisão anulada de abril.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2026-retro",
+      "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/12/03/tocantinense-2027-comeca-em-janeiro-relembre-tudo-o-que-aconteceu-nas-duas-ultimas-edicoes.ghtml",
+      "publisher": "ge",
+      "note": "Retrospectiva 2025 e 2026, anulação e novo campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "rsssf-to-2026",
+      "url": "https://rsssfbrasil.com/tablessz/to2026.htm",
+      "publisher": "RSSSF Brasil",
+      "note": "Identidades, ida 02/04 1–1, volta 05/04 2–1, campeão Tocantinópolis.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ajax-to-2026-ida",
+      "url": "https://esporteajaxto.com/2026/04/uniao-araguainense-empata-com-o-tocantinopolis-e-decisao-fica-para-o-ribeirao/",
+      "publisher": "Esporte Ajax TO",
+      "note": "União 1–1 Tocantinópolis em 02/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2026-agenda",
+      "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/03/23/ftf-define-datas-e-horarios-da-final-do-campeonato-tocantinense-2026.ghtml",
+      "publisher": "ge",
+      "note": "Agenda da FTF relatada: 02/04 20h Mirandão, 05/04 15h45 Ribeirão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-to-2026-campeao",
+      "url": "https://ge.globo.com/to/futebol/noticia/2026/07/10/veja-todos-os-campeoes-do-futebol-do-tocantins-na-atual-temporada.ghtml",
+      "publisher": "ge",
+      "note": "Campeão profissional Tocantinópolis.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "coletivo-to-2026-volta",
+      "url": "https://ocoletivo.com.br/tocantinopolis-vence-uniao-de-virada-com-dois-gols-de-romulo-e-conquista-o-campeonato-tocantinense-202/",
+      "publisher": "O Coletivo",
+      "note": "Tocantinópolis 2–1 União em 05/04, agregado 3–2.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -15842,6 +16085,352 @@
       "away_score": 0,
       "played_at": "2026-04-01T19:00:00-04:00",
       "revision_note": "Placar de campo; horário programado local UTC−04:00, Canarinho, Boa Vista. Final única efetiva em 01/04 após reprogramação do calendário. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2024:standing:uniao_to",
+      "edition_id": "tocantinense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "pref-to-2024",
+        "folha-to-2024-agenda",
+        "ig-to-2024-ida",
+        "jt-to-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "uniao_to"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 4–2. Data da volta 06/04 confirmada por agenda e imprensa, em vez de 07/04 na retrospectiva municipal. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2024:standing:tocantinopolis_to",
+      "edition_id": "tocantinense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "pref-to-2024",
+        "folha-to-2024-agenda",
+        "ig-to-2024-ida",
+        "jt-to-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "tocantinopolis_to"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 4–2. Data da volta 06/04 confirmada por agenda e imprensa, em vez de 07/04 na retrospectiva municipal. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2024:match:final-1",
+      "edition_id": "tocantinense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "pref-to-2024",
+        "folha-to-2024-agenda",
+        "ig-to-2024-ida",
+        "jt-to-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "tocantinopolis_to",
+        "uniao_to"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2024-03-30T17:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Ribeirão, Tocantinópolis. Agregado 4–2. Data da volta 06/04 confirmada por agenda e imprensa, em vez de 07/04 na retrospectiva municipal. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2024:match:final-2",
+      "edition_id": "tocantinense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "pref-to-2024",
+        "folha-to-2024-agenda",
+        "ig-to-2024-ida",
+        "jt-to-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "uniao_to",
+        "tocantinopolis_to"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2024-04-06T18:30:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Mirandão, Araguaína. Agregado 4–2. Data da volta 06/04 confirmada por agenda e imprensa, em vez de 07/04 na retrospectiva municipal. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2025:standing:araguaina_to",
+      "edition_id": "tocantinense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "stjd-to-2025-decisao",
+        "ge-to-2025-stjd",
+        "metro-to-2025-stjd",
+        "ge-to-2025-ida",
+        "atitude-to-2025-agenda",
+        "ge-to-2025-agenda-volta",
+        "fi-to-2025-volta",
+        "ge-to-2025-campeao",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "araguaina_to"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–2. Decisão de abril anulada; apenas finais efetivas de dezembro. STJD reduziu perda de pontos e revogou rebaixamento em 10/10; título anterior não restaurado. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2025:standing:tocantinopolis_to",
+      "edition_id": "tocantinense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "stjd-to-2025-decisao",
+        "ge-to-2025-stjd",
+        "metro-to-2025-stjd",
+        "ge-to-2025-ida",
+        "atitude-to-2025-agenda",
+        "ge-to-2025-agenda-volta",
+        "fi-to-2025-volta",
+        "ge-to-2025-campeao",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "tocantinopolis_to"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–2. Decisão de abril anulada; apenas finais efetivas de dezembro. STJD reduziu perda de pontos e revogou rebaixamento em 10/10; título anterior não restaurado. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2025:match:final-1",
+      "edition_id": "tocantinense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "stjd-to-2025-decisao",
+        "ge-to-2025-stjd",
+        "metro-to-2025-stjd",
+        "ge-to-2025-ida",
+        "atitude-to-2025-agenda",
+        "ge-to-2025-agenda-volta",
+        "fi-to-2025-volta",
+        "ge-to-2025-campeao",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "araguaina_to",
+        "tocantinopolis_to"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2025-12-27T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Mirandão, Araguaína. Agregado 3–2. Decisão de abril anulada; apenas finais efetivas de dezembro. STJD reduziu perda de pontos e revogou rebaixamento em 10/10; título anterior não restaurado. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2025:match:final-2",
+      "edition_id": "tocantinense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "stjd-to-2025-decisao",
+        "ge-to-2025-stjd",
+        "metro-to-2025-stjd",
+        "ge-to-2025-ida",
+        "atitude-to-2025-agenda",
+        "ge-to-2025-agenda-volta",
+        "fi-to-2025-volta",
+        "ge-to-2025-campeao",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "tocantinopolis_to",
+        "araguaina_to"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-12-30T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Ribeirão, Tocantinópolis. Agregado 3–2. Decisão de abril anulada; apenas finais efetivas de dezembro. STJD reduziu perda de pontos e revogou rebaixamento em 10/10; título anterior não restaurado. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2026:standing:tocantinopolis_to",
+      "edition_id": "tocantinense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-to-2026",
+        "ajax-to-2026-ida",
+        "ge-to-2026-agenda",
+        "ge-to-2026-campeao",
+        "coletivo-to-2026-volta",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "tocantinopolis_to"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–2. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2026:standing:uniao_to",
+      "edition_id": "tocantinense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-to-2026",
+        "ajax-to-2026-ida",
+        "ge-to-2026-agenda",
+        "ge-to-2026-campeao",
+        "coletivo-to-2026-volta",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "uniao_to"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 3–2. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2026:match:final-1",
+      "edition_id": "tocantinense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-to-2026",
+        "ajax-to-2026-ida",
+        "ge-to-2026-agenda",
+        "ge-to-2026-campeao",
+        "coletivo-to-2026-volta",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "uniao_to",
+        "tocantinopolis_to"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-04-02T20:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Mirandão, Araguaína. Agregado 3–2. Sem pontos IGFB."
+    },
+    {
+      "id": "tocantinense:2026:match:final-2",
+      "edition_id": "tocantinense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-to-2026",
+        "ajax-to-2026-ida",
+        "ge-to-2026-agenda",
+        "ge-to-2026-campeao",
+        "coletivo-to-2026-volta",
+        "ge-to-2026-retro"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T11:02:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "tocantinopolis_to",
+        "uniao_to"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2026-04-05T15:45:00-03:00",
+      "revision_note": "Placar de campo; horário programado local UTC−03:00, Ribeirão, Tocantinópolis. Agregado 3–2. Sem pontos IGFB."
     }
   ]
 }
