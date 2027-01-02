@@ -1991,6 +1991,35 @@
         "ffdf-sobradinho-ficha",
         "ffdf-2026-final"
       ]
+    },
+    {
+      "id": "uniao_rondonopolis",
+      "name": "União Rondonópolis",
+      "official_name": "União Esporte Clube",
+      "abbreviation": null,
+      "state": "MT",
+      "city": "Rondonópolis",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fmfmt-2026-rec",
+        "fmfmt-2024-vice"
+      ]
+    },
+    {
+      "id": "primavera_mt",
+      "name": "Primavera-MT",
+      "official_name": "Primavera Atlético Clube",
+      "abbreviation": null,
+      "state": "MT",
+      "city": "Primavera do Leste",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fmfmt-2026-rec",
+        "tjd-mt-2025-identidade",
+        "cbf-primavera-mt"
+      ]
     }
   ],
   "competitions": [
@@ -2434,6 +2463,25 @@
         "ffdf-2026-final"
       ],
       "eligibility_note": "Série A profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "mato_grossense",
+      "name": "Campeonato Mato-grossense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "MT",
+      "organizer": "Federação Mato-Grossense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2025-classificacao",
+        "fmfmt-2026-classificacao"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
   ],
   "editions": [
@@ -3097,6 +3145,56 @@
         "ffdf-2026-agenda"
       ],
       "updated_at": "2027-01-02T04:06:00Z"
+    },
+    {
+      "id": "mato_grossense:2024",
+      "competition_id": "mato_grossense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2024-vice",
+        "ge-mt-2024-agenda",
+        "gazeta-mt-2024-ida",
+        "gazeta-mt-2024-volta"
+      ],
+      "updated_at": "2027-01-02T04:32:00Z"
+    },
+    {
+      "id": "mato_grossense:2025",
+      "competition_id": "mato_grossense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmfmt-2025-classificacao",
+        "fmfmt-2025-agenda",
+        "cuiaba-2025-ida",
+        "fmfmt-2025-final",
+        "tjd-mt-2025-identidade"
+      ],
+      "updated_at": "2027-01-02T04:32:00Z"
+    },
+    {
+      "id": "mato_grossense:2026",
+      "competition_id": "mato_grossense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmfmt-2026-classificacao",
+        "fmfmt-2026-agenda",
+        "fmfmt-2026-ida",
+        "fmfmt-2026-final"
+      ],
+      "updated_at": "2027-01-02T04:32:00Z"
     }
   ],
   "sources": [
@@ -4925,6 +5023,118 @@
       "url": "https://www.ffdf.com.br/pt/noticias/view.php?q=1186",
       "publisher": "FFDF",
       "note": "Final única 21/03 às 16h, Mané Garrincha.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2024-final",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=1179",
+      "publisher": "FMF-MT",
+      "note": "Cuiabá campeão, volta 1–0 em Rondonópolis; data da publicação posterior ao jogo.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2024-vice",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=1180",
+      "publisher": "FMF-MT",
+      "note": "União Esporte Clube vice estadual.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-mt-2024-agenda",
+      "url": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/noticia/2024/03/25/finais-do-mato-grossense-2024-veja-detalhes-dos-jogos-entre-uniao-e-cuiaba.ghtml",
+      "publisher": "ge",
+      "note": "30/03 e 06/04 às 15h30, Arena Pantanal e Luthero Lopes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "gazeta-mt-2024-ida",
+      "url": "https://www.gazetaesportiva.com/times/cuiaba/cuiaba-supera-uniao-rondonopolis-no-jogo-de-ida-da-final-no-mato-grosso/",
+      "publisher": "Gazeta Esportiva",
+      "note": "30/03 Cuiabá 1–0 União.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "gazeta-mt-2024-volta",
+      "url": "https://www.gazetaesportiva.com/times/cuiaba/cuiaba-vence-uniao-rondonopolis-novamente-e-ergue-o-quarto-titulo-consecutivo-do-mato-grossense/",
+      "publisher": "Gazeta Esportiva",
+      "note": "06/04 União 0–1 Cuiabá; confirma data real.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2025-classificacao",
+      "url": "https://www.fmfmt.com.br/assets/uploads/174354310198.pdf?v=174355201259#page=1",
+      "publisher": "FMF-MT",
+      "note": "Classificação final assinada: Primavera 1º, Cuiabá 2º.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2025-agenda",
+      "url": "https://www.fmfmt.com.br/assets/uploads/174353195411.pdf?v=17435338211#page=1",
+      "publisher": "FMF-MT",
+      "note": "Tabela final: 22/03 e 29/03 às 15h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cuiaba-2025-ida",
+      "url": "https://www.cuiabaesporteclube.com.br/noticia/42/cuiaba-vence-primavera-de-virada-e-sai-em-vantagem/",
+      "publisher": "Cuiabá EC",
+      "note": "22/03 Primavera 1–2 Cuiabá, Cerradão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2025-final",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=1659",
+      "publisher": "FMF-MT",
+      "note": "29/03 Cuiabá 0–1 Primavera e pênaltis 2–4.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "tjd-mt-2025-identidade",
+      "url": "https://www.fmfmt.com.br/assets/uploads/17454419865.pdf?v=174546681566#page=1",
+      "publisher": "TJD-MT",
+      "note": "Partida 22/03/2025 às 15h30 em Primavera do Leste, entidade Primavera Atlético Clube.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2026-rec",
+      "url": "https://www.fmfmt.com.br/assets/uploads/176461945683.pdf?v=17790363987#page=22",
+      "publisher": "FMF-MT",
+      "note": "Anexo A: União Esporte Clube, Rondonópolis; Primavera Atlético Clube, Primavera do Leste.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-primavera-mt",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/59905?tab=estatisticas",
+      "publisher": "CBF",
+      "note": "Primavera Atlético Clube, MT.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2026-agenda",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=2106",
+      "publisher": "FMF-MT",
+      "note": "01/03 às 17h, Dutrinha, ida Mixto x Luverdense.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2026-ida",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=2107",
+      "publisher": "FMF-MT",
+      "note": "Ida 0–0, volta 08/03 às 17h, Passo das Emas.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2026-final",
+      "url": "https://www.fmfmt.com.br/pt/noticias/view.php?id=2116",
+      "publisher": "FMF-MT",
+      "note": "08/03 0–0, Mixto vence pênaltis por 5–3.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmfmt-2026-classificacao",
+      "url": "https://www.fmfmt.com.br/assets/uploads/177333877044.pdf?v=177335431563#page=1",
+      "publisher": "FMF-MT",
+      "note": "Classificação final assinada: Mixto 1º, Luverdense 2º.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -9295,6 +9505,332 @@
       "away_score": 0,
       "played_at": "2026-03-21T16:00:00-03:00",
       "revision_note": "Placar de campo e horário de Brasília conforme fontes citadas; Mané Garrincha. Sem pontuação IGFB. Desempate: Pênaltis 5–4 (Gama–Sobradinho)."
+    },
+    {
+      "id": "mato_grossense:2024:standing:cuiaba",
+      "edition_id": "mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2024-vice",
+        "ge-mt-2024-agenda",
+        "gazeta-mt-2024-ida",
+        "gazeta-mt-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "cuiaba"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2024:standing:uniao_rondonopolis",
+      "edition_id": "mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2024-vice",
+        "ge-mt-2024-agenda",
+        "gazeta-mt-2024-ida",
+        "gazeta-mt-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "uniao_rondonopolis"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2024:match:final-1",
+      "edition_id": "mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2024-vice",
+        "ge-mt-2024-agenda",
+        "gazeta-mt-2024-ida",
+        "gazeta-mt-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "cuiaba",
+        "uniao_rondonopolis"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2024-03-30T15:30:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Arena Pantanal. Sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2024:match:final-2",
+      "edition_id": "mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2024-final",
+        "fmfmt-2024-vice",
+        "ge-mt-2024-agenda",
+        "gazeta-mt-2024-ida",
+        "gazeta-mt-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "uniao_rondonopolis",
+        "cuiaba"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-04-06T15:30:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Luthero Lopes. Sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2025:standing:primavera_mt",
+      "edition_id": "mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2025-classificacao",
+        "fmfmt-2025-agenda",
+        "cuiaba-2025-ida",
+        "fmfmt-2025-final",
+        "tjd-mt-2025-identidade"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "primavera_mt"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2025:standing:cuiaba",
+      "edition_id": "mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2025-classificacao",
+        "fmfmt-2025-agenda",
+        "cuiaba-2025-ida",
+        "fmfmt-2025-final",
+        "tjd-mt-2025-identidade"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "cuiaba"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2025:match:final-1",
+      "edition_id": "mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2025-classificacao",
+        "fmfmt-2025-agenda",
+        "cuiaba-2025-ida",
+        "fmfmt-2025-final",
+        "tjd-mt-2025-identidade"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "primavera_mt",
+        "cuiaba"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-03-22T15:30:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Cerradão. Sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2025:match:final-2",
+      "edition_id": "mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2025-classificacao",
+        "fmfmt-2025-agenda",
+        "cuiaba-2025-ida",
+        "fmfmt-2025-final",
+        "tjd-mt-2025-identidade"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "cuiaba",
+        "primavera_mt"
+      ],
+      "label": "Final geral — Volta — Pênaltis 2–4 (Cuiabá–Primavera)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-03-29T15:30:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Arena Pantanal. Sem pontos IGFB. Desempate: Pênaltis 2–4 (Cuiabá–Primavera)."
+    },
+    {
+      "id": "mato_grossense:2026:standing:mixto",
+      "edition_id": "mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2026-classificacao",
+        "fmfmt-2026-agenda",
+        "fmfmt-2026-ida",
+        "fmfmt-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "mixto"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2026:standing:luverdense",
+      "edition_id": "mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2026-classificacao",
+        "fmfmt-2026-agenda",
+        "fmfmt-2026-ida",
+        "fmfmt-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "luverdense"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2026:match:final-1",
+      "edition_id": "mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2026-classificacao",
+        "fmfmt-2026-agenda",
+        "fmfmt-2026-ida",
+        "fmfmt-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "mixto",
+        "luverdense"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-01T17:00:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Presidente Dutra. Sem pontos IGFB."
+    },
+    {
+      "id": "mato_grossense:2026:match:final-2",
+      "edition_id": "mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmfmt-2026-classificacao",
+        "fmfmt-2026-agenda",
+        "fmfmt-2026-ida",
+        "fmfmt-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T04:32:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "luverdense",
+        "mixto"
+      ],
+      "label": "Final geral — Volta — Pênaltis 3–5 (Luverdense–Mixto)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-08T17:00:00-04:00",
+      "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Passo das Emas. Sem pontos IGFB. Desempate: Pênaltis 3–5 (Luverdense–Mixto)."
     }
   ]
 }

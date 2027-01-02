@@ -165,6 +165,9 @@ def build_editorial_cups(*, root=ROOT):
         ("candangao", 2024, "FFDF", "https://www.ffdf.com.br/assets/uploads/171330798197.pdf?v=17178611528#page=1", ("ceilandia_df", None), ("capital_df", None)),
         ("candangao", 2025, "FFDF", "https://www.ffdf.com.br/assets/uploads/176184148233.pdf?v=176327164249#page=1", ("gama_df", None), ("capital_df", None)),
         ("candangao", 2026, "FFDF", "https://www.ffdf.com.br/pt/noticias/view.php?q=1187", ("gama_df", None), ("sobradinho_df", None)),
+        ("mato_grossense", 2024, "FMF-MT", "https://www.fmfmt.com.br/pt/noticias/view.php?id=1179", ("cuiaba", None), ("uniao_rondonopolis", None)),
+        ("mato_grossense", 2025, "FMF-MT", "https://www.fmfmt.com.br/assets/uploads/174354310198.pdf?v=174355201259#page=1", ("primavera_mt", None), ("cuiaba", None)),
+        ("mato_grossense", 2026, "FMF-MT", "https://www.fmfmt.com.br/assets/uploads/177333877044.pdf?v=177335431563#page=1", ("mixto", None), ("luverdense", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
