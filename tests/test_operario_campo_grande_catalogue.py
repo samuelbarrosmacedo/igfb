@@ -15,7 +15,11 @@ class OperarioCampoGrandeCatalogueTests(unittest.TestCase):
                          {'ffms-operario-campo-grande-filiacao', 'crfb-operario-campo-grande-identidade'})
         self.assertEqual(clubs['operario_pr']['city'], 'Ponta Grossa')
         self.assertTrue(all(card[k] is None for k in ('crest','titles','participations','relegations','score')))
-        self.assertFalse(any('operario_campo_grande' in r['club_ids'] for r in docs['observatory.json']['records']))
+        records = [r for r in docs['observatory.json']['records'] if 'operario_campo_grande' in r['club_ids']]
+        self.assertEqual(len(records), 9)
+        self.assertEqual({r['edition_id'] for r in records}, {f'sul_mato_grossense:{y}' for y in (2024, 2025, 2026)})
+        self.assertTrue(all(r['value'] is None and r['status'] == 'official_final' for r in records))
+        self.assertTrue(all(r['position'] == 1 for r in records if r['kind'] == 'standing'))
         row = next(e for e in verify_receipt()['editions'] if e['year'] == 1977)
         self.assertEqual(row['status'], 'candidate_only')
         self.assertFalse(row['archive_rows'][2]['catalog_present'])
