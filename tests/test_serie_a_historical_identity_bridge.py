@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,422,95,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,446,71,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -315,3 +315,25 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row["source_uf"]="MS"
         with self.assertRaisesRegex(ValueError,"Exceção geográfica"):
             self.make(reports=reports)
+
+    def test_seven_historical_cards_identity_only(self):
+        from igfb_agent.public_export import build_public_data
+        from igfb_agent.serie_a_historical_identity_bridge import NEW_CARD_ANCHORS
+        public=build_public_data(current_year=2027)
+        cards={r["id"]:r for r in public["clubs.json"]["clubs"]}
+        groups={"tiradentes_pi":{1973,1974,1975,1979,1983},"flamengo_pi":{1976,1977,1978,1980,1985},
+                "ceub":{1973,1974,1975},"villa_nova_mg":{1978,1979,1985},
+                "dom_bosco":{1977,1978,1979},"sao_paulo_rio_grande":{1979,1980,1982},
+                "pinheiros_curitiba":{1981,1985}}
+        links=verify_receipt()["links"]
+        for cid,years in groups.items():
+            selected=[r for r in links if r["catalog_id"]==cid]
+            self.assertEqual({r["year"] for r in selected},years)
+            self.assertTrue(all(not r["approved_result"] and NEW_CARD_ANCHORS[cid] in r["identity_anchors"] for r in selected))
+            self.assertIsNone(cards[cid]["score"])
+            self.assertIsNone(cards[cid]["crest"])
+        for a,b in (("tiradentes_pi","tiradentes_df"),("flamengo_pi","flamengo"),("sao_paulo_rio_grande","sao_paulo"),
+                    ("pinheiros_curitiba","parana"),("pinheiros_curitiba","colorado_curitiba"),("ceub","brasilia_ec")):
+            self.assertNotEqual(cards[a]["id"],cards[b]["id"])
+        self.assertEqual(public["manifest.json"]["approved_results"],54)
+        self.assertFalse(public["ranking.json"]["publication_authorized"])

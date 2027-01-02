@@ -9,6 +9,21 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'tiradentes_pi': ('Teresina','PI',(1973, 1974, 1975, 1979, 1983),
+        {'tiradentes_pi', 'historical:tiradentes_pi'}, {'Tiradentes'}),
+    'flamengo_pi': ('Teresina','PI',(1976, 1977, 1978, 1980, 1985),
+        {'flamengo_pi', 'historical:flamengo_pi'}, {'Flamengo-PI'}),
+    'ceub': ('Brasília','DF',(1973, 1974, 1975),
+        {'ceub', 'historical:ceub'}, {'CEUB'}),
+    'villa_nova_mg': ('Nova Lima','MG',(1978, 1979, 1985),
+        {'villa_nova_mg', 'historical:villa_nova_mg'}, {'Villa Nova-MG'}),
+    'dom_bosco': ('Cuiabá','MT',(1977, 1978, 1979),
+        {'dom_bosco', 'historical:dom_bosco'}, {'Dom Bosco'}),
+    'sao_paulo_rio_grande': ('Rio Grande','RS',(1979, 1980, 1982),
+        {'sao_paulo_rio_grande', 'historical:sao_paulo_rio_grande'}, {'São Paulo-RS'}),
+    'pinheiros_curitiba': ('Curitiba','PR',(1981, 1985),
+        {'pinheiros_curitiba', 'historical:pinheiros_curitiba'}, {'Pinheiros'}),
+
     'brasilia_ec': ('Brasília','DF',(1978,1979,1981,1983,1985),
         {'brasilia_ec','historical:brasilia_ec'}, {'Brasília'}),
     'uberaba': ('Uberaba','MG',(1978,1979,1981,1983),
@@ -164,10 +179,12 @@ SIXTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
 SEVENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
 EIGHTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
 NINTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-400.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-422.json"
+TENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-422.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-446.json"
 
 NEW_CARD_ANCHORS = {'rio_negro_am': 'https://www.manaus.am.gov.br/noticia/manaus/prefeito-tomba-predio-do-rio-negro-como-patrimonio-historico/', 'colorado_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565', 'uberlandia': 'https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/', 'fast_am': 'https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/'}
 NEW_CARD_ANCHORS.update({'brasilia_ec': 'https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15', 'uberaba': 'https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1', 'fluminense_feira': 'https://fbf.org.br/noticias/detalhe/11502', 'goytacaz': 'https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090', 'comercial_ribeirao_preto': 'https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1', 'comercial_campo_grande': 'https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/'})
+NEW_CARD_ANCHORS.update({'tiradentes_pi': 'https://www.inctfutebol.com.br/_files/ugd/87bf92_611712979a714f40b32c0a6e33dfc11a.pdf#page=225', 'flamengo_pi': 'https://www.centroatleticanodememoria.com.br/enciclopedia/Flamengo-PI', 'ceub': 'https://www.uniceub.br/arquivo/84ng_20250321104948%2Apdf?AID=5455#page=12', 'villa_nova_mg': 'https://www.novalima.mg.gov.br/inicio/noticias/villa_nova_se_tornara_bem_imaterial_de_nova_lima', 'dom_bosco': 'https://www.cuiaba.mt.gov.br/noticias/dom-bosco-completa-98-anos-e-emanuel-destaca-a-importancia-do-clube-para-o-futebol-de-mato-grosso', 'sao_paulo_rio_grande': 'https://www.fgf.com.br/noticia/sport-club-sao-paulo-completa-110-anos', 'pinheiros_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565'})
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -399,7 +416,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT, NINTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT, NINTH_RECEIPT, TENTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
