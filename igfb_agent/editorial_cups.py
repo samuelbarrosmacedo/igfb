@@ -146,7 +146,7 @@ def build_editorial_cups(*, root=ROOT):
         ("mineiro", 2026, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_533.pdf#page=1", ("cruzeiro", None), ("atletico_mg", None)),
         ("gaucho", 2026, "FGF", "https://www.fgf.com.br/public/uploads/noticias/6a5a97979bc4e-PORTARIA_DCO_001_2026_GAUCHAO%20SUPERBET_A1%20-%20OK.pdf#page=1", ("gremio", None), ("internacional", None)),
         ('baiano', 2026, 'FBF', 'https://www.fbf.org.br/noticias/detalhe/12818', ('bahia', None), ('vitoria', None)),
-        ('pernambucano', 2026, 'FPF-PE', 'https://www.fpf-pe.com.br/pt/conteudo/?q=85&sc=14', ('sport', None), (None, 'Náutico')),
+        ('pernambucano', 2026, 'FPF-PE', 'https://www.fpf-pe.com.br/pt/noticias/view.php?q=12134', ('sport', None), ('nautico', None)),
         ('cearense', 2026, 'FCF-CE', 'https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3', ('fortaleza', None), ('ceara', None)),
         ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', (None, 'Operário Ferroviário'), (None, 'Londrina')),
         ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', (None, 'Barra FC'), (None, 'Chapecoense')),
