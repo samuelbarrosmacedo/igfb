@@ -37,6 +37,6 @@ class Descents2003Tests(unittest.TestCase):
   cat=copy.deepcopy(self.cat);cat['uniao_sao_joao_araras']['city']='Santa Bárbara dOeste'
   with self.assertRaises(ValueError):reconcile(self.receipt,cat,self.raw,self.dest)
  def test_public_gate(self):
-  p=build_public_data(current_year=2026);self.assertEqual(len(p['clubs.json']['clubs']),206)
+  p=build_public_data(current_year=2026);self.assertEqual(len(p['clubs.json']['clubs']),215)
   self.assertEqual(p['manifest.json']['approved_results'],54)
   self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])

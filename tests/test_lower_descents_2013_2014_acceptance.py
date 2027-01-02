@@ -50,6 +50,6 @@ class LowerDescents1314Test(unittest.TestCase):
  def test_public_scope_unchanged(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54)
   self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])
-  cards={c['id']:c for c in p['clubs.json']['clubs']};self.assertEqual(len(cards),206)
+  cards={c['id']:c for c in p['clubs.json']['clubs']};self.assertEqual(len(cards),215)
   for cid in ('crac','duque_de_caxias'):
    self.assertIsNone(cards[cid]['crest']);self.assertIsNone(cards[cid]['score'])

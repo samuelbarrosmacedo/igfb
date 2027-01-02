@@ -2896,6 +2896,123 @@
       "identity_source_ids": [
         "fnf-potiguar-mossoro-ficha"
       ]
+    },
+    {
+      "id": "olaria",
+      "name": "Olaria",
+      "official_name": "Olaria Atlético Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferj-olaria-centenario"
+      ]
+    },
+    {
+      "id": "campo_grande_rj",
+      "name": "Campo Grande-RJ",
+      "official_name": "Campo Grande Atlético Clube",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferj-campo-grande-rj"
+      ]
+    },
+    {
+      "id": "operario_varzea_grande",
+      "name": "Operário-MT",
+      "official_name": "Clube Esportivo Operário Várzea-Grandense",
+      "abbreviation": null,
+      "state": "MT",
+      "city": "Várzea Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "almt-operario-vg-2003"
+      ]
+    },
+    {
+      "id": "noroeste_bauru",
+      "name": "Noroeste",
+      "official_name": "Esporte Clube Noroeste",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Bauru",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "pref-bauru-noroeste-2012"
+      ]
+    },
+    {
+      "id": "auto_esporte_pi",
+      "name": "Auto Esporte-PI (histórico)",
+      "official_name": "Auto Esporte Clube",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Teresina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "museu-auto-esporte-pi"
+      ]
+    },
+    {
+      "id": "guara_df",
+      "name": "Guará-DF",
+      "official_name": "Clube de Regatas Guará",
+      "abbreviation": null,
+      "state": "DF",
+      "city": "Brasília",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "dodf-guara-estatuto-1965"
+      ]
+    },
+    {
+      "id": "taguatinga_df",
+      "name": "Taguatinga-DF",
+      "official_name": "Taguatinga Esporte Clube",
+      "abbreviation": null,
+      "state": "DF",
+      "city": "Taguatinga",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "dodf-taguatinga-1976"
+      ]
+    },
+    {
+      "id": "itabuna_ec",
+      "name": "Itabuna",
+      "official_name": "Itabuna Esporte Clube",
+      "abbreviation": null,
+      "state": "BA",
+      "city": "Itabuna",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fbf-itabuna-dois-brasileiros"
+      ]
+    },
+    {
+      "id": "corumbaense_historico",
+      "name": "Corumbaense (histórico)",
+      "official_name": "Corumbaense Futebol Clube",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Corumbá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ufpel-brasil-taca-ouro-1985"
+      ]
     }
   ],
   "competitions": [
@@ -8526,6 +8643,69 @@
       "publisher": "Federação Norte-rio-grandense de Futebol",
       "checked_on": "2027-01-02",
       "note": "Ficha federativa de Potiguar de Mossoró, fundado em 1945. Distinto de Potyguar Seridoense."
+    },
+    {
+      "id": "ferj-olaria-centenario",
+      "url": "https://www.fferj.com.br/noticias/olaria-completa-100-anos-de-fundacao",
+      "publisher": "FERJ",
+      "checked_on": "2027-01-02",
+      "note": "Histórico federativo do clube carioca, fundação 1915. Ficha FERJ confirma sede; Guanabara anterior à instalação do novo RJ preservada."
+    },
+    {
+      "id": "ferj-campo-grande-rj",
+      "url": "https://fferj.com.br/clubes/campo-grande-ac",
+      "publisher": "FERJ",
+      "checked_on": "2027-01-02",
+      "note": "Ficha identifica endereço no bairro Campo Grande do Rio de Janeiro e fundação em 1940; registro municipal anterior identifica nome completo. Distinto de clubes de MS."
+    },
+    {
+      "id": "almt-operario-vg-2003",
+      "url": "https://www.al.mt.gov.br/docs/doc_3550.pdf#page=124",
+      "publisher": "Assembleia Legislativa de Mato Grosso",
+      "checked_on": "2027-01-02",
+      "note": "Ata de 06/05/2003 conta história do clube da cidade desde 1949; Arquivo Público MT confirma participação de 1979. DO municipal de 17/11/2025 trata da memória do clube."
+    },
+    {
+      "id": "pref-bauru-noroeste-2012",
+      "url": "https://www2.bauru.sp.gov.br/materia.aspx?n=9368",
+      "publisher": "Prefeitura de Bauru",
+      "checked_on": "2027-01-02",
+      "note": "Exposição institucional de 102 anos do Esporte Clube Noroeste de Bauru. Não decide sucessão jurídica da SAF atual."
+    },
+    {
+      "id": "museu-auto-esporte-pi",
+      "url": "https://acervo.museudofutebol.org.br/pessoas-e-instituicoes/auto-esporte-do-piaui/",
+      "publisher": "Museu do Futebol – CRFB",
+      "checked_on": "2027-01-02",
+      "note": "História do clube fundado em 1951, campeão piauiense de 1983 e presença nacional em 1984. Livro do acervo confirma Teresina."
+    },
+    {
+      "id": "dodf-guara-estatuto-1965",
+      "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=6987a968-36e0-3be2-baf4-088dc84fe01d#page=8",
+      "publisher": "Diário Oficial – SINJ DF",
+      "checked_on": "2027-01-02",
+      "note": "Estatuto publicado em 1965: clube fundado em Brasília em 1957, sede e foro na cidade. DODF 1978 confirma incorporação de dois clubes; DODF 1979 confirma autorização de partida."
+    },
+    {
+      "id": "dodf-taguatinga-1976",
+      "url": "https://www.sinj.df.gov.br/sinj/Diario/e542d83a-d0b4-33d9-b253-10aa00f2915a/DODF_0103_12111976.pdf#page=13",
+      "publisher": "Diário Oficial do DF",
+      "checked_on": "2027-01-02",
+      "note": "Termo de 18/10/1976 identifica sede do clube na RA Taguatinga; preserva Brasília literal da ocorrência."
+    },
+    {
+      "id": "fbf-itabuna-dois-brasileiros",
+      "url": "https://www.fbf.org.br/noticias/detalhe/10236",
+      "publisher": "Federação Bahiana de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Clube fundado em 1967 e duas participações na divisão principal; nome literal AC preservado. FBF registra Itabuna AC/Grapiúna fundado somente em 1996; fontes de 1978/79 corroboram EC."
+    },
+    {
+      "id": "ufpel-brasil-taca-ouro-1985",
+      "url": "https://www2.ufpel.edu.br/cic/2009/cd/pdf/CH/CH_00475.pdf#page=2",
+      "publisher": "Universidade Federal de Pelotas",
+      "checked_on": "2027-01-02",
+      "note": "Pesquisa histórica identifica adversário Corumbaense em Corumbá em 1985. Cadastro histórico separado; documento municipal de 2026 indica fundação de OSC em 2014, sem inferir sucessão."
     }
   ],
   "records": [

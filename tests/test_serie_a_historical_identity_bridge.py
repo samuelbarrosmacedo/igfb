@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,462,55,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,476,41,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -353,5 +353,27 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
             self.assertIsNone(cards[cid]["crest"])
         for a,b in (("goiania","goias"),("gremio_maringa","gremio"),("internacional_santa_maria","internacional"),("xv_jau","xv_piracicaba"),("galicia","leonico")):
             self.assertNotEqual(cards[a]["id"],cards[b]["id"])
+        self.assertEqual(public["manifest.json"]["approved_results"],54)
+        self.assertFalse(public["ranking.json"]["publication_authorized"])
+
+    def test_nine_historical_cards(self):
+        from igfb_agent.public_export import build_public_data
+        from igfb_agent.serie_a_historical_identity_bridge import NEW_CARD_ANCHORS
+        groups = {'olaria': {1973, 1974}, 'campo_grande_rj': {1979, 1983}, 'operario_varzea_grande': {1984, 1986, 1979}, 'noroeste_bauru': {1978}, 'auto_esporte_pi': {1984}, 'guara_df': {1979}, 'taguatinga_df': {1982}, 'itabuna_ec': {1978, 1979}, 'corumbaense_historico': {1985}}
+        links = verify_receipt()["links"]
+        public = build_public_data(current_year=2027)
+        cards = {r["id"]:r for r in public["clubs.json"]["clubs"]}
+        for cid, years in groups.items():
+            selected = [r for r in links if r["catalog_id"] == cid]
+            self.assertEqual({r["year"] for r in selected}, years)
+            self.assertTrue(all(not r["approved_result"] and NEW_CARD_ANCHORS[cid] in r["identity_anchors"] for r in selected))
+            self.assertIsNone(cards[cid]["score"])
+            self.assertIsNone(cards[cid]["crest"])
+        for a,b in (("campo_grande_rj","comercial_campo_grande"),("operario_varzea_grande","operario_campo_grande"),("guara_df","taguatinga_df")):
+            self.assertNotEqual(cards[a]["id"],cards[b]["id"])
+        indexed = {(r["year"],r["catalog_id"]):r for r in links}
+        self.assertEqual(indexed[(1973,"olaria")]["source_uf"],"GB")
+        self.assertEqual(indexed[(1974,"olaria")]["source_uf"],"GB")
+        self.assertEqual(indexed[(1982,"taguatinga_df")]["source_city"],"Brasília")
         self.assertEqual(public["manifest.json"]["approved_results"],54)
         self.assertFalse(public["ranking.json"]["publication_authorized"])
