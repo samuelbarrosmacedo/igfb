@@ -177,6 +177,9 @@ def build_editorial_cups(*, root=ROOT):
         ("capixabao", 2024, "FES", "https://futebolcapixaba.com/2024/04/rio-branco-saf-comemora-o-titulo-do-capixabao-superbet-2024/", ("rio_branco_es", None), ("rio_branco_fc_es", None)),
         ("capixabao", 2025, "FES", "https://futebolcapixaba.com/2025/04/rio-branco-ac-saf-comemora-o-titulo-do-capixabao-superbet-pelo-segundo-ano-consecutivo/", ("rio_branco_es", None), ("porto_vitoria_es", None)),
         ("capixabao", 2026, "FES", "https://futebolcapixaba.com/2026/03/porto-vitoria-celebra-titulo-inedito-do-capixabao-e-vagas-para-competicoes-nacionais/", ("porto_vitoria_es", None), ("serra_es", None)),
+        ("paraibano", 2024, "CBF", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/sousa-completa-34-anos-de-historia", ("sousa_pb", None), ("botafogo_pb", None)),
+        ("paraibano", 2025, "CBF", "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/sousa-completa-34-anos-de-historia", ("sousa_pb", None), ("botafogo_pb", None)),
+        ("paraibano", 2026, "A União", "https://www.auniao.pb.gov.br/noticias/caderno_esporte/sousa-estreia-diante-do-confianca/", ("botafogo_pb", None), ("sousa_pb", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

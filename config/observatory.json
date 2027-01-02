@@ -2100,6 +2100,37 @@
         "cbf-fes-arbitral-2026",
         "fes-2026-final"
       ]
+    },
+    {
+      "id": "botafogo_pb",
+      "name": "Botafogo-PB",
+      "official_name": "Botafogo Futebol Clube",
+      "abbreviation": null,
+      "state": "PB",
+      "city": "João Pessoa",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-pb-2024-rec",
+        "fpf-pb-2026-rec",
+        "botafogo-pb-identidade-2026",
+        "cbf-botafogo-pb-saf-2026"
+      ]
+    },
+    {
+      "id": "sousa_pb",
+      "name": "Sousa",
+      "official_name": "Sousa Esporte Clube",
+      "abbreviation": null,
+      "state": "PB",
+      "city": "Sousa",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-pb-2024-rec",
+        "fpf-pb-2026-rec",
+        "cbf-sousa-2025-historia"
+      ]
     }
   ],
   "competitions": [
@@ -2620,6 +2651,25 @@
         "fes-2024-final",
         "fes-2025-final",
         "fes-2026-final"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "paraibano",
+      "name": "Campeonato Paraibano",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "PB",
+      "organizer": "Federação Paraibana de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fpf-pb-2024-rec",
+        "fpf-pb-2026-rec",
+        "fpf-pb-2025-final-tabela"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3480,6 +3530,60 @@
         "fes-2026-final"
       ],
       "updated_at": "2027-01-02T06:04:00Z"
+    },
+    {
+      "id": "paraibano:2024",
+      "competition_id": "paraibano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-pb-2024-rec",
+        "cbf-sousa-2025-historia",
+        "jpb-2024-tabela",
+        "ge-pb-2024-final",
+        "auniao-pb-2024-agenda",
+        "ge-pb-2024-taca",
+        "ge-pb-2024-recurso"
+      ],
+      "updated_at": "2027-01-02T06:33:00Z"
+    },
+    {
+      "id": "paraibano:2025",
+      "competition_id": "paraibano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "cbf-sousa-2025-historia",
+        "fpf-pb-2025-final-tabela",
+        "jpb-2025-final",
+        "semob-pb-2025-final"
+      ],
+      "updated_at": "2027-01-02T06:33:00Z"
+    },
+    {
+      "id": "paraibano:2026",
+      "competition_id": "paraibano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-pb-2026-rec",
+        "ge-pb-2026-agenda",
+        "jpb-2026-final",
+        "auniao-pb-2026-ida",
+        "auniao-pb-2026-vice",
+        "tv-belo-2026-titulo",
+        "ge-pb-2026-contagem"
+      ],
+      "updated_at": "2027-01-02T06:33:00Z"
     }
   ],
   "sources": [
@@ -5770,6 +5874,139 @@
       "url": "https://www.cbf.com.br/a-cbf/por-dentro-da-cbf/informes-pelos-estados/a/fes-realiza-a-primeira-reuniao-do-conselho-arbitral-do-capixabao-2026",
       "publisher": "CBF/FES",
       "note": "Conselho arbitral distingue Rio Branco AC, Rio Branco FC, Porto Vitória e Serra.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pb-2024-rec",
+      "url": "https://www.federacaopbfutebol.com.br/assets/uploads/170145092742.pdf?v=17176886983#page=15",
+      "publisher": "FPF-PB",
+      "note": "REC 2024: identifica Botafogo Futebol Clube e Sousa Esporte Clube como participantes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pb-2026-rec",
+      "url": "https://www.federacaopbfutebol.com.br/assets/uploads/176850375071.pdf?v=176864085372#page=15",
+      "publisher": "FPF-PB",
+      "note": "REC 2026: anexo identifica os dois clubes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-sousa-2025-historia",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-a/sousa-completa-34-anos-de-historia",
+      "publisher": "CBF",
+      "note": "Sousa Esporte Clube, município Sousa, fundado em 1991; títulos estaduais 2024 e 2025.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "botafogo-pb-identidade-2026",
+      "url": "https://associacaobotafogopb.com.br/noticia-676",
+      "publisher": "Botafogo Futebol Clube (associação)",
+      "note": "Edital de assembleia identifica Botafogo FC e sede em João Pessoa/PB.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-botafogo-pb-saf-2026",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/times/copa-do-nordeste/profissional/2026/63524?tab=historico-de-partidas",
+      "publisher": "CBF",
+      "note": "Botafogo PB SAF é denominação competitiva em 2026; não identifica o Botafogo RJ ou SP.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "jpb-2024-tabela",
+      "url": "https://jornaldaparaiba.com.br/esportes/campeonato-paraibano-2024-clubes-regulamento",
+      "publisher": "Jornal da Paraíba",
+      "note": "Final de ida 06/04, 16h30, Sousa 0–0 Botafogo-PB; volta prevista 13/04 16h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pb-2024-final",
+      "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2024/04/13/botafogo-pb-13-x-41-sousa-veja-os-melhores-momentos-da-partida-que-decidiu-o-paraibano-2024.ghtml",
+      "publisher": "ge",
+      "note": "Final de volta 1–1, Sousa campeão nos pênaltis 4–3 (3–4 na ordem mandante–visitante).",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "auniao-pb-2024-agenda",
+      "url": "https://auniao.pb.gov.br/noticias/caderno_esporte/finais-do-estadual-comecam-amanha/",
+      "publisher": "A União (jornal estadual)",
+      "note": "06/04 Marizão e 13/04 Almeidão, ambas 16h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pb-2024-taca",
+      "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2024/04/12/stjd-decide-que-fpf-pb-podera-entregar-taca-ao-campeao-paraibano-neste-sabado.ghtml",
+      "publisher": "ge",
+      "note": "STJD liberou entrega da taça; disputa disciplinar do Atlético-PB não interferia nos finalistas.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pb-2024-recurso",
+      "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2024/06/06/stjd-mantem-rebaixamento-do-atletico-pb-que-vai-jogar-a-2a-divisao-do-paraibano-em-2025.ghtml",
+      "publisher": "ge",
+      "note": "Recurso do Atlético-PB rejeitado em 06/06; título Sousa não alterado. Não é o acórdão original.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pb-2025-final-tabela",
+      "url": "https://pbagora.s3.amazonaws.com/2025/03/18153856/Tabela-Detalhada-Final-Paraibano-Unipe-2025.pdf#page=1",
+      "publisher": "FPF-PB (documento hospedado por PBAgora)",
+      "note": "Tabela detalhada atualizada 17/03: jogos 050 e 051, 23/03 17h e 30/03 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "jpb-2025-final",
+      "url": "https://jornaldaparaiba.com.br/esportes/botafogo-pb-x-sousa-campeonato-paraibano-2025",
+      "publisher": "Jornal da Paraíba",
+      "note": "Ida Sousa 1–0 Botafogo; volta 1–1, Sousa campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "semob-pb-2025-final",
+      "url": "https://portal.semobjp.pb.gov.br/2025/03/semob-jp-define-plano-operacional-de-transito-e-transporte-para-a-partida-entre-botafogo-e-sousa-na-final-do-campeonato-paraibano-de-futebol/",
+      "publisher": "Prefeitura de João Pessoa / Semob",
+      "note": "Confirma data e horário da volta, Almeidão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pb-2026-agenda",
+      "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2026/03/09/campeonato-paraibano-2026-veja-as-datas-e-os-horarios-dos-jogos-da-final-entre-botafogo-pb-e-sousa.ghtml",
+      "publisher": "ge",
+      "note": "Horários divulgados pela FPF: 15/03 17h e 21/03 16h45.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "jpb-2026-final",
+      "url": "https://jornaldaparaiba.com.br/esportes/botafogo-pb-x-sousa-final-campeonato-paraibano-2026",
+      "publisher": "Jornal da Paraíba",
+      "note": "Ida Sousa 1–2 Botafogo; volta 0–0 em 21/03, Botafogo campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "auniao-pb-2026-ida",
+      "url": "https://auniao.pb.gov.br/noticias/caderno_esporte/belo-mais-perto-do-31o-titulo/",
+      "publisher": "A União (jornal estadual)",
+      "note": "Confirma 2–1 para Botafogo na ida.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "auniao-pb-2026-vice",
+      "url": "https://www.auniao.pb.gov.br/noticias/caderno_esporte/sousa-estreia-diante-do-confianca/",
+      "publisher": "A União (jornal estadual)",
+      "note": "26/03 registra Sousa vice e Botafogo campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "tv-belo-2026-titulo",
+      "url": "https://www.youtube.com/watch?v=b8SzTwVg97E",
+      "publisher": "TV Belo / Botafogo-PB",
+      "note": "Canal do clube celebra campeão estadual 2026. Contagem histórica 32 é divergente da FPF; não utilizada.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-pb-2026-contagem",
+      "url": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/03/21/31-ou-32-entenda-a-polemica-da-contagem-dos-titulos-estaduais-do-botafogo-pb.ghtml",
+      "publisher": "ge",
+      "note": "FPF 31 títulos, clube 32; controvérsia 2002 não altera vencedor de 2026.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -11424,6 +11661,348 @@
       "away_score": 1,
       "played_at": "2026-03-28T16:00:00-03:00",
       "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
+    },
+    {
+      "id": "paraibano:2024:standing:sousa_pb",
+      "edition_id": "paraibano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2024-rec",
+        "cbf-sousa-2025-historia",
+        "jpb-2024-tabela",
+        "ge-pb-2024-final",
+        "auniao-pb-2024-agenda",
+        "ge-pb-2024-taca",
+        "ge-pb-2024-recurso"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sousa_pb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB. STJD liberou troféu e depois manteve punição do Atlético-PB; sem alteração da final."
+    },
+    {
+      "id": "paraibano:2024:standing:botafogo_pb",
+      "edition_id": "paraibano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2024-rec",
+        "cbf-sousa-2025-historia",
+        "jpb-2024-tabela",
+        "ge-pb-2024-final",
+        "auniao-pb-2024-agenda",
+        "ge-pb-2024-taca",
+        "ge-pb-2024-recurso"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "botafogo_pb"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB. STJD liberou troféu e depois manteve punição do Atlético-PB; sem alteração da final."
+    },
+    {
+      "id": "paraibano:2024:match:final-1",
+      "edition_id": "paraibano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2024-rec",
+        "cbf-sousa-2025-historia",
+        "jpb-2024-tabela",
+        "ge-pb-2024-final",
+        "auniao-pb-2024-agenda",
+        "ge-pb-2024-taca",
+        "ge-pb-2024-recurso"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sousa_pb",
+        "botafogo_pb"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-04-06T16:30:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Marizão, Sousa. Sem pontos IGFB."
+    },
+    {
+      "id": "paraibano:2024:match:final-2",
+      "edition_id": "paraibano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2024-rec",
+        "cbf-sousa-2025-historia",
+        "jpb-2024-tabela",
+        "ge-pb-2024-final",
+        "auniao-pb-2024-agenda",
+        "ge-pb-2024-taca",
+        "ge-pb-2024-recurso"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "botafogo_pb",
+        "sousa_pb"
+      ],
+      "label": "Final geral — Volta — Pênaltis 3–4",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-13T16:30:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Almeidão, João Pessoa. Sem pontos IGFB. Pênaltis na ordem Botafogo–Sousa, separados do placar de campo."
+    },
+    {
+      "id": "paraibano:2025:standing:sousa_pb",
+      "edition_id": "paraibano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-sousa-2025-historia",
+        "fpf-pb-2025-final-tabela",
+        "jpb-2025-final",
+        "semob-pb-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sousa_pb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB."
+    },
+    {
+      "id": "paraibano:2025:standing:botafogo_pb",
+      "edition_id": "paraibano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-sousa-2025-historia",
+        "fpf-pb-2025-final-tabela",
+        "jpb-2025-final",
+        "semob-pb-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "botafogo_pb"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB."
+    },
+    {
+      "id": "paraibano:2025:match:final-1",
+      "edition_id": "paraibano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-sousa-2025-historia",
+        "fpf-pb-2025-final-tabela",
+        "jpb-2025-final",
+        "semob-pb-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sousa_pb",
+        "botafogo_pb"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2025-03-23T17:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Marizão, Sousa. Sem pontos IGFB."
+    },
+    {
+      "id": "paraibano:2025:match:final-2",
+      "edition_id": "paraibano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-sousa-2025-historia",
+        "fpf-pb-2025-final-tabela",
+        "jpb-2025-final",
+        "semob-pb-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "botafogo_pb",
+        "sousa_pb"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-03-30T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Almeidão, João Pessoa. Sem pontos IGFB."
+    },
+    {
+      "id": "paraibano:2026:standing:botafogo_pb",
+      "edition_id": "paraibano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2026-rec",
+        "ge-pb-2026-agenda",
+        "jpb-2026-final",
+        "auniao-pb-2026-ida",
+        "auniao-pb-2026-vice",
+        "tv-belo-2026-titulo",
+        "ge-pb-2026-contagem"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "botafogo_pb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB. A divergência de contagem histórica 31/32 não altera esta edição."
+    },
+    {
+      "id": "paraibano:2026:standing:sousa_pb",
+      "edition_id": "paraibano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2026-rec",
+        "ge-pb-2026-agenda",
+        "jpb-2026-final",
+        "auniao-pb-2026-ida",
+        "auniao-pb-2026-vice",
+        "tv-belo-2026-titulo",
+        "ge-pb-2026-contagem"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sousa_pb"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem homologação administrativa original ou pontos IGFB. A divergência de contagem histórica 31/32 não altera esta edição."
+    },
+    {
+      "id": "paraibano:2026:match:final-1",
+      "edition_id": "paraibano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2026-rec",
+        "ge-pb-2026-agenda",
+        "jpb-2026-final",
+        "auniao-pb-2026-ida",
+        "auniao-pb-2026-vice",
+        "tv-belo-2026-titulo",
+        "ge-pb-2026-contagem"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sousa_pb",
+        "botafogo_pb"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2026-03-15T17:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Marizão, Sousa. Sem pontos IGFB."
+    },
+    {
+      "id": "paraibano:2026:match:final-2",
+      "edition_id": "paraibano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pb-2026-rec",
+        "ge-pb-2026-agenda",
+        "jpb-2026-final",
+        "auniao-pb-2026-ida",
+        "auniao-pb-2026-vice",
+        "tv-belo-2026-titulo",
+        "ge-pb-2026-contagem"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "botafogo_pb",
+        "sousa_pb"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-21T16:45:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Almeidão, João Pessoa. Sem pontos IGFB."
     }
   ]
 }
