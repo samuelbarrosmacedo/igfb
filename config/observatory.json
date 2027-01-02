@@ -2035,6 +2035,22 @@
         "fnf-santa-cruz-2018",
         "cbf-santa-cruz-natal-2025"
       ]
+    },
+    {
+      "id": "itabaiana_se",
+      "name": "Itabaiana",
+      "official_name": "Associação Olímpica de Itabaiana",
+      "abbreviation": null,
+      "state": "SE",
+      "city": "Itabaiana",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fsf-2027-rec",
+        "fsf-itabaiana-identidade",
+        "cbf-itabaiana-2025",
+        "fsf-itabaiana-tjd-2025"
+      ]
     }
   ],
   "competitions": [
@@ -2514,6 +2530,25 @@
         "fnf-2024-final",
         "fnf-2025-posicoes",
         "fnf-2026-homologacao"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "sergipano",
+      "name": "Campeonato Sergipano",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "SE",
+      "organizer": "Federação Sergipana de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2025-final",
+        "fsf-2027-rec"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3282,6 +3317,56 @@
         "ge-rn-2026-final"
       ],
       "updated_at": "2027-01-02T05:01:00Z"
+    },
+    {
+      "id": "sergipano:2024",
+      "competition_id": "sergipano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2024-ida",
+        "fsf-2024-volta",
+        "gov-se-2024-final",
+        "afi-se-2024-final"
+      ],
+      "updated_at": "2027-01-02T05:31:00Z"
+    },
+    {
+      "id": "sergipano:2025",
+      "competition_id": "sergipano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fsf-2025-tabela",
+        "fsf-2025-ida",
+        "fsf-2025-final",
+        "fsf-2025-premiacao"
+      ],
+      "updated_at": "2027-01-02T05:31:00Z"
+    },
+    {
+      "id": "sergipano:2026",
+      "competition_id": "sergipano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fsf-2026-tabela",
+        "fsf-2026-ida",
+        "fsf-2026-arbitragem",
+        "ge-se-2026-final",
+        "fsf-2027-rec"
+      ],
+      "updated_at": "2027-01-02T05:31:00Z"
     }
   ],
   "sources": [
@@ -5362,6 +5447,125 @@
       "url": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/03/21/de-rebaixado-a-campeao-invicto-veja-campanha-do-titulo-do-america-rn.ghtml",
       "publisher": "ge",
       "note": "2026 ABC 1–1 América, pênaltis 2–4; contexto STJD confirma reversão da sanção.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2024-tabela",
+      "url": "https://fsf-se.com.br/campeonatos/sergipano-serie-a1-2024/",
+      "publisher": "FSF",
+      "note": "Final: 10/04 20h15 Sergipe 1–1 Confiança, 13/04 16h Confiança 0–0 Sergipe, pênaltis 5–4. Ordenação automática por pontos não reflete título.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2024-ida",
+      "url": "https://fsf-se.com.br/jogo/33028/sumula/",
+      "publisher": "FSF/CBF",
+      "note": "Súmula partida de ida 10/04, Batistão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2024-volta",
+      "url": "https://fsf-se.com.br/jogo/33029/sumula/",
+      "publisher": "FSF/CBF",
+      "note": "Súmula 13/04 16h, 0–0, pênaltis 5–4 Confiança–Sergipe.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "gov-se-2024-final",
+      "url": "https://sergipe.se.gov.br/agencia/seel/noticia/sergipao_2024_contou_com_apoio_do_governo_do_estado_e_e_decidido_nos_penaltis",
+      "publisher": "Governo de Sergipe",
+      "note": "Confiança campeão por pênaltis; final em 13/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "afi-se-2024-final",
+      "url": "https://www.futebolinterior.com.br/sergipano-confianca-bate-sergipe-nos-penaltis-e-fatura-o-23o-titulo/",
+      "publisher": "Agência Futebol Interior",
+      "note": "Confiança campeão, 5–4 nos pênaltis e 0–0 no campo.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2025-tabela",
+      "url": "https://fsf-se.com.br/campeonatos/sergipano-serie-a1-2025/",
+      "publisher": "FSF",
+      "note": "22/03 16h30 Itabaiana 1–2 Confiança; 29/03 16h30 Confiança 1–1 Itabaiana.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2025-ida",
+      "url": "https://fsf-se.com.br/jogo/41882/sumula/",
+      "publisher": "FSF/CBF",
+      "note": "Súmula ida 1–2; horário programado 16h30, atraso de dois minutos.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2025-final",
+      "url": "https://fsf-se.com.br/confianca-e-bicampeao-do-sergipao-superbet/",
+      "publisher": "FSF",
+      "note": "Confiança campeão, Itabaiana vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2025-premiacao",
+      "url": "https://fsf-se.com.br/fsf-promove-encerramento-do-sergipao-superbet/",
+      "publisher": "FSF",
+      "note": "Entrega de premiação ao Confiança campeão e Itabaiana vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2026-tabela",
+      "url": "https://fsf-se.com.br/campeonatos/sergipano-a1-2026/",
+      "publisher": "FSF",
+      "note": "07/03 Confiança 1–1 Sergipe e 14/03 Sergipe 1–0 Confiança, ambas 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2026-ida",
+      "url": "https://fsf-se.com.br/confianca-e-sergipe-empatam-na-final-do-sergipao-superbet/",
+      "publisher": "FSF",
+      "note": "07/03 1–1 e volta 14/03 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2027-rec",
+      "url": "https://fsf-se.com.br/wp-content/uploads/2026/12/regulamento-sergipano-serie-a1-2027.pdf#page=24",
+      "publisher": "FSF",
+      "note": "REC 2027 anexo I: Série A1 2026, Sergipe 1º, SAF Confiança 2º e Associação Olímpica de Itabaiana 3º.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-2026-arbitragem",
+      "url": "https://fsf-se.com.br/fsf-afasta-dois-arbitros-por-tempo-indeterminado/",
+      "publisher": "FSF",
+      "note": "Registra decisão equivocada de arbitragem na final; não altera resultado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-se-2026-final",
+      "url": "https://ge.globo.com/se/futebol/campeonato-sergipano/jogo/14-03-2026/sergipe-confianca.ghtml",
+      "publisher": "ge",
+      "note": "Sergipe campeão após vitória 1–0.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-itabaiana-identidade",
+      "url": "https://fsf-se.com.br/fsf-vista-estadio-e-reuniao-define-obras-emergenciais-para-o-etelvino-mendonca-receber-partidas-do-sergipao/",
+      "publisher": "FSF",
+      "note": "Associação Olímpica de Itabaiana e município Itabaiana.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-itabaiana-2025",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-c/2025/itabaiana-x-nautico/830144",
+      "publisher": "CBF",
+      "note": "Itabaiana-SE, Etelvino Mendonça, município Itabaiana.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fsf-itabaiana-tjd-2025",
+      "url": "https://fsf-se.com.br/tjd-se-julga-processos-do-sergipano-da-serie-a1-2/",
+      "publisher": "FSF/TJD",
+      "note": "Associação Olímpica Itabaiana no estadual profissional 2025.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -10396,6 +10600,332 @@
       "away_score": 1,
       "played_at": "2026-03-21T16:00:00-03:00",
       "revision_note": "Placar de campo e horário local RN: Arena das Dunas. Sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2024:standing:confianca",
+      "edition_id": "sergipano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2024-ida",
+        "fsf-2024-volta",
+        "gov-se-2024-final",
+        "afi-se-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "confianca"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB. Ordenação automática da tabela de fase não incorpora pênaltis; súmula e Governo de Sergipe sustentam título do Confiança."
+    },
+    {
+      "id": "sergipano:2024:standing:sergipe",
+      "edition_id": "sergipano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2024-ida",
+        "fsf-2024-volta",
+        "gov-se-2024-final",
+        "afi-se-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sergipe"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB. Ordenação automática da tabela de fase não incorpora pênaltis; súmula e Governo de Sergipe sustentam título do Confiança."
+    },
+    {
+      "id": "sergipano:2024:match:final-1",
+      "edition_id": "sergipano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2024-ida",
+        "fsf-2024-volta",
+        "gov-se-2024-final",
+        "afi-se-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sergipe",
+        "confianca"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-10T20:15:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2024:match:final-2",
+      "edition_id": "sergipano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2024-tabela",
+        "fsf-2024-ida",
+        "fsf-2024-volta",
+        "gov-se-2024-final",
+        "afi-se-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "confianca",
+        "sergipe"
+      ],
+      "label": "Final geral — Volta — Pênaltis 5–4 (Confiança–Sergipe)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-04-13T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2025:standing:confianca",
+      "edition_id": "sergipano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2025-tabela",
+        "fsf-2025-ida",
+        "fsf-2025-final",
+        "fsf-2025-premiacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "confianca"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2025:standing:itabaiana_se",
+      "edition_id": "sergipano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2025-tabela",
+        "fsf-2025-ida",
+        "fsf-2025-final",
+        "fsf-2025-premiacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "itabaiana_se"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2025:match:final-1",
+      "edition_id": "sergipano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2025-tabela",
+        "fsf-2025-ida",
+        "fsf-2025-final",
+        "fsf-2025-premiacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "itabaiana_se",
+        "confianca"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-03-22T16:30:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Etelvino Mendonça. Sem pontos IGFB. Súmula registra início às 16h32."
+    },
+    {
+      "id": "sergipano:2025:match:final-2",
+      "edition_id": "sergipano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2025-tabela",
+        "fsf-2025-ida",
+        "fsf-2025-final",
+        "fsf-2025-premiacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "confianca",
+        "itabaiana_se"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-03-29T16:30:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2026:standing:sergipe",
+      "edition_id": "sergipano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2026-tabela",
+        "fsf-2026-ida",
+        "fsf-2026-arbitragem",
+        "ge-se-2026-final",
+        "fsf-2027-rec"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sergipe"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB. REC 2027 Anexo I confirma as posições; SAF Confiança é denominação competitiva de 2026, não se altera identidade jurídica histórica."
+    },
+    {
+      "id": "sergipano:2026:standing:confianca",
+      "edition_id": "sergipano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2026-tabela",
+        "fsf-2026-ida",
+        "fsf-2026-arbitragem",
+        "ge-se-2026-final",
+        "fsf-2027-rec"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "confianca"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB. REC 2027 Anexo I confirma as posições; SAF Confiança é denominação competitiva de 2026, não se altera identidade jurídica histórica."
+    },
+    {
+      "id": "sergipano:2026:match:final-1",
+      "edition_id": "sergipano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2026-tabela",
+        "fsf-2026-ida",
+        "fsf-2026-arbitragem",
+        "ge-se-2026-final",
+        "fsf-2027-rec"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "confianca",
+        "sergipe"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-07T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB."
+    },
+    {
+      "id": "sergipano:2026:match:final-2",
+      "edition_id": "sergipano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fsf-2026-tabela",
+        "fsf-2026-ida",
+        "fsf-2026-arbitragem",
+        "ge-se-2026-final",
+        "fsf-2027-rec"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:31:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sergipe",
+        "confianca"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2026-03-14T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB. Nota FSF sobre arbitragem não altera placar; REC 2027 confirma classificação."
     }
   ]
 }
