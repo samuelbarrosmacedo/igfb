@@ -159,6 +159,9 @@ def build_editorial_cups(*, root=ROOT):
         ("alagoano", 2024, "FAF-AL", "https://www.futeboldealagoas.net/assets/uploads/173341999075.pdf#page=1", ("crb", None), ("asa", None)),
         ("alagoano", 2025, "FAF-AL", "https://futeboldealagoas.net/assets/uploads/176410121082.pdf#page=1", ("crb", None), ("asa", None)),
         ("alagoano", 2026, "FAF-AL", "https://www.futeboldealagoas.net/assets/uploads/177309333721.pdf#page=1", ("crb", None), ("asa", None)),
+        ("amazonense", 2024, "FAF-AM", "https://fafamazonas.com.br/site/noticia/manaus-vence-o-amazonas-nos-penaltis-e-conquista-o-titulo-do-barezao-2024/", ("manaus", None), ("amazonas_saf", None)),
+        ("amazonense", 2025, "FAF-AM", "https://www.fafamazonas.com.br/site/noticia/onca-campea--amazonas-vence-o-nacional-e-conquista-titulo-do-barezao-2025/", ("amazonas_saf", None), ("nacional_am", None)),
+        ("amazonense", 2026, "FAF-AM", "https://fafamazonas.com.br/site/noticia/e-campeao--nacional-vence-amazonas-por-2-a-1-e-conquista-o-barezao-sicredi-2026/", ("nacional_am", None), ("amazonas_saf", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
