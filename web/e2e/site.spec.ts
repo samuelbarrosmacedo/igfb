@@ -252,7 +252,7 @@ test("Final do Catarinense mostra os dois clubes e a fonte da federação", asyn
   await expect(final.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
     .toHaveAttribute("href", "https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/");
   const details = page.locator("details").filter({ has: page.getByText("Registros e fontes da edição", { exact: true }) });
-  await details.locator("summary").click();
+  await details.locator(":scope > summary").click();
   const records = details.getByRole("table", { name: "Registros esportivos e sua procedência — separados da pontuação IGFB" });
   await expect(records.getByRole("row").filter({ hasText: /Final — ida.*Barra FC.*Chapecoense.*3 × 1/ })).toBeVisible();
   await expect(records.getByRole("row").filter({ hasText: /Final — volta.*Chapecoense.*Barra FC.*1 × 0/ })).toBeVisible();
@@ -262,7 +262,7 @@ test("Final do Catarinense mostra os dois clubes e a fonte da federação", asyn
   await expect(results.getByRole("link", { name: "Chapecoense", exact: true })).toBeVisible();
   await expect(final.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
     .toHaveAttribute("href", "https://fcf.com.br/avai-e-o-campeao-do-catarinense-fort-atacadista-2025/");
-  if ((await details.getAttribute("open")) === null) await details.locator("summary").click();
+  if ((await details.getAttribute("open")) === null) await details.locator(":scope > summary").click();
   await expect(records.getByRole("row").filter({ hasText: /Final — volta.*melhor campanha na primeira fase/ })).toContainText("1 × 1");
 
 });
