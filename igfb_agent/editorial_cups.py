@@ -153,6 +153,9 @@ def build_editorial_cups(*, root=ROOT):
         ("paraense", 2024, "FPF-PA", "https://www.fpfpara.com.br/noticia/3299", ("paysandu", None), ("remo", None)),
         ("paraense", 2025, "FPF-PA", "https://www.fpfpara.com.br/noticia/4200", ("remo", None), ("paysandu", None)),
         ("paraense", 2026, "FPF-PA", "https://www.fpfpara.com.br/noticia/4289", ("paysandu", None), ("remo", None)),
+        ("goiano", 2024, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=24282", ("atletico_go", None), ("vila_nova_go", None)),
+        ("goiano", 2025, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=24793", ("vila_nova_go", None), ("anapolis_go", None)),
+        ("goiano", 2026, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=25209", ("goias", None), ("atletico_go", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
