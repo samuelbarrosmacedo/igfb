@@ -56,7 +56,7 @@ class EditorialSeasonsTests(TestCase):
         self.assertEqual([sources["carioca",year]["rows"][1]["name"] for year in (2024,2025,2026)],
                          ["Nova Iguaçu","Fluminense","Fluminense"])
         for comp, champion, runner, source in [
-            ("paulista", "palmeiras", None, "FPF"), ("mineiro", "cruzeiro", "atletico_mg", "FMF"),
+            ("paulista", "palmeiras", "novorizontino", "FPF"), ("mineiro", "cruzeiro", "atletico_mg", "FMF"),
             ("gaucho","gremio","internacional","FGF")
         ]:
             entry = sources[comp,2026]
@@ -91,7 +91,7 @@ class EditorialSeasonsTests(TestCase):
             "baiano": (("bahia", "vitoria"), "www.fbf.org.br"),
             "pernambucano": (("sport", "retro_pe"), "www.fpf-pe.com.br"),
             "cearense": (("ceara", "fortaleza"), "futebolcearense.com.br"),
-            "paranaense": (("Operário Ferroviário", "Maringá"), "federacaopr.com.br"),
+            "paranaense": (("operario_pr", "maringa_fc"), "federacaopr.com.br"),
             "catarinense": (("avai", "chapecoense"), "fcf.com.br"),
             "paraense": (("remo", "paysandu"), "www.fpfpara.com.br"),
         }
@@ -106,14 +106,14 @@ class EditorialSeasonsTests(TestCase):
 
     def test_nine_state_competitions_show_2024_finals(self):
         expected = {
-            "carioca": ("flamengo", "Nova Iguaçu"),
+            "carioca": ("flamengo", "nova_iguacu"),
             "paulista": ("palmeiras", "santos"),
             "mineiro": ("atletico_mg", "cruzeiro"),
             "gaucho": ("gremio", "juventude"),
             "baiano": ("vitoria", "bahia"),
             "pernambucano": ("sport", "nautico"),
             "cearense": ("ceara", "fortaleza"),
-            "paranaense": ("athletico_pr", "Maringá"),
+            "paranaense": ("athletico_pr", "maringa_fc"),
             "catarinense": ("criciuma", "brusque"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}

@@ -120,10 +120,10 @@ def build_editorial_cups(*, root=ROOT):
          "rows": [{"name": clubs["palmeiras"], "clubId": "palmeiras", "role": "Campeão"},
                   {"name": clubs["gremio"], "clubId": "gremio", "role": "Vice-campeão"}]},
     ])
-    # Finalistas estaduais verificados nas federações. Identidades fora do
-    # catálogo, como Novorizontino e Nova Iguaçu, permanecem nomes literais.
+    # Finalistas estaduais verificados nas federações e vinculados ao catálogo.
+    # Identidades históricas não são fundidas com clubes modernos homônimos.
     states = [
-        ("carioca", 2024, "FERJ", "https://www.fferj.com.br/Noticias/View/21437", ("flamengo", None), (None, "Nova Iguaçu")),
+        ("carioca", 2024, "FERJ", "https://www.fferj.com.br/Noticias/View/21437", ("flamengo", None), ("nova_iguacu", None)),
         ("carioca", 2025, "FERJ", "https://www.fferj.com.br/noticias/flamengo-conquista-o-bicampeonato-do-carioca-superbet", ("flamengo", None), ("fluminense", None)),
         ("carioca", 2026, "FERJ", "https://www.fferj.com.br/noticias/flamengo-e-tricampeao-do-campeonato-carioca-superbet", ("flamengo", None), ("fluminense", None)),
         ("paulista", 2024, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=26948", ("palmeiras", None), ("santos", None)),
@@ -132,7 +132,7 @@ def build_editorial_cups(*, root=ROOT):
         ("baiano", 2024, "FBF", "https://fbf.org.br/noticias/detalhe/11681", ("vitoria", None), ("bahia", None)),
         ("pernambucano", 2024, "FPF-PE", "https://www.fpf-pe.com.br/pt/conteudo/?q=85&sc=14", ("sport", None), ("nautico", None)),
         ("cearense", 2024, "FCF-CE", "https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3", ("ceara", None), ("fortaleza", None)),
-        ("paranaense", 2024, "FPF-PR", "https://federacaopr.com.br/noticias/paranaense/athletico-vence-e-e-bicampeao-paranaense-no-ano-do-centenario/", ("athletico_pr", None), (None, "Maringá")),
+        ("paranaense", 2024, "FPF-PR", "https://federacaopr.com.br/noticias/paranaense/athletico-vence-e-e-bicampeao-paranaense-no-ano-do-centenario/", ("athletico_pr", None), ("maringa_fc", None)),
         ("catarinense", 2024, "FCF-SC", "https://fcf.com.br/criciuma-e-bicampeao-do-catarinense-fort-atacadista/", ("criciuma", None), ("brusque", None)),
         ("paulista", 2025, "FPF", "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=29006", ("corinthians", None), ("palmeiras", None)),
         ("mineiro", 2025, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_493.pdf#page=1", ("atletico_mg", None), ("america_mg", None)),
@@ -140,16 +140,16 @@ def build_editorial_cups(*, root=ROOT):
         ("baiano", 2025, "FBF", "https://www.fbf.org.br/noticias/detalhe/12307", ("bahia", None), ("vitoria", None)),
         ("pernambucano", 2025, "FPF-PE", "https://www.fpf-pe.com.br/pt/conteudo/?q=85&sc=14", ("sport", None), ("retro_pe", None)),
         ("cearense", 2025, "FCF-CE", "https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3", ("ceara", None), ("fortaleza", None)),
-        ("paranaense", 2025, "FPF-PR", "https://federacaopr.com.br/noticias/paranaense/operario-vence-o-maringa-nos-penaltis-e-conquista-o-bicampeonato-paranaense/", (None, "Operário Ferroviário"), (None, "Maringá")),
+        ("paranaense", 2025, "FPF-PR", "https://federacaopr.com.br/noticias/paranaense/operario-vence-o-maringa-nos-penaltis-e-conquista-o-bicampeonato-paranaense/", ("operario_pr", None), ("maringa_fc", None)),
         ("catarinense", 2025, "FCF-SC", "https://fcf.com.br/avai-e-o-campeao-do-catarinense-fort-atacadista-2025/", ("avai", None), ("chapecoense", None)),
-        ("paulista", 2026, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103", ("palmeiras", None), (None, "Novorizontino")),
+        ("paulista", 2026, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103", ("palmeiras", None), ("novorizontino", None)),
         ("mineiro", 2026, "FMF", "https://esumula.fmf.com.br/Arquivos/Oficios/OficioDCO_533.pdf#page=1", ("cruzeiro", None), ("atletico_mg", None)),
         ("gaucho", 2026, "FGF", "https://www.fgf.com.br/public/uploads/noticias/6a5a97979bc4e-PORTARIA_DCO_001_2026_GAUCHAO%20SUPERBET_A1%20-%20OK.pdf#page=1", ("gremio", None), ("internacional", None)),
         ('baiano', 2026, 'FBF', 'https://www.fbf.org.br/noticias/detalhe/12818', ('bahia', None), ('vitoria', None)),
         ('pernambucano', 2026, 'FPF-PE', 'https://www.fpf-pe.com.br/pt/noticias/view.php?q=12134', ('sport', None), ('nautico', None)),
         ('cearense', 2026, 'FCF-CE', 'https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3', ('fortaleza', None), ('ceara', None)),
-        ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', (None, 'Operário Ferroviário'), (None, 'Londrina')),
-        ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', (None, 'Barra FC'), (None, 'Chapecoense')),
+        ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', ('operario_pr', None), ('londrina', None)),
+        ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', ('barra_fc', None), ('chapecoense', None)),
         ("paraense", 2024, "FPF-PA", "https://www.fpfpara.com.br/noticia/3299", ("paysandu", None), ("remo", None)),
         ("paraense", 2025, "FPF-PA", "https://www.fpfpara.com.br/noticia/4200", ("remo", None), ("paysandu", None)),
         ("paraense", 2026, "FPF-PA", "https://www.fpfpara.com.br/noticia/4289", ("paysandu", None), ("remo", None)),

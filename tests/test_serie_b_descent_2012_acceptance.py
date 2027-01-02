@@ -34,4 +34,4 @@ class B2012Acceptance(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'Presença C2013'):self.check()
  def test_public_unchanged(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])
-  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),133);self.assertIsNone(c['crb']['score']);self.assertIsNone(c['crb']['crest'])
+  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),137);self.assertIsNone(c['crb']['score']);self.assertIsNone(c['crb']['crest'])
