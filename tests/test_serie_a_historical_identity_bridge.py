@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,305,212,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,351,166,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -180,4 +180,30 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row=next(r for r in reports[6]["proposals"] if r.get("club_id_candidate")=="historical:uniao_sao_joao" and r["year"]==1997)
         row["played_witness"]="Atletico/PR 2-0 Uniao Sao Joao"
         with self.assertRaisesRegex(ValueError,"Testemunho adicional"):
+            self.make(reports=reports)
+
+    def test_six_city_records_and_primary_sources(self):
+        catalog = json.loads((ROOT/"config/observatory.json").read_text())
+        sources = {s["id"]:s for s in catalog["sources"]}
+        receipt = json.loads((ROOT/"docs/evidence/club-city-six-source-observations-20270102.json").read_text())
+        self.assertEqual({x["club_id"] for x in receipt}, {"america_mg","goias","avai","chapecoense","atletico_go","criciuma"})
+        self.assertEqual(len(receipt),6)
+        for x in receipt:
+            club = next(c for c in catalog["clubs"] if c["id"]==x["club_id"])
+            self.assertEqual((club["city"],club["state"]),(x["city"],x["state"]))
+            self.assertIn(x["source"]["id"],club["identity_source_ids"])
+            self.assertEqual(sources[x["source"]["id"]],x["source"])
+            self.assertRegex(x["observed_sha256"],r"^[a-f0-9]{64}$")
+            self.assertFalse(x["archived_bytes"])
+        keys={(r["catalog_id"],r["year"]) for r in verify_receipt()["links"]}
+        for key in (("goias",1974),("goias",1995),("goias",1998),("criciuma",1986),("criciuma",1994),("criciuma",1995),("criciuma",1996),("america_mg",1998)):
+            self.assertNotIn(key,keys)
+        for key in (("goias",1996),("criciuma",1997),("america_mg",2001),("avai",1974),("chapecoense",1978),("atletico_go",1979)):
+            self.assertIn(key,keys)
+
+    def test_goias_roster_mismatch(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[5]["proposals"] if r.get("club_id_candidate")=="historical:goias" and r["year"]==1996)
+        row["source_roster"]="Goiás EC (Anápolis-GO)"
+        with self.assertRaisesRegex(ValueError,"Elenco histórico literal"):
             self.make(reports=reports)

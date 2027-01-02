@@ -9,6 +9,18 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'america_mg': ('Belo Horizonte', 'MG', (1971,1972,1973,1974,1975,1976,1977,1978,1979,1993,2001),
+        {'america_mg','historical:america_mg'}, {'América-MG'}),
+    'goias': ('Goiânia', 'GO', (1973,1975,1976,1977,1978,1979,1981,1982,1983,1984,1985,1986,1988,1989,1990,1991,1992,1993,1996,1997,2001,2002),
+        {'goias','historical:goias'}, {'Goiás'}),
+    'avai': ('Florianópolis', 'SC', (1974,1976,1977,1979),
+        {'avai','historical:avai'}, {'Avaí'}),
+    'chapecoense': ('Chapecó', 'SC', (1978,1979),
+        {'chapecoense','historical:chapecoense'}, {'Chapecoense'}),
+    'atletico_go': ('Goiânia', 'GO', (1979,1980,1986),
+        {'historical:atletico_go'}, {'Atlético-GO'}),
+    'criciuma': ('Criciúma', 'SC', (1979,1988,1993,1997),
+        {'historical:criciuma'}, {'Criciúma'}),
     'abc_rn': ('Natal', 'RN', (1972, 1976, 1977, 1978, 1979, 1984, 1985),
         {'abc_rn', 'historical:abc'}, {'ABC'}),
     'alecrim': ('Natal', 'RN', (1986,),
@@ -116,9 +128,16 @@ PREVIOUS_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-20.json"
 SECOND_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
 THIRD_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
 FOURTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-269.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
+FIFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
 
 ROSTER_ONLY = {
+    ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
+    ('goias',1992): 'GOIÁS Esporte Clube (Goiânia-GO)',
+    ('goias',1993): 'GOIÁS Esporte Clube (Goiânia-GO)',
+    ('goias',1996): 'Goiás EC (Goiânia-GO)',
+    ('america_mg',1993): 'AMÉRICA Futebol Clube (Belo Horizonte-MG)',
+    ('criciuma',1993): 'CRICIÚMA Esporte Clube (Criciúma-SC)',
     ('parana', 1993): 'PARANÁ Clube (Curitiba-PR)',
     ('uniao_sao_joao_araras', 1993): 'UNIÃO SÃO JOÃO Esporte Clube (Araras-SP)',
     ('parana', 1994): 'PARANÁ Clube (Curitiba-PR)',
@@ -131,6 +150,11 @@ ROSTER_ONLY = {
     **{("remo", y): "Clube do REMO (Belém-PA)" for y in (1993,1994)},
 }
 LATE_WITNESSES = {
+    ('america_mg',2001): 'Botafogo-RJ    1-1  América',
+    ('goias',1997): 'Juventude      0-0 Goias',
+    ('goias',2001): 'Portuguesa     0-1  Goiás',
+    ('goias',2002): 'Goiás          3-1  Portuguesa',
+    ('criciuma',1997): 'America        1-1 Criciuma',
     ("uniao_sao_joao_araras", 1997): "Atletico/PR    2-0 Uniao Sao Joao [Jul 6]",
     ('figueirense', 2002): 'Vasco da Gama  2-0  Figueirense',
     ('parana', 1997): 'Parana         2-1 Sport          [Jul 6]',
@@ -267,7 +291,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:

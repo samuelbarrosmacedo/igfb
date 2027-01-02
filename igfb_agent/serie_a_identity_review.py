@@ -262,8 +262,9 @@ def build_identity_review(root=ROOT):
     sources = {r["id"]: r for r in catalog["sources"]}
     if (registered.keys() != CATALOG_REGISTERED_FROM_PROPOSAL
             or any(c["state"] != proven[cid]["state"] or not c["identity_source_ids"]
-                   or any(sources.get(s, {}).get("publisher") != "CBF"
-                          for s in c["identity_source_ids"]) for cid, c in registered.items())):
+                   or any(s not in sources for s in c["identity_source_ids"])
+                   or not any(sources[s].get("publisher") == "CBF"
+                              for s in c["identity_source_ids"]) for cid, c in registered.items())):
         raise ValueError("Cadastro de identidade sem a UF ou fonte CBF esperada")
     if len(set(catalog_ids)) != len(catalog_ids):
         raise ValueError("Catálogo tem IDs repetidos")
