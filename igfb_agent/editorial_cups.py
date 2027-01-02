@@ -129,7 +129,7 @@ def build_editorial_cups(*, root=ROOT):
         ("paulista", 2024, "FPF", "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=26948", ("palmeiras", None), ("santos", None)),
         ("mineiro", 2024, "CBF", "https://www.cbf.com.br/futebol-brasileiro/noticias/index/a/estaduais-definem-campeoes-com-muita-festa-pelo-brasil", ("atletico_mg", None), ("cruzeiro", None)),
         ("gaucho", 2024, "FGF", "https://fgf.com.br/jogo/gremioxjuventude-gauchao-06-04-2024", ("gremio", None), ("juventude", None)),
-        ("baiano", 2024, "FBF", "https://www.fbf.org.br/galeria/album/348", ("vitoria", None), ("bahia", None)),
+        ("baiano", 2024, "FBF", "https://fbf.org.br/noticias/detalhe/11681", ("vitoria", None), ("bahia", None)),
         ("pernambucano", 2024, "FPF-PE", "https://www.fpf-pe.com.br/pt/conteudo/?q=85&sc=14", ("sport", None), ("nautico", None)),
         ("cearense", 2024, "FCF-CE", "https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3", ("ceara", None), ("fortaleza", None)),
         ("paranaense", 2024, "FPF-PR", "https://federacaopr.com.br/noticias/paranaense/athletico-vence-e-e-bicampeao-paranaense-no-ano-do-centenario/", ("athletico_pr", None), (None, "Maringá")),
@@ -150,6 +150,7 @@ def build_editorial_cups(*, root=ROOT):
         ('cearense', 2026, 'FCF-CE', 'https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3', ('fortaleza', None), ('ceara', None)),
         ('paranaense', 2026, 'FPF-PR', 'https://federacaopr.com.br/boletins-oficiais/ato-da-presidencia/ato-da-presidencia-no-14-2026/', (None, 'Operário Ferroviário'), (None, 'Londrina')),
         ('catarinense', 2026, 'FCF-SC', 'https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/', (None, 'Barra FC'), (None, 'Chapecoense')),
+        ("paraense", 2024, "FPF-PA", "https://www.fpfpara.com.br/noticia/3299", ("paysandu", None), ("remo", None)),
         ("paraense", 2025, "FPF-PA", "https://www.fpfpara.com.br/noticia/4200", ("remo", None), ("paysandu", None)),
         ("paraense", 2026, "FPF-PA", "https://www.fpfpara.com.br/noticia/4289", ("paysandu", None), ("remo", None)),
     ]
