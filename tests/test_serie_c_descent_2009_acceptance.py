@@ -38,6 +38,6 @@ class C2009Acceptance(unittest.TestCase):
   with self.assertRaises(ValueError):self.check()
  def test_public_unchanged(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertEqual(p['ranking.json']['ranking'],[]);self.assertFalse(p['ranking.json']['publication_authorized'])
-  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),206)
+  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),215)
   for cid in ('mixto','marcilio_dias_sc'):
    self.assertIsNone(c[cid]['score']);self.assertIsNone(c[cid]['crest'])

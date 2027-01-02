@@ -9,6 +9,16 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'olaria': ('Rio de Janeiro','RJ',(1973, 1974),{'olaria', 'historical:olaria'},{'Olaria'}),
+    'campo_grande_rj': ('Rio de Janeiro','RJ',(1979, 1983),{'campo_grande_rj', 'historical:campo_grande_rj'},{'Campo Grande'}),
+    'operario_varzea_grande': ('Várzea Grande','MT',(1979, 1984, 1986),{'operario_varzea_grande', 'historical:operario_varzea_grande'},{'Operário-MT'}),
+    'noroeste_bauru': ('Bauru','SP',(1978,),{'noroeste_bauru', 'historical:noroeste_bauru'},{'Noroeste'}),
+    'auto_esporte_pi': ('Teresina','PI',(1984,),{'auto_esporte_pi', 'historical:auto_esporte_pi'},{'Auto Esporte'}),
+    'guara_df': ('Brasília','DF',(1979,),{'guara_df', 'historical:guara_df'},{'Guará'}),
+    'taguatinga_df': ('Taguatinga','DF',(1982,),{'taguatinga_df', 'historical:taguatinga_df'},{'Taguatinga'}),
+    'itabuna_ec': ('Itabuna','BA',(1978, 1979),{'itabuna_ec', 'historical:itabuna_ec'},{'Itabuna'}),
+    'corumbaense_historico': ('Corumbá','MS',(1985,),{'corumbaense', 'historical:corumbaense'},{'Corumbaense'}),
+
     'gremio_maringa': ('Maringá','PR',(1978, 1979, 1982),{'gremio_maringa', 'historical:gremio_maringa'},{'Grêmio Maringá'}),
     'novo_hamburgo': ('Novo Hamburgo','RS',(1979,),{'novo_hamburgo', 'historical:novo_hamburgo'},{'Novo Hamburgo'}),
     'caldense': ('Poços de Caldas','MG',(1979,),{'caldense', 'historical:caldense'},{'Caldense'}),
@@ -193,13 +203,16 @@ EIGHTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
 NINTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-400.json"
 TENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-422.json"
 ELEVENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-446.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-462.json"
+TWELFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-462.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-476.json"
 
 NEW_CARD_ANCHORS = {'rio_negro_am': 'https://www.manaus.am.gov.br/noticia/manaus/prefeito-tomba-predio-do-rio-negro-como-patrimonio-historico/', 'colorado_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565', 'uberlandia': 'https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/', 'fast_am': 'https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/'}
 NEW_CARD_ANCHORS.update({'brasilia_ec': 'https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15', 'uberaba': 'https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1', 'fluminense_feira': 'https://fbf.org.br/noticias/detalhe/11502', 'goytacaz': 'https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090', 'comercial_ribeirao_preto': 'https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1', 'comercial_campo_grande': 'https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/'})
 NEW_CARD_ANCHORS.update({'tiradentes_pi': 'https://www.inctfutebol.com.br/_files/ugd/87bf92_611712979a714f40b32c0a6e33dfc11a.pdf#page=225', 'flamengo_pi': 'https://www.centroatleticanodememoria.com.br/enciclopedia/Flamengo-PI', 'ceub': 'https://www.uniceub.br/arquivo/84ng_20250321104948%2Apdf?AID=5455#page=12', 'villa_nova_mg': 'https://www.novalima.mg.gov.br/inicio/noticias/villa_nova_se_tornara_bem_imaterial_de_nova_lima', 'dom_bosco': 'https://www.cuiaba.mt.gov.br/noticias/dom-bosco-completa-98-anos-e-emanuel-destaca-a-importancia-do-clube-para-o-futebol-de-mato-grosso', 'sao_paulo_rio_grande': 'https://www.fgf.com.br/noticia/sport-club-sao-paulo-completa-110-anos', 'pinheiros_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565'})
 
 NEW_CARD_ANCHORS.update({'gremio_maringa': 'https://federacaopr.com.br/filiados/profissionais/gremio-maringa/', 'novo_hamburgo': 'https://fgf.com.br/clubes/20104', 'caldense': 'https://caldense.com.br/institucional/estatuto-do-clube/', 'itumbiara': 'https://www.fgf.esp.br/pt/clubes/view.php?q=160', 'goiania': 'https://www.fgf.esp.br/media/downloads/374345.pdf#page=1', 'francana': 'https://futebolpaulista.com.br/Repositorio/Noticia/16582/16582_0.pdf#page=1', 'xv_jau': 'https://futebolpaulista.com.br/Repositorio/Noticia/16582/16582_0.pdf#page=1', 'internacional_santa_maria': 'https://www.fgf.com.br/noticia/esporte-clube-internacional-de-santa-maria-completa-90-anos', 'galicia': 'https://fbf.org.br/documentos/regulamento/202409070116reg_fem172024_060924.pdf#page=3', 'leonico': 'https://fbf.org.br/documentos/regulamento/202409070116reg_fem172024_060924.pdf#page=3', 'potiguar_mossoro': 'https://fnf.org.br/clubes/9daa17eb-7288-47cb-93da-ec0dc65024fe'})
+
+NEW_CARD_ANCHORS.update({'olaria': 'https://www.fferj.com.br/noticias/olaria-completa-100-anos-de-fundacao', 'campo_grande_rj': 'https://fferj.com.br/clubes/campo-grande-ac', 'operario_varzea_grande': 'https://www.al.mt.gov.br/docs/doc_3550.pdf#page=124', 'noroeste_bauru': 'https://www2.bauru.sp.gov.br/materia.aspx?n=9368', 'auto_esporte_pi': 'https://acervo.museudofutebol.org.br/pessoas-e-instituicoes/auto-esporte-do-piaui/', 'guara_df': 'https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=6987a968-36e0-3be2-baf4-088dc84fe01d#page=8', 'taguatinga_df': 'https://www.sinj.df.gov.br/sinj/Diario/e542d83a-d0b4-33d9-b253-10aa00f2915a/DODF_0103_12111976.pdf#page=13', 'itabuna_ec': 'https://www.fbf.org.br/noticias/detalhe/10236', 'corumbaense_historico': 'https://www2.ufpel.edu.br/cic/2009/cd/pdf/CH/CH_00475.pdf#page=2'})
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -257,6 +270,9 @@ CARIACICA_VENUES = "https://cariacica.es.gov.br/noticia/ler/90952/-/popup"
 DESPORTIVA_VENUE = "https://futebolcapixaba.com/time/a-desportiva-ferroviaria/"
 RIO_BRANCO_CLUB = "https://site.riobrancoes.com.br/historia/"
 LOCATION_EXCEPTIONS = {
+    ('olaria',1973): (None,'GB','Rio de Janeiro-GB','Olaria','Olaria AC','https://www.fferj.com.br/clubes/olaria-ac',(LC20,)),
+    ('olaria',1974): (None,'GB','Rio de Janeiro','Olaria','OLARIA Atlético Clube','https://www.fferj.com.br/clubes/olaria-ac',(LC20,)),
+    ('taguatinga_df',1982): ('Brasília','DF',None,'Taguatinga','TAGUATINGA Esporte Clube','https://www.ffdf.com.br/pt/clubes/view.php?q=430',(DF_REGIONS,DF_NUCLEI)),
     **{('goytacaz',y): (None,'RJ','Campos-RJ','Goytacaz','Goytacaz FC',
         'https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090',(CAMPOS_HISTORY,)) for y in (1977,1979)},
     ('goytacaz',1978): (None,'RJ','Campos-RJ','Goytacaz','Goytacaz FC',
@@ -392,6 +408,14 @@ def build_bridge(reports, catalog, inventory, root):
                 raise ValueError("Testemunho específico de Paysandu em 2002 divergente")
             if (target, year) in LATE_WITNESSES and detail.get("played_witness") != LATE_WITNESSES[(target, year)]:
                 raise ValueError("Testemunho adicional de jogo divergente")
+            if target == "itabuna_ec":
+                if (detail.get("source_roster") or detail.get("source_name")) != "Itabuna AC":
+                    raise ValueError("Divergência nominal histórica de Itabuna alterada")
+                anchors.extend(("https://fbf.org.br/noticias/detalhe/11044",
+                    "https://auniao.pb.gov.br/servicos/copy_of_jornal-a-uniao/2022/agosto/jornal-em-pdf-27-08-22-cdepc.pdf#page=22",
+                    "https://arquivosfutebolbrasil.com.br/blog/category/fotos-historicas/page/30/"))
+            if target == "corumbaense_historico":
+                anchors.append("https://do.corumba.ms.gov.br/portal/edicoes/download/5554#page=23")
             original(detail, year)
             for p in detail.get("identity_precedents", []):
                 py = int(p["edition_id"].split(":")[-1])
@@ -431,7 +455,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT, NINTH_RECEIPT, TENTH_RECEIPT, ELEVENTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT, NINTH_RECEIPT, TENTH_RECEIPT, ELEVENTH_RECEIPT, TWELFTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
