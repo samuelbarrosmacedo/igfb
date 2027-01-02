@@ -13,10 +13,10 @@ class RegistryParticipationRehearsalTest(unittest.TestCase):
     def test_reconciles_catalog_archive_and_rejects_scoring(self):
         preview = build_registry_rehearsal()
         self.assertEqual(preview["factual_occurrences"],470)
-        self.assertEqual(preview["unapproved_registry_rows"],455)
+        self.assertEqual(preview["unapproved_registry_rows"],470)
         self.assertEqual(preview["checked_original_evidence"],23)
         self.assertEqual(preview["withheld_before_registry"],
-                         {"identity_proposal":15})
+                         {})
         comparisons = {r["year"]: r for r in preview["supplemental_source_comparisons"]}
         self.assertEqual(set(comparisons), {2019, 2021})
         self.assertEqual([r["matching_clubs"] for r in comparisons.values()], [20, 20])
@@ -27,7 +27,8 @@ class RegistryParticipationRehearsalTest(unittest.TestCase):
             "atletico_mg": {"position": (12, 13), "goals_for": (45, 44)},
         })
         self.assertEqual(comparisons[2021]["differences"], {})
-        self.assertEqual(len(preview["scoped_identity_bridge"]), 13)
+        self.assertEqual(len(preview["scoped_identity_bridge"]), 28)
+        self.assertEqual(preview["additional_corroborated_identities"], 15)
         self.assertTrue(all(r["participation_approved"] is False for r in preview["scoped_identity_bridge"]))
         self.assertEqual(build_identity_review()["status_counts"]["proposed_identity_candidate"], 28)
         self.assertIs(preview["score_rejected_for_unapproved_rows"],True)

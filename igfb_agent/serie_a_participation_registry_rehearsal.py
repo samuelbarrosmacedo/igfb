@@ -15,6 +15,7 @@ from .serie_a_documentary_presence_coverage import summarize_documentary_presenc
 from .serie_a_identity_review import build_identity_review, CATALOG_ALIASES, PROPOSED_ALIASES
 from .serie_a_runner_up_packet import SUPPLEMENT, verified_supplement_final_section
 from .serie_a_participation_identity_bridge import build_identity_bridge
+from .serie_a_participation_identity_corroboration import build_corroboration
 from .serie_a_standings_review import ARCHIVE, ROOT, build_review
 
 
@@ -116,6 +117,10 @@ def build_registry_rehearsal(root=ROOT):
     candidates = build_identity_review(root)["rows"]
     tables = {x["year"]:x for x in build_review(root)["tables"]}
     bridge = build_identity_bridge(root, candidates, tables)
+    extra = build_corroboration(root, candidates, tables, bridge)
+    if set(bridge) & set(extra):
+        raise ValueError("Pontes sobrepostas")
+    bridge.update(extra)
     editions = participation_editions(2003, 2025)
     with TemporaryDirectory() as tmp:
         archive = Path(tmp)
@@ -140,6 +145,7 @@ def build_registry_rehearsal(root=ROOT):
         "withheld_before_registry":dict(sorted(withheld.items())),
         "supplemental_source_comparisons": supplements,
         "scoped_identity_bridge": list(bridge.values()),
+        "additional_corroborated_identities": len(extra),
         "score_rejected_for_unapproved_rows":True,
         "eligibility_decided":False,
         "approved_results":0,

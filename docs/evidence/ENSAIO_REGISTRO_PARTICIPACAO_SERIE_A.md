@@ -49,3 +49,19 @@ Os carregadores versionados de descensos A→B de 2003–2006, 2007, 2008–2009
 | 2016 | Figueirense, Santa Cruz |
 
 O ensaio progride de 442 para **455/470 registros não aprovados**, 23 originais e 15 ocorrências ainda retidas. As 28 propostas do retrato documental permanecem intactas. Cada ponte preserva nome original, posição, edição, hash e ID da evidência de descenso. A prova de 2007 permanece restrita ao fato da transição, não ao REC original. Não confunde Barueri/Prudente com outro clube atual, nem Ipatinga com Betim posterior. Não extrapola a outros anos. Nenhuma participação foi homologada; o cálculo continua recusando os registros.
+
+## Quinze ocorrências restantes — 02/01/2027
+
+O [recibo complementar](serie-a-presencas-15-identidades-recibo.json) conserva a edição, posição, nome da classificação original, hash RSSSF, linha exata e hash do recibo anterior de agenda/REC, e fontes de corroboração de identidade consultadas em 02/01. São 12 páginas de autoridades/clubes observadas com HTTP 200; o hash do HTML observado não significa arquivo original distribuído. Os 23 originais RSSSF continuam sendo a trilha arquivada do ensaio. O recibo possui hash fixo e a verificação reproduz os vínculos offline, não promete recuperar o HTML live idêntico.
+
+| Clube | Edições corroboradas | Fonte institucional |
+| --- | --- | --- |
+| Figueirense | 2003–2006 | História oficial do clube; CBF 2003, SPFC 2006 |
+| Figueirense | 2007, 2011, 2014, 2015 | Jogos CBF da Série A, links do time e edição |
+| Náutico | 2007, 2008, 2012, 2013 | Jogos CBF da Série A, links do time e edição |
+| Paysandu | 2003, 2004 | CBF retrospectiva 2003 e enciclopédia SPFC 2004 |
+| Grêmio Barueri | 2009 | FPF confirma estreia na Série A em 2009 |
+
+Figueirense 2015 possui cadastro CBF 53853, distinto de 20040 nos demais jogos aqui vistos. A distinção associação/Ltda. já documentada no [aceite B→C 2019–2021](ACEITE_DESCENSOS_B_C_2019_2021.md) é preservada; não há identidade jurídica inferida. O Grêmio Barueri de 2009 não se confunde com clube atual de Presidente Prudente. A CBF retrospectiva 2003 contém uma série de vitórias com placar contraditório, usada somente para corroborar confrontos e não como série de resultados. As páginas de clube CBF 2003–2006 não foram recuperadas (404); por isso a alternativa emprega as fontes institucionais e os recibos contemporâneos já preservados.
+
+Resultado: **470/470 presenças no ensaio técnico não aprovado**, 23 originais e nenhuma retenção por identidade dentro deste recorte. As 28 propostas originais permanecem no relatório histórico. Nada altera o catálogo, o peso de participação, o critério de elegibilidade ainda pendente ou o ranking. A pontuação dos 470 registros é explicitamente rejeitada pelo validador.
