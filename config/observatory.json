@@ -2753,6 +2753,149 @@
       "identity_source_ids": [
         "prefeitura-curitiba-colorado-historia"
       ]
+    },
+    {
+      "id": "gremio_maringa",
+      "name": "Grêmio Maringá",
+      "official_name": "Grêmio de Esportes Maringá",
+      "abbreviation": null,
+      "state": "PR",
+      "city": "Maringá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-pr-gremio-maringa-identidade"
+      ]
+    },
+    {
+      "id": "novo_hamburgo",
+      "name": "Novo Hamburgo",
+      "official_name": "Esporte Clube Novo Hamburgo",
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Novo Hamburgo",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgf-novo-hamburgo-ficha"
+      ]
+    },
+    {
+      "id": "caldense",
+      "name": "Caldense",
+      "official_name": "Associação Atlética Caldense",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Poços de Caldas",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "caldense-estatuto-art1"
+      ]
+    },
+    {
+      "id": "itumbiara",
+      "name": "Itumbiara",
+      "official_name": "Itumbiara Esporte Clube",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Itumbiara",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgf-itumbiara-ficha"
+      ]
+    },
+    {
+      "id": "goiania",
+      "name": "Goiânia",
+      "official_name": "Goiânia Esporte Clube",
+      "abbreviation": null,
+      "state": "GO",
+      "city": "Goiânia",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgf-goiania-estatuto"
+      ]
+    },
+    {
+      "id": "francana",
+      "name": "Francana",
+      "official_name": "Associação Atlética Francana",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Franca",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-francana-xv-jau-2020"
+      ]
+    },
+    {
+      "id": "xv_jau",
+      "name": "XV de Jaú",
+      "official_name": "Esporte Clube XV de Novembro",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Jaú",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-francana-xv-jau-2020"
+      ]
+    },
+    {
+      "id": "internacional_santa_maria",
+      "name": "Internacional-SM",
+      "official_name": "Esporte Clube Internacional",
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Santa Maria",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgf-internacional-sm-90"
+      ]
+    },
+    {
+      "id": "galicia",
+      "name": "Galícia",
+      "official_name": "Galícia Esporte Clube",
+      "abbreviation": null,
+      "state": "BA",
+      "city": "Salvador",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fbf-galicia-leonico-2024"
+      ]
+    },
+    {
+      "id": "leonico",
+      "name": "Leônico",
+      "official_name": "Associação Desportiva Leônico",
+      "abbreviation": null,
+      "state": "BA",
+      "city": "Salvador",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fbf-galicia-leonico-2024"
+      ]
+    },
+    {
+      "id": "potiguar_mossoro",
+      "name": "Potiguar de Mossoró",
+      "official_name": "Associação Cultural e Desportiva Potiguar",
+      "abbreviation": null,
+      "state": "RN",
+      "city": "Mossoró",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fnf-potiguar-mossoro-ficha"
+      ]
     }
   ],
   "competitions": [
@@ -8327,6 +8470,62 @@
       "publisher": "Federação Gaúcha de Futebol",
       "checked_on": "2027-01-02",
       "note": "Histórico federativo identifica clube de Rio Grande, fundado em 1908. Distinto do São Paulo-SP."
+    },
+    {
+      "id": "fgf-novo-hamburgo-ficha",
+      "url": "https://fgf.com.br/clubes/20104",
+      "publisher": "Federação Gaúcha de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Ficha oficial: nome, cidade e fundação em 1911; homenagem institucional do RS ao centenário corrobora."
+    },
+    {
+      "id": "caldense-estatuto-art1",
+      "url": "https://caldense.com.br/institucional/estatuto-do-clube/",
+      "publisher": "Associação Atlética Caldense",
+      "checked_on": "2027-01-02",
+      "note": "Art. 1º confirma nome, sede, fundação em 1925 e reconhecimento municipal em 1959."
+    },
+    {
+      "id": "fgf-itumbiara-ficha",
+      "url": "https://www.fgf.esp.br/pt/clubes/view.php?q=160",
+      "publisher": "Federação Goiana de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Histórico federativo: nome, cidade e fundação em 1970; distinto do Clube Atlético Itumbiara."
+    },
+    {
+      "id": "fgf-goiania-estatuto",
+      "url": "https://www.fgf.esp.br/media/downloads/374345.pdf#page=1",
+      "publisher": "Federação Goiana de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Estatuto, p. 1, nome, sede, fundação em 1938; quatro participações na divisão principal. Anos sem cidade retidos."
+    },
+    {
+      "id": "fpf-francana-xv-jau-2020",
+      "url": "https://futebolpaulista.com.br/Repositorio/Noticia/16582/16582_0.pdf#page=1",
+      "publisher": "Federação Paulista de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Tabela de 2020, grupo 09: nomes completos e cidades Franca e Jaú, respectivamente."
+    },
+    {
+      "id": "fgf-internacional-sm-90",
+      "url": "https://www.fgf.com.br/noticia/esporte-clube-internacional-de-santa-maria-completa-90-anos",
+      "publisher": "Federação Gaúcha de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Homenagem federativa aos 90 anos do Esporte Clube Internacional de Santa Maria; ficha FGF 20119. Distinto do Internacional de Porto Alegre."
+    },
+    {
+      "id": "fbf-galicia-leonico-2024",
+      "url": "https://fbf.org.br/documentos/regulamento/202409070116reg_fem172024_060924.pdf#page=3",
+      "publisher": "Federação Bahiana de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Art. 3º distingue Galícia Esporte Clube e Associação Desportiva Leônico, ambos Salvador; FBF documenta seus históricos."
+    },
+    {
+      "id": "fnf-potiguar-mossoro-ficha",
+      "url": "https://fnf.org.br/clubes/9daa17eb-7288-47cb-93da-ec0dc65024fe",
+      "publisher": "Federação Norte-rio-grandense de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Ficha federativa de Potiguar de Mossoró, fundado em 1945. Distinto de Potyguar Seridoense."
     }
   ],
   "records": [
