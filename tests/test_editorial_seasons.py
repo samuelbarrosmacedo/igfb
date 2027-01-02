@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 169)
+        self.assertEqual(len(index), 172)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -74,6 +74,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("AL", "CRB", "ASA", "www.futeboldealagoas.net"),
             "amazonense": ("AM", "Nacional-AM", "Amazonas SAF", "fafamazonas.com.br"),
             "candangao": ("DF", "Gama", "Sobradinho", "www.ffdf.com.br"),
+            "roraimense": ("RR", "GAS", "Baré", "www.folhabv.com.br"),
             "rondoniense": ("RO", "Guaporé", "Rondoniense", "ffer.com.br"),
             "amapaense": ("AP", "Santos-AP", "São José-AP", "fafamapa.com.br"),
             "acreano": ("AC", "Santa Cruz-AC", "Rio Branco-AC", "ffac.com.br"),
@@ -113,6 +114,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": (("crb", "asa"), "futeboldealagoas.net"),
             "amazonense": (("amazonas_saf", "nacional_am"), "www.fafamazonas.com.br"),
             "candangao": (("gama_df", "capital_df"), "www.ffdf.com.br"),
+            "roraimense": (("gas_rr", "monte_roraima_rr"), "www.futebolinterior.com.br"),
             "rondoniense": (("porto_velho_ro", "guapore_ro"), "ffer.com.br"),
             "amapaense": (("trem_ap", "oratorio_ap"), "tremdesportivoclub.com"),
             "acreano": (("independencia_ac", "galvez_ac"), "ffac.com.br"),
@@ -149,6 +151,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("crb", "asa"),
             "amazonense": ("manaus", "amazonas_saf"),
             "candangao": ("ceilandia_df", "capital_df"),
+            "roraimense": ("gas_rr", "sao_raimundo_rr"),
             "rondoniense": ("porto_velho_ro", "barcelona_ro"),
             "amapaense": ("trem_ap", "oratorio_ap"),
             "acreano": ("independencia_ac", "humaita_ac"),
