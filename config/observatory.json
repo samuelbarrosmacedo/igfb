@@ -2442,6 +2442,39 @@
         "ge-paraense-2026-final"
       ],
       "updated_at": "2027-01-01T23:33:00Z"
+    },
+    {
+      "id": "cearense:2025",
+      "competition_id": "cearense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fortaleza-cearense-2025-ida",
+        "fortaleza-cearense-2025-volta",
+        "ceara-cearense-2025-final",
+        "ge-cearense-2025-datas"
+      ],
+      "updated_at": "2027-01-02T00:05:00Z"
+    },
+    {
+      "id": "cearense:2026",
+      "competition_id": "cearense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fcf-cearense-2026-ida",
+        "fcf-cearense-2026-volta",
+        "fcf-cearense-2026-datas"
+      ],
+      "updated_at": "2027-01-02T00:05:00Z"
     }
   ],
   "sources": [
@@ -3529,6 +3562,62 @@
       "publisher": "ge PA",
       "note": "Corrobora campeão e agregado 2–1.",
       "checked_on": "2027-01-01"
+    },
+    {
+      "id": "fcf-cearense-campeoes",
+      "url": "https://futebolcearense.com.br/2020/campeoes.asp?cod_categoria=3",
+      "publisher": "FCF-CE",
+      "note": "Quadro oficial: Ceará em 2025, Fortaleza em 2026; vices recíprocos.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fortaleza-cearense-2025-ida",
+      "url": "https://fortaleza1918.com.br/fortaleza-sai-em-desvantagem-no-primeiro-jogo-da-final-do-estadual/",
+      "publisher": "Fortaleza EC",
+      "note": "Ida 15/03, Fortaleza 0–1 Ceará.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fortaleza-cearense-2025-volta",
+      "url": "https://fortaleza1918.com.br/fortaleza-encerra-campeonato-cearense-2025-com-o-vice-campeonato/",
+      "publisher": "Fortaleza EC",
+      "note": "Volta 22/03, empate 1–1 e vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ceara-cearense-2025-final",
+      "url": "https://www.cearasc.com/noticia/camp-cearense-com-gol-de-pedro-raul-ceara-e-bicamp",
+      "publisher": "Ceará SC",
+      "note": "Volta 22/03 às 16h30, empate 1–1 e título.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-cearense-2025-datas",
+      "url": "https://ge.globo.com/ce/futebol/campeonato-cearense/noticia/2025/03/10/veja-datas-local-e-onde-assistir-as-finais-do-campeonato-cearense.ghtml",
+      "publisher": "ge CE",
+      "note": "Mandos e horários das duas partidas: 15 e 22/03, 16h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-cearense-2026-ida",
+      "url": "https://www.futebolcearense.com.br/2011/noticia_ver.asp?id=18598",
+      "publisher": "FCF-CE",
+      "note": "Ida 01/03, Fortaleza 1–1 Ceará.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-cearense-2026-volta",
+      "url": "https://futebolcearense.com.br/2011/noticia_ver.asp?id=18612",
+      "publisher": "FCF-CE",
+      "note": "Volta 08/03, Ceará 1–1 Fortaleza; Fortaleza campeão nos pênaltis 5–4.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-cearense-2026-datas",
+      "url": "https://www.futebolcearense.com.br/2011/noticia_ver.asp?id=18587",
+      "publisher": "FCF-CE",
+      "note": "Mandos e datas, duas finais às 18h na Arena Castelão.",
+      "checked_on": "2027-01-02"
     }
   ],
   "records": [
@@ -4865,6 +4954,222 @@
       "updated_at": "2027-01-01T23:33:00Z",
       "revision": 1,
       "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2025:standing:ceara",
+      "edition_id": "cearense:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "ceara"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fortaleza-cearense-2025-ida",
+        "fortaleza-cearense-2025-volta",
+        "ceara-cearense-2025-final",
+        "ge-cearense-2025-datas"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Classificação oficial FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2025:standing:fortaleza",
+      "edition_id": "cearense:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fortaleza"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fortaleza-cearense-2025-ida",
+        "fortaleza-cearense-2025-volta",
+        "ceara-cearense-2025-final",
+        "ge-cearense-2025-datas"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Classificação oficial FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2025:match:final-1",
+      "edition_id": "cearense:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "fortaleza",
+        "ceara"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fortaleza-cearense-2025-ida",
+        "fortaleza-cearense-2025-volta",
+        "ceara-cearense-2025-final",
+        "ge-cearense-2025-datas"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-03-15T16:30:00-03:00",
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2025:match:final-2",
+      "edition_id": "cearense:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "ceara",
+        "fortaleza"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fortaleza-cearense-2025-ida",
+        "fortaleza-cearense-2025-volta",
+        "ceara-cearense-2025-final",
+        "ge-cearense-2025-datas"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-03-22T16:30:00-03:00",
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2026:standing:fortaleza",
+      "edition_id": "cearense:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "fortaleza"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fcf-cearense-2026-ida",
+        "fcf-cearense-2026-volta",
+        "fcf-cearense-2026-datas"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Classificação oficial FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2026:standing:ceara",
+      "edition_id": "cearense:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "ceara"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fcf-cearense-2026-ida",
+        "fcf-cearense-2026-volta",
+        "fcf-cearense-2026-datas"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Classificação oficial FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2026:match:final-1",
+      "edition_id": "cearense:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "fortaleza",
+        "ceara"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fcf-cearense-2026-ida",
+        "fcf-cearense-2026-volta",
+        "fcf-cearense-2026-datas"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-01T18:00:00-03:00",
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2026:match:final-2",
+      "edition_id": "cearense:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "ceara",
+        "fortaleza"
+      ],
+      "source_ids": [
+        "fcf-cearense-campeoes",
+        "fcf-cearense-2026-ida",
+        "fcf-cearense-2026-volta",
+        "fcf-cearense-2026-datas"
+      ],
+      "label": "Final — volta — Pênaltis 5–4 (Fortaleza–Ceará)",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-08T18:00:00-03:00",
+      "updated_at": "2027-01-02T00:05:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB. — Pênaltis 5–4 (Fortaleza–Ceará)"
     }
   ]
 }
