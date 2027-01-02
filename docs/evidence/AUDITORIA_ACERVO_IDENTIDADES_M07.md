@@ -107,3 +107,16 @@ O [décimo recibo](serie-a-historical-identity-bridge-422.json) acrescenta 22 oc
 - Esporte Clube Comercial, Campo Grande (1975, 1978, 1979, 1983, 1986), [lista FFMS de 2024, item 9](https://www.futebolms.com.br/sites/default/files/arquivospdf/Lista%20de%20filiados%20Aptos%20a%20votar.pdf#page=1) e [Governo de MS](https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/). UF histórica MT preservada nos anos de 1975 e 1978, de acordo com LC 31/1977; anotação de 1973 (MS antes da instalação) permanece retida. Erro literal Comerical de 1979 preservado no overlay, sem alterar o original. Não funde com Comercial de Ribeirão Preto.
 
 Nove recibos anteriores idênticos, 422 de 517 propostas, 95 restantes. Seis identidades e seis fontes de consulta, sem alterar resultados, elegibilidade ou pontuação. Fontes institucionais observadas em 02/01/2027, sem alegação de arquivamento de bytes.
+
+## Ampliação para 446 vínculos e sete fichas — 02/01/2027
+
+O [décimo primeiro recibo](serie-a-historical-identity-bridge-446.json) acrescenta 24 ocorrências, com fonte de identidade adicional:
+- Sociedade Esportiva Tiradentes, Teresina/PI (1973, 1974, 1975, 1979, 1983), história institucional PMPI e [pesquisa de campo de Pisani e Dantas, Ambivalências 2024, p. 225](https://www.inctfutebol.com.br/_files/ugd/87bf92_611712979a714f40b32c0a6e33dfc11a.pdf#page=225), que identifica sede. Não confundir com Tiradentes-DF.
+- Esporte Clube Flamengo, Teresina/PI (1976, 1977, 1978, 1980, 1985), [FFP](https://www.ffp-pi.com.br/noticias/v/956) e [Centro Atlético de Memória](https://www.centroatleticanodememoria.com.br/enciclopedia/Flamengo-PI), sede e nome, confronto de 1980; preservar grafia histórica Flamengo FC de 1985. Distinto do clube do Rio de Janeiro.
+- CEUB Esporte Clube, Brasília/DF (1973, 1974, 1975), [PDI do UniCEUB, p. 12](https://www.uniceub.br/arquivo/84ng_20250321104948%2Apdf?AID=5455#page=12) e memória institucional de partida com Flamengo, sem confundir entidade esportiva e instituição de ensino ou Brasília EC.
+- Villa Nova Atlético Clube, Nova Lima/MG (1978, 1979, 1985), [Prefeitura de Nova Lima](https://www.novalima.mg.gov.br/inicio/noticias/villa_nova_se_tornara_bem_imaterial_de_nova_lima), nome e processo patrimonial.
+- Clube Esportivo Dom Bosco, Cuiabá/MT (1977, 1978, 1979), [Prefeitura de Cuiabá](https://www.cuiaba.mt.gov.br/noticias/dom-bosco-completa-98-anos-e-emanuel-destaca-a-importancia-do-clube-para-o-futebol-de-mato-grosso) e Arquivo Público MT, relato de 1979.
+- Sport Club São Paulo, Rio Grande/RS (1979, 1980, 1982), [FGF, centenário de 110 anos](https://www.fgf.com.br/noticia/sport-club-sao-paulo-completa-110-anos), cidade e nome inequívocos.
+- Esporte Clube Pinheiros, Curitiba/PR (1981, 1985), reaproveita fonte municipal sobre a gênese do Paraná Clube. Ficha histórica própria, sem transferir resultados retroativamente ao clube resultante de fusão.
+
+Dez recibos anteriores idênticos, 446/517 propostas, 71 restantes. Sete fichas e seis novas fontes de consulta, sem escudo ou pontuação. Fontes observadas em 02/01/2027, sem alegar bytes originais arquivados; nenhuma aprovação de resultado ou elegibilidade.

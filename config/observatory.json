@@ -2662,6 +2662,97 @@
         "gov-ms-comercial-2023",
         "ffms-operario-campo-grande-filiacao"
       ]
+    },
+    {
+      "id": "tiradentes_pi",
+      "name": "Tiradentes-PI",
+      "official_name": "Sociedade Esportiva Tiradentes",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Teresina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ufs-tiradentes-teresina-2024"
+      ]
+    },
+    {
+      "id": "flamengo_pi",
+      "name": "Flamengo-PI",
+      "official_name": "Esporte Clube Flamengo",
+      "abbreviation": null,
+      "state": "PI",
+      "city": "Teresina",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "memoria-atleticana-flamengo-pi"
+      ]
+    },
+    {
+      "id": "ceub",
+      "name": "CEUB (histórico)",
+      "official_name": "CEUB Esporte Clube",
+      "abbreviation": null,
+      "state": "DF",
+      "city": "Brasília",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "uniceub-pdi-ceub-futebol"
+      ]
+    },
+    {
+      "id": "villa_nova_mg",
+      "name": "Villa Nova-MG",
+      "official_name": "Villa Nova Atlético Clube",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Nova Lima",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "pref-nova-lima-villa-nova"
+      ]
+    },
+    {
+      "id": "dom_bosco",
+      "name": "Dom Bosco-MT",
+      "official_name": "Clube Esportivo Dom Bosco",
+      "abbreviation": null,
+      "state": "MT",
+      "city": "Cuiabá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "pref-cuiaba-dom-bosco-98"
+      ]
+    },
+    {
+      "id": "sao_paulo_rio_grande",
+      "name": "São Paulo-RS",
+      "official_name": "Sport Club São Paulo",
+      "abbreviation": null,
+      "state": "RS",
+      "city": "Rio Grande",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fgf-sao-paulo-rio-grande-110"
+      ]
+    },
+    {
+      "id": "pinheiros_curitiba",
+      "name": "Pinheiros-PR (histórico)",
+      "official_name": "Esporte Clube Pinheiros",
+      "abbreviation": null,
+      "state": "PR",
+      "city": "Curitiba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-curitiba-colorado-historia"
+      ]
     }
   ],
   "competitions": [
@@ -8194,6 +8285,48 @@
       "publisher": "Governo de Mato Grosso do Sul",
       "checked_on": "2027-01-02",
       "note": "Perfil institucional do Esporte Clube Comercial em Campo Grande; lista de filiados FFMS de 06/08/2024 item 9 corrobora o clube."
+    },
+    {
+      "id": "ufs-tiradentes-teresina-2024",
+      "url": "https://www.inctfutebol.com.br/_files/ugd/87bf92_611712979a714f40b32c0a6e33dfc11a.pdf#page=225",
+      "publisher": "Revista Ambivalências — UFS",
+      "checked_on": "2027-01-02",
+      "note": "Pesquisa de campo de Pisani e Dantas, p. 225, identifica sede em Teresina; história da PMPI confirma o nome e a equipe profissional."
+    },
+    {
+      "id": "memoria-atleticana-flamengo-pi",
+      "url": "https://www.centroatleticanodememoria.com.br/enciclopedia/Flamengo-PI",
+      "publisher": "Centro Atlético de Memória",
+      "checked_on": "2027-01-02",
+      "note": "Acervo do adversário identifica sede e nome; FFP notícia 956 corrobora história e fundação em 1937. Distinto do Flamengo-RJ."
+    },
+    {
+      "id": "uniceub-pdi-ceub-futebol",
+      "url": "https://www.uniceub.br/arquivo/84ng_20250321104948%2Apdf?AID=5455#page=12",
+      "publisher": "UniCEUB",
+      "checked_on": "2027-01-02",
+      "note": "PDI 2022–2026 identifica equipe brasiliense na divisão principal em 1973; arquivo institucional registra partida com Flamengo."
+    },
+    {
+      "id": "pref-nova-lima-villa-nova",
+      "url": "https://www.novalima.mg.gov.br/inicio/noticias/villa_nova_se_tornara_bem_imaterial_de_nova_lima",
+      "publisher": "Prefeitura de Nova Lima",
+      "checked_on": "2027-01-02",
+      "note": "Processo de reconhecimento de patrimônio imaterial de Nova Lima em 2018, identifica clube."
+    },
+    {
+      "id": "pref-cuiaba-dom-bosco-98",
+      "url": "https://www.cuiaba.mt.gov.br/noticias/dom-bosco-completa-98-anos-e-emanuel-destaca-a-importancia-do-clube-para-o-futebol-de-mato-grosso",
+      "publisher": "Prefeitura de Cuiabá",
+      "checked_on": "2027-01-02",
+      "note": "História do clube de Cuiabá; Arquivo Público MT diferencia Dom Bosco e Operário de Várzea Grande em 1979."
+    },
+    {
+      "id": "fgf-sao-paulo-rio-grande-110",
+      "url": "https://www.fgf.com.br/noticia/sport-club-sao-paulo-completa-110-anos",
+      "publisher": "Federação Gaúcha de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Histórico federativo identifica clube de Rio Grande, fundado em 1908. Distinto do São Paulo-SP."
     }
   ],
   "records": [
