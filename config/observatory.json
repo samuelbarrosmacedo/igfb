@@ -2353,6 +2353,25 @@
         "faf-al-2026-homologacao"
       ],
       "eligibility_note": "Série A profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "amazonense",
+      "name": "Campeonato Amazonense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "AM",
+      "organizer": "Federação Amazonense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "faf-am-2024-titulo",
+        "faf-am-2025-titulo",
+        "faf-am-2026-titulo"
+      ],
+      "eligibility_note": "Série A profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
   ],
   "editions": [
@@ -2926,6 +2945,51 @@
         "faf-al-2026-homologacao"
       ],
       "updated_at": "2027-01-02T03:08:00Z"
+    },
+    {
+      "id": "amazonense:2024",
+      "competition_id": "amazonense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-am-2024-tabela",
+        "faf-am-2024-indice",
+        "faf-am-2024-titulo"
+      ],
+      "updated_at": "2027-01-02T03:34:00Z"
+    },
+    {
+      "id": "amazonense:2025",
+      "competition_id": "amazonense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-am-2025-tabela",
+        "faf-am-2025-indice",
+        "faf-am-2025-titulo"
+      ],
+      "updated_at": "2027-01-02T03:34:00Z"
+    },
+    {
+      "id": "amazonense:2026",
+      "competition_id": "amazonense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-am-2026-tabela",
+        "faf-am-2026-indice",
+        "faf-am-2026-titulo"
+      ],
+      "updated_at": "2027-01-02T03:34:00Z"
     }
   ],
   "sources": [
@@ -4607,6 +4671,69 @@
       "url": "https://www.futeboldealagoas.net/assets/uploads/177309333721.pdf#page=1",
       "publisher": "FAF-AL",
       "note": "Homologação da classificação final da Série A profissional masculina, CRB campeão e ASA vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2024-tabela",
+      "url": "https://fafamazonas.com.br/site/campeonato/campeonato-amazonense-serie-a-2024/1/",
+      "publisher": "FAF-AM",
+      "note": "Tabela oficial da final geral: horário local (UTC−4), data e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2024-indice",
+      "url": "https://fafamazonas.com.br/site/pagina/sumula-campeonato-amazonense-serie-a-2024/",
+      "publisher": "FAF-AM",
+      "note": "Índice oficial de súmulas, final geral, clubes e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2024-titulo",
+      "url": "https://fafamazonas.com.br/site/noticia/manaus-vence-o-amazonas-nos-penaltis-e-conquista-o-titulo-do-barezao-2024/",
+      "publisher": "FAF-AM",
+      "note": "Reportagem institucional da FAF-AM confirmando campeão e vice. Data no corpo tem lapso 14/03; tabela oficial e publicação de 15/04 confirmam 14/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2025-tabela",
+      "url": "https://fafamazonas.com.br/site/campeonato/campeonato-amazonense-serie-a-2025/1/",
+      "publisher": "FAF-AM",
+      "note": "Tabela oficial da final geral: horário local (UTC−4), data e placar. Classificação geral por pontos não equivale ao resultado da final; título confirmado no relato institucional e no índice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2025-indice",
+      "url": "https://fafamazonas.com.br/site/pagina/sumula-campeonato-amazonense-serie-a-2025/",
+      "publisher": "FAF-AM",
+      "note": "Índice oficial de súmulas, final geral, clubes e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2025-titulo",
+      "url": "https://www.fafamazonas.com.br/site/noticia/onca-campea--amazonas-vence-o-nacional-e-conquista-titulo-do-barezao-2025/",
+      "publisher": "FAF-AM",
+      "note": "Reportagem institucional da FAF-AM confirmando campeão e vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2026-tabela",
+      "url": "https://fafamazonas.com.br/site/campeonato/campeonato-amazonense-serie-a-2026/",
+      "publisher": "FAF-AM",
+      "note": "Tabela oficial da final geral: horário local (UTC−4), data e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2026-indice",
+      "url": "https://fafamazonas.com.br/site/pagina/sumula-campeonato-amazonense-serie-a-2026/",
+      "publisher": "FAF-AM",
+      "note": "Índice oficial de súmulas, final geral, clubes e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-am-2026-titulo",
+      "url": "https://fafamazonas.com.br/site/noticia/e-campeao--nacional-vence-amazonas-por-2-a-1-e-conquista-o-barezao-sicredi-2026/",
+      "publisher": "FAF-AM",
+      "note": "Reportagem institucional da FAF-AM confirmando campeão e vice.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -8494,6 +8621,234 @@
       "away_score": 1,
       "played_at": "2026-03-07T16:00:00-03:00",
       "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "amazonense:2024:standing:manaus",
+      "edition_id": "amazonense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2024-tabela",
+        "faf-am-2024-indice",
+        "faf-am-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "manaus"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2024:standing:amazonas_saf",
+      "edition_id": "amazonense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2024-tabela",
+        "faf-am-2024-indice",
+        "faf-am-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "amazonas_saf"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2024:match:final-1",
+      "edition_id": "amazonense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2024-tabela",
+        "faf-am-2024-indice",
+        "faf-am-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "manaus",
+        "amazonas_saf"
+      ],
+      "label": "Final geral — jogo único — Pênaltis 4–2 (Manaus–Amazonas)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-14T17:00:00-04:00",
+      "revision_note": "Placar de campo conforme FAF-AM, horário local UTC−4. Sem pontuação IGFB. Desempate: Pênaltis 4–2 (Manaus–Amazonas)."
+    },
+    {
+      "id": "amazonense:2025:standing:amazonas_saf",
+      "edition_id": "amazonense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2025-tabela",
+        "faf-am-2025-indice",
+        "faf-am-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "amazonas_saf"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2025:standing:nacional_am",
+      "edition_id": "amazonense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2025-tabela",
+        "faf-am-2025-indice",
+        "faf-am-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "nacional_am"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2025:match:final-1",
+      "edition_id": "amazonense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2025-tabela",
+        "faf-am-2025-indice",
+        "faf-am-2025-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "nacional_am",
+        "amazonas_saf"
+      ],
+      "label": "Final geral — jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-04-01T20:00:00-04:00",
+      "revision_note": "Placar de campo conforme FAF-AM, horário local UTC−4. Sem pontuação IGFB."
+    },
+    {
+      "id": "amazonense:2026:standing:nacional_am",
+      "edition_id": "amazonense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2026-tabela",
+        "faf-am-2026-indice",
+        "faf-am-2026-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "nacional_am"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2026:standing:amazonas_saf",
+      "edition_id": "amazonense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2026-tabela",
+        "faf-am-2026-indice",
+        "faf-am-2026-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "amazonas_saf"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado da final geral conforme FAF-AM; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "amazonense:2026:match:final-1",
+      "edition_id": "amazonense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-am-2026-tabela",
+        "faf-am-2026-indice",
+        "faf-am-2026-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "nacional_am",
+        "amazonas_saf"
+      ],
+      "label": "Final geral — jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2026-03-21T15:30:00-04:00",
+      "revision_note": "Placar de campo conforme FAF-AM, horário local UTC−4. Sem pontuação IGFB."
     }
   ]
 }
