@@ -2440,6 +2440,62 @@
         "ffer-ro-2026-cidade",
         "ffer-ro-2026-final"
       ]
+    },
+    {
+      "id": "gas_rr",
+      "name": "GAS",
+      "official_name": "Grêmio Atlético Sampaio",
+      "abbreviation": null,
+      "state": "RR",
+      "city": "Boa Vista",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "frf-rr-clubes",
+        "frf-rr-2027-clubes"
+      ]
+    },
+    {
+      "id": "sao_raimundo_rr",
+      "name": "São Raimundo-RR",
+      "official_name": "São Raimundo Esporte Clube",
+      "abbreviation": null,
+      "state": "RR",
+      "city": "Boa Vista",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "frf-rr-clubes",
+        "frf-rr-2027-clubes"
+      ]
+    },
+    {
+      "id": "monte_roraima_rr",
+      "name": "Monte Roraima",
+      "official_name": "Monte Roraima Futebol Clube",
+      "abbreviation": null,
+      "state": "RR",
+      "city": "Boa Vista",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "frf-rr-clubes",
+        "frf-rr-2027-clubes"
+      ]
+    },
+    {
+      "id": "bare_rr",
+      "name": "Baré",
+      "official_name": "Baré Esporte Clube",
+      "abbreviation": null,
+      "state": "RR",
+      "city": "Boa Vista",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "frf-rr-clubes",
+        "frf-rr-2027-clubes"
+      ]
     }
   ],
   "competitions": [
@@ -3093,6 +3149,24 @@
         "ffer-ro-hist",
         "ffer-ro-2025-final",
         "ffer-ro-2026-tabela"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "roraimense",
+      "name": "Campeonato Roraimense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "RR",
+      "organizer": "Federação Roraimense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "frf-rr-clubes",
+        "frf-rr-2026-reg"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -4314,6 +4388,56 @@
         "ge-ro-2026-volta"
       ],
       "updated_at": "2027-01-02T09:33:00Z"
+    },
+    {
+      "id": "roraimense:2024",
+      "competition_id": "roraimense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ge-rr-2024-final",
+        "folha-rr-2024-final",
+        "folha-rr-2024-agenda"
+      ],
+      "updated_at": "2027-01-02T10:34:00Z"
+    },
+    {
+      "id": "roraimense:2025",
+      "competition_id": "roraimense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ge-rr-2025-final",
+        "ge-rr-2025-agenda",
+        "fi-rr-2025-final",
+        "folha-rr-2025-final",
+        "folha-rr-2025-agenda"
+      ],
+      "updated_at": "2027-01-02T10:34:00Z"
+    },
+    {
+      "id": "roraimense:2026",
+      "competition_id": "roraimense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "frf-rr-2026-reg",
+        "ge-rr-2026-ajuste",
+        "ge-rr-2026-final",
+        "ge-rr-2026-agenda",
+        "folha-rr-2026-final",
+        "folha-rr-2026-agenda"
+      ],
+      "updated_at": "2027-01-02T10:34:00Z"
     }
   ],
   "sources": [
@@ -7465,6 +7589,118 @@
       "url": "https://ge.globo.com/ro/futebol/campeonato-rondoniense/jogo/28-03-2026/guapore-rondoniense.ghtml",
       "publisher": "ge",
       "note": "Guaporé 0–0 Rondoniense, resultado de campo.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "frf-rr-clubes",
+      "url": "https://www.futebolroraimense.com.br/clubes-afiliados",
+      "publisher": "FRF",
+      "note": "Cadastro federativo: identidades, cidades e história dos quatro clubes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "frf-rr-2027-clubes",
+      "url": "https://www.futebolroraimense.com.br/post/roraimense-giroagro-2027-re%C3%BAne-sete-clubes-na-disputa-pelo-t%C3%ADtulo-a-partir-de-janeiro",
+      "publisher": "FRF",
+      "note": "Denominações completas dos quatro filiados, inclusive São Raimundo Esporte Clube.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "frf-rr-2026-reg",
+      "url": "https://www.futebolroraimense.com.br/post/campeonato-roraimense-giroagro-2026",
+      "publisher": "FRF",
+      "note": "Formato profissional 2026, final única no Canarinho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2024-final",
+      "url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/noticia/2024/06/12/gas-bate-sao-raimundo-rr-e-encerra-maior-hegemonia-do-futebol-brasileiro-em-estaduais.ghtml",
+      "publisher": "ge",
+      "note": "GAS campeão após 3–2 sobre São Raimundo-RR em 11/06.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2024-final",
+      "url": "https://www.folhabv.com.br/esporte/sampaio-vence-sao-raimundo-por-3-a-2-e-conquista-roraimao-2024/",
+      "publisher": "Folha BV",
+      "note": "Relato local: São Raimundo 2–3 GAS em 11/06, Canarinho, final geral única.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2024-agenda",
+      "url": "https://www.folhabv.com.br/esporte/sao-raimundo-e-sampaio-decidem-roraimao-no-canarinho/",
+      "publisher": "Folha BV",
+      "note": "Agenda 11/06 às 19h30 local, Canarinho; 5–1 anterior foi final do returno.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2025-final",
+      "url": "https://ge.globo.com/rr/futebol/noticia/2025/12/31/retrospectiva-veja-10-momentos-marcantes-e-inusitados-do-futebol-roraimense-em-2025.ghtml",
+      "publisher": "ge",
+      "note": "Retrospectiva confirma bicampeonato e pênaltis 4–3.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2025-agenda",
+      "url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/noticia/2025/04/05/gas-x-monte-roraima-onde-assistir-ao-vivo-escalacoes-e-horario-da-final-do-campeonato-roraimense.ghtml",
+      "publisher": "ge",
+      "note": "Final única 05/04, 21h Brasília, Canarinho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-rr-2025-final",
+      "url": "https://www.futebolinterior.com.br/roraimense-gas-monte-roraima/",
+      "publisher": "Futebol Interior",
+      "note": "GAS 1–1 Monte Roraima, pênaltis 4–3, 05/04 no Canarinho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2025-final",
+      "url": "https://www.folhabv.com.br/geral/gas-vence-monte-roraima-nos-penaltis-e-se-consagra-bicampeao-do-roraimense/",
+      "publisher": "Folha BV",
+      "note": "Empate, título, 05/04, atraso por chuva.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2025-agenda",
+      "url": "https://www.folhabv.com.br/esporte/radio-folha-fm-transmite-decisao-do-campeonato-roraimense-2025/",
+      "publisher": "Folha BV",
+      "note": "Horário programado 20h local, decisão única.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2026-ajuste",
+      "url": "https://ge.globo.com/google/amp/rr/futebol/campeonato-roraimense/noticia/2026/02/28/calendario-do-roraimense-2026-e-ajustado-para-terminar-antes-da-serie-d.ghtml",
+      "publisher": "ge",
+      "note": "Calendário reprogramado: final 01/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2026-final",
+      "url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/jogo/01-04-2026/atletico-sampaio-bare.ghtml",
+      "publisher": "ge",
+      "note": "GAS 2–0 Baré, 01/04 no Canarinho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rr-2026-agenda",
+      "url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/noticia/2026/04/01/gas-x-bare-onde-assistir-escalacoes-e-tudo-sobre-a-final-do-campeonato-roraimense.ghtml",
+      "publisher": "ge",
+      "note": "Decisão única, 19h local (20h Brasília), Canarinho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2026-final",
+      "url": "https://www.folhabv.com.br/esporte/gas-supera-bare-com-um-a-menos-e-conquista-o-tricampeonato-roraimense/",
+      "publisher": "Folha BV",
+      "note": "GAS 2–0 Baré, título e local.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-rr-2026-agenda",
+      "url": "https://www.folhabv.com.br/esporte/gas-e-bare-decidem-campeonato-roraimense-em-final-historica/",
+      "publisher": "Folha BV",
+      "note": "Data, horário, mando, final única.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -15363,6 +15599,249 @@
       "away_score": 0,
       "played_at": "2026-03-28T15:30:00-04:00",
       "revision_note": "Placar de campo; horário programado local UTC−04:00, Cassolão, Rolim de Moura. Sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2024:standing:gas_rr",
+      "edition_id": "roraimense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2024-final",
+        "folha-rr-2024-final",
+        "folha-rr-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "gas_rr"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final geral única; a goleada 5–1 de 04/06 foi final do returno, não o título geral. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2024:standing:sao_raimundo_rr",
+      "edition_id": "roraimense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2024-final",
+        "folha-rr-2024-final",
+        "folha-rr-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sao_raimundo_rr"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final geral única; a goleada 5–1 de 04/06 foi final do returno, não o título geral. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2024:match:final-1",
+      "edition_id": "roraimense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2024-final",
+        "folha-rr-2024-final",
+        "folha-rr-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sao_raimundo_rr",
+        "gas_rr"
+      ],
+      "label": "Final geral — Jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 3,
+      "played_at": "2024-06-11T19:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Canarinho, Boa Vista. Final geral única; a goleada 5–1 de 04/06 foi final do returno, não o título geral. Sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2025:standing:gas_rr",
+      "edition_id": "roraimense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2025-final",
+        "ge-rr-2025-agenda",
+        "fi-rr-2025-final",
+        "folha-rr-2025-final",
+        "folha-rr-2025-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "gas_rr"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Empate 1–1; pênaltis 4–3 (GAS–Monte Roraima), separados do placar de campo. Horário programado; atraso por chuva. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2025:standing:monte_roraima_rr",
+      "edition_id": "roraimense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2025-final",
+        "ge-rr-2025-agenda",
+        "fi-rr-2025-final",
+        "folha-rr-2025-final",
+        "folha-rr-2025-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "monte_roraima_rr"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Empate 1–1; pênaltis 4–3 (GAS–Monte Roraima), separados do placar de campo. Horário programado; atraso por chuva. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2025:match:final-1",
+      "edition_id": "roraimense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ge-rr-2025-final",
+        "ge-rr-2025-agenda",
+        "fi-rr-2025-final",
+        "folha-rr-2025-final",
+        "folha-rr-2025-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "gas_rr",
+        "monte_roraima_rr"
+      ],
+      "label": "Final geral — Jogo único — Pênaltis 4–3",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-04-05T20:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Canarinho, Boa Vista. Empate 1–1; pênaltis 4–3 (GAS–Monte Roraima), separados do placar de campo. Horário programado; atraso por chuva. Sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2026:standing:gas_rr",
+      "edition_id": "roraimense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "frf-rr-2026-reg",
+        "ge-rr-2026-ajuste",
+        "ge-rr-2026-final",
+        "ge-rr-2026-agenda",
+        "folha-rr-2026-final",
+        "folha-rr-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "gas_rr"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final única efetiva em 01/04 após reprogramação do calendário. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2026:standing:bare_rr",
+      "edition_id": "roraimense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "frf-rr-2026-reg",
+        "ge-rr-2026-ajuste",
+        "ge-rr-2026-final",
+        "ge-rr-2026-agenda",
+        "folha-rr-2026-final",
+        "folha-rr-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "bare_rr"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Final única efetiva em 01/04 após reprogramação do calendário. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "roraimense:2026:match:final-1",
+      "edition_id": "roraimense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "frf-rr-2026-reg",
+        "ge-rr-2026-ajuste",
+        "ge-rr-2026-final",
+        "ge-rr-2026-agenda",
+        "folha-rr-2026-final",
+        "folha-rr-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T10:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "gas_rr",
+        "bare_rr"
+      ],
+      "label": "Final geral — Jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2026-04-01T19:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Canarinho, Boa Vista. Final única efetiva em 01/04 após reprogramação do calendário. Sem pontos IGFB."
     }
   ]
 }

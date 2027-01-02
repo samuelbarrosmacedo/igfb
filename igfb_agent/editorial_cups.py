@@ -198,6 +198,9 @@ def build_editorial_cups(*, root=ROOT):
         ("rondoniense", 2024, "ge", "https://ge.globo.com/ro/futebol/times/porto-velho/noticia/2024/06/05/porto-velho-e-tetracampeao-rondoniense-relembre-trajetoria.ghtml", ("porto_velho_ro", None), ("barcelona_ro", None)),
         ("rondoniense", 2025, "FFER", "https://ffer.com.br/Publicacao.aspx?id=584890", ("porto_velho_ro", None), ("guapore_ro", None)),
         ("rondoniense", 2026, "FFER", "https://ffer.com.br/Publicacao.aspx?id=659400", ("guapore_ro", None), ("rondoniense_ro", None)),
+        ("roraimense", 2024, "Folha BV", "https://www.folhabv.com.br/esporte/sampaio-vence-sao-raimundo-por-3-a-2-e-conquista-roraimao-2024/", ("gas_rr", None), ("sao_raimundo_rr", None)),
+        ("roraimense", 2025, "Futebol Interior", "https://www.futebolinterior.com.br/roraimense-gas-monte-roraima/", ("gas_rr", None), ("monte_roraima_rr", None)),
+        ("roraimense", 2026, "Folha BV", "https://www.folhabv.com.br/esporte/gas-supera-bare-com-um-a-menos-e-conquista-o-tricampeonato-roraimense/", ("gas_rr", None), ("bare_rr", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

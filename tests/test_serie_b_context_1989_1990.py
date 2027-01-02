@@ -37,7 +37,7 @@ class B1989ContextTests(unittest.TestCase):
   with self.assertRaises(ValueError):expected_addendum(build_context(),cat,sources)
   d=build_public_data(current_year=2026)
   cards={x['id']:x for x in d['clubs.json']['clubs']}
-  self.assertEqual(len(cards),172)
+  self.assertEqual(len(cards),176)
   for cid in set(ADDITIONAL)|OCT28_NEW:
    self.assertIsNone(cards[cid]['score']);self.assertIsNone(cards[cid]['crest'])
   self.assertEqual(d['manifest.json']['approved_results'],54)
