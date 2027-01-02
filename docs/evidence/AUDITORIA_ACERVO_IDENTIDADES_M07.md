@@ -27,3 +27,11 @@ Há 31 propostas com um identificador literal que hoje existe no catálogo públ
 | `botafogo_sp`, `historical:botafogo_ribeirao` e variantes com prefixo | A [CBF identifica o Botafogo-SP](https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia). Ribeirão Preto está nos registros de 1976–1978, 1983 e 2001. Em 1999, preserva-se cidade/UF nulas no acervo; a revisão da edição usa partida e [arquivo do próprio Botafogo](https://botafogofutebolsa.com.br/ratinho/). | 6 |
 
 Estas 20 ocorrências ficam na fila de cruzamento de identidade; o dossiê não altera IDs, procedência, atributos históricos ou elegibilidade. **Próximo passo:** testar o cruzamento dos aliases contra todos os vínculos da edição, homologar separadamente a participação elegível conforme seu regulamento e não converter rótulos sem contexto em clubes pontuáveis.
+
+## Ponte reprodutível de 20 ocorrências — 02/01/2027
+
+O [recibo de vínculos](serie-a-historical-identity-bridge-20.json) registra 7 ocorrências de ABC, 7 de Moto Club e 6 de Botafogo-SP, cruzadas com os três cadastros atuais por edição, nome literal, local/UF, âncora institucional ou precedente e hash integral de 13 originais RSSSF. Não se trata de redescobrir as fontes; o verificador reutiliza os oito lotes e as âncoras documentadas acima. Em 1999 são mantidos cidade e UF nulas e a partida literal com a Portuguesa, mais o arquivo do clube; em 2001, a partida com São Paulo. A ponte é restrita às 20 ocorrências, não um alias global ou prova de identidade jurídica em todos os contextos.
+
+Os 1.097 registros e 517 propostas originais não mudam; 20 vínculos de identidade têm cruzamento reproduzível e 497 ainda precisam dessa etapa. A verificação rejeita colisões em todas as 1.097 chaves de edição, homônimos, originais divergentes e testemunhos ausentes. Nada é homologado como resultado pontuável. O critério de elegibilidade continua separado (incluindo o tratamento de casos especiais) e 1987/2000 ficam fora do recorte. A integração à matriz é documental, não ao cadastro ou exportação pública.
+
+Reprodução: `python -m unittest discover -s tests -p test_serie_a_historical_identity_bridge.py -v`.

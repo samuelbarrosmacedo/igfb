@@ -1,0 +1,355 @@
+{
+  "scope": "historical_identity_only",
+  "occurrences": 1097,
+  "original_proposals": 517,
+  "corroborated_links": 20,
+  "remaining_proposals": 497,
+  "archive_members_checked": 13,
+  "duplicate_keys": 0,
+  "eligibility_decided": false,
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "links": [
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "955161f979fe3c7785c6918de48d8ebc9f36002de0314fe54f4c9e28916481e0",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "moto_club_ma",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "42d9b83692e2c795fdb905c623f27f0021369d4e3c63c4cfaefdd602c5e12167",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "moto_club_ma",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "cdf8f6a4a6887edc1090c6c939f3e90ddf79d205a6fb0ffdad557c5fa143ff49",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "9bef8d8e6cfbebd515d159f908220f264ebd50be8e18954845c7bac5baaeaf3c",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "8a6a0944fe1652fdc10dfba3e339b1974fe1d6e1652a98bcaadce450172ad57e",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "5575759f21518eaf5b63ae40d88114d1b851cd3e89825f1589a9e4ad0000478a",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "fd1502f19ad54d70ead7a7850f731b5b85dd452025d5df643e8c411b11e5c88a",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "7e1bed09618c3d231e039c18390344df2966f1aa95ab231bfde9357a8c89689b",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "f475e0e41b22b6c8df144e9d52a78fc18aad715b376d534cf1ade50cfbdb4568",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "2d048d435f2e7d92f1ced695b3c34641008b10ef8421dac630df889c86509e5c",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "a4a2c18d24f90111f8a1d08e5edbd0e410ea5f1e80c667657d5d4ad4f095f08b",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "725eb0f287cb69079b6bcc7fb10785f9c51e98cae772b8232c0adf4cef9a8d70",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "bc93de526ee06063151d03000e9f88b31ca7a4b150c75a2f3adb0170a69e6dd6",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:botafogo_ribeirao",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://botafogofutebolsa.com.br/wp-content/uploads/2021/05/RTA-219-2021-Botafogo-Futebol-Demonstra%C3%A7%C3%B5es_002.pdf#page=7"
+      ],
+      "source_row_sha256": "478a676674459930eb0fe9075e6ba73cd9a64549e27674b2b361dbdc4b105a8f",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "9d18a2297a53061e50764e18634fbee998d60e024ef672e223fbd97c9fb1d62b",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "ABC",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "fae750dbc31fe7d0e62da257a42f386aaa4fe5987f4e3ba107b567d5daeba77a",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "975efc5bbf9b89af91dfea33357a2b83dbba444cf998ac1ab4681b617c310034",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "e7d956b45d9df7183dc7a2d85caf47272fabb56fe8d27adcf549b90dfbdb516d",
+      "approved_result": false
+    },
+    {
+      "year": 1999,
+      "edition_id": "brasileirao:1999",
+      "original_candidate": "historical:botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1999",
+      "archived_sha256": "f715fd77cdcfc6a15b875f6ebab4ecd766f3e6b99d9632efb08d895ff75bb476",
+      "source_label": "Botafogo/SP",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": null,
+      "identity_anchors": [
+        "https://botafogofutebolsa.com.br/ratinho/",
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "cb4689560fbfbfe72567ae2badab1786861711f13badeb7fbf77aea668a94138",
+      "approved_result": false
+    },
+    {
+      "year": 2001,
+      "edition_id": "brasileirao:2001",
+      "original_candidate": "historical:botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-2001",
+      "archived_sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+      "source_label": "Botafogo-SP",
+      "source_location": null,
+      "source_city": "Ribeirão Preto",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "83a13162860a568cf9b8b6c1c9858a1eec06734bc780471153e22c473ffc66b9",
+      "approved_result": false
+    }
+  ]
+}
