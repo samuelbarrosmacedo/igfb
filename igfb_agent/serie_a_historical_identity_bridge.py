@@ -9,6 +9,12 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'anapolina_go_historico': ('Anápolis','GO',(1978,1979,1982,1984),
+        {'anapolina','historical:anapolina'}, {'Anapolina'}),
+    'america_sp': ('São José do Rio Preto','SP',(1978,1980),
+        {'america_rio_preto','historical:america_rio_preto'}, {'América-SP'}),
+    'rio_branco_es': ('Vitória','ES',(1976,1978,1979,1983,1984,1986),
+        {'rio_branco_es','historical:rio_branco_es'}, {'Rio Branco','Rio Branco-ES'}),
     'americano_campos': ('Campos dos Goytacazes','RJ',(1975,1976,1977,1978,1979,1980,1983),
         {'americano_campos','historical:americano_campos'}, {'Americano'}),
     'gama_df': ('Gama','DF',(1979,1980,2001,2002), {'historical:gama'}, {'Gama'}),
@@ -133,7 +139,8 @@ THIRD_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
 FOURTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-269.json"
 FIFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
 SIXTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
+SEVENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -183,7 +190,26 @@ AMERICA_STATUTE = "https://americario.com.br/wp-content/uploads/2024/02/Estatuto
 AMERICANO_MUNICIPAL = "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053"
 GAMA_FEDERATION = "https://ffdf.com.br/pt/clubes/view.php?q=324"
 # (historic city, UF, location, label, original club/roster, club anchor, contextual sources)
+ANAPOLINA_HISTORIC = "https://fgf.esp.br/pt/clubes/view.php?q=226"
+ANAPOLINA_HISTORY = "https://www.fgf.esp.br/pt/clubes/view.php?q=323"
+RIO_BRANCO_HISTORY = "https://www.futebolcapixaba.com/arquivo/historia-9/"
+RIO_BRANCO_VENUES = "https://www.futebolcapixaba.com/arquivo/estrutura-4/"
+CARIACICA_VENUES = "https://cariacica.es.gov.br/noticia/ler/90952/-/popup"
+DESPORTIVA_VENUE = "https://futebolcapixaba.com/time/a-desportiva-ferroviaria/"
+RIO_BRANCO_CLUB = "https://site.riobrancoes.com.br/historia/"
 LOCATION_EXCEPTIONS = {
+    **{('anapolina_go_historico',y): (None,'GO','Anápolis-GO','Anapolina','AA Anapolina',
+       ANAPOLINA_HISTORY,(ANAPOLINA_HISTORIC,)) for y in (1978,1979)},
+    **{('anapolina_go_historico',y): ('Anápolis','GO',None,'Anapolina','Associação Atlética ANAPOLINA',
+       ANAPOLINA_HISTORY,(ANAPOLINA_HISTORIC,)) for y in (1982,1984)},
+    ('rio_branco_es',1976): (None,'ES','Cariacica-ES','Rio Branco-ES','Rio Branco AC',
+        RIO_BRANCO_CLUB,(RIO_BRANCO_VENUES,DESPORTIVA_VENUE,CARIACICA_VENUES)),
+    **{('rio_branco_es',y): (None,'ES','Cariacica-ES','Rio Branco','Rio Branco AC',
+        RIO_BRANCO_HISTORY,(RIO_BRANCO_VENUES,DESPORTIVA_VENUE,CARIACICA_VENUES)) for y in (1978,1979)},
+    **{('rio_branco_es',y): ('Cariacica','ES',None,'Rio Branco','RIO BRANCO Atlético Clube',
+        RIO_BRANCO_HISTORY,(RIO_BRANCO_VENUES,CARIACICA_VENUES)) for y in (1983,1984)},
+    ('rio_branco_es',1986): (None,'ES','Cariacica-ES','Rio Branco','Rio Branco AC',
+        RIO_BRANCO_HISTORY,(RIO_BRANCO_VENUES,CARIACICA_VENUES)),
     **{('america_gb', y): (None,'GB','Rio de Janeiro-GB','América-GB','América FC',AMERICA_STATUTE,(LC20,))
        for y in (1971,1972,1973)},
     ('america_gb',1974): (None,'GB','Rio de Janeiro','América-GB','AMÉRICA Futebol Clube',AMERICA_STATUTE,(LC20,)),
@@ -335,7 +361,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
