@@ -2475,6 +2475,40 @@
         "fcf-cearense-2026-datas"
       ],
       "updated_at": "2027-01-02T00:05:00Z"
+    },
+    {
+      "id": "pernambucano:2025",
+      "competition_id": "pernambucano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpfpe-pernambucano-2025-balanco",
+        "fpfpe-pernambucano-2025-ida-data",
+        "sport-pernambucano-2025-ida",
+        "fpfpe-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-final",
+        "fpfpe-pernambucano-2025-vice"
+      ],
+      "updated_at": "2027-01-02T00:34:00Z"
+    },
+    {
+      "id": "pernambucano:2026",
+      "competition_id": "pernambucano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpfpe-pernambucano-2026-ida",
+        "fpfpe-pernambucano-2026-ida-data",
+        "fpfpe-pernambucano-2026-final"
+      ],
+      "updated_at": "2027-01-02T00:34:00Z"
     }
   ],
   "sources": [
@@ -3617,6 +3651,76 @@
       "url": "https://www.futebolcearense.com.br/2011/noticia_ver.asp?id=18587",
       "publisher": "FCF-CE",
       "note": "Mandos e datas, duas finais às 18h na Arena Castelão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2025-balanco",
+      "url": "https://www.fpf-pe.com.br/assets/uploads/174377727854.pdf?v=17456075314#page=8",
+      "publisher": "FPF-PE",
+      "note": "Relatório oficial, página 8: placares das duas finais; texto indexado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2025-ida-data",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=11170",
+      "publisher": "FPF-PE",
+      "note": "Ida 22/03/2025, 16h30, Arena Pernambuco, Retrô x Sport.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "sport-pernambucano-2025-ida",
+      "url": "https://sportrecife.com.br/futebol/sport-vence-retro-e-sai-na-vantagem-na-final-do-pernambucano/",
+      "publisher": "Sport Club do Recife",
+      "note": "Ida, vitória do Sport 3–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2025-volta-data",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=11187",
+      "publisher": "FPF-PE",
+      "note": "Volta 02/04/2025, Ilha do Retiro.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "sport-pernambucano-2025-volta-data",
+      "url": "https://sportrecife.com.br/futebol/sport-x-retro-segundo-jogo-da-final-do-pernambucano-tem-data-e-horario-definidos/",
+      "publisher": "Sport Club do Recife",
+      "note": "Horário atualizado 02/04, 21h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "sport-pernambucano-2025-final",
+      "url": "https://sportrecife.com.br/futebol/sport-e-campeao-pernambucano-pela-45a-vez/",
+      "publisher": "Sport Club do Recife",
+      "note": "Sport campeão, agregado 4–4, pênaltis 4–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2025-vice",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=11199",
+      "publisher": "FPF-PE",
+      "note": "Retrô vice, vitória 2–1 na volta, derrota nos pênaltis.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2026-ida",
+      "url": "https://fpf-pe.com.br/pt/noticias/view.php?q=12117",
+      "publisher": "FPF-PE",
+      "note": "Sport 3–3 Náutico, ida 01/03; volta 08/03 às 18h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2026-ida-data",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=12116",
+      "publisher": "FPF-PE",
+      "note": "Ida 01/03 às 18h, Ilha do Retiro.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpe-pernambucano-2026-final",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=12134",
+      "publisher": "FPF-PE",
+      "note": "Volta 08/03, Náutico 0–3 Sport, Sport campeão.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -5170,6 +5274,226 @@
       "updated_at": "2027-01-02T00:05:00Z",
       "revision": 1,
       "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB. — Pênaltis 5–4 (Fortaleza–Ceará)"
+    },
+    {
+      "id": "pernambucano:2025:standing:sport",
+      "edition_id": "pernambucano:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "sport"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2025-balanco",
+        "fpfpe-pernambucano-2025-ida-data",
+        "sport-pernambucano-2025-ida",
+        "fpfpe-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-final",
+        "fpfpe-pernambucano-2025-vice"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2025:standing:retro_pe",
+      "edition_id": "pernambucano:2025",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "retro_pe"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2025-balanco",
+        "fpfpe-pernambucano-2025-ida-data",
+        "sport-pernambucano-2025-ida",
+        "fpfpe-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-final",
+        "fpfpe-pernambucano-2025-vice"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2025:match:final-1",
+      "edition_id": "pernambucano:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "retro_pe",
+        "sport"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2025-balanco",
+        "fpfpe-pernambucano-2025-ida-data",
+        "sport-pernambucano-2025-ida",
+        "fpfpe-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-final",
+        "fpfpe-pernambucano-2025-vice"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 2,
+      "away_score": 3,
+      "played_at": "2025-03-22T16:30:00-03:00",
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2025:match:final-2",
+      "edition_id": "pernambucano:2025",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "sport",
+        "retro_pe"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2025-balanco",
+        "fpfpe-pernambucano-2025-ida-data",
+        "sport-pernambucano-2025-ida",
+        "fpfpe-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-volta-data",
+        "sport-pernambucano-2025-final",
+        "fpfpe-pernambucano-2025-vice"
+      ],
+      "label": "Final — volta — Pênaltis 4–2 (Sport–Retrô)",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-04-02T21:30:00-03:00",
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB. — Pênaltis 4–2 (Sport–Retrô)"
+    },
+    {
+      "id": "pernambucano:2026:standing:sport",
+      "edition_id": "pernambucano:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "sport"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2026-ida",
+        "fpfpe-pernambucano-2026-ida-data",
+        "fpfpe-pernambucano-2026-final"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2026:standing:nautico",
+      "edition_id": "pernambucano:2026",
+      "kind": "standing",
+      "status": "official_final",
+      "club_ids": [
+        "nautico"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2026-ida",
+        "fpfpe-pernambucano-2026-ida-data",
+        "fpfpe-pernambucano-2026-final"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "value": null,
+      "unit": null,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2026:match:final-1",
+      "edition_id": "pernambucano:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "sport",
+        "nautico"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2026-ida",
+        "fpfpe-pernambucano-2026-ida-data",
+        "fpfpe-pernambucano-2026-final"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 3,
+      "away_score": 3,
+      "played_at": "2026-03-01T18:00:00-03:00",
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2026:match:final-2",
+      "edition_id": "pernambucano:2026",
+      "kind": "match",
+      "status": "official_final",
+      "club_ids": [
+        "nautico",
+        "sport"
+      ],
+      "source_ids": [
+        "fpfpe-pernambucano-2026-ida",
+        "fpfpe-pernambucano-2026-ida-data",
+        "fpfpe-pernambucano-2026-final"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "value": null,
+      "unit": null,
+      "home_score": 0,
+      "away_score": 3,
+      "played_at": "2026-03-08T18:00:00-03:00",
+      "updated_at": "2027-01-02T00:34:00Z",
+      "revision": 1,
+      "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
     }
   ]
 }
