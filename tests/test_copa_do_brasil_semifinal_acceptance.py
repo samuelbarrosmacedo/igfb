@@ -49,7 +49,7 @@ class CopaSemiAcceptance(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'repetido'):audit_batch([],rr+rr[:1]+final,ids)
  def test_public_still_closed(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertEqual(p['ranking.json']['ranking'],[]);self.assertFalse(p['ranking.json']['publication_authorized'])
-  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),145)
+  c={x['id']:x for x in p['clubs.json']['clubs']};self.assertEqual(len(c),148)
   self.assertNotIn('linhares_fc',c)
   for cid in ('linhares_esporte_clube_es','quinze_novembro_campo_bom'):
    self.assertIsNone(c[cid]['score']);self.assertIsNone(c[cid]['crest'])

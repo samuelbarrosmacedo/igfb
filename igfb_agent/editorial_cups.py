@@ -174,6 +174,9 @@ def build_editorial_cups(*, root=ROOT):
         ("sergipano", 2024, "FSF/CBF", "https://fsf-se.com.br/jogo/33029/sumula/", ("confianca", None), ("sergipe", None)),
         ("sergipano", 2025, "FSF", "https://fsf-se.com.br/confianca-e-bicampeao-do-sergipao-superbet/", ("confianca", None), ("itabaiana_se", None)),
         ("sergipano", 2026, "FSF", "https://fsf-se.com.br/wp-content/uploads/2026/12/regulamento-sergipano-serie-a1-2027.pdf#page=24", ("sergipe", None), ("confianca", None)),
+        ("capixabao", 2024, "FES", "https://futebolcapixaba.com/2024/04/rio-branco-saf-comemora-o-titulo-do-capixabao-superbet-2024/", ("rio_branco_es", None), ("rio_branco_fc_es", None)),
+        ("capixabao", 2025, "FES", "https://futebolcapixaba.com/2025/04/rio-branco-ac-saf-comemora-o-titulo-do-capixabao-superbet-pelo-segundo-ano-consecutivo/", ("rio_branco_es", None), ("porto_vitoria_es", None)),
+        ("capixabao", 2026, "FES", "https://futebolcapixaba.com/2026/03/porto-vitoria-celebra-titulo-inedito-do-capixabao-e-vagas-para-competicoes-nacionais/", ("porto_vitoria_es", None), ("serra_es", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

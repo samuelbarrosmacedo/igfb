@@ -2051,6 +2051,55 @@
         "cbf-itabaiana-2025",
         "fsf-itabaiana-tjd-2025"
       ]
+    },
+    {
+      "id": "rio_branco_es",
+      "name": "Rio Branco-ES",
+      "official_name": "Rio Branco Atlético Clube",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Vitória",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fes-rio-branco-ac-identidade",
+        "cbf-fes-arbitral-2026",
+        "fes-2024-final",
+        "fes-2025-final"
+      ]
+    },
+    {
+      "id": "rio_branco_fc_es",
+      "name": "Rio Branco de Venda Nova",
+      "official_name": "Rio Branco Futebol Clube",
+      "abbreviation": null,
+      "state": "ES",
+      "city": "Venda Nova do Imigrante",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fes-rio-branco-fc-identidade",
+        "fes-rio-branco-fc-historia",
+        "cbf-fes-arbitral-2026",
+        "fes-2024-final"
+      ]
+    },
+    {
+      "id": "porto_vitoria_es",
+      "name": "Porto Vitória",
+      "official_name": "Porto Vitória Futebol Clube",
+      "abbreviation": null,
+      "state": "ES",
+      "city": null,
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fes-porto-vitoria-identidade",
+        "porto-vitoria-ouvidoria",
+        "fes-porto-vitoria-tjd",
+        "cbf-fes-arbitral-2026",
+        "fes-2026-final"
+      ]
     }
   ],
   "competitions": [
@@ -2549,6 +2598,28 @@
         "fsf-2024-tabela",
         "fsf-2025-final",
         "fsf-2027-rec"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "capixabao",
+      "name": "Campeonato Capixaba",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "ES",
+      "organizer": "Federação de Futebol do Estado do Espírito Santo",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fes-2024-tabela",
+        "fes-2025-tabela",
+        "fes-2026-tabela",
+        "fes-2024-final",
+        "fes-2025-final",
+        "fes-2026-final"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3367,6 +3438,48 @@
         "fsf-2027-rec"
       ],
       "updated_at": "2027-01-02T05:31:00Z"
+    },
+    {
+      "id": "capixabao:2024",
+      "competition_id": "capixabao",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fes-2024-tabela",
+        "fes-2024-final"
+      ],
+      "updated_at": "2027-01-02T06:04:00Z"
+    },
+    {
+      "id": "capixabao:2025",
+      "competition_id": "capixabao",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fes-2025-tabela",
+        "fes-2025-final"
+      ],
+      "updated_at": "2027-01-02T06:04:00Z"
+    },
+    {
+      "id": "capixabao:2026",
+      "competition_id": "capixabao",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fes-2026-tabela",
+        "fes-2026-final"
+      ],
+      "updated_at": "2027-01-02T06:04:00Z"
     }
   ],
   "sources": [
@@ -5566,6 +5679,97 @@
       "url": "https://fsf-se.com.br/tjd-se-julga-processos-do-sergipano-da-serie-a1-2/",
       "publisher": "FSF/TJD",
       "note": "Associação Olímpica Itabaiana no estadual profissional 2025.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2024-tabela",
+      "url": "https://futebolcapixaba.com/campeonatos/estadual-serie-a-2024/",
+      "publisher": "FES",
+      "note": "Tabela de fases finais do Capixabão 2024: placares, mandantes, datas e horários programados.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2025-tabela",
+      "url": "https://futebolcapixaba.com/campeonatos/capixabao-2025/",
+      "publisher": "FES",
+      "note": "Tabela de fases finais do Capixabão 2025: placares, mandantes, datas e horários programados.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2026-tabela",
+      "url": "https://futebolcapixaba.com/campeonatos/capixabao-2026/",
+      "publisher": "FES",
+      "note": "Tabela de fases finais do Capixabão 2026: placares, mandantes, datas e horários programados.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2024-final",
+      "url": "https://futebolcapixaba.com/2024/04/rio-branco-saf-comemora-o-titulo-do-capixabao-superbet-2024/",
+      "publisher": "FES",
+      "note": "Rio Branco AC SAF campeão sobre Rio Branco FC Venda Nova; pênaltis 3–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2025-final",
+      "url": "https://futebolcapixaba.com/2025/04/rio-branco-ac-saf-comemora-o-titulo-do-capixabao-superbet-pelo-segundo-ano-consecutivo/",
+      "publisher": "FES",
+      "note": "Rio Branco AC SAF bicampeão, Porto Vitória vice; agregado 2–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-2026-final",
+      "url": "https://futebolcapixaba.com/2026/03/porto-vitoria-celebra-titulo-inedito-do-capixabao-e-vagas-para-competicoes-nacionais/",
+      "publisher": "FES",
+      "note": "Porto Vitória campeão inédito, Serra vice; agregado 4–3.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-rio-branco-ac-identidade",
+      "url": "https://futebolcapixaba.com/time/rio-branco-atletico-clube/",
+      "publisher": "FES",
+      "note": "Rio Branco Atlético Clube, fundado em Vitória em 1913. Continuidade esportiva da SAF; Cariacica é local de estádio.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-rio-branco-fc-identidade",
+      "url": "https://futebolcapixaba.com/time/rio-branco-f-c/",
+      "publisher": "FES",
+      "note": "Rio Branco Futebol Clube de Venda Nova do Imigrante, distinto do Rio Branco AC e do Rio Branco-AC.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-rio-branco-fc-historia",
+      "url": "https://www.futebolcapixaba.com/arquivo/historia-4/",
+      "publisher": "FES",
+      "note": "História do Rio Branco FC de Venda Nova do Imigrante, fundado em 1945.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-porto-vitoria-identidade",
+      "url": "https://www.futebolcapixaba.com/arquivo/ficha-tecnica-24/",
+      "publisher": "FES",
+      "note": "Porto Vitória Futebol Clube, fundado em 2014; ficha histórica de Vitória.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "porto-vitoria-ouvidoria",
+      "url": "https://portovitoriaec.com.br/ouvidoria/",
+      "publisher": "Porto Vitória",
+      "note": "Endereço administrativo informado em Serra; não resolve município esportivo de sede.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fes-porto-vitoria-tjd",
+      "url": "https://futebolcapixaba.com/site/wp-content/uploads/2025/07/Ata-do-Edital-020-2025.pdf#page=4",
+      "publisher": "FES/TJD",
+      "note": "Nome Porto Vitória Futebol Clube.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-fes-arbitral-2026",
+      "url": "https://www.cbf.com.br/a-cbf/por-dentro-da-cbf/informes-pelos-estados/a/fes-realiza-a-primeira-reuniao-do-conselho-arbitral-do-capixabao-2026",
+      "publisher": "CBF/FES",
+      "note": "Conselho arbitral distingue Rio Branco AC, Rio Branco FC, Porto Vitória e Serra.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -10926,6 +11130,300 @@
       "away_score": 0,
       "played_at": "2026-03-14T16:00:00-03:00",
       "revision_note": "Placar de campo e horário programado local SE: Batistão. Sem pontos IGFB. Nota FSF sobre arbitragem não altera placar; REC 2027 confirma classificação."
+    },
+    {
+      "id": "capixabao:2024:standing:rio_branco_es",
+      "edition_id": "capixabao:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2024-tabela",
+        "fes-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "rio_branco_es"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2024:standing:rio_branco_fc_es",
+      "edition_id": "capixabao:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2024-tabela",
+        "fes-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "rio_branco_fc_es"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2024:match:final-1",
+      "edition_id": "capixabao:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2024-tabela",
+        "fes-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rio_branco_fc_es",
+        "rio_branco_es"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2024-04-07T16:00:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2024:match:final-2",
+      "edition_id": "capixabao:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2024-tabela",
+        "fes-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rio_branco_es",
+        "rio_branco_fc_es"
+      ],
+      "label": "Final geral — Volta — Pênaltis 3–2",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-04-13T17:00:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB. Pênaltis separados do placar de campo."
+    },
+    {
+      "id": "capixabao:2025:standing:rio_branco_es",
+      "edition_id": "capixabao:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2025-tabela",
+        "fes-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "rio_branco_es"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2025:standing:porto_vitoria_es",
+      "edition_id": "capixabao:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2025-tabela",
+        "fes-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "porto_vitoria_es"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2025:match:final-1",
+      "edition_id": "capixabao:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2025-tabela",
+        "fes-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "porto_vitoria_es",
+        "rio_branco_es"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2025-04-01T19:30:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2025:match:final-2",
+      "edition_id": "capixabao:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2025-tabela",
+        "fes-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rio_branco_es",
+        "porto_vitoria_es"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2025-04-05T16:30:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2026:standing:porto_vitoria_es",
+      "edition_id": "capixabao:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2026-tabela",
+        "fes-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "porto_vitoria_es"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2026:standing:serra_es",
+      "edition_id": "capixabao:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2026-tabela",
+        "fes-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "serra_es"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes FES; sem afirmar homologação administrativa original. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2026:match:final-1",
+      "edition_id": "capixabao:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2026-tabela",
+        "fes-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "porto_vitoria_es",
+        "serra_es"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 1,
+      "played_at": "2026-03-21T16:00:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
+    },
+    {
+      "id": "capixabao:2026:match:final-2",
+      "edition_id": "capixabao:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fes-2026-tabela",
+        "fes-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T06:04:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "serra_es",
+        "porto_vitoria_es"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2026-03-28T16:00:00-03:00",
+      "revision_note": "Placar de campo, horário programado local; Kleber Andrade, Cariacica. Sem pontos IGFB."
     }
   ]
 }
