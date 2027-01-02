@@ -2728,6 +2728,66 @@
         "fcf-sc-2026-titulo"
       ],
       "updated_at": "2027-01-02T02:04:00Z"
+    },
+    {
+      "id": "paulista:2024",
+      "competition_id": "paulista",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-sp-2024-anuario",
+        "fpf-sp-2024-titulo",
+        "ge-sp-2024-agenda"
+      ],
+      "updated_at": "2027-01-02T02:35:00Z"
+    },
+    {
+      "id": "mineiro:2024",
+      "competition_id": "mineiro",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "atletico-mg-2024-agenda",
+        "atletico-mg-2024-ida",
+        "atletico-mg-2024-titulo",
+        "cbf-estaduais-2024-titulos"
+      ],
+      "updated_at": "2027-01-02T02:35:00Z"
+    },
+    {
+      "id": "pernambucano:2024",
+      "competition_id": "pernambucano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-pe-2024-agenda",
+        "fpf-pe-2024-tabela",
+        "fpf-pe-2024-titulo"
+      ],
+      "updated_at": "2027-01-02T02:35:00Z"
+    },
+    {
+      "id": "cearense:2024",
+      "competition_id": "cearense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fcf-ce-2024-ida",
+        "fcf-ce-2024-volta"
+      ],
+      "updated_at": "2027-01-02T02:35:00Z"
     }
   ],
   "sources": [
@@ -4213,6 +4273,90 @@
       "url": "https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/",
       "publisher": "FCF-SC",
       "note": "Chapecoense 1–0 Barra FC; Barra campeão por 3–2 no agregado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-sp-2024-anuario",
+      "url": "https://futebolpaulista.com.br/Repositorio/Institucional/Estatuto/638745420892807039.pdf#page=30",
+      "publisher": "FPF",
+      "note": "Anuário 2024: Santos 1–0 Palmeiras na ida em 31/03.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-sp-2024-titulo",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=26948",
+      "publisher": "FPF",
+      "note": "Palmeiras 2–0 Santos na volta em 07/04, campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-sp-2024-agenda",
+      "url": "https://ge.globo.com/sp/futebol/campeonato-paulista/noticia/2024/03/29/finais-do-paulistao-2024-veja-datas-e-horarios-dos-jogos.ghtml",
+      "publisher": "ge",
+      "note": "Programação divulgada pela FPF: ambas às 18h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "atletico-mg-2024-agenda",
+      "url": "https://atletico.com.br/galo-na-final-definidas-as-datas-da-decisao-do-mineiro/",
+      "publisher": "Atlético-MG",
+      "note": "Agenda divulgada pela FMF: 30/03 16h30, 07/04 15h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "atletico-mg-2024-ida",
+      "url": "https://atletico.com.br/decisao-fica-para-domingo/",
+      "publisher": "Atlético-MG",
+      "note": "Atlético 2–2 Cruzeiro no primeiro jogo em 30/03; menção a março para volta é erro textual, corrigido por agenda e notícia da volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "atletico-mg-2024-titulo",
+      "url": "https://atletico.com.br/galo-cinco-vezes-galo/",
+      "publisher": "Atlético-MG",
+      "note": "Cruzeiro 1–3 Atlético em 07/04; Atlético campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-estaduais-2024-titulos",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/index/a/estaduais-definem-campeoes-com-muita-festa-pelo-brasil",
+      "publisher": "CBF",
+      "note": "Notícia de campeões estaduais de 2024; fonte já usada no catálogo editorial.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pe-2024-agenda",
+      "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=9995",
+      "publisher": "FPF-PE",
+      "note": "Finais 30/03 e 06/04 às 16h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pe-2024-tabela",
+      "url": "https://www.fpf-pe.com.br/assets/uploads/171250170179.pdf?v=17132688393#page=37",
+      "publisher": "FPF-PE",
+      "note": "Tabela de campanha do Náutico confirma 0–2 e 0–0, datas e mandos.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pe-2024-titulo",
+      "url": "https://fpf-pe.com.br/pt/noticias/view.php?q=10055",
+      "publisher": "FPF-PE",
+      "note": "Sport campeão no agregado 2–0.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-ce-2024-ida",
+      "url": "https://www.futebolcearense.com.br/2011/partida.asp?id=10724",
+      "publisher": "FCF-CE",
+      "note": "Ficha técnica final ida: Fortaleza 0–0 Ceará, 30/03 16h40.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-ce-2024-volta",
+      "url": "https://www.futebolcearense.com.br/2011/partida.asp?id=10725",
+      "publisher": "FCF-CE",
+      "note": "Ficha técnica final volta: Ceará 1–1 Fortaleza, pênaltis 3–2, 06/04 16h40.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -7096,6 +7240,414 @@
       "away_score": 0,
       "played_at": "2026-03-08T18:00:00-03:00",
       "revision_note": "Placar de campo conforme FCF-SC. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2024:standing:palmeiras",
+      "edition_id": "paulista:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-sp-2024-anuario",
+        "fpf-sp-2024-titulo",
+        "ge-sp-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "palmeiras"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paulista:2024:standing:santos",
+      "edition_id": "paulista:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-sp-2024-anuario",
+        "fpf-sp-2024-titulo",
+        "ge-sp-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "santos"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paulista:2024:match:final-1",
+      "edition_id": "paulista:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-sp-2024-anuario",
+        "fpf-sp-2024-titulo",
+        "ge-sp-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "santos",
+        "palmeiras"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2024-03-31T18:00:00-03:00",
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2024:match:final-2",
+      "edition_id": "paulista:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-sp-2024-anuario",
+        "fpf-sp-2024-titulo",
+        "ge-sp-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "palmeiras",
+        "santos"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2024-04-07T18:00:00-03:00",
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
+    },
+    {
+      "id": "mineiro:2024:standing:atletico_mg",
+      "edition_id": "mineiro:2024",
+      "status": "official_final",
+      "source_ids": [
+        "atletico-mg-2024-agenda",
+        "atletico-mg-2024-ida",
+        "atletico-mg-2024-titulo",
+        "cbf-estaduais-2024-titulos"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "atletico_mg"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme CBF e Atlético-MG; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2024:standing:cruzeiro",
+      "edition_id": "mineiro:2024",
+      "status": "official_final",
+      "source_ids": [
+        "atletico-mg-2024-agenda",
+        "atletico-mg-2024-ida",
+        "atletico-mg-2024-titulo",
+        "cbf-estaduais-2024-titulos"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "cruzeiro"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme CBF e Atlético-MG; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "mineiro:2024:match:final-1",
+      "edition_id": "mineiro:2024",
+      "status": "official_final",
+      "source_ids": [
+        "atletico-mg-2024-agenda",
+        "atletico-mg-2024-ida",
+        "atletico-mg-2024-titulo",
+        "cbf-estaduais-2024-titulos"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "atletico_mg",
+        "cruzeiro"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 2,
+      "played_at": "2024-03-30T16:30:00-03:00",
+      "revision_note": "Placar de campo conforme CBF e Atlético-MG. Sem pontuação IGFB."
+    },
+    {
+      "id": "mineiro:2024:match:final-2",
+      "edition_id": "mineiro:2024",
+      "status": "official_final",
+      "source_ids": [
+        "atletico-mg-2024-agenda",
+        "atletico-mg-2024-ida",
+        "atletico-mg-2024-titulo",
+        "cbf-estaduais-2024-titulos"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "cruzeiro",
+        "atletico_mg"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 3,
+      "played_at": "2024-04-07T15:30:00-03:00",
+      "revision_note": "Placar de campo conforme CBF e Atlético-MG. Sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2024:standing:sport",
+      "edition_id": "pernambucano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pe-2024-agenda",
+        "fpf-pe-2024-tabela",
+        "fpf-pe-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sport"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "pernambucano:2024:standing:nautico",
+      "edition_id": "pernambucano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pe-2024-agenda",
+        "fpf-pe-2024-tabela",
+        "fpf-pe-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "nautico"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF-PE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "pernambucano:2024:match:final-1",
+      "edition_id": "pernambucano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pe-2024-agenda",
+        "fpf-pe-2024-tabela",
+        "fpf-pe-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "nautico",
+        "sport"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 2,
+      "played_at": "2024-03-30T16:30:00-03:00",
+      "revision_note": "Placar de campo conforme FPF-PE. Sem pontuação IGFB."
+    },
+    {
+      "id": "pernambucano:2024:match:final-2",
+      "edition_id": "pernambucano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-pe-2024-agenda",
+        "fpf-pe-2024-tabela",
+        "fpf-pe-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sport",
+        "nautico"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-04-06T16:30:00-03:00",
+      "revision_note": "Placar de campo conforme FPF-PE. Sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2024:standing:ceara",
+      "edition_id": "cearense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fcf-ce-2024-ida",
+        "fcf-ce-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "ceara"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2024:standing:fortaleza",
+      "edition_id": "cearense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fcf-ce-2024-ida",
+        "fcf-ce-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "fortaleza"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FCF-CE; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "cearense:2024:match:final-1",
+      "edition_id": "cearense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fcf-ce-2024-ida",
+        "fcf-ce-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "fortaleza",
+        "ceara"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-03-30T16:40:00-03:00",
+      "revision_note": "Placar de campo conforme FCF-CE. Sem pontuação IGFB."
+    },
+    {
+      "id": "cearense:2024:match:final-2",
+      "edition_id": "cearense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fcf-ce-2024-ida",
+        "fcf-ce-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T02:35:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "ceara",
+        "fortaleza"
+      ],
+      "label": "Final — volta — Pênaltis 3–2 (Ceará–Fortaleza)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-06T16:40:00-03:00",
+      "revision_note": "Placar de campo conforme FCF-CE. Sem pontuação IGFB. Desempate: Pênaltis 3–2 (Ceará–Fortaleza)."
     }
   ]
 }
