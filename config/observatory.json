@@ -1877,6 +1877,63 @@
         "ffms-operario-campo-grande-filiacao",
         "crfb-operario-campo-grande-identidade"
       ]
+    },
+    {
+      "id": "novorizontino",
+      "name": "Novorizontino",
+      "official_name": "Grêmio Novorizontino Sociedade Anônima do Futebol",
+      "abbreviation": null,
+      "state": "SP",
+      "city": "Novo Horizonte",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-sp-novorizontino-historia",
+        "fpf-sp-novorizontino-saf"
+      ]
+    },
+    {
+      "id": "nova_iguacu",
+      "name": "Nova Iguaçu",
+      "official_name": "Nova Iguaçu Sociedade Anônima do Futebol",
+      "abbreviation": null,
+      "state": "RJ",
+      "city": "Nova Iguaçu",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ferj-nova-iguacu-saf",
+        "cbf-nova-iguacu-2024"
+      ]
+    },
+    {
+      "id": "maringa_fc",
+      "name": "Maringá",
+      "official_name": "Maringá Futebol Clube SAF",
+      "abbreviation": null,
+      "state": "PR",
+      "city": "Maringá",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fpf-pr-maringa-fc",
+        "fpf-pr-maringa-vice2024",
+        "fpf-pr-gremio-maringa-identidade"
+      ]
+    },
+    {
+      "id": "barra_fc",
+      "name": "Barra FC",
+      "official_name": "Barra Futebol Clube",
+      "abbreviation": null,
+      "state": "SC",
+      "city": "Balneário Camboriú",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fcf-barra-fc-identidade",
+        "fcf-barra-fc-sede"
+      ]
     }
   ],
   "competitions": [
@@ -2553,6 +2610,21 @@
         "doepa-paraense-2024-volta"
       ],
       "updated_at": "2027-01-02T01:05:00Z"
+    },
+    {
+      "id": "paulista:2026",
+      "competition_id": "paulista",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpf-paulista-2026-agenda",
+        "fpf-paulista-2026-ida",
+        "fpf-paulista-2026-volta"
+      ],
+      "updated_at": "2027-01-02T01:34:00Z"
     }
   ],
   "sources": [
@@ -3821,6 +3893,90 @@
       "url": "https://ioepa.com.br/pages/2024/2024.04.16.DOE.pdf#page=94",
       "publisher": "Diário Oficial do Pará",
       "note": "DOE PA nº 35.784, p. 94: autorização de uso ao Paysandu para partida de 14/04 às 17h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-sp-novorizontino-historia",
+      "url": "https://futebolpaulista.com.br/Clubes/Sobre-Clube.aspx?IdClube=9541",
+      "publisher": "FPF",
+      "note": "Grêmio Novorizontino criado em 2010; distinto do Grêmio Esportivo Novorizontino de 1973.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-sp-novorizontino-saf",
+      "url": "https://futebolpaulista.com.br/Repositorio/Institucional/2023/DF%20GREMIO%20NOVORIZONTINO%202023-Manifesto.pdf#page=28",
+      "publisher": "FPF",
+      "note": "Demonstrações financeiras de 2023, registro da SAF em janeiro de 2024 e sede em Novo Horizonte-SP.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ferj-nova-iguacu-saf",
+      "url": "https://static.fferj.com.br/media/upload/transparencia/2025/11/19/f7f9265b-0e40-4b07-85c9-672cb5862c7d.pdf#page=1",
+      "publisher": "FERJ",
+      "note": "RDP 038/25: sucessão federativa do Nova Iguaçu Futebol Clube pela SAF. A edição de 2024 precede a SAF.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-nova-iguacu-2024",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2024/522705/nova-iguacu-x-portuguesa/827831",
+      "publisher": "CBF",
+      "note": "Jogo nacional de 06/07/2024 em Nova Iguaçu-RJ.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pr-maringa-fc",
+      "url": "https://federacaopr.com.br/filiados/profissionais/maringa/",
+      "publisher": "FPF-PR",
+      "note": "Cadastro do Maringá Futebol Clube SAF, fundado em 2010, sede em Maringá-PR.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pr-maringa-vice2024",
+      "url": "https://federacaopr.com.br/noticias/maringa-fc-comemora-14-anos-de-fundacao/",
+      "publisher": "FPF-PR",
+      "note": "Identifica o vice estadual de 2024 com a equipe criada em 2010, não Grêmio Maringá nem Galo Maringá.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-pr-gremio-maringa-identidade",
+      "url": "https://federacaopr.com.br/filiados/profissionais/gremio-maringa/",
+      "publisher": "FPF-PR",
+      "note": "Cadastro distinto do Grêmio de Esportes Maringá; não fundir identidades.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-barra-fc-identidade",
+      "url": "https://fcf.com.br/barra-fc-comemora-13-anos-de-historia/",
+      "publisher": "FCF",
+      "note": "Barra Futebol Clube, criado em 2013 em Balneário Camboriú. Arena em Itajaí não altera sede.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fcf-barra-fc-sede",
+      "url": "https://egol.fcf.com.br/SESP/del/3242718777_8283_autorizacao.pdf#page=3",
+      "publisher": "FCF",
+      "note": "Documento federativo indica razão social e sede em Balneário Camboriú-SC.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-paulista-2026-agenda",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32069",
+      "publisher": "FPF",
+      "note": "Conselho Técnico: ida 04/03 20h e volta 08/03 20h30.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-paulista-2026-ida",
+      "url": "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32081",
+      "publisher": "FPF",
+      "note": "Palmeiras 1–0 Novorizontino, mando Palmeiras.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpf-paulista-2026-volta",
+      "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=32103",
+      "publisher": "FPF",
+      "note": "Novorizontino 1–2 Palmeiras, Palmeiras campeão.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -5896,6 +6052,108 @@
       "away_score": 1,
       "played_at": "2024-04-14T17:00:00-03:00",
       "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2026:standing:palmeiras",
+      "edition_id": "paulista:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-paulista-2026-agenda",
+        "fpf-paulista-2026-ida",
+        "fpf-paulista-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "palmeiras"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo FPF; consulta editorial, sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2026:standing:novorizontino",
+      "edition_id": "paulista:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-paulista-2026-agenda",
+        "fpf-paulista-2026-ida",
+        "fpf-paulista-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:34:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "novorizontino"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo FPF; consulta editorial, sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2026:match:final-1",
+      "edition_id": "paulista:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-paulista-2026-agenda",
+        "fpf-paulista-2026-ida",
+        "fpf-paulista-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "palmeiras",
+        "novorizontino"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2026-03-04T20:00:00-03:00",
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paulista:2026:match:final-2",
+      "edition_id": "paulista:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fpf-paulista-2026-agenda",
+        "fpf-paulista-2026-ida",
+        "fpf-paulista-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:34:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "novorizontino",
+        "palmeiras"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2026-03-08T20:30:00-03:00",
+      "revision_note": "Placar de campo conforme FPF. Sem pontuação IGFB."
     }
   ]
 }
