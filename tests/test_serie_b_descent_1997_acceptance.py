@@ -36,6 +36,6 @@ class Descents1997Tests(unittest.TestCase):
   with self.assertRaises(ValueError):reconcile(self.receipt,c,self.sources,self.raw,self.dest,self.ctx)
  def test_catalogue_only(self):
   p=build_public_data(current_year=2026);cards={c['id']:c for c in p['clubs.json']['clubs']}
-  self.assertEqual(len(cards),143)
+  self.assertEqual(len(cards),144)
   for cid in ('central_pe','goiatuba_go'):self.assertIsNone(cards[cid]['score']);self.assertIsNone(cards[cid]['crest'])
   self.assertEqual(p['manifest.json']['approved_results'],54);self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])

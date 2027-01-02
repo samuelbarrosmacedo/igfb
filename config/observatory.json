@@ -2020,6 +2020,21 @@
         "tjd-mt-2025-identidade",
         "cbf-primavera-mt"
       ]
+    },
+    {
+      "id": "santa_cruz_natal",
+      "name": "Santa Cruz de Natal",
+      "official_name": "Santa Cruz Futebol Clube",
+      "abbreviation": null,
+      "state": "RN",
+      "city": "Natal",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fnf-santa-cruz-natal",
+        "fnf-santa-cruz-2018",
+        "cbf-santa-cruz-natal-2025"
+      ]
     }
   ],
   "competitions": [
@@ -2480,6 +2495,25 @@
         "fmfmt-2024-final",
         "fmfmt-2025-classificacao",
         "fmfmt-2026-classificacao"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "potiguar",
+      "name": "Campeonato Potiguar",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "RN",
+      "organizer": "Federação Norte-rio-grandense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fnf-2024-final",
+        "fnf-2025-posicoes",
+        "fnf-2026-homologacao"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3195,6 +3229,59 @@
         "fmfmt-2026-final"
       ],
       "updated_at": "2027-01-02T04:32:00Z"
+    },
+    {
+      "id": "potiguar:2024",
+      "competition_id": "potiguar",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fnf-2024-turno1",
+        "fnf-2024-turno1-agenda",
+        "fnf-2024-final",
+        "fnf-2024-turno2-agenda",
+        "fnf-2024-regra-final",
+        "fnf-2024-posicoes",
+        "ge-rn-2024-final"
+      ],
+      "updated_at": "2027-01-02T05:01:00Z"
+    },
+    {
+      "id": "potiguar:2025",
+      "competition_id": "potiguar",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fnf-2025-ida",
+        "fnf-2025-volta",
+        "fnf-2025-final",
+        "fnf-2025-posicoes"
+      ],
+      "updated_at": "2027-01-02T05:01:00Z"
+    },
+    {
+      "id": "potiguar:2026",
+      "competition_id": "potiguar",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fnf-2026-agenda",
+        "fnf-2026-ida",
+        "fnf-2026-volta-agenda",
+        "america-2026-volta",
+        "fnf-2026-homologacao",
+        "ge-rn-2026-final"
+      ],
+      "updated_at": "2027-01-02T05:01:00Z"
     }
   ],
   "sources": [
@@ -5135,6 +5222,146 @@
       "url": "https://www.fmfmt.com.br/assets/uploads/177333877044.pdf?v=177335431563#page=1",
       "publisher": "FMF-MT",
       "note": "Classificação final assinada: Mixto 1º, Luverdense 2º.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-turno1",
+      "url": "https://fnf.org.br/america-e-campeao-do-primeiro-turno-do-campeonato-potiguar-2024",
+      "publisher": "FNF",
+      "note": "03/03 América 0–0 ABC; pênaltis 4–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-turno1-agenda",
+      "url": "https://fnf.org.br/ingressos-a-venda-para-america-x-abc-na-final-de-turno-do-campeonato-potiguar",
+      "publisher": "FNF",
+      "note": "03/03 16h, América x ABC, Arena das Dunas.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-final",
+      "url": "https://fnf.org.br/america-e-campeao-potiguar-2024",
+      "publisher": "FNF",
+      "note": "10/04 Santa Cruz 0–1 América, título pelos dois turnos; vice Santa Cruz.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-turno2-agenda",
+      "url": "https://www.fnf.org.br/barrettao-podera-viver-emocao-em-dose-dupla-nesta-quarta-com-decisao-entre-santa-cruz-e-america",
+      "publisher": "FNF",
+      "note": "10/04 20h, Barrettão, decisão do segundo turno.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-regra-final",
+      "url": "https://fnf.org.br/campeao-potiguar-recebera-premiacao-de-100-mil-reais-pelo-titulo",
+      "publisher": "FNF",
+      "note": "Final geral só aconteceria se Santa Cruz ganhasse segundo turno.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2024-posicoes",
+      "url": "https://fnf.org.br/rn-em-14a-colocacao-no-ranking-da-cbf",
+      "publisher": "FNF",
+      "note": "Classificação geral América 1º, Santa Cruz 2º.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rn-2024-final",
+      "url": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2024/04/10/campeao-potiguar-de-forma-incontestavel-confira-a-campanha-do-america-rn.ghtml",
+      "publisher": "ge",
+      "note": "Santa Cruz mandante, 0–1; não houve final geral.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-santa-cruz-natal",
+      "url": "https://fnf.org.br/clubes/cecb752a-306d-436a-abb9-d18218d08430",
+      "publisher": "FNF",
+      "note": "Santa Cruz Futebol Clube, Natal, fundação 1965.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-santa-cruz-2018",
+      "url": "https://fnf.org.br/santa-cruz-de-natal-oficializa-o-seu-novo-hino",
+      "publisher": "FNF",
+      "note": "Clube fundado em 1965, campeão segunda divisão 2016.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-santa-cruz-natal-2025",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-d/2025/santa-cruz-de-natal-x-santa-cruz/830313",
+      "publisher": "CBF",
+      "note": "Distingue Santa Cruz de Natal do homônimo pernambucano.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2025-ida",
+      "url": "https://www.fnf.org.br/files/America_01_x_01_ABC_Final_ida_250322_194537.pdf#page=1",
+      "publisher": "FNF",
+      "note": "Súmula 22/03 16h, América 1–1 ABC.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2025-volta",
+      "url": "https://www.fnf.org.br/files/Sumula_Final_ABC_x_America.pdf#page=1",
+      "publisher": "FNF",
+      "note": "Súmula 29/03 16h, ABC 0–1 América.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2025-final",
+      "url": "https://www.fnf.org.br/america-e-campeao-potiguar-2025",
+      "publisher": "FNF",
+      "note": "Campeão América após 1–1 e 1–0.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2025-posicoes",
+      "url": "https://fnf.org.br/classificacao-final-do-campeonato-potiguar",
+      "publisher": "FNF",
+      "note": "ABC vice-campeão, classificação final.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2026-agenda",
+      "url": "https://www.fnf.org.br/fnf-define-datas-das-finais-da-1a-divisao-do-campeonato-potiguar",
+      "publisher": "FNF",
+      "note": "Resolução 009/2026: 18/03 20h30 e 21/03 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2026-ida",
+      "url": "https://www.fnf.org.br/america-e-abc-empatam-na-primeira-etapa-da-final-do-campeonato-potiguar",
+      "publisher": "FNF",
+      "note": "18/03 América 1–1 ABC.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2026-volta-agenda",
+      "url": "https://fnf.org.br/escala-de-arbitragem-campeonato-potiguar---",
+      "publisher": "FNF",
+      "note": "21/03 16h, ABC x América.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "america-2026-volta",
+      "url": "https://www.americadenatalsaf.com.br/noticias/e-tetraaaaaaa-america-vence-o-abc-nos-penaltis-e-conquista-o-campeonato-potiguar",
+      "publisher": "América FC",
+      "note": "21/03 1–1, pênaltis 2–4 na ordem ABC–América.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fnf-2026-homologacao",
+      "url": "https://www.fnf.org.br/files/RESOLUCAO_No_010_2026_Homologac_a_o_da_classificacao_final_da_1a_Divisa_o_do_Campeonato_Potiguar_2026.pdf#page=1",
+      "publisher": "FNF",
+      "note": "Resolução 010/2026, 23/03: homologa 38 jogos, América campeão e ABC vice; texto indexado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-rn-2026-final",
+      "url": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/03/21/de-rebaixado-a-campeao-invicto-veja-campanha-do-titulo-do-america-rn.ghtml",
+      "publisher": "ge",
+      "note": "2026 ABC 1–1 América, pênaltis 2–4; contexto STJD confirma reversão da sanção.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -9831,6 +10058,344 @@
       "away_score": 0,
       "played_at": "2026-03-08T17:00:00-04:00",
       "revision_note": "Placar de campo e horário local MT conforme fontes citadas; Passo das Emas. Sem pontos IGFB. Desempate: Pênaltis 3–5 (Luverdense–Mixto)."
+    },
+    {
+      "id": "potiguar:2024:standing:america_rn",
+      "edition_id": "potiguar:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2024-turno1",
+        "fnf-2024-turno1-agenda",
+        "fnf-2024-final",
+        "fnf-2024-turno2-agenda",
+        "fnf-2024-regra-final",
+        "fnf-2024-posicoes",
+        "ge-rn-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "america_rn"
+      ],
+      "label": "Campeão",
+      "phase": "Classificação geral",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2024:standing:santa_cruz_natal",
+      "edition_id": "potiguar:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2024-turno1",
+        "fnf-2024-turno1-agenda",
+        "fnf-2024-final",
+        "fnf-2024-turno2-agenda",
+        "fnf-2024-regra-final",
+        "fnf-2024-posicoes",
+        "ge-rn-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "santa_cruz_natal"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Classificação geral",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2024:match:final-1",
+      "edition_id": "potiguar:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2024-turno1",
+        "fnf-2024-turno1-agenda",
+        "fnf-2024-final",
+        "fnf-2024-turno2-agenda",
+        "fnf-2024-regra-final",
+        "fnf-2024-posicoes",
+        "ge-rn-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "america_rn",
+        "abc_rn"
+      ],
+      "label": "Final do primeiro turno — Pênaltis 4–2 (América–ABC)",
+      "phase": "Final do primeiro turno",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-03-03T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Arena das Dunas. 2024: América venceu os dois turnos; final geral não ocorreu. Sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2024:match:final-2",
+      "edition_id": "potiguar:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2024-turno1",
+        "fnf-2024-turno1-agenda",
+        "fnf-2024-final",
+        "fnf-2024-turno2-agenda",
+        "fnf-2024-regra-final",
+        "fnf-2024-posicoes",
+        "ge-rn-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "santa_cruz_natal",
+        "america_rn"
+      ],
+      "label": "Final do segundo turno — título estadual",
+      "phase": "Final do segundo turno",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-04-10T20:00:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Barrettão. 2024: América venceu os dois turnos; final geral não ocorreu. Sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2025:standing:america_rn",
+      "edition_id": "potiguar:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2025-ida",
+        "fnf-2025-volta",
+        "fnf-2025-final",
+        "fnf-2025-posicoes"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "america_rn"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2025:standing:abc_rn",
+      "edition_id": "potiguar:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2025-ida",
+        "fnf-2025-volta",
+        "fnf-2025-final",
+        "fnf-2025-posicoes"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "abc_rn"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2025:match:final-1",
+      "edition_id": "potiguar:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2025-ida",
+        "fnf-2025-volta",
+        "fnf-2025-final",
+        "fnf-2025-posicoes"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "america_rn",
+        "abc_rn"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2025-03-22T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Arena das Dunas. Sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2025:match:final-2",
+      "edition_id": "potiguar:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2025-ida",
+        "fnf-2025-volta",
+        "fnf-2025-final",
+        "fnf-2025-posicoes"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "abc_rn",
+        "america_rn"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-03-29T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Frasqueirão. Sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2026:standing:america_rn",
+      "edition_id": "potiguar:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2026-agenda",
+        "fnf-2026-ida",
+        "fnf-2026-volta-agenda",
+        "america-2026-volta",
+        "fnf-2026-homologacao",
+        "ge-rn-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "america_rn"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2026:standing:abc_rn",
+      "edition_id": "potiguar:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2026-agenda",
+        "fnf-2026-ida",
+        "fnf-2026-volta-agenda",
+        "america-2026-volta",
+        "fnf-2026-homologacao",
+        "ge-rn-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "abc_rn"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pelas fontes citadas. Consulta editorial; sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2026:match:final-1",
+      "edition_id": "potiguar:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2026-agenda",
+        "fnf-2026-ida",
+        "fnf-2026-volta-agenda",
+        "america-2026-volta",
+        "fnf-2026-homologacao",
+        "ge-rn-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "america_rn",
+        "abc_rn"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-18T20:30:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Arena das Dunas. Sem pontos IGFB."
+    },
+    {
+      "id": "potiguar:2026:match:final-2",
+      "edition_id": "potiguar:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fnf-2026-agenda",
+        "fnf-2026-ida",
+        "fnf-2026-volta-agenda",
+        "america-2026-volta",
+        "fnf-2026-homologacao",
+        "ge-rn-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T05:01:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "abc_rn",
+        "america_rn"
+      ],
+      "label": "Final geral — Volta — Pênaltis 2–4 (ABC–América)",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-21T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário local RN: Arena das Dunas. Sem pontos IGFB."
     }
   ]
 }

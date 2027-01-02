@@ -7,7 +7,7 @@ class IdentidadesEstaduais(unittest.TestCase):
     def test_clubes_sem_pontos_e_vinculos(self):
         pub=build_public_data(current_year=2027)
         cards={c['id']:c for c in pub['clubs.json']['clubs']}
-        self.assertEqual(len(cards),143)
+        self.assertEqual(len(cards),144)
         for cid,uf,city in (
             ('novorizontino','SP','Novo Horizonte'),
             ('nova_iguacu','RJ','Nova Iguaçu'),
