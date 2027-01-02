@@ -195,6 +195,9 @@ def build_editorial_cups(*, root=ROOT):
         ("amapaense", 2024, "ge", "https://ge.globo.com/ap/noticia/2024/07/24/trem-vence-o-oratorio-e-conquista-o-tetra-do-amapazao.ghtml", ("trem_ap", None), ("oratorio_ap", None)),
         ("amapaense", 2025, "Trem Desportivo Clube", "https://tremdesportivoclub.com/trem-e-pentacampeao-amapense/", ("trem_ap", None), ("oratorio_ap", None)),
         ("amapaense", 2026, "FAF", "https://fafamapa.com.br/wp-content/uploads/2026/05/Sao-Jose-x-Santos.pdf", ("santos_ap", None), ("sao_jose_ap", None)),
+        ("rondoniense", 2024, "ge", "https://ge.globo.com/ro/futebol/times/porto-velho/noticia/2024/06/05/porto-velho-e-tetracampeao-rondoniense-relembre-trajetoria.ghtml", ("porto_velho_ro", None), ("barcelona_ro", None)),
+        ("rondoniense", 2025, "FFER", "https://ffer.com.br/Publicacao.aspx?id=584890", ("porto_velho_ro", None), ("guapore_ro", None)),
+        ("rondoniense", 2026, "FFER", "https://ffer.com.br/Publicacao.aspx?id=659400", ("guapore_ro", None), ("rondoniense_ro", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
