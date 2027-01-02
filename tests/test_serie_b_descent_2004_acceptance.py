@@ -35,6 +35,6 @@ class Descents2004Tests(unittest.TestCase):
   with self.assertRaises(ValueError):reconcile(self.receipt,cat,self.raw,self.dest)
  def test_no_public_ranking(self):
   p=build_public_data(current_year=2026)
-  self.assertEqual(len(p['clubs.json']['clubs']),182)
+  self.assertEqual(len(p['clubs.json']['clubs']),188)
   self.assertEqual(p['manifest.json']['approved_results'],54)
   self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])

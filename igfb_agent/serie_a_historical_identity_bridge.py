@@ -9,6 +9,19 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'brasilia_ec': ('Brasília','DF',(1978,1979,1981,1983,1985),
+        {'brasilia_ec','historical:brasilia_ec'}, {'Brasília'}),
+    'uberaba': ('Uberaba','MG',(1978,1979,1981,1983),
+        {'uberaba','historical:uberaba'}, {'Uberaba'}),
+    'fluminense_feira': ('Feira de Santana','BA',(1976,1977,1979),
+        {'fluminense_feira','historical:fluminense_feira'}, {'Fluminense-BA'}),
+    'goytacaz': ('Campos dos Goytacazes','RJ',(1977,1978,1979),
+        {'goytacaz','historical:goytacaz'}, {'Goytacaz'}),
+    'comercial_ribeirao_preto': ('Ribeirão Preto','SP',(1978,1979),
+        {'comercial_ribeirao_preto','historical:comercial_ribeirao_preto'}, {'Comercial-SP'}),
+    'comercial_campo_grande': ('Campo Grande','MS',(1975,1978,1979,1983,1986),
+        {'comercial_campo_grande','historical:comercial_campo_grande'}, {'Comercial','Comercial-MT','Comercial-MS'}),
+
     'rio_negro_am': ('Manaus','AM',(1973,1974,1975,1976,1979,1983),
         {'rio_negro_am','historical:rio_negro_am'}, {'Rio Negro'}),
     'colorado_curitiba': ('Curitiba','PR',(1978,1979,1980,1981,1983),
@@ -150,9 +163,11 @@ FIFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
 SIXTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
 SEVENTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
 EIGHTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-382.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-400.json"
+NINTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-400.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-422.json"
 
 NEW_CARD_ANCHORS = {'rio_negro_am': 'https://www.manaus.am.gov.br/noticia/manaus/prefeito-tomba-predio-do-rio-negro-como-patrimonio-historico/', 'colorado_curitiba': 'https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565', 'uberlandia': 'https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/', 'fast_am': 'https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/'}
+NEW_CARD_ANCHORS.update({'brasilia_ec': 'https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15', 'uberaba': 'https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1', 'fluminense_feira': 'https://fbf.org.br/noticias/detalhe/11502', 'goytacaz': 'https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090', 'comercial_ribeirao_preto': 'https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1', 'comercial_campo_grande': 'https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/'})
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -210,6 +225,15 @@ CARIACICA_VENUES = "https://cariacica.es.gov.br/noticia/ler/90952/-/popup"
 DESPORTIVA_VENUE = "https://futebolcapixaba.com/time/a-desportiva-ferroviaria/"
 RIO_BRANCO_CLUB = "https://site.riobrancoes.com.br/historia/"
 LOCATION_EXCEPTIONS = {
+    **{('goytacaz',y): (None,'RJ','Campos-RJ','Goytacaz','Goytacaz FC',
+        'https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090',(CAMPOS_HISTORY,)) for y in (1977,1979)},
+    ('goytacaz',1978): (None,'RJ','Campos-RJ','Goytacaz','Goytacaz FC',
+        'https://campos.rj.gov.br/app/assets/diario-oficial/link/6488#page=2',(CAMPOS_HISTORY,)),
+    ('comercial_campo_grande',1975): (None,'MT','Campo Grande-MT','Comercial-MS','EC Comercial',
+        NEW_CARD_ANCHORS['comercial_campo_grande'],(LC31,)),
+    ('comercial_campo_grande',1978): (None,'MT','Campo Grande-MT','Comercial-MT','EC Comercial',
+        'https://www.setesc.ms.gov.br/governo-do-estado-reafirma-compromisso-com-clubes-e-lanca-o-estadual-de-futebol-2023/',(LC31,)),
+
     **{('anapolina_go_historico',y): (None,'GO','Anápolis-GO','Anapolina','AA Anapolina',
        ANAPOLINA_HISTORY,(ANAPOLINA_HISTORIC,)) for y in (1978,1979)},
     **{('anapolina_go_historico',y): ('Anápolis','GO',None,'Anapolina','Associação Atlética ANAPOLINA',
@@ -375,7 +399,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT, SEVENTH_RECEIPT, EIGHTH_RECEIPT, NINTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:

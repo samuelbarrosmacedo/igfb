@@ -95,3 +95,15 @@ O [nono recibo](serie-a-historical-identity-bridge-400.json) vincula 18 ocorrên
 - Nacional Fast Clube, Manaus/AM (1977, 1978, 1979): [FAF](https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/) identifica nome, sede e distinção do Nacional.
 
 Consulta institucional realizada em 02/01/2027; não são novos originais arquivados. As quatro fichas entram no catálogo de consulta sem escudo ou pontuação, os oito recibos anteriores permanecem iguais e os overlays históricos continuam candidatos, sem reclassificação retroativa. 400/517 vínculos, 117 restantes, 28 originais e 1.097 chaves únicas. Nenhuma aprovação de resultado esportivo, elegibilidade ou publicação do ranking.
+
+## Ampliação para 422 vínculos e seis fichas — 02/01/2027
+
+O [décimo recibo](serie-a-historical-identity-bridge-422.json) acrescenta 22 ocorrências:
+- Brasília Esporte Clube (1978, 1979, 1981, 1983, 1985): [DODF de 31/10/1978, p. 15](https://www.sinj.df.gov.br/sinj/Diario/40a47a87-223c-3cfb-9226-87ad4a770d54/6e7b4e02.pdf#page=15) identifica sede do clube na capital; 1977 e 1984 mantidos pendentes por local incompleto.
+- Uberaba Sport Club (1978, 1979, 1981, 1983): [Lei municipal 10.203](https://www.uberaba.mg.gov.br/portal/acervo/administracao/arquivos/Lei_10203.pdf#page=1) e [Diário Oficial de 22/03/2013](https://www.uberaba.mg.gov.br/portal/acervo/portavoz/arquivos/2013/1071%20-%2022-03-2013.pdf#page=58). Os dados de 1976/77 só informam MG e permanecem pendentes.
+- Fluminense de Feira Futebol Clube (1976, 1977, 1979), [história federativa FBF](https://fbf.org.br/noticias/detalhe/11502), identidade e fundação em Feira de Santana em 1941.
+- Goytacaz Futebol Clube (1977, 1978, 1979): [centenário municipal](https://campos.rj.gov.br/exibirNoticia.php?id_noticia=15090) e fonte da denominação histórica Campos (já consultada para o Americano); preservação literal de Campos-RJ e identidade própria.
+- Comercial Futebol Clube, Ribeirão Preto (1978, 1979), [lista oficial da FPF de 2025](https://futebolpaulista.com.br/Repositorio/Noticia/29216/2949_1.pdf#page=1).
+- Esporte Clube Comercial, Campo Grande (1975, 1978, 1979, 1983, 1986), [lista FFMS de 2024, item 9](https://www.futebolms.com.br/sites/default/files/arquivospdf/Lista%20de%20filiados%20Aptos%20a%20votar.pdf#page=1) e [Governo de MS](https://agenciadenoticias.ms.gov.br/entre-a-bola-e-enxada-jovens-veem-no-estadual-de-ms-a-chance-de-crescer-no-futebol/). UF histórica MT preservada nos anos de 1975 e 1978, de acordo com LC 31/1977; anotação de 1973 (MS antes da instalação) permanece retida. Erro literal Comerical de 1979 preservado no overlay, sem alterar o original. Não funde com Comercial de Ribeirão Preto.
+
+Nove recibos anteriores idênticos, 422 de 517 propostas, 95 restantes. Seis identidades e seis fontes de consulta, sem alterar resultados, elegibilidade ou pontuação. Fontes institucionais observadas em 02/01/2027, sem alegação de arquivamento de bytes.
