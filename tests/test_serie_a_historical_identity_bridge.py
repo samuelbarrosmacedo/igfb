@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,446,71,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,462,55,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -334,6 +334,24 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
             self.assertIsNone(cards[cid]["crest"])
         for a,b in (("tiradentes_pi","tiradentes_df"),("flamengo_pi","flamengo"),("sao_paulo_rio_grande","sao_paulo"),
                     ("pinheiros_curitiba","parana"),("pinheiros_curitiba","colorado_curitiba"),("ceub","brasilia_ec")):
+            self.assertNotEqual(cards[a]["id"],cards[b]["id"])
+        self.assertEqual(public["manifest.json"]["approved_results"],54)
+        self.assertFalse(public["ranking.json"]["publication_authorized"])
+
+    def test_eleven_new_historical_cards(self):
+        from igfb_agent.public_export import build_public_data
+        from igfb_agent.serie_a_historical_identity_bridge import NEW_CARD_ANCHORS
+        groups = {'gremio_maringa': {1978, 1979, 1982}, 'novo_hamburgo': {1979}, 'caldense': {1979}, 'itumbiara': {1979}, 'goiania': {1979}, 'francana': {1979}, 'xv_jau': {1979, 1982}, 'internacional_santa_maria': {1982}, 'galicia': {1981, 1983}, 'leonico': {1985, 1979}, 'potiguar_mossoro': {1979}}
+        links = verify_receipt()["links"]
+        public = build_public_data(current_year=2027)
+        cards = {r["id"]:r for r in public["clubs.json"]["clubs"]}
+        for cid, years in groups.items():
+            selected = [r for r in links if r["catalog_id"] == cid]
+            self.assertEqual({r["year"] for r in selected}, years)
+            self.assertTrue(all(not r["approved_result"] and NEW_CARD_ANCHORS[cid] in r["identity_anchors"] for r in selected))
+            self.assertIsNone(cards[cid]["score"])
+            self.assertIsNone(cards[cid]["crest"])
+        for a,b in (("goiania","goias"),("gremio_maringa","gremio"),("internacional_santa_maria","internacional"),("xv_jau","xv_piracicaba"),("galicia","leonico")):
             self.assertNotEqual(cards[a]["id"],cards[b]["id"])
         self.assertEqual(public["manifest.json"]["approved_results"],54)
         self.assertFalse(public["ranking.json"]["publication_authorized"])

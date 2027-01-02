@@ -120,3 +120,20 @@ O [décimo primeiro recibo](serie-a-historical-identity-bridge-446.json) acresce
 - Esporte Clube Pinheiros, Curitiba/PR (1981, 1985), reaproveita fonte municipal sobre a gênese do Paraná Clube. Ficha histórica própria, sem transferir resultados retroativamente ao clube resultante de fusão.
 
 Dez recibos anteriores idênticos, 446/517 propostas, 71 restantes. Sete fichas e seis novas fontes de consulta, sem escudo ou pontuação. Fontes observadas em 02/01/2027, sem alegar bytes originais arquivados; nenhuma aprovação de resultado ou elegibilidade.
+
+## Ampliação para 462 vínculos e onze fichas — 02/01/2027
+
+O [décimo segundo recibo](serie-a-historical-identity-bridge-462.json) adiciona 16 ocorrências em onze identidades distintas, com nome e município corroborados por fonte institucional:
+- Grêmio de Esportes Maringá, Maringá/PR (1978, 1979, 1982): [Federação Paranaense de Futebol](https://federacaopr.com.br/filiados/profissionais/gremio-maringa/). Ficha federativa, fundação em 1974; FPF registra título estadual de 1977. Não reúne outros clubes de Maringá.
+- Esporte Clube Novo Hamburgo, Novo Hamburgo/RS (1979): [Federação Gaúcha de Futebol](https://fgf.com.br/clubes/20104). Ficha oficial: nome, cidade e fundação em 1911; homenagem institucional do RS ao centenário corrobora.
+- Associação Atlética Caldense, Poços de Caldas/MG (1979): [Associação Atlética Caldense](https://caldense.com.br/institucional/estatuto-do-clube/). Art. 1º confirma nome, sede, fundação em 1925 e reconhecimento municipal em 1959.
+- Itumbiara Esporte Clube, Itumbiara/GO (1979): [Federação Goiana de Futebol](https://www.fgf.esp.br/pt/clubes/view.php?q=160). Histórico federativo: nome, cidade e fundação em 1970; distinto do Clube Atlético Itumbiara.
+- Goiânia Esporte Clube, Goiânia/GO (1979): [Federação Goiana de Futebol](https://www.fgf.esp.br/media/downloads/374345.pdf#page=1). Estatuto, p. 1, nome, sede, fundação em 1938; quatro participações na divisão principal. Anos sem cidade retidos.
+- Associação Atlética Francana, Franca/SP (1979): [Federação Paulista de Futebol](https://futebolpaulista.com.br/Repositorio/Noticia/16582/16582_0.pdf#page=1). Tabela de 2020, grupo 09: nomes completos e cidades Franca e Jaú, respectivamente.
+- Esporte Clube XV de Novembro, Jaú/SP (1979, 1982): [Federação Paulista de Futebol](https://futebolpaulista.com.br/Repositorio/Noticia/16582/16582_0.pdf#page=1). Tabela de 2020, grupo 09: nomes completos e cidades Franca e Jaú, respectivamente.
+- Esporte Clube Internacional, Santa Maria/RS (1982): [Federação Gaúcha de Futebol](https://www.fgf.com.br/noticia/esporte-clube-internacional-de-santa-maria-completa-90-anos). Homenagem federativa aos 90 anos do Esporte Clube Internacional de Santa Maria; ficha FGF 20119. Distinto do Internacional de Porto Alegre.
+- Galícia Esporte Clube, Salvador/BA (1981, 1983): [Federação Bahiana de Futebol](https://fbf.org.br/documentos/regulamento/202409070116reg_fem172024_060924.pdf#page=3). Art. 3º distingue Galícia Esporte Clube e Associação Desportiva Leônico, ambos Salvador; FBF documenta seus históricos.
+- Associação Desportiva Leônico, Salvador/BA (1979, 1985): [Federação Bahiana de Futebol](https://fbf.org.br/documentos/regulamento/202409070116reg_fem172024_060924.pdf#page=3). Art. 3º distingue Galícia Esporte Clube e Associação Desportiva Leônico, ambos Salvador; FBF documenta seus históricos.
+- Associação Cultural e Desportiva Potiguar, Mossoró/RN (1979): [Federação Norte-rio-grandense de Futebol](https://fnf.org.br/clubes/9daa17eb-7288-47cb-93da-ec0dc65024fe). Ficha federativa de Potiguar de Mossoró, fundado em 1945. Distinto de Potyguar Seridoense.
+
+Onze recibos prévios preservados, 462/517, 55 propostas restantes. Grêmio Maringá de 1977 e Goiânia de 1975–77 retidos por local incompleto; não confundir entidade histórica com sucessão jurídica. Galícia preserva a ordem literal de nome nas fontes de 1981/83. Nenhum resultado, elegibilidade ou pontuação aceitos. Fontes consultadas em 02/01/2027, sem afirmar arquivamento dos respectivos bytes.
