@@ -2531,6 +2531,58 @@
         "gov-to-identidades",
         "rsssf-to-2026"
       ]
+    },
+    {
+      "id": "rio_negro_am",
+      "name": "Rio Negro-AM",
+      "official_name": "Atlético Rio Negro Clube",
+      "abbreviation": null,
+      "state": "AM",
+      "city": "Manaus",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-manaus-rio-negro-2013"
+      ]
+    },
+    {
+      "id": "colorado_curitiba",
+      "name": "Colorado-PR (histórico)",
+      "official_name": "Colorado Esporte Clube",
+      "abbreviation": null,
+      "state": "PR",
+      "city": "Curitiba",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-curitiba-colorado-historia"
+      ]
+    },
+    {
+      "id": "uberlandia",
+      "name": "Uberlândia",
+      "official_name": "Uberlândia Esporte Clube",
+      "abbreviation": null,
+      "state": "MG",
+      "city": "Uberlândia",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "prefeitura-uberlandia-uec-centenario"
+      ]
+    },
+    {
+      "id": "fast_am",
+      "name": "Fast-AM",
+      "official_name": "Nacional Fast Clube",
+      "abbreviation": null,
+      "state": "AM",
+      "city": "Manaus",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "faf-nacional-fast-clube"
+      ]
     }
   ],
   "competitions": [
@@ -7993,6 +8045,34 @@
       "publisher": "América Futebol Clube",
       "note": "Endereço institucional em Belo Horizonte.",
       "checked_on": "2027-01-02"
+    },
+    {
+      "id": "prefeitura-manaus-rio-negro-2013",
+      "url": "https://www.manaus.am.gov.br/noticia/manaus/prefeito-tomba-predio-do-rio-negro-como-patrimonio-historico/",
+      "publisher": "Prefeitura de Manaus",
+      "checked_on": "2027-01-02",
+      "note": "Tombamento da sede histórica no Centro e centenário do Atlético Rio Negro Clube em 2013."
+    },
+    {
+      "id": "prefeitura-curitiba-colorado-historia",
+      "url": "https://www.curitiba.pr.gov.br/noticias/em-clima-de-copa-do-mundo-conheca-mais-sobre-a-origem-do-futebol-em-curitiba/83565",
+      "publisher": "Prefeitura de Curitiba",
+      "checked_on": "2027-01-02",
+      "note": "História da criação em 1971 e fusão em 1989; identidade própria, sem transferência de resultados ao Paraná Clube."
+    },
+    {
+      "id": "prefeitura-uberlandia-uec-centenario",
+      "url": "https://www.uberlandia.mg.gov.br/2022/11/01/futel-mantem-importantes-parcerias-com-o-uberlandia-esporte-clube/",
+      "publisher": "Prefeitura de Uberlândia",
+      "checked_on": "2027-01-02",
+      "note": "Centenário, parceria municipal e título da Taça CBF de 1984; identidade, não equivalência entre divisões."
+    },
+    {
+      "id": "faf-nacional-fast-clube",
+      "url": "https://www.fafamazonas.com.br/site/wap/clubes/nacional-fast-clube/",
+      "publisher": "Federação Amazonense de Futebol",
+      "checked_on": "2027-01-02",
+      "note": "Ficha federativa com nome, sede em Manaus e origem distinta do Nacional."
     }
   ],
   "records": [

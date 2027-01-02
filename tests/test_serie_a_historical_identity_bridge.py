@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,382,135,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,400,117,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -248,3 +248,36 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         links=[v for v in verify_receipt()["links"] if v["catalog_id"]=="anapolina_go_historico"]
         self.assertEqual({v["year"] for v in links},{1978,1979,1982,1984})
         self.assertTrue(all("https://fgf.esp.br/pt/clubes/view.php?q=226" in v["identity_anchors"] for v in links))
+
+    def test_four_new_historical_cards_and_distinct_identities(self):
+        from igfb_agent.public_export import build_public_data
+        from igfb_agent.serie_a_historical_identity_bridge import NEW_CARD_ANCHORS
+        public=build_public_data(current_year=2027)
+        cards={c["id"]:c for c in public["clubs.json"]["clubs"]}
+        catalog=json.loads((ROOT/"config/observatory.json").read_text())
+        sources={x["id"]:x["url"] for x in catalog["sources"]}
+        identities={x["id"]:x for x in catalog["clubs"]}
+        links=verify_receipt()["links"]
+        groups={"rio_negro_am":{1973,1974,1975,1976,1979,1983},
+                "colorado_curitiba":{1978,1979,1980,1981,1983},
+                "uberlandia":{1978,1979,1984,1985},
+                "fast_am":{1977,1978,1979}}
+        for cid,years in groups.items():
+            self.assertIsNone(cards[cid]["score"])
+            self.assertIsNone(cards[cid]["crest"])
+            self.assertIn(NEW_CARD_ANCHORS[cid],{sources[s] for s in identities[cid]["identity_source_ids"]})
+            selected=[r for r in links if r["catalog_id"]==cid]
+            self.assertEqual({r["year"] for r in selected},years)
+            self.assertTrue(all(not r["approved_result"] and NEW_CARD_ANCHORS[cid] in r["identity_anchors"] for r in selected))
+        self.assertNotEqual(cards["fast_am"]["id"],cards["nacional_am"]["id"])
+        self.assertNotEqual(cards["colorado_curitiba"]["id"],cards["parana"]["id"])
+        self.assertEqual(public["manifest.json"]["approved_results"],54)
+        self.assertFalse(public["ranking.json"]["publication_authorized"])
+        self.assertEqual(public["ranking.json"]["ranking"],[])
+
+    def test_new_card_does_not_accept_other_manaus_identity(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="rio_negro_am")
+        row["source_table_name"]="Nacional"
+        with self.assertRaisesRegex(ValueError,"Nome histórico"):
+            self.make(reports=reports)
