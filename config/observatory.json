@@ -2258,6 +2258,73 @@
         "ffms-ms-2026-rec-mirror",
         "pm-bataguassu-identidade"
       ]
+    },
+    {
+      "id": "independencia_ac",
+      "name": "Independência",
+      "official_name": "Independência Futebol Clube",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffac-independencia-ac"
+      ]
+    },
+    {
+      "id": "humaita_ac",
+      "name": "Humaitá",
+      "official_name": "Sport Clube Humaitá",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Porto Acre",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffac-humaita-ac"
+      ]
+    },
+    {
+      "id": "galvez_ac",
+      "name": "Galvez",
+      "official_name": "Galvez Esporte Clube",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffac-galvez-ac"
+      ]
+    },
+    {
+      "id": "santa_cruz_ac",
+      "name": "Santa Cruz-AC",
+      "official_name": "Santa Cruz Acre Esporte Clube",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffac-santa-cruz-ac",
+        "ffac-ac-2026-rec"
+      ]
+    },
+    {
+      "id": "sao_francisco_ac",
+      "name": "São Francisco-AC",
+      "official_name": "São Francisco Futebol Clube",
+      "abbreviation": null,
+      "state": "AC",
+      "city": "Rio Branco",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffac-sao-francisco-ac",
+        "ffac-ac-2026-rec"
+      ]
     }
   ],
   "competitions": [
@@ -2854,6 +2921,25 @@
         "fundesporte-ms-2024-final",
         "ffms-ms-2026-rec-mirror",
         "fundesporte-ms-2026-abertura"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "acreano",
+      "name": "Campeonato Acreano",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "AC",
+      "organizer": "Federação de Futebol do Acre",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2025-final",
+        "ffac-ac-2026-rec"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3922,6 +4008,58 @@
         "cgnews-ms-2026-final"
       ],
       "updated_at": "2027-01-02T08:03:00Z"
+    },
+    {
+      "id": "acreano:2024",
+      "competition_id": "acreano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "league",
+      "participant_ids": [],
+      "source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2024-campeao",
+        "ffac-ac-2024-agenda",
+        "ffac-ac-2024-vice",
+        "ge-ac-2024-vice",
+        "ge-ac-2024-agenda",
+        "fi-ac-2024-hexagonal"
+      ],
+      "updated_at": "2027-01-02T08:33:00Z"
+    },
+    {
+      "id": "acreano:2025",
+      "competition_id": "acreano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffac-ac-2025-final",
+        "independencia-ac-2025-final",
+        "ge-ac-2025-agenda",
+        "ogol-ac-2025-final"
+      ],
+      "updated_at": "2027-01-02T08:33:00Z"
+    },
+    {
+      "id": "acreano:2026",
+      "competition_id": "acreano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffac-ac-2026-rec",
+        "ffac-ac-2026-final",
+        "pm-rb-ac-2026-final",
+        "ge-ac-2026-final",
+        "portalacre-ac-2026-agenda"
+      ],
+      "updated_at": "2027-01-02T08:33:00Z"
     }
   ],
   "sources": [
@@ -6695,6 +6833,153 @@
       "url": "https://www.bataguassu.ms.gov.br/noticias/aab-estreia-na-serie-b-do-campeonato-sul-mato-grossense-neste-sabado-em-bataguassu/",
       "publisher": "Prefeitura de Bataguassu",
       "note": "Confirma nome Associação Atlética Bataguassu e município.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2024-historia",
+      "url": "https://www.ffac.com.br/noticia/especial-futebol-profissional",
+      "publisher": "FFAC",
+      "note": "Classificação final Independência campeão, Humaitá vice. Pontos acumulados não determinam título do hexagonal.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2024-campeao",
+      "url": "https://www.ffac.com.br/noticia/fim-de-jejum-tricolor-de-aco-e-campeao-acreano-2024",
+      "publisher": "FFAC",
+      "note": "Independência 4–1 São Francisco em 25/04, última rodada do torneio.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2024-agenda",
+      "url": "https://www.ffac.com.br/noticia/independencia-fecha-preparacao-e-eric-rodrigues-vai-manter-equipe",
+      "publisher": "FFAC",
+      "note": "25/04, 17h30 local, Florestão, jogo que definiu título.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2024-vice",
+      "url": "https://www.ffac.com.br/noticia/humaita-atropela-o-rio-branco-em-45-minutos-e-garante-vaga-nas-competicoes-nacionais",
+      "publisher": "FFAC",
+      "note": "Humaitá 3–0 Rio Branco no Florestão em 25/04.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ac-2024-vice",
+      "url": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2024/04/26/vice-campeao-acreano-invicto-humaita-engata-maior-sequencia-sem-derrotas-da-historia.ghtml",
+      "publisher": "ge",
+      "note": "Humaitá vice no hexagonal final, 3–0 na última rodada.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ac-2024-agenda",
+      "url": "https://ge.globo.com/ac/futebol/campeonato-acreano/noticia/2024/04/25/rio-branco-ac-x-humaita-escalacoes-provaveis-desfalques-arbitragem-e-onde-acompanhar.ghtml",
+      "publisher": "ge",
+      "note": "Rio Branco x Humaitá 25/04 às 15h30 no fuso do Acre.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-ac-2024-hexagonal",
+      "url": "https://www.futebolinterior.com.br/campeonato/campeonato-acreano-2024/",
+      "publisher": "Futebol Interior",
+      "note": "Tabela do hexagonal final: 10 Independência e 9 Humaitá. Horários na página em Brasília.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2025-final",
+      "url": "https://ffac.com.br/noticia/independencia-supera-o-galvez-e-conquista-o-seu-2o-bicampeonato",
+      "publisher": "FFAC",
+      "note": "Independência campeão 3–1 diante do Galvez em 29/03, Arena da Floresta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "independencia-ac-2025-final",
+      "url": "https://independenciafc.com/historico-independencia-volta-a-levantar-a-taca-do-acreano-e-celebra-bicampeonato/",
+      "publisher": "Independência FC",
+      "note": "Clube confirma conquista e placar 3–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ac-2025-agenda",
+      "url": "https://ge.globo.com/ac/futebol/campeonato-acreano/noticia/2025/03/25/decisao-do-campeonato-acreano-tem-mudanca-no-horario-veja-taca-que-sera-erguida-pelo-campeao.ghtml",
+      "publisher": "ge",
+      "note": "Galvez x Independência 29/03 15h30 Acre após duas alterações.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ogol-ac-2025-final",
+      "url": "https://www.ogol.com.br/jogo/2025-03-29-galvez-ec-independencia-ac/10820743",
+      "publisher": "oGol",
+      "note": "Ordem dos mandos: Galvez 1–3 Independência.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2026-rec",
+      "url": "https://ffac.com.br/competicoes/regulamento/43",
+      "publisher": "FFAC",
+      "note": "REC Série A 2026; final em jogo único, participantes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-ac-2026-final",
+      "url": "https://ffac.com.br/noticia/santa-cruz-bate-o-rio-branco-e-conquista-titulo-inedito-do-estadual-2026",
+      "publisher": "FFAC",
+      "note": "Santa Cruz 1–0 Rio Branco, campeão em 21/03, Tonicão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "pm-rb-ac-2026-final",
+      "url": "https://www.riobranco.ac.gov.br/esporte/prefeito-de-rio-branco-prestigia-final-historica-e-santa-cruz-conquista-titulo-inedito-no-acreano-2026/",
+      "publisher": "Prefeitura de Rio Branco",
+      "note": "Confirma título inédito e placar.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ac-2026-final",
+      "url": "https://ge.globo.com/ac/futebol/campeonato-acreano/jogo/21-03-2026/rio-branco-ac-santa-cruz-ac.ghtml",
+      "publisher": "ge",
+      "note": "Rio Branco 0–1 Santa Cruz, mando e vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "portalacre-ac-2026-agenda",
+      "url": "https://portalacre.com.br/2026/03/e-campeao-e-campeao-rio-branco-e-santa-cruz-fazem-a-grande-final-do-campeonato-acreano-na-noite-deste-sabado/",
+      "publisher": "Portal Acre",
+      "note": "21/03 20h local Tonicão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-independencia-ac",
+      "url": "https://www.ffac.com.br/equipe/independencia",
+      "publisher": "FFAC",
+      "note": "Independência Futebol Clube, Rio Branco.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-humaita-ac",
+      "url": "https://www.ffac.com.br/equipe/humaita",
+      "publisher": "FFAC",
+      "note": "Sport Clube Humaitá, Porto Acre.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-galvez-ac",
+      "url": "https://www.ffac.com.br/equipe/galvez",
+      "publisher": "FFAC",
+      "note": "Galvez Esporte Clube, Rio Branco.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-santa-cruz-ac",
+      "url": "https://www.ffac.com.br/equipe/santa-cruz",
+      "publisher": "FFAC",
+      "note": "Santa Cruz Acre Esporte Clube, Rio Branco.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffac-sao-francisco-ac",
+      "url": "https://www.ffac.com.br/equipe/sao-francisco-fc",
+      "publisher": "FFAC",
+      "note": "São Francisco Futebol Clube, Rio Branco.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -13685,6 +13970,285 @@
       "away_score": 1,
       "played_at": "2026-04-02T19:30:00-04:00",
       "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Jacques da Luz, Campo Grande. Sem pontos IGFB."
+    },
+    {
+      "id": "acreano:2024:standing:independencia_ac",
+      "edition_id": "acreano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2024-campeao",
+        "ffac-ac-2024-agenda",
+        "ffac-ac-2024-vice",
+        "ge-ac-2024-vice",
+        "ge-ac-2024-agenda",
+        "fi-ac-2024-hexagonal"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "independencia_ac"
+      ],
+      "label": "Campeão",
+      "phase": "Hexagonal final — classificação",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB. Hexagonal final: 10 pontos Independência, 9 Humaitá; 19 e 21 são totais acumulados. Não houve final eliminatória entre campeão e vice."
+    },
+    {
+      "id": "acreano:2024:standing:humaita_ac",
+      "edition_id": "acreano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2024-campeao",
+        "ffac-ac-2024-agenda",
+        "ffac-ac-2024-vice",
+        "ge-ac-2024-vice",
+        "ge-ac-2024-agenda",
+        "fi-ac-2024-hexagonal"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "humaita_ac"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Hexagonal final — classificação",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB. Hexagonal final: 10 pontos Independência, 9 Humaitá; 19 e 21 são totais acumulados. Não houve final eliminatória entre campeão e vice."
+    },
+    {
+      "id": "acreano:2024:match:hexagonal-r5-1",
+      "edition_id": "acreano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2024-campeao",
+        "ffac-ac-2024-agenda",
+        "ffac-ac-2024-vice",
+        "ge-ac-2024-vice",
+        "ge-ac-2024-agenda",
+        "fi-ac-2024-hexagonal"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rio_branco_ac",
+        "humaita_ac"
+      ],
+      "label": "Hexagonal final — 5ª rodada",
+      "phase": "Hexagonal final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 3,
+      "played_at": "2024-04-25T15:30:00-05:00",
+      "revision_note": "Placar de campo; horário programado do Acre (UTC−05:00): Florestão, Rio Branco. Sem pontos IGFB. Última rodada do hexagonal, não confronto eliminatório; recorte dos jogos que determinaram as duas primeiras posições."
+    },
+    {
+      "id": "acreano:2024:match:hexagonal-r5-2",
+      "edition_id": "acreano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2024-historia",
+        "ffac-ac-2024-campeao",
+        "ffac-ac-2024-agenda",
+        "ffac-ac-2024-vice",
+        "ge-ac-2024-vice",
+        "ge-ac-2024-agenda",
+        "fi-ac-2024-hexagonal"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "independencia_ac",
+        "sao_francisco_ac"
+      ],
+      "label": "Hexagonal final — 5ª rodada",
+      "phase": "Hexagonal final",
+      "position": null,
+      "home_score": 4,
+      "away_score": 1,
+      "played_at": "2024-04-25T17:30:00-05:00",
+      "revision_note": "Placar de campo; horário programado do Acre (UTC−05:00): Florestão, Rio Branco. Sem pontos IGFB. Última rodada do hexagonal, não confronto eliminatório; recorte dos jogos que determinaram as duas primeiras posições."
+    },
+    {
+      "id": "acreano:2025:standing:independencia_ac",
+      "edition_id": "acreano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2025-final",
+        "independencia-ac-2025-final",
+        "ge-ac-2025-agenda",
+        "ogol-ac-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "independencia_ac"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "acreano:2025:standing:galvez_ac",
+      "edition_id": "acreano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2025-final",
+        "independencia-ac-2025-final",
+        "ge-ac-2025-agenda",
+        "ogol-ac-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "galvez_ac"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "acreano:2025:match:final-1",
+      "edition_id": "acreano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2025-final",
+        "independencia-ac-2025-final",
+        "ge-ac-2025-agenda",
+        "ogol-ac-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "galvez_ac",
+        "independencia_ac"
+      ],
+      "label": "Final geral — Jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 3,
+      "played_at": "2025-03-29T15:30:00-05:00",
+      "revision_note": "Placar de campo; horário programado do Acre (UTC−05:00): Arena da Floresta, Rio Branco. Sem pontos IGFB. Horário definitivo 15h30, após anúncios de 15h e 16h."
+    },
+    {
+      "id": "acreano:2026:standing:santa_cruz_ac",
+      "edition_id": "acreano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2026-rec",
+        "ffac-ac-2026-final",
+        "pm-rb-ac-2026-final",
+        "ge-ac-2026-final",
+        "portalacre-ac-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "santa_cruz_ac"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "acreano:2026:standing:rio_branco_ac",
+      "edition_id": "acreano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2026-rec",
+        "ffac-ac-2026-final",
+        "pm-rb-ac-2026-final",
+        "ge-ac-2026-final",
+        "portalacre-ac-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "rio_branco_ac"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado pela FFAC; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "acreano:2026:match:final-1",
+      "edition_id": "acreano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffac-ac-2026-rec",
+        "ffac-ac-2026-final",
+        "pm-rb-ac-2026-final",
+        "ge-ac-2026-final",
+        "portalacre-ac-2026-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rio_branco_ac",
+        "santa_cruz_ac"
+      ],
+      "label": "Final geral — Jogo único",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2026-03-21T20:00:00-05:00",
+      "revision_note": "Placar de campo; horário programado do Acre (UTC−05:00): Tonicão, Rio Branco. Sem pontos IGFB."
     }
   ]
 }

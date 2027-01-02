@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 160)
+        self.assertEqual(len(index), 163)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -74,6 +74,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("AL", "CRB", "ASA", "www.futeboldealagoas.net"),
             "amazonense": ("AM", "Nacional-AM", "Amazonas SAF", "fafamazonas.com.br"),
             "candangao": ("DF", "Gama", "Sobradinho", "www.ffdf.com.br"),
+            "acreano": ("AC", "Santa Cruz-AC", "Rio Branco-AC", "ffac.com.br"),
             "sul_mato_grossense": ("MS", "Operário-MS", "Bataguassu", "ge.globo.com"),
             "maranhense": ("MA", "IAPE", "Maranhão", "www.futebolmaranhense.com.br"),
             "piauiense": ("PI", "Piauí", "Atlético-PI", "ffp-pi.com.br"),
@@ -110,6 +111,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": (("crb", "asa"), "futeboldealagoas.net"),
             "amazonense": (("amazonas_saf", "nacional_am"), "www.fafamazonas.com.br"),
             "candangao": (("gama_df", "capital_df"), "www.ffdf.com.br"),
+            "acreano": (("independencia_ac", "galvez_ac"), "ffac.com.br"),
             "sul_mato_grossense": (("operario_campo_grande", "ivinhema_ms"), "www.cbf.com.br"),
             "maranhense": (("maranhao_ac", "imperatriz_ma"), "futebolmaranhense.com.br"),
             "piauiense": (("piaui_ec", "fluminense_pi"), "www.ffp-pi.com.br"),
@@ -143,6 +145,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("crb", "asa"),
             "amazonense": ("manaus", "amazonas_saf"),
             "candangao": ("ceilandia_df", "capital_df"),
+            "acreano": ("independencia_ac", "humaita_ac"),
             "sul_mato_grossense": ("operario_campo_grande", "dourados_ms"),
             "maranhense": ("sampaio_correa_ma", "maranhao_ac"),
             "piauiense": ("altos", "parnahyba_pi"),
