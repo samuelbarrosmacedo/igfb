@@ -171,6 +171,9 @@ def build_editorial_cups(*, root=ROOT):
         ("potiguar", 2024, "FNF", "https://fnf.org.br/america-e-campeao-potiguar-2024", ("america_rn", None), ("santa_cruz_natal", None)),
         ("potiguar", 2025, "FNF", "https://fnf.org.br/classificacao-final-do-campeonato-potiguar", ("america_rn", None), ("abc_rn", None)),
         ("potiguar", 2026, "FNF", "https://www.fnf.org.br/files/RESOLUCAO_No_010_2026_Homologac_a_o_da_classificacao_final_da_1a_Divisa_o_do_Campeonato_Potiguar_2026.pdf#page=1", ("america_rn", None), ("abc_rn", None)),
+        ("sergipano", 2024, "FSF/CBF", "https://fsf-se.com.br/jogo/33029/sumula/", ("confianca", None), ("sergipe", None)),
+        ("sergipano", 2025, "FSF", "https://fsf-se.com.br/confianca-e-bicampeao-do-sergipao-superbet/", ("confianca", None), ("itabaiana_se", None)),
+        ("sergipano", 2026, "FSF", "https://fsf-se.com.br/wp-content/uploads/2026/12/regulamento-sergipano-serie-a1-2027.pdf#page=24", ("sergipe", None), ("confianca", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

@@ -40,4 +40,4 @@ class B2008Acceptance(unittest.TestCase):
   self.cat['marilia_sp']['state']='SC'
   with self.assertRaises(ValueError):self.check()
  def test_public_unchanged(self):
-  d=build_public_data(current_year=2026);self.assertEqual(len(d['clubs.json']['clubs']),144);self.assertEqual(d['manifest.json']['approved_results'],54);self.assertEqual(d['ranking.json']['ranking'],[]);self.assertFalse(d['ranking.json']['publication_authorized'])
+  d=build_public_data(current_year=2026);self.assertEqual(len(d['clubs.json']['clubs']),145);self.assertEqual(d['manifest.json']['approved_results'],54);self.assertEqual(d['ranking.json']['ranking'],[]);self.assertFalse(d['ranking.json']['publication_authorized'])
