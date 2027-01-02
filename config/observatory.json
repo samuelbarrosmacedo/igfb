@@ -2216,6 +2216,48 @@
         "fmf-ma-2026-final",
         "cbf-ma-iape-identidade"
       ]
+    },
+    {
+      "id": "dourados_ms",
+      "name": "Dourados",
+      "official_name": "Dourados Atlético Clube",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Dourados",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffms-operario-campo-grande-filiacao",
+        "ffms-ms-2026-rec-mirror"
+      ]
+    },
+    {
+      "id": "ivinhema_ms",
+      "name": "Ivinhema",
+      "official_name": "Ivinhema Futebol Clube",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Ivinhema",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffms-operario-campo-grande-filiacao",
+        "ffms-ms-2026-rec-mirror"
+      ]
+    },
+    {
+      "id": "bataguassu_ms",
+      "name": "Bataguassu",
+      "official_name": "Associação Atlética Bataguassu",
+      "abbreviation": null,
+      "state": "MS",
+      "city": "Bataguassu",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "pm-bataguassu-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -2793,6 +2835,25 @@
         "fmf-ma-historia",
         "fmf-ma-2025-rec",
         "fmf-ma-2026-agenda"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "sul_mato_grossense",
+      "name": "Campeonato Sul-Mato-Grossense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "MS",
+      "organizer": "Federação de Futebol de Mato Grosso do Sul",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3810,6 +3871,57 @@
         "imirante-ma-2026-ida"
       ],
       "updated_at": "2027-01-02T07:33:00Z"
+    },
+    {
+      "id": "sul_mato_grossense:2024",
+      "competition_id": "sul_mato_grossense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2024-ida",
+        "ge-ms-2024-ida",
+        "ge-ms-2024-volta",
+        "capital-ms-2024-agenda"
+      ],
+      "updated_at": "2027-01-02T08:03:00Z"
+    },
+    {
+      "id": "sul_mato_grossense:2025",
+      "competition_id": "sul_mato_grossense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "cbf-ms-2025-final",
+        "ge-ms-2025-agenda",
+        "cgnews-ms-2025-ida"
+      ],
+      "updated_at": "2027-01-02T08:03:00Z"
+    },
+    {
+      "id": "sul_mato_grossense:2026",
+      "competition_id": "sul_mato_grossense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura",
+        "ge-ms-2026-agenda",
+        "cg-ms-2026-agenda",
+        "ge-ms-2026-final",
+        "rcn-ms-2026-final",
+        "cgnews-ms-2026-final"
+      ],
+      "updated_at": "2027-01-02T08:03:00Z"
     }
   ],
   "sources": [
@@ -6471,6 +6583,118 @@
       "url": "https://imirante.com/esporte/sao-luis/2026/02/22/mac-e-iape-empatam-sem-gols-na-primeira-final-do-maranhense-2026",
       "publisher": "Imirante",
       "note": "Maranhão 0–0 IAPE 22/02 no Castelão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fundesporte-ms-2024-final",
+      "url": "https://www.fundesporte.ms.gov.br/com-apoio-do-governo-campeonato-estadual-2024-termina-com-titulo-do-operario/",
+      "publisher": "Fundesporte MS",
+      "note": "Governo estadual confirma Operário campeão, Dourados finalista e volta 3–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffms-ms-2024-ida",
+      "url": "https://www.youtube.com/watch?v=DauwizcJNSk",
+      "publisher": "FFMS",
+      "note": "Canal institucional: final ida 14/04 15h Douradão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ms-2024-ida",
+      "url": "https://ge.globo.com/ms/noticia/2024/04/15/dac-vence-operario-e-esta-a-um-empate-do-titulo.ghtml",
+      "publisher": "ge",
+      "note": "Dourados 1–0 e agenda da volta 21/04 15h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ms-2024-volta",
+      "url": "https://ge.globo.com/ms/noticia/2024/04/21/com-placar-de-3x1-operario-vence-dac-e-se-torna-campeao-sul-mato-grossense-pela-13a-vez.ghtml",
+      "publisher": "ge",
+      "note": "Operário 3–1 Dourados, campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "capital-ms-2024-agenda",
+      "url": "https://www.capitalnews.com.br/esporte/ph-vollkopf-comanda-jogo-de-ida-entre-dac-e-operario-pela-final-do-campeonato-estadual/401526",
+      "publisher": "Capital News",
+      "note": "Escala de arbitragem e horários locais 15h nas duas finais.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-ms-2025-final",
+      "url": "https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/operario-vence-ivinhema-fora-de-casa-e-conquista-o-bicampeonato-sul-mato-grossense",
+      "publisher": "CBF",
+      "note": "Operário campeão, duas vitórias de 1–0 ante Ivinhema.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ms-2025-agenda",
+      "url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2025/03/24/operario-e-ivinhema-se-enfrentam-na-fase-final-do-campeonato-sul-mato-grossense.ghtml",
+      "publisher": "ge",
+      "note": "Ida 29/03 18h Moreninhas; volta 06/04 17h Saraivão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cgnews-ms-2025-ida",
+      "url": "https://www.campograndenews.com.br/esportes/operario-volta-a-treinar-nesta-terca-feira-para-finalissima-do-estadual",
+      "publisher": "Campo Grande News",
+      "note": "Confirma ida 1–0, data, estádio e horário da volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffms-ms-2026-rec-mirror",
+      "url": "https://www.srgoool.com.br/downloads.php?id_anexo=1576#page=3",
+      "publisher": "FFMS (PDF espelhado em Sr. Goool)",
+      "note": "REC art. 9º: nomes e municípios dos quatro clubes. Calendário original não é a data definitiva das finais.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fundesporte-ms-2026-abertura",
+      "url": "https://www.fundesporte.ms.gov.br/com-apoio-do-governo-do-estado-ffms-lanca-estadual-2026-e-projeta-nova-fase-do-futebol-sul-mato-grossense/",
+      "publisher": "Fundesporte MS",
+      "note": "Confirma competição organizada pela FFMS e participantes.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ms-2026-agenda",
+      "url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2026/03/19/sul-mato-grossense-2026-data-e-horario-da-final-entre-operario-ms-e-bataguassu.ghtml",
+      "publisher": "ge",
+      "note": "Ida 21/03 15h30 Pereirão, volta 02/04 19h30 Moreninhas (MS).",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cg-ms-2026-agenda",
+      "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/final-do-estadual-leva-decisao-ao-estadio-jacques-da-luz-nas-moreninhas/",
+      "publisher": "Prefeitura de Campo Grande",
+      "note": "Confirma ida 3–1 Operário e volta em 02/04 19h30. Nome informal do visitante não substitui REC.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ms-2026-final",
+      "url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/jogo/02-04-2026/operario-ms-bataguassu.ghtml",
+      "publisher": "ge",
+      "note": "Cobertura em tempo real: Operário 2–1 Bataguassu, campeão e vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "rcn-ms-2026-final",
+      "url": "https://www.rcn67.com.br/campo-grande/operario-e-tricampeao-sul-mato-grossense-de-futebol/",
+      "publisher": "RCN67",
+      "note": "Confirma ambas as vitórias e título, depoimento presidente FFMS.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cgnews-ms-2026-final",
+      "url": "https://www.campograndenews.com.br/esportes/apos-vitoria-na-final-operario-celebra-tri-e-projeta-estreia-na-serie-d",
+      "publisher": "Campo Grande News",
+      "note": "Registro contemporâneo com fotos e depoimentos de atletas, dirigente da SAF e presidente da FFMS.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "pm-bataguassu-identidade",
+      "url": "https://www.bataguassu.ms.gov.br/noticias/aab-estreia-na-serie-b-do-campeonato-sul-mato-grossense-neste-sabado-em-bataguassu/",
+      "publisher": "Prefeitura de Bataguassu",
+      "note": "Confirma nome Associação Atlética Bataguassu e município.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -13131,6 +13355,336 @@
       "away_score": 0,
       "played_at": "2026-03-01T16:00:00-03:00",
       "revision_note": "Placar de campo; horário programado local: Nhozinho Santos, São Luís. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2024:standing:operario_campo_grande",
+      "edition_id": "sul_mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2024-ida",
+        "ge-ms-2024-ida",
+        "ge-ms-2024-volta",
+        "capital-ms-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "operario_campo_grande"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2024:standing:dourados_ms",
+      "edition_id": "sul_mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2024-ida",
+        "ge-ms-2024-ida",
+        "ge-ms-2024-volta",
+        "capital-ms-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "dourados_ms"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2024:match:final-1",
+      "edition_id": "sul_mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2024-ida",
+        "ge-ms-2024-ida",
+        "ge-ms-2024-volta",
+        "capital-ms-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "dourados_ms",
+        "operario_campo_grande"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2024-04-14T15:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Douradão, Dourados. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2024:match:final-2",
+      "edition_id": "sul_mato_grossense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fundesporte-ms-2024-final",
+        "ffms-ms-2024-ida",
+        "ge-ms-2024-ida",
+        "ge-ms-2024-volta",
+        "capital-ms-2024-agenda"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "operario_campo_grande",
+        "dourados_ms"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 1,
+      "played_at": "2024-04-21T15:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Jacques da Luz, Campo Grande. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2025:standing:operario_campo_grande",
+      "edition_id": "sul_mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-ms-2025-final",
+        "ge-ms-2025-agenda",
+        "cgnews-ms-2025-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "operario_campo_grande"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2025:standing:ivinhema_ms",
+      "edition_id": "sul_mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-ms-2025-final",
+        "ge-ms-2025-agenda",
+        "cgnews-ms-2025-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "ivinhema_ms"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2025:match:final-1",
+      "edition_id": "sul_mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-ms-2025-final",
+        "ge-ms-2025-agenda",
+        "cgnews-ms-2025-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "operario_campo_grande",
+        "ivinhema_ms"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2025-03-29T18:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Jacques da Luz, Campo Grande. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2025:match:final-2",
+      "edition_id": "sul_mato_grossense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "cbf-ms-2025-final",
+        "ge-ms-2025-agenda",
+        "cgnews-ms-2025-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "ivinhema_ms",
+        "operario_campo_grande"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-04-06T17:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Saraivão, Ivinhema. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2026:standing:operario_campo_grande",
+      "edition_id": "sul_mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura",
+        "ge-ms-2026-agenda",
+        "cg-ms-2026-agenda",
+        "ge-ms-2026-final",
+        "rcn-ms-2026-final",
+        "cgnews-ms-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "operario_campo_grande"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Placar e troféu confirmados por cobertura contemporânea com depoimentos diretos; homologação federativa final original não localizada."
+    },
+    {
+      "id": "sul_mato_grossense:2026:standing:bataguassu_ms",
+      "edition_id": "sul_mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura",
+        "ge-ms-2026-agenda",
+        "cg-ms-2026-agenda",
+        "ge-ms-2026-final",
+        "rcn-ms-2026-final",
+        "cgnews-ms-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "bataguassu_ms"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Placar e troféu confirmados por cobertura contemporânea com depoimentos diretos; homologação federativa final original não localizada."
+    },
+    {
+      "id": "sul_mato_grossense:2026:match:final-1",
+      "edition_id": "sul_mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura",
+        "ge-ms-2026-agenda",
+        "cg-ms-2026-agenda",
+        "ge-ms-2026-final",
+        "rcn-ms-2026-final",
+        "cgnews-ms-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "bataguassu_ms",
+        "operario_campo_grande"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 3,
+      "played_at": "2026-03-21T15:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Pereirão, Bataguassu. Sem pontos IGFB."
+    },
+    {
+      "id": "sul_mato_grossense:2026:match:final-2",
+      "edition_id": "sul_mato_grossense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffms-ms-2026-rec-mirror",
+        "fundesporte-ms-2026-abertura",
+        "ge-ms-2026-agenda",
+        "cg-ms-2026-agenda",
+        "ge-ms-2026-final",
+        "rcn-ms-2026-final",
+        "cgnews-ms-2026-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T08:03:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "operario_campo_grande",
+        "bataguassu_ms"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2026-04-02T19:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado de MS (UTC−04:00): Jacques da Luz, Campo Grande. Sem pontos IGFB."
     }
   ]
 }

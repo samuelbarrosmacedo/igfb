@@ -186,6 +186,9 @@ def build_editorial_cups(*, root=ROOT):
         ("maranhense", 2024, "Sampaio Corrêa FC", "https://www.sampaiocorreafc.com.br/37-vezes/", ("sampaio_correa_ma", None), ("maranhao_ac", None)),
         ("maranhense", 2025, "FMF", "https://futebolmaranhense.com.br/noticias/v/84", ("maranhao_ac", None), ("imperatriz_ma", None)),
         ("maranhense", 2026, "FMF", "https://www.futebolmaranhense.com.br/noticias/view.php?id=128", ("iape_ma", None), ("maranhao_ac", None)),
+        ("sul_mato_grossense", 2024, "Fundesporte MS", "https://www.fundesporte.ms.gov.br/com-apoio-do-governo-campeonato-estadual-2024-termina-com-titulo-do-operario/", ("operario_campo_grande", None), ("dourados_ms", None)),
+        ("sul_mato_grossense", 2025, "CBF", "https://www.cbf.com.br/a-cbf/pelos-estados/informes-pelos-estados/a/operario-vence-ivinhema-fora-de-casa-e-conquista-o-bicampeonato-sul-mato-grossense", ("operario_campo_grande", None), ("ivinhema_ms", None)),
+        ("sul_mato_grossense", 2026, "ge", "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/jogo/02-04-2026/operario-ms-bataguassu.ghtml", ("operario_campo_grande", None), ("bataguassu_ms", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
