@@ -31,3 +31,21 @@ Em 2021, os oito campos de campanha/posição coincidem após resolução nomina
 - Atlético-MG: posição (12, 13), GP (45, 44).
 
 Esses campos diferentes não alteram a presença dos quatro clubes. O ensaio compara 40 identidades, confronta as diferenças esperadas e rejeita alteração do original, fonte de outra edição, conjunto de clubes diferente e divergência nova. As transcrições CBF mantêm seu escopo e hashes próprios; não se promove identidade candidata, elegibilidade ou pontuação.
+
+## Ponte de identidade por ocorrência — 02/01/2027
+
+Os carregadores versionados de descensos A→B de 2003–2006, 2007, 2008–2009, 2010–2012 e 2014–2017 verificam os recibos, originais, regra e identidade no recorte de cada edição. O cruzamento exato dos 28 candidatos com esses aceites identifica 13 ocorrências, sem usar um aceite de outro ano ou mudar a classificação histórica de identidade.
+
+| Ano | Identidades confrontadas |
+| --- | --- |
+| 2005 | Paysandu, Brasiliense |
+| 2006 | Santa Cruz |
+| 2007 | América-RN |
+| 2008 | Figueirense, Ipatinga |
+| 2009 | Santo André, Náutico |
+| 2010 | Grêmio Barueri (grafia de origem Grêmio Prudente) |
+| 2012 | Figueirense |
+| 2015 | Joinville |
+| 2016 | Figueirense, Santa Cruz |
+
+O ensaio progride de 442 para **455/470 registros não aprovados**, 23 originais e 15 ocorrências ainda retidas. As 28 propostas do retrato documental permanecem intactas. Cada ponte preserva nome original, posição, edição, hash e ID da evidência de descenso. A prova de 2007 permanece restrita ao fato da transição, não ao REC original. Não confunde Barueri/Prudente com outro clube atual, nem Ipatinga com Betim posterior. Não extrapola a outros anos. Nenhuma participação foi homologada; o cálculo continua recusando os registros.
