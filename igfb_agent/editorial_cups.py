@@ -168,6 +168,9 @@ def build_editorial_cups(*, root=ROOT):
         ("mato_grossense", 2024, "FMF-MT", "https://www.fmfmt.com.br/pt/noticias/view.php?id=1179", ("cuiaba", None), ("uniao_rondonopolis", None)),
         ("mato_grossense", 2025, "FMF-MT", "https://www.fmfmt.com.br/assets/uploads/174354310198.pdf?v=174355201259#page=1", ("primavera_mt", None), ("cuiaba", None)),
         ("mato_grossense", 2026, "FMF-MT", "https://www.fmfmt.com.br/assets/uploads/177333877044.pdf?v=177335431563#page=1", ("mixto", None), ("luverdense", None)),
+        ("potiguar", 2024, "FNF", "https://fnf.org.br/america-e-campeao-potiguar-2024", ("america_rn", None), ("santa_cruz_natal", None)),
+        ("potiguar", 2025, "FNF", "https://fnf.org.br/classificacao-final-do-campeonato-potiguar", ("america_rn", None), ("abc_rn", None)),
+        ("potiguar", 2026, "FNF", "https://www.fnf.org.br/files/RESOLUCAO_No_010_2026_Homologac_a_o_da_classificacao_final_da_1a_Divisa_o_do_Campeonato_Potiguar_2026.pdf#page=1", ("america_rn", None), ("abc_rn", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({
