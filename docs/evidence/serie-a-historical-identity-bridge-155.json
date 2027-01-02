@@ -1,0 +1,2650 @@
+{
+  "scope": "historical_identity_only",
+  "occurrences": 1097,
+  "original_proposals": 517,
+  "corroborated_links": 155,
+  "remaining_proposals": 362,
+  "archive_members_checked": 27,
+  "duplicate_keys": 0,
+  "eligibility_decided": false,
+  "approved_results": 0,
+  "ranking_authorized": false,
+  "links": [
+    {
+      "year": 1971,
+      "edition_id": "brasileirao:1971",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1971",
+      "archived_sha256": "3b82e3014a146fb6807d0c7f403f741824209cddc0cdb06e4ae8508d8b79e6ce",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "5e8df2f452b42118ee89eead451ac270421ad71e4a9dbc623cd38c6bb126cbd5",
+      "approved_result": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "955161f979fe3c7785c6918de48d8ebc9f36002de0314fe54f4c9e28916481e0",
+      "approved_result": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.manaus.am.gov.br/noticia/reconhecimento/prefeito-recebe-titulo-de-socio-benemerito-em-festa-de-105-anos-do-nacional/"
+      ],
+      "source_row_sha256": "42c4565550fc13766aefd655a478641639afca8e28aace85dcd4b4764dcdc42a",
+      "approved_result": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "f429319d82661d0f6ec12a795ed3c595ac4fd723b26addbe76ff3208af6edf65",
+      "approved_result": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "641724d2f96fc558971b0e8cd1205c2e5fd8795790757426ec8b713348ecf21e",
+      "approved_result": false
+    },
+    {
+      "year": 1972,
+      "edition_id": "brasileirao:1972",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1972",
+      "archived_sha256": "d586a50f3cb33d952f9772d80bc0df4b86ec787a791533322d8f0cacd6c92448",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "5c502146ec1292d6feec6966640b81d56236ca3581812fa669c20f1c5a13ec69",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "d8ea2e441052291e560eaa00d12f6e1c86c48f8a0e997510909b9deff4bfdd99",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "36e4d35f2cb4f0221f54e3ab04c02de051b511358f5a95490b1a4bbb6db94fbd",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "moto_club_ma",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "42d9b83692e2c795fdb905c623f27f0021369d4e3c63c4cfaefdd602c5e12167",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.manaus.am.gov.br/noticia/reconhecimento/prefeito-recebe-titulo-de-socio-benemerito-em-festa-de-105-anos-do-nacional/"
+      ],
+      "source_row_sha256": "5c94ae64b1d29c6c7116e749be13970e958af580ffd800ed7d8cfac6b32ef00f",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "84091dca49467d533ed2c2a32deb3eb2dfe53a92a327d0842f44caee59ee7145",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/clube/historia"
+      ],
+      "source_row_sha256": "608d77daacd327e2eefedf09095e50ea64041c185194c800b4cccb89f8991f62",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "df1662b76056d0af779d2dad393e9872b83120a338f50c222c55086f692342e3",
+      "approved_result": false
+    },
+    {
+      "year": 1973,
+      "edition_id": "brasileirao:1973",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1973",
+      "archived_sha256": "08bc134c7f2a816c3fca0e704a138efeeef69bef3bfe786d96f836fef27b5a07",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "f897017e69b3318ee9fb3ff14ed837dfb4b0ea49626ae9f0722e0c2dc6e46adf",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "América-RN",
+      "source_location": "Natal",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "2de2e4b4577e516a4b8cc6c05a5d42b4a867e369fa21a0bf501c6b267cbfb6b3",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "CSA",
+      "source_location": "Maceió",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "1cf4324cf998825ccf9bd853115b5021f27829468f75c371e49348da8ef79713",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "8768f2a218cea57f00db109a8d30a300cbc42a39cb0597ebca1e40bd037bee79",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Nacional",
+      "source_location": "Manaus",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.manaus.am.gov.br/noticia/reconhecimento/prefeito-recebe-titulo-de-socio-benemerito-em-festa-de-105-anos-do-nacional/"
+      ],
+      "source_row_sha256": "9e2c628cfe28e51025bf929878bb98193715dc7e9d185d1cd4b71af47e0cb22d",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Náutico",
+      "source_location": "Recife",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "a479fd67729b0a4b1326e513a1208f3bf7ec5bc44dae15dd99f99ff9a0792f18",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Paysandu",
+      "source_location": "Belém",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/clube/historia"
+      ],
+      "source_row_sha256": "81c78f46af0d5b32e38e794c1d18de4b3840aa32c8636fab4061aac914fa46a7",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Remo",
+      "source_location": "Belém",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "89203b259dc2df06fdd426507e63c0f606d514d2be0f314091e166abf1f4e7ce",
+      "approved_result": false
+    },
+    {
+      "year": 1974,
+      "edition_id": "brasileirao:1974",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1974",
+      "archived_sha256": "2bba4743553da5a6a8affb27f86d2458f0769fe00287a5d691a6bcd53759021f",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "b5623c8773ef464f94cca6c6cdfca8d76bba7646ff35df828850f350a9f8a5d7",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "7367afda447f6010434f63cbd20f995687e0cfeb6a62413ef3663b88583cc88f",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "70ff4264a29ac47e4c8ebf94b45b84ab9b6e20517b6b7d0dc65779df9919f573",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "e3d9c62c1bc5eba208e99bfe2b483cfb302d6e934c04871aec4971ae1972f060",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "ff3d61a30da9bf27a9f5359d31f147aa0a516b3d5a8ff93c69f5f1a3618d98b8",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "moto_club_ma",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "cdf8f6a4a6887edc1090c6c939f3e90ddf79d205a6fb0ffdad557c5fa143ff49",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.manaus.am.gov.br/noticia/reconhecimento/prefeito-recebe-titulo-de-socio-benemerito-em-festa-de-105-anos-do-nacional/"
+      ],
+      "source_row_sha256": "a0c94c0dece24661dab1ec22ca4e4840e36d18685c8e7feb69cd5587838699e8",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "25f81a3b3301874dc433497421ecd02aac5fbf0032309cab0079432ca671b569",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "70889033e30a43dcde981fb180c387ff5518cdb8abfecd77a7ef57be8fd76870",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "db33ac7c32c0ae0320eb8489c62dd950e9101927380023e01d85eb5110fdf5c5",
+      "approved_result": false
+    },
+    {
+      "year": 1975,
+      "edition_id": "brasileirao:1975",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1975",
+      "archived_sha256": "8a3c9ccbafd6360ec511e012e97fcd22c53a69d41153630b5e7691956674db4c",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "fe4cbe5612200be61164be0fe91c85804e8cdae8fe46d2f7231f9eb937a1770f",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "9bef8d8e6cfbebd515d159f908220f264ebd50be8e18954845c7bac5baaeaf3c",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "ff19940cf245b5bc32285f35b43c43415b57ad006e3bd39ae3909198d929cf44",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "d729d1e5bb9f3f2723bff1a03e619555c79f4b3bafcb3ae3dd24b2b0b9a46e75",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "8a6a0944fe1652fdc10dfba3e339b1974fe1d6e1652a98bcaadce450172ad57e",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "4200d5e60753a9b7883429d3b2dc6cb8ce9eb97c453525f27bc82275039881a4",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "d3a5d193a8841f845200b5d3cd11c06fecde09b1c377e322f0e8ec03932e8277",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.manaus.am.gov.br/noticia/reconhecimento/prefeito-recebe-titulo-de-socio-benemerito-em-festa-de-105-anos-do-nacional/"
+      ],
+      "source_row_sha256": "8f89ec94907dbc572fafe19cfa0ed50f734fcbad858d62faeab5ab3dde734726",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "e261013ce8efa90e301f1b27fd0e11da32ba694bb34780e6fa9ce468dfc5a81c",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "a2b9910cbdca808e362fef01b628bc90fe6562c0b7cc4e1d172c96f2da8ecdc9",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Ponte Preta",
+      "source_location": "Campinas-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "f31f0659ccff326c23e3cf2d3b90bcc70c2159e5bd7b9410076ce1c840930eba",
+      "approved_result": false
+    },
+    {
+      "year": 1976,
+      "edition_id": "brasileirao:1976",
+      "original_candidate": "santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1976",
+      "archived_sha256": "9f3a2f6f7f344fdbd3ba38feb9044272e8dc1f469695371df2954fab8d610e3e",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "d345707edf9c9293c808eb626b843b444b49837cc3df5911e99178b55ec74e57",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "5575759f21518eaf5b63ae40d88114d1b851cd3e89825f1589a9e4ad0000478a",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "3baf090266fd07f87e8a45377e6c47fc1b61ba916203da45a2e8f7052c5e5e9f",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "7ba330af51dae6934ffc82aa0e60591668652495e2a52e267e17305bfe9748cd",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "fd1502f19ad54d70ead7a7850f731b5b85dd452025d5df643e8c411b11e5c88a",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "34dc970dd5054c1fc7d4be13075330befd7bee14c1cafbacc0473bb2c2e9252a",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "8b132f54da5d570b77e8eed5e2d0275cba86b0cc0e3f328516b6dce67f0c299e",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "479efc4182c4eb583e6ebf16e5296dcdb148af054fef650efc22ef6bc481a203",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "b888603347f1f8ccccae597f36b841e5d485859a842cea8e9bdec35723980c27",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "f3482567505b25a57c3127bbe0453485f2ce3791d5fb1bc05b9ea4c964d9d31c",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Ponte Preta",
+      "source_location": "Campinas-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "674a92c90ab04557c483650d881a85e8c484689d55522a9261871022f1ba65cf",
+      "approved_result": false
+    },
+    {
+      "year": 1977,
+      "edition_id": "brasileirao:1977",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1977",
+      "archived_sha256": "109eb8edeb46902513075ca820eda3b3cf9926cff43f197b9a3f2a1f1966cd6d",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "f60952ae2f9f0c7a3ca93704c9336d0a438ed60a9b57cd09b075f1598e703058",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "abc_rn",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://novo.abcfc.com.br/historia"
+      ],
+      "source_row_sha256": "7e1bed09618c3d231e039c18390344df2966f1aa95ab231bfde9357a8c89689b",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "eb14d156233026e5462433a218555298d30ada79528cfaf8d41ed29fd11ffe73",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "ff5d57becc90e5134f36d412194b15f66ea0b39d3f9467bf9b645af327cedee8",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "f475e0e41b22b6c8df144e9d52a78fc18aad715b376d534cf1ade50cfbdb4568",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "f0f3a33488f23cb2d5f5141e9c4e1a6317183b97eeafb1cac64ff96f31718130",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "b80fcb62d06586b8f20904fd1a82ce30498b09e6277371ebb23303f0550b976e",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "2d048d435f2e7d92f1ced695b3c34641008b10ef8421dac630df889c86509e5c",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "b7a253291ce0d15872adbbf3b885cfcdc1e7a7334e07d37ff68ffd21dc2204a3",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/informes/a/nautico-completa-124-anos-nesta-segunda-feira-7"
+      ],
+      "source_row_sha256": "448f61ec098303ce1cf9142609609caaabbfcea4108c3b6896c6ee3339d4411d",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "1899f99610fa4bedf163a70e1ce1a0e246500c3e62efb5b2d35f2aee4db4de39",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Ponte Preta",
+      "source_location": "Campinas-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "0f8cd6217dce2b52b61ac9b6745efddae0f14deda6a738839b433cda1ab8e76b",
+      "approved_result": false
+    },
+    {
+      "year": 1978,
+      "edition_id": "brasileirao:1978",
+      "original_candidate": "remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1978",
+      "archived_sha256": "86adf6036445bfc68668d9e6680e25bbc7f159c59436a62a55cae80592cbf0a1",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "0d89a06b077953edc885abdd15ac08a28af952ba756f3590d39707b455d25803",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "a4a2c18d24f90111f8a1d08e5edbd0e410ea5f1e80c667657d5d4ad4f095f08b",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "3475c7649416fc21e32ab11d35ce66a80b5b30c86da74fb0612a72742c51e39a",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "América-RN",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "07cb6ea8f479043e0702b28ecfb5fac2f75141cec469a5890fb97fd03b556ba6",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "5738ae2a640610de9f812c583e438898897f875cb05585ced304db9a3e355c21",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "91521287aa2a8570bbc19444259440fab412757251383b157e4e3baa74fcc91b",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Moto Clube",
+      "source_location": "São Luís-MA",
+      "source_city": null,
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "725eb0f287cb69079b6bcc7fb10785f9c51e98cae772b8232c0adf4cef9a8d70",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "b81fcef87c2a8a3cf8cc9fba62636a83fc9510967467e836ce628e28aa004980",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "00946b843e51feff8b13cda9ad27d2bba0bebb59b6500efaf94737c2b0a3544c",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "b8127d7e0e9e85ccff7314a6581a9561589c1ef0da407d3d401d108c47e1070a",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "61859eda415fcfcb04fe28de393d923ecbe93feebf5dc65d0c03d4bcd116ef05",
+      "approved_result": false
+    },
+    {
+      "year": 1979,
+      "edition_id": "brasileirao:1979",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1979",
+      "archived_sha256": "b3ff8fecf96d0b452f8452d3aaad068886c6c093683d26347db48c7ab6b7d0b2",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "fb19e1f1690506494945f0b8689ef3e2599781a49058ac344263e32ee6398a38",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "América-RJ",
+      "source_location": null,
+      "source_city": "Rio de Janeiro",
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "a4b2090aa370949c45f0f2104d40a169ec8fb8caef23d28b4d3e5e9e0428eeb0",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "América-RN",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "8395f7bc86dfda8bb2270f0af7215faa72652500c546334acb1c69c4dfe04608",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Desportiva",
+      "source_location": null,
+      "source_city": "Cariacica",
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "3e3d0cb6d9ff4dc248708536e73611a76d8b1cb2538c53a9374c09515f72662b",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Nacional",
+      "source_location": null,
+      "source_city": "Manaus",
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "58c50a2254f8b01d23c5c8a819f0e4260239a587384c49f29baa5aa4bc9cddb4",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "88946da16da00759fe129a06575366138323c2741510c4331fc7d5eb483386f7",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "00e6560dd747985192126d7cccf33779000a5321146e0ea1677139b0a53c27ad",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Remo",
+      "source_location": null,
+      "source_city": "Belém",
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "c7e0da9bb62d2e0f86c8581e61925a8322833e001f23f2d4a24d49a067c61f27",
+      "approved_result": false
+    },
+    {
+      "year": 1980,
+      "edition_id": "brasileirao:1980",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1980",
+      "archived_sha256": "d28296ea3fb92a25ff733c42f303193ba39d7c2913026d745617c89e25e8e503",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "798d5a71366972184805c67bb044fa0642cf9ee853b35b5c5222c8ea041e2969",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "América-RN",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "33a3abd3cb419c4e94625cf5b43ae6f4ebbc912768a37b146ad504e92085fb60",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "beb91adeec5206823128513f38587f87acd8ec51398dc85c97984bfafc30240e",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Desportiva",
+      "source_location": null,
+      "source_city": "Cariacica",
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "8caca59dd910208655582ab6d7b77b0a16dddf790ec7051b95b4694dd1a83016",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Nacional",
+      "source_location": null,
+      "source_city": "Manaus",
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "77ffbe4bbebe36664023d6596526ad24470fac2233d68eed01379f26a6f5a408",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "f915f758ee7c91baeb0394501c75109177357525cc1efc82ebab87c6ec958ee7",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": "Belém",
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "f7d3e4c93d2489759c8c18aa7204e66d5a41da15956ee1aeac1b7418083cb56c",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "f6426193e348eba07e43d99fb8bf73eae9db082e8d682bb7ecd2b8a9fcc6919b",
+      "approved_result": false
+    },
+    {
+      "year": 1981,
+      "edition_id": "brasileirao:1981",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1981",
+      "archived_sha256": "9aa91948dd475ddc6aa50e371837654368dcc1a2cc90af0bd9343e38ef3e1f75",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "aa5e803c3d46e39100054bace1059f25e41fa45935d611884bbe592986f694c9",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "ac7645c63e95a6f4f9fb73d566a136a5f1ff81a8df961f7a10db71f1d757597d",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "América-RN",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "bb188a02d35746e31dd08aa485e6836d8de918db2810bdbf49ecf4bdbf4f3313",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "CSA",
+      "source_location": null,
+      "source_city": "Maceió",
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "d1f2e04ceeac2e8ab15f7893638f6821863952960e4e5df3a1d17d226b8e6d8c",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Desportiva",
+      "source_location": null,
+      "source_city": "Cariacica",
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "60a589dee6fe2a71b129d0a3d0bbb19efab1d2c99ba50e40d2a75a61e52fe018",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "bc93de526ee06063151d03000e9f88b31ca7a4b150c75a2f3adb0170a69e6dd6",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Nacional",
+      "source_location": null,
+      "source_city": "Manaus",
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "37341fe2de06fc8ac6eb8d29b323526f7dfff9be7c49e8647efb482b0ad90fe4",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "ca50b8caf18d3eae01e408b40be77eba861103ee503e29ab8e24ea2e93ededcd",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": "Belém",
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "323e20f587e1b44ea2def60415f20228a65ceea9cfa84f787fdc6f190e3d9735",
+      "approved_result": false
+    },
+    {
+      "year": 1982,
+      "edition_id": "brasileirao:1982",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1982",
+      "archived_sha256": "c4903ed69afae20c1dbe162ffbc2a5f6a8658c23e10832c71c7febc5924fe688",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "a8d7a92d7150193ab5e0e8a539588f5d5a8554678231b948ab4c235f052b2b2b",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "América-RJ",
+      "source_location": null,
+      "source_city": "Rio de Janeiro",
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "c69a7c23283a8153cc8e421b997993018702485903bc14753ff9f3690ee8224b",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "América-RN",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "ccd045aca9434aad71d46e9ca940b0099f6421af144e14c8f8fce6e77f350fe9",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:botafogo_ribeirao",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Botafogo-SP",
+      "source_location": "Ribeirão Preto-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://botafogofutebolsa.com.br/wp-content/uploads/2021/05/RTA-219-2021-Botafogo-Futebol-Demonstra%C3%A7%C3%B5es_002.pdf#page=7"
+      ],
+      "source_row_sha256": "478a676674459930eb0fe9075e6ba73cd9a64549e27674b2b361dbdc4b105a8f",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "CSA",
+      "source_location": null,
+      "source_city": "Maceió",
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "92baaa516b012c5e309d94001a052f44d6662235914e525a2c8b646abeb08895",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "9d18a2297a53061e50764e18634fbee998d60e024ef672e223fbd97c9fb1d62b",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "c48ded28244e90ef90414ecf33a3f0c81f4cc37d75cac046da8c56f6020c462e",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": "Belém",
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "73bf17be169f496e0aca7725595013d0bafebcc55a039c31e3bb056642e03cd2",
+      "approved_result": false
+    },
+    {
+      "year": 1983,
+      "edition_id": "brasileirao:1983",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1983",
+      "archived_sha256": "1c838c8ecb5c752a0bfda9c745c168e551b751c9b4b26b81739a65f2e3440f57",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "1895f09e47190b76a24d320678aaa4208fc46fdc88260cf06fb5ef47fbdc2031",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "ABC",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "fae750dbc31fe7d0e62da257a42f386aaa4fe5987f4e3ba107b567d5daeba77a",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "América-RJ",
+      "source_location": null,
+      "source_city": "Rio de Janeiro",
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "7fb31dc547a2a52bb2f1b5f0502a804ff597f0bb92d18cd9d4ed5c7008321ba6",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:moto_club",
+      "catalog_id": "moto_club",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "Moto Clube",
+      "source_location": null,
+      "source_city": "São Luís",
+      "source_uf": "MA",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/moto-club-celebra-87-anos-de-historia"
+      ],
+      "source_row_sha256": "975efc5bbf9b89af91dfea33357a2b83dbba444cf998ac1ab4681b617c310034",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "Nacional-AM",
+      "source_location": null,
+      "source_city": "Manaus",
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "cc873b7bc20d559eb9450d0bac23e93902e30c7260d29742052db155987942a1",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "c4cd760f7115bf680bca93cd6c9dddc7e1c7157a2ed3d80b7eeef6d6fe85b9fc",
+      "approved_result": false
+    },
+    {
+      "year": 1984,
+      "edition_id": "brasileirao:1984",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1984",
+      "archived_sha256": "8b4b829c121d32dda102a1e9219cce0609b48898bdb8e32f61597875d5a80b4a",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "603a1546951d994b3146789ccb224984b3314eb38db8987e7fa8d60acf59d308",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:abc",
+      "catalog_id": "abc_rn",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "ABC",
+      "source_location": "Natal-RN",
+      "source_city": null,
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-campeonato-brasileiro-serie-b/a/maior-campeao-estadual-do-brasil-abc-completa-110-anos-de-historia"
+      ],
+      "source_row_sha256": "e7d956b45d9df7183dc7a2d85caf47272fabb56fe8d27adcf549b90dfbdb516d",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "8766f45073c7a5fa519381eca3711e9e34db0b2050e123174ca1a40389b2860f",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "127c5729a3bf240af8095d5e0ba6f0254ef33f13810e5d70fee5357f9268b558",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:desportiva_es",
+      "catalog_id": "desportiva_es",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Desportiva",
+      "source_location": "Cariacica-ES",
+      "source_city": null,
+      "source_uf": "ES",
+      "identity_anchors": [
+        "https://futebolcapixaba.com/time/a-desportiva-ferroviaria-v-r-d/"
+      ],
+      "source_row_sha256": "65ccf37ac85c220ac88c87b91b12096664352b2e15aff6624f44c00b52f9c1e5",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "e0c4df4bd494ec813b1bf3a9b5a1cd3406daa0875f1c7bef8bff6174f0e21323",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "f82bcfe0a405db18782a915989c97457d7a06d8135434ac63f37f4fca96cecf4",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "e3712026bfb4f4b590080d964c8373fdcfbbcc8f9874e7db0ab11d4e4bce00a2",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Ponte Preta",
+      "source_location": "Campinas-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "297c05b56ab5ae822fcacef0840e925fb94c1612b17c539c119cebaa098a2380",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "ef38ae2c8cce6d5eabfb185b88decf51145d6b5db67df7015ce95bc883e5d7b6",
+      "approved_result": false
+    },
+    {
+      "year": 1985,
+      "edition_id": "brasileirao:1985",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1985",
+      "archived_sha256": "e1b2a7005321bacf537b43276fda5b6e6ad2cd8795889083b7a0e878e0507f4b",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "02495e24339522730891e37eff5ce040a82201e86def5590f1869bbb31ccdd05",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "América-RJ",
+      "source_location": "Rio de Janeiro-RJ",
+      "source_city": null,
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "c5a5ad93b35ca24ce4e74d5a7f50674a50c3e6304da4bcbe587f17dd005e47b7",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:csa",
+      "catalog_id": "csa",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "CSA",
+      "source_location": "Maceió-AL",
+      "source_city": null,
+      "source_uf": "AL",
+      "identity_anchors": [
+        "https://www.futeboldealagoas.net/novo/clube/csa"
+      ],
+      "source_row_sha256": "de0cea47b602db23accba32ced65b339f8dc4c100def112d3ace6c8b8c97ffa4",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:nacional_am",
+      "catalog_id": "nacional_am",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Nacional",
+      "source_location": "Manaus-AM",
+      "source_city": null,
+      "source_uf": "AM",
+      "identity_anchors": [
+        "https://www.fafamazonas.com.br/site/clubes/nacional/"
+      ],
+      "source_row_sha256": "d91de26096d1b233148ecc298f489281dff7d4a3ae998e62c7e6e596acb14cd0",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Náutico",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "203c7fafe3ae8a471fb6c85dfc58e26c44b5a541c057e0559811c656bde62d59",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Paysandu",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "0c32ee8a46cb48cd290f361f05f2ee23ce96e8a6ed03ae062852f9a30f7eea9c",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Ponte Preta",
+      "source_location": "Campinas-SP",
+      "source_city": null,
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "f1f9747eb9054ebfaa7b2765ded27fa33a51e17759abc00a352257f8229a35b9",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Remo",
+      "source_location": "Belém-PA",
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "e3b091afe0a183915555a44bab20590470788e6ca02a45f7ecf566c49fa54ea5",
+      "approved_result": false
+    },
+    {
+      "year": 1986,
+      "edition_id": "brasileirao:1986",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1986",
+      "archived_sha256": "f0a96e5cd8fdb4653cd44a23e5385f1fd1b7db32e263667d0546de5f6143c364",
+      "source_label": "Santa Cruz",
+      "source_location": "Recife-PE",
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "69a5b8203ef386f23bd4824fe90f939d9c38d676106b191398889817bc87446a",
+      "approved_result": false
+    },
+    {
+      "year": 1988,
+      "edition_id": "brasileirao:1988",
+      "original_candidate": "historical:america_gb",
+      "catalog_id": "america_gb",
+      "evidence_id": "rsssf-a-1988",
+      "archived_sha256": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+      "source_label": "América",
+      "source_location": null,
+      "source_city": "RIO DE JANEIRO",
+      "source_uf": "RJ",
+      "identity_anchors": [
+        "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+      ],
+      "source_row_sha256": "81e122399a0091c38a4b788cffb38e88df1e7e848b9be2d05dbdd3e9001e6ac7",
+      "approved_result": false
+    },
+    {
+      "year": 1988,
+      "edition_id": "brasileirao:1988",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1988",
+      "archived_sha256": "33a66e450bc518f2ea62675769a1fbfb9025cd07b98c90b5bd7ae1ca5dd1e34e",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": "RECIFE",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "51d99aa435bdfe06bbb5eb1b61c13720b554cf27b3b5f390028300b5c4b21282",
+      "approved_result": false
+    },
+    {
+      "year": 1989,
+      "edition_id": "brasileirao:1989",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1989",
+      "archived_sha256": "f89e01968e32a3283fce533af630aa9104e5e8c24ea503be74bb9174bc1cbfb8",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "RECIFE",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "a122fa61e662f537254a1ca4290ae34906c948fa8515b001528b744bc5a45883",
+      "approved_result": false
+    },
+    {
+      "year": 1990,
+      "edition_id": "brasileirao:1990",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1990",
+      "archived_sha256": "796407bd3df7efed70d5d14b78d8e33584cb39d7bcb7717248c3b3775436400a",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "e2fc244bcfc7dff06dbc901a484492eccdc7e03fd9c0a7768f2074515fb4797a",
+      "approved_result": false
+    },
+    {
+      "year": 1991,
+      "edition_id": "brasileirao:1991",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1991",
+      "archived_sha256": "465857ec058d76302c8dc2f2fdb550e5db094abc732b7f9a60fd9cdfb9bc66b2",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "971fa8288f2e7a0631b79d9dbeb1a314e05e830745764fd093d60598479778d0",
+      "approved_result": false
+    },
+    {
+      "year": 1992,
+      "edition_id": "brasileirao:1992",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1992",
+      "archived_sha256": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "574b7ee376825da98f722d9a34fc44c6bf019ac0738d84d8cc768b1c2e9811fb",
+      "approved_result": false
+    },
+    {
+      "year": 1992,
+      "edition_id": "brasileirao:1992",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1992",
+      "archived_sha256": "77143ae2eddf356c6527c4032adc7ea26e6e89034c33aeefe0e0c117a9a95fee",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "1d8b5a0a303552a5948197beeb03696bda9d4b92c760331b2f2e67e1a1198ca8",
+      "approved_result": false
+    },
+    {
+      "year": 1993,
+      "edition_id": "brasileirao:1993",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1993",
+      "archived_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "d4bacaa358ec4087f67273b04a55b178a01341f701d0b45f92fa766ea173871e",
+      "approved_result": false
+    },
+    {
+      "year": 1993,
+      "edition_id": "brasileirao:1993",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1993",
+      "archived_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "36e84afcc2b17dba05587d3c7f48142ed999e4de9876f9f1627f1e82fc9b2514",
+      "approved_result": false
+    },
+    {
+      "year": 1993,
+      "edition_id": "brasileirao:1993",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1993",
+      "archived_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "source_label": "Remo",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "3af354f3909658ff8b14d6c35e29a8b9f0cd07c8b437944dc8ef81b929b24027",
+      "approved_result": false
+    },
+    {
+      "year": 1993,
+      "edition_id": "brasileirao:1993",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-1993",
+      "archived_sha256": "9b286025828dda798b9603653f332106cf47a6ff60c4ebfbf6b79387120f1d06",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "b65109aa8814022e49e1e33e827af53984d4f91d2efe5bb3176abbb8fb2905eb",
+      "approved_result": false
+    },
+    {
+      "year": 1994,
+      "edition_id": "brasileirao:1994",
+      "original_candidate": "historical:nautico",
+      "catalog_id": "nautico",
+      "evidence_id": "rsssf-a-1994",
+      "archived_sha256": "86042ac326f434d38f5ad97cf90286ce3f4aad139596e519ae73009ed38f3723",
+      "source_label": "Náutico",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.nautico-pe.com.br/index.php/downloadArquivoNoticia2/4261/NOVO_ESTATUTO_versao_final.pdf#page=1"
+      ],
+      "source_row_sha256": "bc5172dc540c2685373c0cc9569f1a47e969ec8616a9731ee0a2d54acccb941c",
+      "approved_result": false
+    },
+    {
+      "year": 1994,
+      "edition_id": "brasileirao:1994",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-1994",
+      "archived_sha256": "86042ac326f434d38f5ad97cf90286ce3f4aad139596e519ae73009ed38f3723",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "7892a557e6ebf79d808afde1d38a5a2c8d37d265c9282abf4958d26fdf370b40",
+      "approved_result": false
+    },
+    {
+      "year": 1994,
+      "edition_id": "brasileirao:1994",
+      "original_candidate": "historical:remo",
+      "catalog_id": "remo",
+      "evidence_id": "rsssf-a-1994",
+      "archived_sha256": "86042ac326f434d38f5ad97cf90286ce3f4aad139596e519ae73009ed38f3723",
+      "source_label": "Remo",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.clubedoremo.com.br/estatuto-do-clube-do-remo.pdf#page=5"
+      ],
+      "source_row_sha256": "acf754492b7cef5c4242b413625a5bfc67471208ec7c821f5c2f3161423de959",
+      "approved_result": false
+    },
+    {
+      "year": 1997,
+      "edition_id": "brasileirao:1997",
+      "original_candidate": "historical:america_rn",
+      "catalog_id": "america_rn",
+      "evidence_id": "rsssf-a-1997",
+      "archived_sha256": "889fa65d3ca0741d74f08858b671c077feb82f3c1a5419d6af86442b1f176ece",
+      "source_label": "América/RN",
+      "source_location": null,
+      "source_city": "Natal",
+      "source_uf": "RN",
+      "identity_anchors": [
+        "https://www.cbf.com.br/a-cbf/noticias/detalhes/arbitragem/cbf-parabeniza-fnf-pelos-107-anos-de-fundacao"
+      ],
+      "source_row_sha256": "0a0f344152a93e30fa00675623352c0e97611ea45859acf3af4dbc3bfdcbab04",
+      "approved_result": false
+    },
+    {
+      "year": 1999,
+      "edition_id": "brasileirao:1999",
+      "original_candidate": "historical:botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-1999",
+      "archived_sha256": "f715fd77cdcfc6a15b875f6ebab4ecd766f3e6b99d9632efb08d895ff75bb476",
+      "source_label": "Botafogo/SP",
+      "source_location": null,
+      "source_city": null,
+      "source_uf": null,
+      "identity_anchors": [
+        "https://botafogofutebolsa.com.br/ratinho/",
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "cb4689560fbfbfe72567ae2badab1786861711f13badeb7fbf77aea668a94138",
+      "approved_result": false
+    },
+    {
+      "year": 2001,
+      "edition_id": "brasileirao:2001",
+      "original_candidate": "historical:botafogo_sp",
+      "catalog_id": "botafogo_sp",
+      "evidence_id": "rsssf-a-2001",
+      "archived_sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+      "source_label": "Botafogo-SP",
+      "source_location": null,
+      "source_city": "Ribeirão Preto",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-b/botafogo-sp-completa-106-anos-de-historia"
+      ],
+      "source_row_sha256": "83a13162860a568cf9b8b6c1c9858a1eec06734bc780471153e22c473ffc66b9",
+      "approved_result": false
+    },
+    {
+      "year": 2001,
+      "edition_id": "brasileirao:2001",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-2001",
+      "archived_sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "20061360f55bedd4b33f5b389ac81b768f23d5f6c7615902e99d3ac77657e1f9",
+      "approved_result": false
+    },
+    {
+      "year": 2001,
+      "edition_id": "brasileirao:2001",
+      "original_candidate": "historical:santa_cruz",
+      "catalog_id": "santa_cruz",
+      "evidence_id": "rsssf-a-2001",
+      "archived_sha256": "dc5ba46cc9b5f3133603d50f9d1d1bb16ddac5e74bb68f7be0d87c88f38b2be7",
+      "source_label": "Santa Cruz",
+      "source_location": null,
+      "source_city": "Recife",
+      "source_uf": "PE",
+      "identity_anchors": [
+        "https://www.santacruzpe.com.br/o-santa/historia"
+      ],
+      "source_row_sha256": "1ea8cc0a83177c3a9ea3459b42ae481e15b58354a36c9f63e742bf96b6d99f01",
+      "approved_result": false
+    },
+    {
+      "year": 2002,
+      "edition_id": "brasileirao:2002",
+      "original_candidate": "historical:paysandu",
+      "catalog_id": "paysandu",
+      "evidence_id": "rsssf-a-2002",
+      "archived_sha256": "3d320024f1f90e508a5e235584e90dac5cc2a3daf872e46da36df58bebfa1a63",
+      "source_label": "Paysandu",
+      "source_location": null,
+      "source_city": "Belém",
+      "source_uf": "PA",
+      "identity_anchors": [
+        "https://www.paysandu.com.br/pdf/estatuto_paysandu_2016_ok.pdf#page=4"
+      ],
+      "source_row_sha256": "58369904a91e4178a1b5a1085fd8b406177e34bf5c9e0edd3cd97cc6d5ec3527",
+      "approved_result": false
+    },
+    {
+      "year": 2002,
+      "edition_id": "brasileirao:2002",
+      "original_candidate": "historical:ponte_preta",
+      "catalog_id": "ponte_preta",
+      "evidence_id": "rsssf-a-2002",
+      "archived_sha256": "3d320024f1f90e508a5e235584e90dac5cc2a3daf872e46da36df58bebfa1a63",
+      "source_label": "Ponte Preta",
+      "source_location": null,
+      "source_city": "Campinas",
+      "source_uf": "SP",
+      "identity_anchors": [
+        "https://pontepreta.com.br/nossa-historia/"
+      ],
+      "source_row_sha256": "6e336a36bd044991181a23b74e1fdb49cc49642e7f6cd9c020e77824db47be40",
+      "approved_result": false
+    }
+  ]
+}
