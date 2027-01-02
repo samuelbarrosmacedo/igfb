@@ -2188,6 +2188,34 @@
         "ffp-pi-2026-rec",
         "ffp-pi-2026-final"
       ]
+    },
+    {
+      "id": "maranhao_ac",
+      "name": "Maranhão",
+      "official_name": "Maranhão Atlético Clube",
+      "abbreviation": null,
+      "state": "MA",
+      "city": "São Luís",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "cbf-ma-identidade",
+        "fmf-ma-2025-rec"
+      ]
+    },
+    {
+      "id": "iape_ma",
+      "name": "IAPE",
+      "official_name": "Instituto de Administração de Projetos Educacionais Futebol Clube",
+      "abbreviation": null,
+      "state": "MA",
+      "city": "São Luís",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade"
+      ]
     }
   ],
   "competitions": [
@@ -2746,6 +2774,25 @@
         "ffp-pi-2024-final",
         "ffp-pi-2025-premiacao",
         "ffp-pi-2026-rec"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "maranhense",
+      "name": "Campeonato Maranhense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "MA",
+      "organizer": "Federação Maranhense de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "fmf-ma-historia",
+        "fmf-ma-2025-rec",
+        "fmf-ma-2026-agenda"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -3706,6 +3753,63 @@
         "ge-pi-2026-agenda"
       ],
       "updated_at": "2027-01-02T07:03:00Z"
+    },
+    {
+      "id": "maranhense:2024",
+      "competition_id": "maranhense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmf-ma-historia",
+        "sampaio-ma-2024-final",
+        "cbf-ma-identidade",
+        "imparcial-ma-2024-ida",
+        "jp-ma-2024-ida",
+        "ge-ma-2024-volta-agenda",
+        "ge-ma-2024-volta",
+        "tjd-ma-2024-032",
+        "ge-ma-2024-stjd",
+        "rsssf-ma-2024"
+      ],
+      "updated_at": "2027-01-02T07:33:00Z"
+    },
+    {
+      "id": "maranhense:2025",
+      "competition_id": "maranhense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmf-ma-2025-rec",
+        "fmf-ma-2025-campeao",
+        "ge-ma-2025-ida-agenda",
+        "ge-ma-2025-volta-agenda",
+        "maesportes-ma-2025-arbitragem",
+        "imirante-ma-2025-final",
+        "fi-ma-2025-final"
+      ],
+      "updated_at": "2027-01-02T07:33:00Z"
+    },
+    {
+      "id": "maranhense:2026",
+      "competition_id": "maranhense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fmf-ma-2026-agenda",
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade",
+        "imirante-ma-2026-ida"
+      ],
+      "updated_at": "2027-01-02T07:33:00Z"
     }
   ],
   "sources": [
@@ -6220,6 +6324,153 @@
       "url": "https://ffp-pi.com.br/assets/uploads/170983592295.pdf?v=17306020174#page=2",
       "publisher": "FFP",
       "note": "Boletim 001/2024, nomes oficiais Parnahyba, Fluminense e Piauí.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmf-ma-historia",
+      "url": "https://futebolmaranhense.com.br/conteudo/2/11",
+      "publisher": "FMF",
+      "note": "Histórico federativo inclui Sampaio campeão de 2024.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "sampaio-ma-2024-final",
+      "url": "https://www.sampaiocorreafc.com.br/37-vezes/",
+      "publisher": "Sampaio Corrêa FC",
+      "note": "Confirma duas vitórias por 1–0, título em 15/06.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-ma-identidade",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/competicoes-campeonato-brasileiro-serie-d/maranhao-completa-92-anos-de-historia",
+      "publisher": "CBF",
+      "note": "Maranhão Atlético Clube, São Luís, vice estadual 2024.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "imparcial-ma-2024-ida",
+      "url": "https://oimparcial.com.br/noticias/2024/05/samara-recomeca-a-decisao-do-estadual/",
+      "publisher": "O Imparcial",
+      "note": "Novo confronto em 29/05, 19h30, Castelão; 3–3 anterior anulado. Data do jogo anulado divergente, não afirmada.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "jp-ma-2024-ida",
+      "url": "https://jornalpequeno.com.br/2024/05/29/sampaio-vence-o-mac-e-fica-a-um-empate-do-titulo-estadual/",
+      "publisher": "Jornal Pequeno",
+      "note": "Sampaio 1–0 Maranhão, 29/05.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ma-2024-volta-agenda",
+      "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/noticia/2024/06/15/maranhao-x-sampaio-onde-assistir-horario-e-provaveis-escalacoes.ghtml",
+      "publisher": "ge",
+      "note": "15/06, 15h45, Castelão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ma-2024-volta",
+      "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/jogo/15-06-2024/maranhao-sampaio-correia.ghtml",
+      "publisher": "ge",
+      "note": "Maranhão 0–1 Sampaio, agregado válido 0–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "tjd-ma-2024-032",
+      "url": "https://www.tjdma.com.br/assets/uploads/171285399751.pdf",
+      "publisher": "TJD-MA",
+      "note": "Acórdão estadual do processo 032/2024, recurso inicialmente improvido; não é julgamento posterior STJD.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ma-2024-stjd",
+      "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/noticia/2024/05/09/stjd-mantem-punicao-contra-o-tuntum-por-causa-de-escalacao-irregular.ghtml",
+      "publisher": "ge",
+      "note": "STJD manteve perda de seis pontos na primeira fase em maio.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "rsssf-ma-2024",
+      "url": "https://rsssfbrasil.com/tablesfq/ma2024.htm",
+      "publisher": "RSSSF Brasil",
+      "note": "Arquivo distingue final 3–3 anulada e duas partidas válidas.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmf-ma-2025-rec",
+      "url": "https://www.futebolmaranhense.com.br/assets/uploads/175039900371.pdf",
+      "publisher": "FMF",
+      "note": "REC definitivo Série A 2025, participantes e critérios final.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmf-ma-2025-campeao",
+      "url": "https://futebolmaranhense.com.br/noticias/v/84",
+      "publisher": "FMF",
+      "note": "Comunicado da temporada 2026 confirma Maranhão campeão 2025.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ma-2025-ida-agenda",
+      "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/noticia/2025/05/14/imperatriz-x-maranhao-onde-assistir-ao-vivo-horario-e-provaveis-escalacoes.ghtml",
+      "publisher": "ge",
+      "note": "14/05, 20h15, Frei Epifânio, Imperatriz.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ma-2025-volta-agenda",
+      "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/noticia/2025/05/17/maranhao-x-imperatriz-onde-acompanhar-ao-vivo-horario-e-provaveis-escalacoes.ghtml",
+      "publisher": "ge",
+      "note": "17/05, 15h30, Castelão, atualização no dia do jogo.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "maesportes-ma-2025-arbitragem",
+      "url": "https://www.maranhaoesportes.com/maranhense-2025-confira-a-arbitragem-do-jogo-maranhao-x-imperatriz/",
+      "publisher": "Maranhão Esportes",
+      "note": "Escala confirma volta às 15h30, não 16h da agenda inicial.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "imirante-ma-2025-final",
+      "url": "https://imirante.com/esporte/sao-luis/2025/05/17/com-o-brilho-de-ryan-mac-se-impoe-e-vence-campeonato-maranhense",
+      "publisher": "Imirante",
+      "note": "Campeão Maranhão, vice Imperatriz, ida 0–0 e volta 2–0.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-ma-2025-final",
+      "url": "https://www.futebolinterior.com.br/maranhao-imperatriz-maranhense/",
+      "publisher": "Futebol Interior",
+      "note": "Confirma placares e campeão 2025.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmf-ma-2026-agenda",
+      "url": "https://www.futebolmaranhense.com.br/noticias/v/124",
+      "publisher": "FMF",
+      "note": "22/02 e 01/03, ambos 16h, Castelão e Nhozinho Santos.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fmf-ma-2026-final",
+      "url": "https://www.futebolmaranhense.com.br/noticias/view.php?id=128",
+      "publisher": "FMF",
+      "note": "Nome IAPE, campeão 2026, 0–0 ida e 1–0 volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "cbf-ma-iape-identidade",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/feminino-a2/campeonatos-estaduais-de-2026-ja-tem-13-campeoes-definidos",
+      "publisher": "CBF",
+      "note": "IAPE de São Luís, primeiro título estadual 2026.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "imirante-ma-2026-ida",
+      "url": "https://imirante.com/esporte/sao-luis/2026/02/22/mac-e-iape-empatam-sem-gols-na-primeira-final-do-maranhense-2026",
+      "publisher": "Imirante",
+      "note": "Maranhão 0–0 IAPE 22/02 no Castelão.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -12526,6 +12777,360 @@
       "away_score": 0,
       "played_at": "2026-03-21T17:00:00-03:00",
       "revision_note": "Placar de campo; horário programado local: Lindolfo Monteiro, Teresina. Sem pontos IGFB."
+    },
+    {
+      "id": "maranhense:2024:standing:sampaio_correa_ma",
+      "edition_id": "maranhense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-historia",
+        "sampaio-ma-2024-final",
+        "cbf-ma-identidade",
+        "imparcial-ma-2024-ida",
+        "jp-ma-2024-ida",
+        "ge-ma-2024-volta-agenda",
+        "ge-ma-2024-volta",
+        "tjd-ma-2024-032",
+        "ge-ma-2024-stjd",
+        "rsssf-ma-2024"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "sampaio_correa_ma"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. O 3–3 anterior foi anulado após decisão STJD; final disputada novamente. Acórdão STJD original não localizado."
+    },
+    {
+      "id": "maranhense:2024:standing:maranhao_ac",
+      "edition_id": "maranhense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-historia",
+        "sampaio-ma-2024-final",
+        "cbf-ma-identidade",
+        "imparcial-ma-2024-ida",
+        "jp-ma-2024-ida",
+        "ge-ma-2024-volta-agenda",
+        "ge-ma-2024-volta",
+        "tjd-ma-2024-032",
+        "ge-ma-2024-stjd",
+        "rsssf-ma-2024"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "maranhao_ac"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. O 3–3 anterior foi anulado após decisão STJD; final disputada novamente. Acórdão STJD original não localizado."
+    },
+    {
+      "id": "maranhense:2024:match:final-1",
+      "edition_id": "maranhense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-historia",
+        "sampaio-ma-2024-final",
+        "cbf-ma-identidade",
+        "imparcial-ma-2024-ida",
+        "jp-ma-2024-ida",
+        "ge-ma-2024-volta-agenda",
+        "ge-ma-2024-volta",
+        "tjd-ma-2024-032",
+        "ge-ma-2024-stjd",
+        "rsssf-ma-2024"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "sampaio_correa_ma",
+        "maranhao_ac"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2024-05-29T19:30:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Castelão, São Luís. Sem pontos IGFB."
+    },
+    {
+      "id": "maranhense:2024:match:final-2",
+      "edition_id": "maranhense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-historia",
+        "sampaio-ma-2024-final",
+        "cbf-ma-identidade",
+        "imparcial-ma-2024-ida",
+        "jp-ma-2024-ida",
+        "ge-ma-2024-volta-agenda",
+        "ge-ma-2024-volta",
+        "tjd-ma-2024-032",
+        "ge-ma-2024-stjd",
+        "rsssf-ma-2024"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "maranhao_ac",
+        "sampaio_correa_ma"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-06-15T15:45:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Castelão, São Luís. Sem pontos IGFB."
+    },
+    {
+      "id": "maranhense:2025:standing:maranhao_ac",
+      "edition_id": "maranhense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2025-rec",
+        "fmf-ma-2025-campeao",
+        "ge-ma-2025-ida-agenda",
+        "ge-ma-2025-volta-agenda",
+        "maesportes-ma-2025-arbitragem",
+        "imirante-ma-2025-final",
+        "fi-ma-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "maranhao_ac"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Totais históricos de títulos divergentes não afirmados."
+    },
+    {
+      "id": "maranhense:2025:standing:imperatriz_ma",
+      "edition_id": "maranhense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2025-rec",
+        "fmf-ma-2025-campeao",
+        "ge-ma-2025-ida-agenda",
+        "ge-ma-2025-volta-agenda",
+        "maesportes-ma-2025-arbitragem",
+        "imirante-ma-2025-final",
+        "fi-ma-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "imperatriz_ma"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Totais históricos de títulos divergentes não afirmados."
+    },
+    {
+      "id": "maranhense:2025:match:final-1",
+      "edition_id": "maranhense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2025-rec",
+        "fmf-ma-2025-campeao",
+        "ge-ma-2025-ida-agenda",
+        "ge-ma-2025-volta-agenda",
+        "maesportes-ma-2025-arbitragem",
+        "imirante-ma-2025-final",
+        "fi-ma-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "imperatriz_ma",
+        "maranhao_ac"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2025-05-14T20:15:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Frei Epifânio, Imperatriz. Sem pontos IGFB."
+    },
+    {
+      "id": "maranhense:2025:match:final-2",
+      "edition_id": "maranhense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2025-rec",
+        "fmf-ma-2025-campeao",
+        "ge-ma-2025-ida-agenda",
+        "ge-ma-2025-volta-agenda",
+        "maesportes-ma-2025-arbitragem",
+        "imirante-ma-2025-final",
+        "fi-ma-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "maranhao_ac",
+        "imperatriz_ma"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 0,
+      "played_at": "2025-05-17T15:30:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Castelão, São Luís. Sem pontos IGFB. Horário atualizado para 15h30, agenda inicial 16h."
+    },
+    {
+      "id": "maranhense:2026:standing:iape_ma",
+      "edition_id": "maranhense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2026-agenda",
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade",
+        "imirante-ma-2026-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "iape_ma"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Totais históricos de títulos divergentes não afirmados."
+    },
+    {
+      "id": "maranhense:2026:standing:maranhao_ac",
+      "edition_id": "maranhense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2026-agenda",
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade",
+        "imirante-ma-2026-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "maranhao_ac"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo confirmado; consulta editorial, sem pontos IGFB. Totais históricos de títulos divergentes não afirmados."
+    },
+    {
+      "id": "maranhense:2026:match:final-1",
+      "edition_id": "maranhense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2026-agenda",
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade",
+        "imirante-ma-2026-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "maranhao_ac",
+        "iape_ma"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-02-22T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Castelão, São Luís. Sem pontos IGFB."
+    },
+    {
+      "id": "maranhense:2026:match:final-2",
+      "edition_id": "maranhense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "fmf-ma-2026-agenda",
+        "fmf-ma-2026-final",
+        "cbf-ma-iape-identidade",
+        "imirante-ma-2026-ida"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T07:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "iape_ma",
+        "maranhao_ac"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 0,
+      "played_at": "2026-03-01T16:00:00-03:00",
+      "revision_note": "Placar de campo; horário programado local: Nhozinho Santos, São Luís. Sem pontos IGFB."
     }
   ]
 }
