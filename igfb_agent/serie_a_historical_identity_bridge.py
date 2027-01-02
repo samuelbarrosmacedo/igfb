@@ -9,6 +9,12 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    "nautico": ("Recife", "PE", (1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1989, 1990),
+                {"nautico", "historical:nautico"}, {"Náutico"}),
+    "paysandu": ("Belém", "PA", (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1985, 1986, 2002),
+                 {"paysandu", "historical:paysandu"}, {"Paysandu"}),
+    "santa_cruz": ("Recife", "PE", (1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1981, 1984, 1985, 1986, 1988, 2001),
+                   {"santa_cruz", "historical:santa_cruz"}, {"Santa Cruz"}),
     "abc_rn": ("Natal", "RN", (1972, 1976, 1977, 1978, 1979, 1984, 1985),
                {"abc_rn", "historical:abc"}, {"ABC"}),
     "moto_club": ("São Luís", "MA", (1973, 1975, 1978, 1979, 1982, 1983, 1984),
@@ -19,7 +25,11 @@ GROUPS = {
 }
 EXPECTED = {(year, alias): cid for cid, (_, _, years, aliases, _) in GROUPS.items()
             for year in years for alias in aliases}
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-20.json"
+PREVIOUS_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-20.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
+
+def _candidate(detail):
+    return detail.get("club_id_candidate") or detail.get("proposed_identity_id")
 
 
 def _digest(value):
@@ -56,8 +66,8 @@ def build_bridge(reports, catalog, inventory, root):
             raise ValueError("Lote histórico deixou de ser candidato")
         rows = report["rows"]
         detailed = report.get("proposals", [r for r in rows if r.get("club_id_candidate")])
-        selected = [r for r in detailed if (r.get("year"),r.get("club_id_candidate")) in EXPECTED]
-        details = {(r["year"],r["club_id_candidate"]): r for r in selected}
+        selected = [r for r in detailed if (r.get("year"),_candidate(r)) in EXPECTED]
+        details = {(r["year"],_candidate(r)): r for r in selected}
         if len(details) != len(selected):
             raise ValueError("Detalhe duplicado")
         row_count += len(rows)
@@ -93,10 +103,14 @@ def build_bridge(reports, catalog, inventory, root):
                     or detail.get("secondary_identity_source_url") != "https://botafogofutebolsa.com.br/ratinho/"):
                     raise ValueError("Testemunho específico de 1999 divergente")
             elif source_uf != uf or not (
-                    location == f"{city}-{uf}" or source_city == city):
+                    location in (city, f"{city}-{uf}") or (isinstance(source_city, str) and source_city.casefold() == city.casefold())):
                 raise ValueError("Local histórico divergente")
             if target == "botafogo_sp" and year == 2001 and detail.get("played_witness") != "Botafogo-SP    2-2  São Paulo":
                 raise ValueError("Testemunho específico de 2001 divergente")
+            if (target, year) == ("santa_cruz", 2001) and detail.get("played_witness") != "Santos         1-1  Santa Cruz":
+                raise ValueError("Testemunho específico de Santa Cruz em 2001 divergente")
+            if (target, year) == ("paysandu", 2002) and detail.get("played_witness") != "São Paulo      4-2  Paysandu":
+                raise ValueError("Testemunho específico de Paysandu em 2002 divergente")
             original(detail, year)
             for p in detail.get("identity_precedents", []):
                 py = int(p["edition_id"].split(":")[-1])
@@ -134,6 +148,10 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
+    previous = json.loads((Path(root)/PREVIOUS_RECEIPT).read_text())
+    old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
+    if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
+        raise ValueError("Ponte anterior alterada")
     return report
 
 

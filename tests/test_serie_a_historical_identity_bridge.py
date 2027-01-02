@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,20,497,13))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,64,453,22))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -72,4 +72,36 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         reports=deepcopy(self.reports)
         reports[0]["approved_results"]=1
         with self.assertRaisesRegex(ValueError,"deixou de ser candidato"):
+            self.make(reports=reports)
+
+    def test_new_scope_requires_city_and_keeps_incomplete_rows_out(self):
+        report = verify_receipt()
+        keys = {(r["catalog_id"], r["year"]) for r in report["links"]}
+        self.assertNotIn(("santa_cruz",1978),keys)
+        self.assertNotIn(("paysandu",1995),keys)
+        self.assertNotIn(("nautico",1991),keys)
+        self.assertIn(("nautico",1989),keys)
+        self.assertIn(("santa_cruz",1988),keys)
+        self.assertIn(("paysandu",2002),keys)
+
+    def test_new_homonym_rejected(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="paysandu")
+        row["source_location"]="Recife-PE"
+        with self.assertRaisesRegex(ValueError,"Local histórico"):
+            self.make(reports=reports)
+
+    def test_late_schema_identity_witness(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[4]["proposals"]
+                 if r.get("proposed_identity_id")=="historical:nautico" and r["year"]==1989)
+        row["source_city"]="Olinda"
+        with self.assertRaisesRegex(ValueError,"Local histórico"):
+            self.make(reports=reports)
+
+    def test_late_played_witness_preserved(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[7]["proposals"] if r.get("club_id_candidate")=="historical:paysandu")
+        row["played_witness"]="São Paulo 4-2 Paysandu"
+        with self.assertRaisesRegex(ValueError,"Testemunho específico de Paysandu"):
             self.make(reports=reports)
