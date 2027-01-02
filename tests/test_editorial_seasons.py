@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 136)
+        self.assertEqual(len(index), 139)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]
@@ -74,6 +74,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("AL", "CRB", "ASA", "www.futeboldealagoas.net"),
             "amazonense": ("AM", "Nacional-AM", "Amazonas SAF", "fafamazonas.com.br"),
             "candangao": ("DF", "Gama", "Sobradinho", "www.ffdf.com.br"),
+            "mato_grossense": ("MT", "Mixto", "Luverdense", "www.fmfmt.com.br"),
         }
         self.assertEqual(set(states), {"carioca","paulista","mineiro","gaucho","paraense", *expected})
         self.assertEqual(states["paraense"]["state"], "PA")
@@ -102,6 +103,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": (("crb", "asa"), "futeboldealagoas.net"),
             "amazonense": (("amazonas_saf", "nacional_am"), "www.fafamazonas.com.br"),
             "candangao": (("gama_df", "capital_df"), "www.ffdf.com.br"),
+            "mato_grossense": (("primavera_mt", "cuiaba"), "www.fmfmt.com.br"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
         for cid, (expected, domain) in state_finals.items():
@@ -127,6 +129,7 @@ class EditorialSeasonsTests(TestCase):
             "alagoano": ("crb", "asa"),
             "amazonense": ("manaus", "amazonas_saf"),
             "candangao": ("ceilandia_df", "capital_df"),
+            "mato_grossense": ("cuiaba", "uniao_rondonopolis"),
         }
         editions = {(e["competition"], e["year"]): e for e in build_editorial_cups()}
         for cid, clubs in expected.items():
