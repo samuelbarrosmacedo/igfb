@@ -35,3 +35,9 @@ O [recibo de vínculos](serie-a-historical-identity-bridge-20.json) registra 7 o
 Os 1.097 registros e 517 propostas originais não mudam; 20 vínculos de identidade têm cruzamento reproduzível e 497 ainda precisam dessa etapa. A verificação rejeita colisões em todas as 1.097 chaves de edição, homônimos, originais divergentes e testemunhos ausentes. Nada é homologado como resultado pontuável. O critério de elegibilidade continua separado (incluindo o tratamento de casos especiais) e 1987/2000 ficam fora do recorte. A integração à matriz é documental, não ao cadastro ou exportação pública.
 
 Reprodução: `python -m unittest discover -s tests -p test_serie_a_historical_identity_bridge.py -v`.
+
+## Ampliação para 64 vínculos — 02/01/2027
+
+O [segundo recibo](serie-a-historical-identity-bridge-64.json) mantém os 20 vínculos anteriores exatamente iguais e acrescenta 44 ocorrências: Náutico (17), Paysandu (13) e Santa Cruz (14). Os três IDs já existem no catálogo, com Recife/PE, Belém/PA e Recife/PE, respectivamente. A ponte exige a mesma cidade e UF literais do registro arquivado, o nome de jogo e a âncora institucional ou precedente documentado no lote de origem. Foi necessário tratar o campo `proposed_identity_id` dos relatórios de 1988–1990, sem modificar a fonte. Os testemunhos de jogo de Santa Cruz em 2001 e Paysandu em 2002 são conferidos literalmente. Foram rechecados 22 membros de arquivo, com 1.097 chaves anuais sem colisão. Permanecem 453 propostas por cruzar; as 517 originais são preservadas.
+
+Não se estende esta regra a ocorrências sem cidade/UF: Santa Cruz 1977/1978/1993, Náutico 1991–1994 e Paysandu 1992–1995 ficam retidos nesta ponte para validação específica. Isso não equivale a negar sua participação; a documentação precisa ser avaliada ocorrência a ocorrência. Nenhum resultado, elegibilidade, pontuação ou ranking aprovado.
