@@ -2509,6 +2509,50 @@
         "fpfpe-pernambucano-2026-final"
       ],
       "updated_at": "2027-01-02T00:34:00Z"
+    },
+    {
+      "id": "gaucho:2024",
+      "competition_id": "gaucho",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fgf-gaucho-2024-tabela",
+        "fgf-gaucho-2024-titulo"
+      ],
+      "updated_at": "2027-01-02T01:05:00Z"
+    },
+    {
+      "id": "baiano:2024",
+      "competition_id": "baiano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fbf-baiano-2024-tabela",
+        "fbf-baiano-2024-titulo"
+      ],
+      "updated_at": "2027-01-02T01:05:00Z"
+    },
+    {
+      "id": "paraense:2024",
+      "competition_id": "paraense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "fpfpa-paraense-2024-ida",
+        "fpfpa-paraense-2024-titulo",
+        "fpfpa-paraense-2024-acordao",
+        "doepa-paraense-2024-volta"
+      ],
+      "updated_at": "2027-01-02T01:05:00Z"
     }
   ],
   "sources": [
@@ -3721,6 +3765,62 @@
       "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=12134",
       "publisher": "FPF-PE",
       "note": "Volta 08/03, Náutico 0–3 Sport, Sport campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgf-gaucho-2024-tabela",
+      "url": "https://fgf.com.br/competicoes/?ano=2024&categoria=profissional&competicao=23",
+      "publisher": "FGF",
+      "note": "Tabela oficial: 30/03 e 06/04 às 16h30, placares 0–0 e 3–1, Grêmio campeão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fgf-gaucho-2024-titulo",
+      "url": "https://fgf.com.br/noticia/gremio-vence-o-juventude-de-virada-e-conquista-o-hepta-do-gauchao-ipiranga-2024",
+      "publisher": "FGF",
+      "note": "Confirma título e placar da volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fbf-baiano-2024-tabela",
+      "url": "https://fbf.org.br/competicoes/1/2024/377",
+      "publisher": "FBF",
+      "note": "Classificação da final e datas/horários 31/03 e 07/04, 16h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fbf-baiano-2024-titulo",
+      "url": "https://fbf.org.br/noticias/detalhe/11681",
+      "publisher": "FBF",
+      "note": "Confirma Vitória campeão, 3–2 na ida e 1–1 na volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpa-paraense-2024-ida",
+      "url": "https://www.fpfpara.com.br/files/sumulas/REMO%20X%20PAYSANDU%20-%2007-04.pdf#page=1",
+      "publisher": "FPF-PA",
+      "note": "Súmula jogo 61: Remo 0–2 Paysandu, 07/04 às 17h.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpa-paraense-2024-titulo",
+      "url": "https://www.fpfpara.com.br/noticia/3299",
+      "publisher": "FPF-PA",
+      "note": "Federação confirma Paysandu campeão, 1–1 na volta em 14/04, agregado 3–1.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fpfpa-paraense-2024-acordao",
+      "url": "https://www.fpfpara.com.br/images/blog/ac%C3%B3rd%C3%A3o%20029.2024.pdf#page=4",
+      "publisher": "FPF-PA",
+      "note": "Decisão reproduzida: deferimento da medida que preservou placar de campo e disputa da volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "doepa-paraense-2024-volta",
+      "url": "https://ioepa.com.br/pages/2024/2024.04.16.DOE.pdf#page=94",
+      "publisher": "Diário Oficial do Pará",
+      "note": "DOE PA nº 35.784, p. 94: autorização de uso ao Paysandu para partida de 14/04 às 17h.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -5494,6 +5594,308 @@
       "updated_at": "2027-01-02T00:34:00Z",
       "revision": 1,
       "revision_note": "Placar de campo conforme fontes citadas; sem pontuação IGFB."
+    },
+    {
+      "id": "gaucho:2024:standing:gremio",
+      "edition_id": "gaucho:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgf-gaucho-2024-tabela",
+        "fgf-gaucho-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "gremio"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "gaucho:2024:standing:juventude",
+      "edition_id": "gaucho:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgf-gaucho-2024-tabela",
+        "fgf-gaucho-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "juventude"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FGF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "gaucho:2024:match:final-1",
+      "edition_id": "gaucho:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgf-gaucho-2024-tabela",
+        "fgf-gaucho-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "juventude",
+        "gremio"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-03-30T16:30:00-03:00",
+      "revision_note": "Placar de campo conforme FGF. Sem pontuação IGFB."
+    },
+    {
+      "id": "gaucho:2024:match:final-2",
+      "edition_id": "gaucho:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fgf-gaucho-2024-tabela",
+        "fgf-gaucho-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "gremio",
+        "juventude"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 1,
+      "played_at": "2024-04-06T16:30:00-03:00",
+      "revision_note": "Placar de campo conforme FGF. Sem pontuação IGFB."
+    },
+    {
+      "id": "baiano:2024:standing:vitoria",
+      "edition_id": "baiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fbf-baiano-2024-tabela",
+        "fbf-baiano-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "vitoria"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2024:standing:bahia",
+      "edition_id": "baiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fbf-baiano-2024-tabela",
+        "fbf-baiano-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "bahia"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FBF; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "baiano:2024:match:final-1",
+      "edition_id": "baiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fbf-baiano-2024-tabela",
+        "fbf-baiano-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "vitoria",
+        "bahia"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 2,
+      "played_at": "2024-03-31T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FBF. Sem pontuação IGFB."
+    },
+    {
+      "id": "baiano:2024:match:final-2",
+      "edition_id": "baiano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fbf-baiano-2024-tabela",
+        "fbf-baiano-2024-titulo"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "bahia",
+        "vitoria"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-07T16:00:00-03:00",
+      "revision_note": "Placar de campo conforme FBF. Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2024:standing:paysandu",
+      "edition_id": "paraense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpfpa-paraense-2024-ida",
+        "fpfpa-paraense-2024-titulo",
+        "fpfpa-paraense-2024-acordao",
+        "doepa-paraense-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "paysandu"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2024:standing:remo",
+      "edition_id": "paraense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpfpa-paraense-2024-ida",
+        "fpfpa-paraense-2024-titulo",
+        "fpfpa-paraense-2024-acordao",
+        "doepa-paraense-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "remo"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Resultado esportivo conforme FPF-PA; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "paraense:2024:match:final-1",
+      "edition_id": "paraense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpfpa-paraense-2024-ida",
+        "fpfpa-paraense-2024-titulo",
+        "fpfpa-paraense-2024-acordao",
+        "doepa-paraense-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "remo",
+        "paysandu"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 2,
+      "played_at": "2024-04-07T17:00:00-03:00",
+      "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
+    },
+    {
+      "id": "paraense:2024:match:final-2",
+      "edition_id": "paraense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "fpfpa-paraense-2024-ida",
+        "fpfpa-paraense-2024-titulo",
+        "fpfpa-paraense-2024-acordao",
+        "doepa-paraense-2024-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T01:05:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "paysandu",
+        "remo"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2024-04-14T17:00:00-03:00",
+      "revision_note": "Placar de campo conforme FPF-PA. Sem pontuação IGFB."
     }
   ]
 }

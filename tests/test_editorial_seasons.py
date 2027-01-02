@@ -25,7 +25,7 @@ class EditorialSeasonsTests(TestCase):
         data = build_editorial_cups()
         self.assertEqual((self.base / "editorial-cups.json").read_text(), render(data))
         index = {(t["competition"], t["year"]): t for t in data}
-        self.assertEqual(len(index), 123)
+        self.assertEqual(len(index), 124)
         self.assertEqual(len([t for t in data if t["competition"] == "libertadores"]), 56)
         self.assertEqual(len([t for t in data if t["competition"] == "copa_do_brasil"]), 38)
         current = index["copa_do_brasil",2026]

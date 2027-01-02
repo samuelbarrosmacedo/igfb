@@ -3,13 +3,13 @@ from igfb_agent.observatory import build_observatory
 from igfb_agent.public_export import build_public_data
 
 class GauchoEditorialTests(unittest.TestCase):
-    def test_two_finished_editions_and_final_legs(self):
+    def test_finished_editions_and_recent_final_legs(self):
         doc = build_observatory(current_year=2027)
         comp = next(c for c in doc["competitions"] if c["id"] == "gaucho")
         self.assertIsNone(comp["scoring_category"])
         self.assertEqual(comp["state"], "RS")
         editions = [e for e in doc["editions"] if e["competition_id"] == "gaucho"]
-        self.assertEqual({e["year"] for e in editions}, {2025, 2026})
+        self.assertEqual({e["year"] for e in editions}, {2024, 2025, 2026})
         self.assertTrue(all(e["status"] == "finished" for e in editions))
         for year, champ, vice, scores, aggregate in [
             (2025, "internacional", "gremio", [(0,2),(1,1)], (3,1)),
