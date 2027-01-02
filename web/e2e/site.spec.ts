@@ -246,13 +246,24 @@ test("Final do Catarinense mostra os dois clubes e a fonte da federação", asyn
   const results = page.getByRole("table", { name: "Campeão e vice da edição" });
   await expect(results.getByText("Barra FC", { exact: true })).toBeVisible();
   await expect(results.getByText("Chapecoense", { exact: true })).toBeVisible();
-  await expect(page.locator('a[href^="https://fcf.com.br/barra-fc-e-o-campeao"]')).toHaveCount(1);
+  // The summary has one federation link; the detailed record evidence may
+  // legitimately cite the same URL in multiple rows.
+  const final = page.getByRole("region", { name: "Final", exact: true });
+  await expect(final.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
+    .toHaveAttribute("href", "https://fcf.com.br/barra-fc-e-o-campeao-do-catarinense-fort-atacadista-2026/");
+  const details = page.locator("details").filter({ has: page.getByText("Registros e fontes da edição", { exact: true }) });
+  await details.locator("summary").click();
+  const records = details.getByRole("table", { name: "Registros esportivos e sua procedência — separados da pontuação IGFB" });
+  await expect(records.getByRole("row").filter({ hasText: /Final — ida.*Barra FC.*Chapecoense.*3 × 1/ })).toBeVisible();
+  await expect(records.getByRole("row").filter({ hasText: /Final — volta.*Chapecoense.*Barra FC.*1 × 0/ })).toBeVisible();
   await page.getByRole("combobox", { name: "Temporada" }).selectOption("catarinense:2025");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campeonato Catarinense · 2025");
   await expect(results.getByRole("link", { name: "Avaí", exact: true })).toBeVisible();
   await expect(results.getByRole("link", { name: "Chapecoense", exact: true })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
+  await expect(final.getByRole("link", { name: "Fonte: FCF-SC", exact: true }))
     .toHaveAttribute("href", "https://fcf.com.br/avai-e-o-campeao-do-catarinense-fort-atacadista-2025/");
+  if ((await details.getAttribute("open")) === null) await details.locator("summary").click();
+  await expect(records.getByRole("row").filter({ hasText: /Final — volta.*melhor campanha na primeira fase/ })).toContainText("1 × 1");
 
 });
 
