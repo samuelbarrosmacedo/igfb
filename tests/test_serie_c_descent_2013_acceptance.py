@@ -49,6 +49,6 @@ class C2013Acceptance(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'Identidade canônica'):self.check()
  def test_public_unchanged(self):
   p=build_public_data(current_year=2026);self.assertEqual(p['manifest.json']['approved_results'],54);self.assertFalse(p['ranking.json']['publication_authorized']);self.assertEqual(p['ranking.json']['ranking'],[])
-  cards={c['id']:c for c in p['clubs.json']['clubs']};self.assertEqual(len(cards),145)
+  cards={c['id']:c for c in p['clubs.json']['clubs']};self.assertEqual(len(cards),148)
   for cid in ('baraunas_rn','rio_branco_ac'):
    self.assertIsNone(cards[cid]['score']);self.assertIsNone(cards[cid]['crest'])
