@@ -9,11 +9,25 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
-    "nautico": ("Recife", "PE", (1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1989, 1990),
+    'csa': ('Maceió', 'AL', (1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1985, 1986),
+        {'csa', 'historical:csa'}, {'CSA'}),
+    'desportiva_es': ('Cariacica', 'ES', (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1985),
+        {'desportiva_es', 'historical:desportiva_es'}, {'Desportiva'}),
+    'remo': ('Belém', 'PA', (1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1985, 1986, 1993, 1994),
+        {'remo', 'historical:remo'}, {'Remo'}),
+    'ponte_preta': ('Campinas', 'SP', (1976, 1977, 1978, 1980, 1981, 1982, 1983, 1985, 1986, 2001, 2002),
+        {'ponte_preta', 'historical:ponte_preta'}, {'Ponte Preta'}),
+    'america_rn': ('Natal', 'RN', (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1997),
+        {'america_rn', 'historical:america_rn'}, {'América-RN', 'América/RN'}),
+    'nacional_am': ('Manaus', 'AM', (1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1984, 1985, 1986),
+        {'nacional_am', 'historical:nacional_am'}, {'Nacional', 'Nacional-AM'}),
+    'america_gb': ('Rio de Janeiro', 'RJ', (1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1988),
+        {'america_gb', 'historical:america_gb'}, {'América', 'América-RJ'}),
+    "nautico": ("Recife", "PE", (1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1989, 1990, 1991, 1992, 1993, 1994),
                 {"nautico", "historical:nautico"}, {"Náutico"}),
-    "paysandu": ("Belém", "PA", (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1985, 1986, 2002),
+    "paysandu": ("Belém", "PA", (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1985, 1986, 1992, 1993, 1994, 2002),
                  {"paysandu", "historical:paysandu"}, {"Paysandu"}),
-    "santa_cruz": ("Recife", "PE", (1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1981, 1984, 1985, 1986, 1988, 2001),
+    "santa_cruz": ("Recife", "PE", (1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1981, 1984, 1985, 1986, 1988, 1993, 2001),
                    {"santa_cruz", "historical:santa_cruz"}, {"Santa Cruz"}),
     "abc_rn": ("Natal", "RN", (1972, 1976, 1977, 1978, 1979, 1984, 1985),
                {"abc_rn", "historical:abc"}, {"ABC"}),
@@ -26,7 +40,20 @@ GROUPS = {
 EXPECTED = {(year, alias): cid for cid, (_, _, years, aliases, _) in GROUPS.items()
             for year in years for alias in aliases}
 PREVIOUS_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-20.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
+SECOND_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
+
+ROSTER_ONLY = {
+    **{("nautico", y): "Clube NÁUTICO Capibaribe (Recife-PE)" for y in (1991,1992,1993,1994)},
+    **{("paysandu", y): "PAYSANDU Sport Club (Belém-PA)" for y in (1992,1993,1994)},
+    ("santa_cruz", 1993): "SANTA CRUZ Futebol Clube (Recife-PE)",
+    **{("remo", y): "Clube do REMO (Belém-PA)" for y in (1993,1994)},
+}
+LATE_WITNESSES = {
+    ("america_rn", 1997): "America        1-1 Criciuma",
+    ("ponte_preta", 2001): "Flamengo       0-0  Ponte Preta",
+    ("ponte_preta", 2002): "Juventude      1-0  Ponte Preta",
+}
 
 def _candidate(detail):
     return detail.get("club_id_candidate") or detail.get("proposed_identity_id")
@@ -102,6 +129,9 @@ def build_bridge(reports, catalog, inventory, root):
                     detail.get("played_witness") != "Botafogo/SP   4-2 Portuguesa"
                     or detail.get("secondary_identity_source_url") != "https://botafogofutebolsa.com.br/ratinho/"):
                     raise ValueError("Testemunho específico de 1999 divergente")
+            elif (target, year) in ROSTER_ONLY:
+                if (source_city, location, source_uf) != (None, None, uf) or detail.get("source_roster") != ROSTER_ONLY[(target, year)]:
+                    raise ValueError("Elenco histórico literal divergente")
             elif source_uf != uf or not (
                     location in (city, f"{city}-{uf}") or (isinstance(source_city, str) and source_city.casefold() == city.casefold())):
                 raise ValueError("Local histórico divergente")
@@ -111,6 +141,8 @@ def build_bridge(reports, catalog, inventory, root):
                 raise ValueError("Testemunho específico de Santa Cruz em 2001 divergente")
             if (target, year) == ("paysandu", 2002) and detail.get("played_witness") != "São Paulo      4-2  Paysandu":
                 raise ValueError("Testemunho específico de Paysandu em 2002 divergente")
+            if (target, year) in LATE_WITNESSES and detail.get("played_witness") != LATE_WITNESSES[(target, year)]:
+                raise ValueError("Testemunho adicional de jogo divergente")
             original(detail, year)
             for p in detail.get("identity_precedents", []):
                 py = int(p["edition_id"].split(":")[-1])
@@ -148,10 +180,11 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    previous = json.loads((Path(root)/PREVIOUS_RECEIPT).read_text())
-    old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
-    if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
-        raise ValueError("Ponte anterior alterada")
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT):
+        previous = json.loads((Path(root)/receipt).read_text())
+        old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
+        if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
+            raise ValueError("Ponte anterior alterada")
     return report
 
 

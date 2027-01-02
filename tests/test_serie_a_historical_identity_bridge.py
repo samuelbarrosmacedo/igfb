@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,64,453,22))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,155,362,27))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -79,7 +79,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         keys = {(r["catalog_id"], r["year"]) for r in report["links"]}
         self.assertNotIn(("santa_cruz",1978),keys)
         self.assertNotIn(("paysandu",1995),keys)
-        self.assertNotIn(("nautico",1991),keys)
+        self.assertIn(("nautico",1991),keys)
         self.assertIn(("nautico",1989),keys)
         self.assertIn(("santa_cruz",1988),keys)
         self.assertIn(("paysandu",2002),keys)
@@ -104,4 +104,36 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row=next(r for r in reports[7]["proposals"] if r.get("club_id_candidate")=="historical:paysandu")
         row["played_witness"]="São Paulo 4-2 Paysandu"
         with self.assertRaisesRegex(ValueError,"Testemunho específico de Paysandu"):
+            self.make(reports=reports)
+
+    def test_roster_only_not_imputed(self):
+        actual=verify_receipt()
+        row=next(r for r in actual["links"] if r["catalog_id"]=="nautico" and r["year"]==1991)
+        self.assertIsNone(row["source_city"])
+        self.assertIsNone(row["source_location"])
+        self.assertEqual(row["source_uf"],"PE")
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[5]["proposals"] if r.get("club_id_candidate")=="historical:nautico" and r["year"]==1991)
+        row["source_roster"]="Clube NÁUTICO Capibaribe (Olinda-PE)"
+        with self.assertRaisesRegex(ValueError,"Elenco histórico literal"):
+            self.make(reports=reports)
+
+    def test_jurisdiction_conflicts_withheld(self):
+        keys={(r["catalog_id"],r["year"]) for r in verify_receipt()["links"]}
+        for key in (("remo",1976),("desportiva_es",1993),("america_gb",1971),("america_rn",1998),("ponte_preta",1999)):
+            self.assertNotIn(key,keys)
+        self.assertIn(("remo",1993),keys)
+
+    def test_ponte_preta_late_witness(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[7]["proposals"] if r.get("club_id_candidate")=="historical:ponte_preta" and r["year"]==2001)
+        row["played_witness"]="Flamengo 0-0 Ponte Preta"
+        with self.assertRaisesRegex(ValueError,"Testemunho adicional"):
+            self.make(reports=reports)
+
+    def test_wrong_manaus_identity(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[0]["rows"] if r.get("club_id_candidate")=="nacional_am")
+        row["source_location"]="São Paulo-SP"
+        with self.assertRaisesRegex(ValueError,"Local histórico"):
             self.make(reports=reports)
