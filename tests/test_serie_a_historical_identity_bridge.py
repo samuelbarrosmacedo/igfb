@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,351,166,28))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,370,147,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -120,7 +120,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
 
     def test_jurisdiction_conflicts_withheld(self):
         keys={(r["catalog_id"],r["year"]) for r in verify_receipt()["links"]}
-        for key in (("remo",1976),("desportiva_es",1993),("america_gb",1971),("america_rn",1998),("ponte_preta",1999)):
+        for key in (("remo",1976),("desportiva_es",1993),("america_rn",1998),("ponte_preta",1999)):
             self.assertNotIn(key,keys)
         self.assertIn(("remo",1993),keys)
 
@@ -141,7 +141,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_additional_groups_scoped(self):
         keys={(r["catalog_id"],r["year"]) for r in verify_receipt()["links"]}
         self.assertIn(("operario_campo_grande",1979),keys)
-        self.assertNotIn(("operario_campo_grande",1978),keys)
+        self.assertIn(("operario_campo_grande",1978),keys)
         self.assertIn(("mixto",1976),keys)
         self.assertIn(("brasil_pelotas",1985),keys)
         self.assertIn(("parana",1997),keys)
@@ -164,7 +164,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         links={(r["catalog_id"],r["year"]):r for r in verify_receipt()["links"]}
         self.assertEqual(links[("treze_pb",1979)]["original_candidate"],"historical:treze")
         self.assertEqual(links[("central_pe",1986)]["original_candidate"],"historical:central_caruaru")
-        self.assertNotIn(("gama_df",1979),links)
+        self.assertIn(("gama_df",1979),links)
         self.assertNotIn(("parana",1995),links)
         self.assertIsNone(links[("uniao_sao_joao_araras",1994)]["source_city"])
 
@@ -206,4 +206,28 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row=next(r for r in reports[5]["proposals"] if r.get("club_id_candidate")=="historical:goias" and r["year"]==1996)
         row["source_roster"]="Goiás EC (Anápolis-GO)"
         with self.assertRaisesRegex(ValueError,"Elenco histórico literal"):
+            self.make(reports=reports)
+
+    def test_location_exceptions_preserve_source_and_limit_scope(self):
+        r={(x["catalog_id"],x["year"]):x for x in verify_receipt()["links"]}
+        self.assertEqual(r[("america_gb",1971)]["source_uf"],"GB")
+        self.assertEqual(r[("operario_campo_grande",1978)]["source_uf"],"MT")
+        self.assertEqual(r[("americano_campos",1975)]["source_location"],"Campos-RJ")
+        self.assertEqual(r[("gama_df",2002)]["source_city"],"Brasília")
+        self.assertNotIn(("gama_df",1999),r)
+        self.assertNotIn(("remo",1976),r)
+        self.assertNotIn(("desportiva_es",1993),r)
+
+    def test_geographic_exception_does_not_accept_normalized_uf(self):
+        reports=deepcopy(self.reports)
+        row=next(x for x in reports[0]["rows"] if x.get("club_id_candidate")=="america_gb" and x["year"]==1971)
+        row["source_uf"]="RJ"
+        with self.assertRaisesRegex(ValueError,"Exceção geográfica histórica"):
+            self.make(reports=reports)
+
+    def test_gama_witness_and_roster(self):
+        reports=deepcopy(self.reports)
+        row=next(x for x in reports[7]["proposals"] if x.get("club_id_candidate")=="historical:gama" and x["year"]==2002)
+        row["source_roster"]="SE Gama (Goiânia-GO)"
+        with self.assertRaisesRegex(ValueError,"Exceção geográfica histórica"):
             self.make(reports=reports)

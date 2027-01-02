@@ -9,6 +9,9 @@ from .candidates import ROOT
 
 # These aliases are only applied to the listed historical occurrences.
 GROUPS = {
+    'americano_campos': ('Campos dos Goytacazes','RJ',(1975,1976,1977,1978,1979,1980,1983),
+        {'americano_campos','historical:americano_campos'}, {'Americano'}),
+    'gama_df': ('Gama','DF',(1979,1980,2001,2002), {'historical:gama'}, {'Gama'}),
     'america_mg': ('Belo Horizonte', 'MG', (1971,1972,1973,1974,1975,1976,1977,1978,1979,1993,2001),
         {'america_mg','historical:america_mg'}, {'América-MG'}),
     'goias': ('Goiânia', 'GO', (1973,1975,1976,1977,1978,1979,1981,1982,1983,1984,1985,1986,1988,1989,1990,1991,1992,1993,1996,1997,2001,2002),
@@ -25,8 +28,8 @@ GROUPS = {
         {'abc_rn', 'historical:abc'}, {'ABC'}),
     'alecrim': ('Natal', 'RN', (1986,),
         {'historical:alecrim'}, {'Alecrim'}),
-    'america_gb': ('Rio de Janeiro', 'RJ', (1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1988),
-        {'america_gb', 'historical:america_gb'}, {'América', 'América-RJ'}),
+    'america_gb': ('Rio de Janeiro', 'RJ', (1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1988),
+        {'america_gb', 'historical:america_gb'}, {'América', 'América-RJ', 'América-GB'}),
     'america_rn': ('Natal', 'RN', (1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1997),
         {'america_rn', 'historical:america_rn'}, {'América-RN', 'América/RN'}),
     'asa': ('Arapiraca', 'AL', (1979,),
@@ -81,8 +84,8 @@ GROUPS = {
         {'historical:nacional_am', 'nacional_am'}, {'Nacional', 'Nacional-AM'}),
     'nautico': ('Recife', 'PE', (1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1989, 1990, 1991, 1992, 1993, 1994),
         {'historical:nautico', 'nautico'}, {'Náutico'}),
-    'operario_campo_grande': ('Campo Grande', 'MS', (1979, 1980, 1981, 1982, 1984, 1986),
-        {'historical:operario_campo_grande'}, {'Operário-MS'}),
+    'operario_campo_grande': ('Campo Grande', 'MS', (1974, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1984, 1986),
+        {'operario_campo_grande','historical:operario_campo_grande'}, {'Operário-MS','Operário/CG','Operário/CG-MT'}),
     'operario_pr': ('Ponta Grossa', 'PR', (1979,),
         {'historical:operario_ponta_grossa'}, {'Operário-PR'}),
     'parana': ('Curitiba', 'PR', (1993, 1994, 1996, 1997, 2001, 2002),
@@ -129,7 +132,8 @@ SECOND_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-64.json"
 THIRD_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-155.json"
 FOURTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-269.json"
 FIFTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-305.json"
-RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
+SIXTH_RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-351.json"
+RECEIPT = "docs/evidence/serie-a-historical-identity-bridge-370.json"
 
 ROSTER_ONLY = {
     ('goias',1991): 'Esporte Clube GOIÁS (Goiânia-GO)',
@@ -150,6 +154,8 @@ ROSTER_ONLY = {
     **{("remo", y): "Clube do REMO (Belém-PA)" for y in (1993,1994)},
 }
 LATE_WITNESSES = {
+    ('gama_df',2001): 'Gama           0-0  Vasco da Gama',
+    ('gama_df',2002): 'Bahia          1-0  Gama',
     ('america_mg',2001): 'Botafogo-RJ    1-1  América',
     ('goias',1997): 'Juventude      0-0 Goias',
     ('goias',2001): 'Portuguesa     0-1  Goiás',
@@ -164,6 +170,39 @@ LATE_WITNESSES = {
     ("america_rn", 1997): "America        1-1 Criciuma",
     ("ponte_preta", 2001): "Flamengo       0-0  Ponte Preta",
     ("ponte_preta", 2002): "Juventude      1-0  Ponte Preta",
+}
+
+# Historical place labels are preserved, never rewritten to current jurisdictions.
+# Each exception is pinned to a specific occurrence, literal tuple and club anchor.
+LC20 = "https://www2.camara.leg.br/legin/fed/leicom/1970-1979/leicomplementar-20-1-julho-1974-372645-publicacaooriginal-1-pl.html"
+LC31 = "https://www2.camara.leg.br/legin/fed/leicom/1970-1979/leicomplementar-31-11-outubro-1977-363968-publicacaooriginal-1-pl.html"
+CAMPOS_HISTORY = "https://campos.rj.gov.br/app/admin/assets/noticias/docs/4ed8035d1e8757dc7a19187da3d14f70.pdf#page=15"
+DF_REGIONS = "https://www.sinj.df.gov.br/sinj/Norma/550/Decreto_456_21_10_1965.html"
+DF_NUCLEI = "https://sinj.df.gov.br/sinj/Norma/869/Decreto_571_19_01_1967.html"
+AMERICA_STATUTE = "https://americario.com.br/wp-content/uploads/2024/02/Estatuto2018.pdf#page=3"
+AMERICANO_MUNICIPAL = "https://www.campos.rj.gov.br/exibirNoticia.php?id_noticia=75053"
+GAMA_FEDERATION = "https://ffdf.com.br/pt/clubes/view.php?q=324"
+# (historic city, UF, location, label, original club/roster, club anchor, contextual sources)
+LOCATION_EXCEPTIONS = {
+    **{('america_gb', y): (None,'GB','Rio de Janeiro-GB','América-GB','América FC',AMERICA_STATUTE,(LC20,))
+       for y in (1971,1972,1973)},
+    ('america_gb',1974): (None,'GB','Rio de Janeiro','América-GB','AMÉRICA Futebol Clube',AMERICA_STATUTE,(LC20,)),
+    ('operario_campo_grande',1974): (None,'MT','Campo Grande','Operário/CG','OPERÁRIO Futebol Clube',
+        'https://hemeroteca-pdf.bn.gov.br/098086/per098086_1974_06719.pdf#page=6',(LC31,)),
+    ('operario_campo_grande',1976): (None,'MT','Campo Grande-MT','Operário/CG-MT','Operário FC',
+        'https://www.cbf.com.br/futebol-brasileiro/times/campeonato-brasileiro/serie-d/2026/20041',(LC31,)),
+    ('operario_campo_grande',1977): (None,'MT','Campo Grande-MT','Operário/CG','Operário FC',
+        'https://www.saopaulofc.net/campeao-brasileiro-de-1977/',(LC31,)),
+    ('operario_campo_grande',1978): (None,'MT','Campo Grande-MT','Operário/CG-MT','Operário FC',
+        'https://www.fundesporte.ms.gov.br/wp-content/uploads/2023/05/Justificativa-Serie-D-Operario-2023.pdf#page=2',(LC31,)),
+    **{('americano_campos',y): (None,'RJ','Campos-RJ','Americano','Americano FC',AMERICANO_MUNICIPAL,(CAMPOS_HISTORY,))
+       for y in (1975,1976,1977,1978,1979)},
+    **{('americano_campos',y): (None,'RJ','Campos-RJ','Americano','AMERICANO Futebol Clube',AMERICANO_MUNICIPAL,(CAMPOS_HISTORY,))
+       for y in (1980,1983)},
+    ('gama_df',1979): (None,'DF','Brasília-DF','Gama','SE Gama',GAMA_FEDERATION,(DF_REGIONS,DF_NUCLEI)),
+    ('gama_df',1980): ('Brasília','DF',None,'Gama','Sociedade Esportiva do GAMA',GAMA_FEDERATION,(DF_REGIONS,DF_NUCLEI)),
+    **{('gama_df',y): ('Brasília','DF',None,'Gama','SE Gama (Brasília-DF)',GAMA_FEDERATION,(DF_REGIONS,DF_NUCLEI))
+       for y in (2001,2002)},
 }
 
 def _candidate(detail):
@@ -240,6 +279,11 @@ def build_bridge(reports, catalog, inventory, root):
                     detail.get("played_witness") != "Botafogo/SP   4-2 Portuguesa"
                     or detail.get("secondary_identity_source_url") != "https://botafogofutebolsa.com.br/ratinho/"):
                     raise ValueError("Testemunho específico de 1999 divergente")
+            elif (target, year) in LOCATION_EXCEPTIONS:
+                hc, hu, hl, name, literal, anchor, context = LOCATION_EXCEPTIONS[(target, year)]
+                if (source_city, source_uf, location, label, detail.get("source_roster") or detail.get("source_name")) != (hc, hu, hl, name, literal) or anchor not in anchors:
+                    raise ValueError("Exceção geográfica histórica divergente")
+                anchors.extend(context)
             elif (target, year) in ROSTER_ONLY:
                 if (source_city, location, source_uf) != (None, None, uf) or detail.get("source_roster") != ROSTER_ONLY[(target, year)]:
                     raise ValueError("Elenco histórico literal divergente")
@@ -291,7 +335,7 @@ def verify_receipt(root=ROOT):
     report = build_report(root)
     if report != json.loads((Path(root)/RECEIPT).read_text()):
         raise ValueError("Recibo de vínculos históricos divergente")
-    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT):
+    for receipt in (PREVIOUS_RECEIPT, SECOND_RECEIPT, THIRD_RECEIPT, FOURTH_RECEIPT, FIFTH_RECEIPT, SIXTH_RECEIPT):
         previous = json.loads((Path(root)/receipt).read_text())
         old_keys = {(r["year"], r["catalog_id"]) for r in previous["links"]}
         if [r for r in report["links"] if (r["year"], r["catalog_id"]) in old_keys] != previous["links"]:
