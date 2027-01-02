@@ -156,6 +156,9 @@ def build_editorial_cups(*, root=ROOT):
         ("goiano", 2024, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=24282", ("atletico_go", None), ("vila_nova_go", None)),
         ("goiano", 2025, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=24793", ("vila_nova_go", None), ("anapolis_go", None)),
         ("goiano", 2026, "FGF-GO", "https://www.fgf.esp.br/pt/noticias/view.php?q=25209", ("goias", None), ("atletico_go", None)),
+        ("alagoano", 2024, "FAF-AL", "https://www.futeboldealagoas.net/assets/uploads/173341999075.pdf#page=1", ("crb", None), ("asa", None)),
+        ("alagoano", 2025, "FAF-AL", "https://futeboldealagoas.net/assets/uploads/176410121082.pdf#page=1", ("crb", None), ("asa", None)),
+        ("alagoano", 2026, "FAF-AL", "https://www.futeboldealagoas.net/assets/uploads/177309333721.pdf#page=1", ("crb", None), ("asa", None)),
     ]
     for competition, year, label, url, (champion_id, champion_name), (runner_id, runner_name) in states:
         items.append({

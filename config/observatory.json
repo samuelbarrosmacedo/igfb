@@ -2334,6 +2334,25 @@
         "fgfgo-goiano-2026-volta"
       ],
       "eligibility_note": "Primeira divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "alagoano",
+      "name": "Campeonato Alagoano",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "AL",
+      "organizer": "Federação Alagoana de Futebol",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "faf-al-2024-homologacao",
+        "faf-al-2025-homologacao",
+        "faf-al-2026-homologacao"
+      ],
+      "eligibility_note": "Série A profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
   ],
   "editions": [
@@ -2865,6 +2884,48 @@
         "fgfgo-goiano-2026-volta"
       ],
       "updated_at": "2027-01-02T03:04:00Z"
+    },
+    {
+      "id": "alagoano:2024",
+      "competition_id": "alagoano",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-al-2024-tabela",
+        "faf-al-2024-homologacao"
+      ],
+      "updated_at": "2027-01-02T03:08:00Z"
+    },
+    {
+      "id": "alagoano:2025",
+      "competition_id": "alagoano",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-al-2025-tabela",
+        "faf-al-2025-homologacao"
+      ],
+      "updated_at": "2027-01-02T03:08:00Z"
+    },
+    {
+      "id": "alagoano:2026",
+      "competition_id": "alagoano",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "faf-al-2026-tabela",
+        "faf-al-2026-homologacao"
+      ],
+      "updated_at": "2027-01-02T03:08:00Z"
     }
   ],
   "sources": [
@@ -4504,6 +4565,48 @@
       "url": "https://www.fgf.esp.br/pt/noticias/view.php?q=25209",
       "publisher": "FGF-GO",
       "note": "Final volta: Goiás 0–0 Atlético, 15/03/2026 16h, Goiás campeão 2–0 agregado.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2024-tabela",
+      "url": "https://futeboldealagoas.net/pt/competicoes/tabela.php?ID=1186&fase=2345",
+      "publisher": "FAF-AL",
+      "note": "Tabela oficial da fase final: mandos, placares, datas e horários.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2024-homologacao",
+      "url": "https://www.futeboldealagoas.net/assets/uploads/173341999075.pdf#page=1",
+      "publisher": "FAF-AL",
+      "note": "Homologação da classificação final da Série A profissional masculina, CRB campeão e ASA vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2025-tabela",
+      "url": "https://www.futeboldealagoas.net/novo/tabela?ID=1412&fase=2994",
+      "publisher": "FAF-AL",
+      "note": "Tabela oficial da fase final: mandos, placares, datas e horários.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2025-homologacao",
+      "url": "https://futeboldealagoas.net/assets/uploads/176410121082.pdf#page=1",
+      "publisher": "FAF-AL",
+      "note": "Homologação da classificação final da Série A profissional masculina, CRB campeão e ASA vice.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2026-tabela",
+      "url": "https://www.futeboldealagoas.net/pt/competicoes/tabela.php?ID=1633&fase=3745",
+      "publisher": "FAF-AL",
+      "note": "Tabela oficial da fase final: mandos, placares, datas e horários.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "faf-al-2026-homologacao",
+      "url": "https://www.futeboldealagoas.net/assets/uploads/177309333721.pdf#page=1",
+      "publisher": "FAF-AL",
+      "note": "Homologação da classificação final da Série A profissional masculina, CRB campeão e ASA vice.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -8097,6 +8200,300 @@
       "away_score": 0,
       "played_at": "2026-03-15T16:00:00-03:00",
       "revision_note": "Placar de campo conforme FGF-GO; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2024:standing:crb",
+      "edition_id": "alagoano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2024-tabela",
+        "faf-al-2024-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "crb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2024:standing:asa",
+      "edition_id": "alagoano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2024-tabela",
+        "faf-al-2024-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "asa"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2024:match:final-1",
+      "edition_id": "alagoano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2024-tabela",
+        "faf-al-2024-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "asa",
+        "crb"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-03-30T17:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2024:match:final-2",
+      "edition_id": "alagoano:2024",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2024-tabela",
+        "faf-al-2024-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "crb",
+        "asa"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 1,
+      "played_at": "2024-04-06T17:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2025:standing:crb",
+      "edition_id": "alagoano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2025-tabela",
+        "faf-al-2025-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "crb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2025:standing:asa",
+      "edition_id": "alagoano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2025-tabela",
+        "faf-al-2025-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "asa"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2025:match:final-1",
+      "edition_id": "alagoano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2025-tabela",
+        "faf-al-2025-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "asa",
+        "crb"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 2,
+      "played_at": "2025-03-08T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2025:match:final-2",
+      "edition_id": "alagoano:2025",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2025-tabela",
+        "faf-al-2025-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "crb",
+        "asa"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 2,
+      "away_score": 1,
+      "played_at": "2025-03-15T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2026:standing:crb",
+      "edition_id": "alagoano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2026-tabela",
+        "faf-al-2026-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "crb"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2026:standing:asa",
+      "edition_id": "alagoano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2026-tabela",
+        "faf-al-2026-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "asa"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Classificação final homologada pela FAF-AL; consulta editorial, sem aceite ou pontos IGFB."
+    },
+    {
+      "id": "alagoano:2026:match:final-1",
+      "edition_id": "alagoano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2026-tabela",
+        "faf-al-2026-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "crb",
+        "asa"
+      ],
+      "label": "Final — ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 3,
+      "away_score": 0,
+      "played_at": "2026-02-28T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
+    },
+    {
+      "id": "alagoano:2026:match:final-2",
+      "edition_id": "alagoano:2026",
+      "status": "official_final",
+      "source_ids": [
+        "faf-al-2026-tabela",
+        "faf-al-2026-homologacao"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T03:08:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "asa",
+        "crb"
+      ],
+      "label": "Final — volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 1,
+      "played_at": "2026-03-07T16:00:00-03:00",
+      "revision_note": "Placar de campo e horário conforme tabela FAF-AL; sem pontuação IGFB."
     }
   ]
 }
