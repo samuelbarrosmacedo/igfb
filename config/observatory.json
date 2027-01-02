@@ -2381,6 +2381,65 @@
         "faf-ap-2026-tabela",
         "faf-ap-2026-rec"
       ]
+    },
+    {
+      "id": "porto_velho_ro",
+      "name": "Gazin Porto Velho",
+      "official_name": "Gazin Porto Velho Esporte Clube",
+      "abbreviation": null,
+      "state": "RO",
+      "city": "Porto Velho",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffer-ro-clubes",
+        "rsssf-ro-2024",
+        "ffer-ro-2026-cidade"
+      ]
+    },
+    {
+      "id": "barcelona_ro",
+      "name": "Barcelona-RO",
+      "official_name": "Barcelona Futebol Clube",
+      "abbreviation": null,
+      "state": "RO",
+      "city": "Porto Velho",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffer-ro-clubes",
+        "ge-ro-2024-barcelona",
+        "rsssf-ro-2024",
+        "ffer-ro-2026-cidade"
+      ]
+    },
+    {
+      "id": "guapore_ro",
+      "name": "Guaporé",
+      "official_name": "Guaporé Futebol Clube",
+      "abbreviation": null,
+      "state": "RO",
+      "city": "Rolim de Moura",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffer-ro-clubes",
+        "ffer-ro-2025-final"
+      ]
+    },
+    {
+      "id": "rondoniense_ro",
+      "name": "Rondoniense",
+      "official_name": "Rondoniense Social Clube",
+      "abbreviation": null,
+      "state": "RO",
+      "city": "Porto Velho",
+      "colors": [],
+      "crest": null,
+      "identity_source_ids": [
+        "ffer-ro-2026-cidade",
+        "ffer-ro-2026-final"
+      ]
     }
   ],
   "competitions": [
@@ -3015,6 +3074,25 @@
         "faf-ap-2024-agenda",
         "faf-ap-2026-rec",
         "faf-ap-2026-tabela"
+      ],
+      "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
+    },
+    {
+      "id": "rondoniense",
+      "name": "Campeonato Rondoniense",
+      "scoring_category": null,
+      "jurisdiction": "state",
+      "state": "RO",
+      "organizer": "Federação de Futebol do Estado de Rondônia",
+      "format": "mixed",
+      "periodicity": "annual",
+      "status": "catalogued",
+      "crest": null,
+      "colors": [],
+      "identity_source_ids": [
+        "ffer-ro-hist",
+        "ffer-ro-2025-final",
+        "ffer-ro-2026-tabela"
       ],
       "eligibility_note": "1ª Divisão profissional masculina. Consulta editorial; sem categoria pontuável IGFB."
     }
@@ -4185,6 +4263,57 @@
         "ge-ap-2026-final"
       ],
       "updated_at": "2027-01-02T09:05:00Z"
+    },
+    {
+      "id": "rondoniense:2024",
+      "competition_id": "rondoniense",
+      "year": 2024,
+      "label": "2024",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "rsssf-ro-2024",
+        "ffer-ro-hist",
+        "ffer-ro-2024-imt",
+        "folha-ro-2024-agenda",
+        "ge-ro-2024-ida",
+        "ge-ro-2024-final"
+      ],
+      "updated_at": "2027-01-02T09:33:00Z"
+    },
+    {
+      "id": "rondoniense:2025",
+      "competition_id": "rondoniense",
+      "year": 2025,
+      "label": "2025",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffer-ro-2025-agenda",
+        "ffer-ro-2025-tabela",
+        "ffer-ro-2025-final",
+        "ffer-ro-2025-retro",
+        "ge-ro-2025-ida",
+        "fi-ro-2025-final"
+      ],
+      "updated_at": "2027-01-02T09:33:00Z"
+    },
+    {
+      "id": "rondoniense:2026",
+      "competition_id": "rondoniense",
+      "year": 2026,
+      "label": "2026",
+      "status": "finished",
+      "format": "mixed",
+      "participant_ids": [],
+      "source_ids": [
+        "ffer-ro-2026-tabela",
+        "ffer-ro-2026-final",
+        "ge-ro-2026-volta"
+      ],
+      "updated_at": "2027-01-02T09:33:00Z"
     }
   ],
   "sources": [
@@ -7210,6 +7339,132 @@
       "url": "https://ge.globo.com/ap/noticia/2026/03/30/santos-empata-com-trem-na-vice-lideranca-do-ranking-de-campeoes-do-amapazao-veja-lista.ghtml",
       "publisher": "ge",
       "note": "Confirma final de 28/03, título do Santos e placar 4–0.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-clubes",
+      "url": "https://www.ffer.com.br/Publicacao.aspx?id=393357",
+      "publisher": "FFER",
+      "note": "Cadastro dos clubes, denominações e municípios; Barcelona consta em Vilhena no cadastro antigo.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2026-cidade",
+      "url": "https://www.ffer.com.br/Publicacao.aspx?id=717157",
+      "publisher": "FFER",
+      "note": "Em dezembro de 2026, Barcelona, Rondoniense e Gazin Porto Velho são identificados como clubes de Porto Velho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ro-2024-barcelona",
+      "url": "https://ge.globo.com/ro/futebol/campeonato-rondoniense/noticia/2024/05/13/barcelona-se-classifica-para-a-decisao-do-rondoniense.ghtml",
+      "publisher": "ge",
+      "note": "Mudança de sede do Barcelona em 2024.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "rsssf-ro-2024",
+      "url": "https://rsssfbrasil.com/tablesr/ro2024.htm",
+      "publisher": "RSSSF Brasil",
+      "note": "Gerson Rodrigues Magalhães, fonte FFER: mandos, placares, campeão e vice; Barcelona em Porto Velho.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-hist",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=155938",
+      "publisher": "FFER",
+      "note": "Lista institucional dos campeões.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2024-imt",
+      "url": "https://www.extraderondonia.com.br/sistema/wp-content/uploads/2024/05/FFER.pdf",
+      "publisher": "FFER",
+      "note": "IMT de programação anterior, substituído para as datas finais.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "folha-ro-2024-agenda",
+      "url": "https://folhadosulonline.com.br/ffer-promove-ajustes-nas-datas-dos-jogos-entre-barcelona-e-porto-velho-pela-final-do-campeonato-rondoniense-2024",
+      "publisher": "Folha do Sul",
+      "note": "Correção federativa de agenda: 29/05 15h30 e 05/06 15h no Aluízio Ferreira.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ro-2024-ida",
+      "url": "https://ge.globo.com/ro/futebol/times/porto-velho/noticia/2024/06/04/experiencia-e-estrategia-paulo-eduardo-detalha-vitoria-do-porto-velho-sobre-o-barcelona-ro-na-primeira-final.ghtml",
+      "publisher": "ge",
+      "note": "Corrobora vitória na ida.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ro-2024-final",
+      "url": "https://ge.globo.com/ro/futebol/times/porto-velho/noticia/2024/06/05/porto-velho-e-tetracampeao-rondoniense-relembre-trajetoria.ghtml",
+      "publisher": "ge",
+      "note": "Título e empate na volta.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2025-agenda",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=583515",
+      "publisher": "FFER",
+      "note": "Datas e Cassolão para ida; volta no Aluízio Ferreira.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2025-tabela",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=552985",
+      "publisher": "FFER",
+      "note": "Tabela final, placares e horários; estádio da ida diverge da agenda e dos relatos.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2025-final",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=584890",
+      "publisher": "FFER",
+      "note": "Título Gazin Porto Velho, derrota 0–1 e pênaltis 4–2.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2025-retro",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=639426",
+      "publisher": "FFER",
+      "note": "Retrospectiva confirma Cassolão na ida.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ro-2025-ida",
+      "url": "https://ge.globo.com/google/amp/ro/futebol/campeonato-rondoniense/noticia/2025/04/14/porto-velho-vence-guapore-fora-de-casa-e-abre-vantagem-na-final-do-rondoniense-2025.ghtml",
+      "publisher": "ge",
+      "note": "Guaporé 1–2 Gazin Porto Velho, Cassolão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "fi-ro-2025-final",
+      "url": "https://www.futebolinterior.com.br/rondoniense-porto-velho-e-pentacampeao/",
+      "publisher": "Futebol Interior",
+      "note": "Corrobora título e desempate.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2026-tabela",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=640220",
+      "publisher": "FFER",
+      "note": "Tabela, placares, mandos e horários das duas finais.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ffer-ro-2026-final",
+      "url": "https://ffer.com.br/Publicacao.aspx?id=659400",
+      "publisher": "FFER",
+      "note": "Título inédito Guaporé, vice Rondoniense e final no Cassolão.",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "ge-ro-2026-volta",
+      "url": "https://ge.globo.com/ro/futebol/campeonato-rondoniense/jogo/28-03-2026/guapore-rondoniense.ghtml",
+      "publisher": "ge",
+      "note": "Guaporé 0–0 Rondoniense, resultado de campo.",
       "checked_on": "2027-01-02"
     }
   ],
@@ -14778,6 +15033,336 @@
       "away_score": 4,
       "played_at": "2026-03-28T16:00:00-03:00",
       "revision_note": "Placar de campo; horário da súmula, Augusto Antunes, Santana. Sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2024:standing:porto_velho_ro",
+      "edition_id": "rondoniense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-ro-2024",
+        "ffer-ro-hist",
+        "ffer-ro-2024-imt",
+        "folha-ro-2024-agenda",
+        "ge-ro-2024-ida",
+        "ge-ro-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "porto_velho_ro"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 1–0. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2024:standing:barcelona_ro",
+      "edition_id": "rondoniense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-ro-2024",
+        "ffer-ro-hist",
+        "ffer-ro-2024-imt",
+        "folha-ro-2024-agenda",
+        "ge-ro-2024-ida",
+        "ge-ro-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "barcelona_ro"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 1–0. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2024:match:final-1",
+      "edition_id": "rondoniense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-ro-2024",
+        "ffer-ro-hist",
+        "ffer-ro-2024-imt",
+        "folha-ro-2024-agenda",
+        "ge-ro-2024-ida",
+        "ge-ro-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "barcelona_ro",
+        "porto_velho_ro"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2024-05-29T15:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Aluízio Ferreira. Sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2024:match:final-2",
+      "edition_id": "rondoniense:2024",
+      "status": "official_final",
+      "source_ids": [
+        "rsssf-ro-2024",
+        "ffer-ro-hist",
+        "ffer-ro-2024-imt",
+        "folha-ro-2024-agenda",
+        "ge-ro-2024-ida",
+        "ge-ro-2024-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "porto_velho_ro",
+        "barcelona_ro"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2024-06-05T15:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Aluízio Ferreira. Sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2025:standing:porto_velho_ro",
+      "edition_id": "rondoniense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2025-agenda",
+        "ffer-ro-2025-tabela",
+        "ffer-ro-2025-final",
+        "ffer-ro-2025-retro",
+        "ge-ro-2025-ida",
+        "fi-ro-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "porto_velho_ro"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 2–2; pênaltis 4–2 (Gazin Porto Velho–Guaporé). Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2025:standing:guapore_ro",
+      "edition_id": "rondoniense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2025-agenda",
+        "ffer-ro-2025-tabela",
+        "ffer-ro-2025-final",
+        "ffer-ro-2025-retro",
+        "ge-ro-2025-ida",
+        "fi-ro-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "guapore_ro"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 2–2; pênaltis 4–2 (Gazin Porto Velho–Guaporé). Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2025:match:final-1",
+      "edition_id": "rondoniense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2025-agenda",
+        "ffer-ro-2025-tabela",
+        "ffer-ro-2025-final",
+        "ffer-ro-2025-retro",
+        "ge-ro-2025-ida",
+        "fi-ro-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "guapore_ro",
+        "porto_velho_ro"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 1,
+      "away_score": 2,
+      "played_at": "2025-04-13T17:00:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Cassolão, Rolim de Moura. Sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2025:match:final-2",
+      "edition_id": "rondoniense:2025",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2025-agenda",
+        "ffer-ro-2025-tabela",
+        "ffer-ro-2025-final",
+        "ffer-ro-2025-retro",
+        "ge-ro-2025-ida",
+        "fi-ro-2025-final"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "porto_velho_ro",
+        "guapore_ro"
+      ],
+      "label": "Final geral — Volta — Pênaltis 4–2",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2025-04-16T19:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Aluízio Ferreira. Sem pontos IGFB. Pênaltis 4–2 na ordem Gazin Porto Velho–Guaporé, separados do placar de campo."
+    },
+    {
+      "id": "rondoniense:2026:standing:guapore_ro",
+      "edition_id": "rondoniense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2026-tabela",
+        "ffer-ro-2026-final",
+        "ge-ro-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "guapore_ro"
+      ],
+      "label": "Campeão",
+      "phase": "Após a final",
+      "position": 1,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 1–0. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2026:standing:rondoniense_ro",
+      "edition_id": "rondoniense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2026-tabela",
+        "ffer-ro-2026-final",
+        "ge-ro-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "standing",
+      "club_ids": [
+        "rondoniense_ro"
+      ],
+      "label": "Vice-campeão",
+      "phase": "Após a final",
+      "position": 2,
+      "home_score": null,
+      "away_score": null,
+      "played_at": null,
+      "revision_note": "Agregado 1–0. Resultado esportivo; consulta editorial, sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2026:match:final-1",
+      "edition_id": "rondoniense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2026-tabela",
+        "ffer-ro-2026-final",
+        "ge-ro-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "rondoniense_ro",
+        "guapore_ro"
+      ],
+      "label": "Final geral — Ida",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 1,
+      "played_at": "2026-03-21T15:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Aluízio Ferreira. Sem pontos IGFB."
+    },
+    {
+      "id": "rondoniense:2026:match:final-2",
+      "edition_id": "rondoniense:2026",
+      "status": "official_final",
+      "source_ids": [
+        "ffer-ro-2026-tabela",
+        "ffer-ro-2026-final",
+        "ge-ro-2026-volta"
+      ],
+      "value": null,
+      "unit": null,
+      "updated_at": "2027-01-02T09:33:00Z",
+      "revision": 1,
+      "kind": "match",
+      "club_ids": [
+        "guapore_ro",
+        "rondoniense_ro"
+      ],
+      "label": "Final geral — Volta",
+      "phase": "Final",
+      "position": null,
+      "home_score": 0,
+      "away_score": 0,
+      "played_at": "2026-03-28T15:30:00-04:00",
+      "revision_note": "Placar de campo; horário programado local UTC−04:00, Cassolão, Rolim de Moura. Sem pontos IGFB."
     }
   ]
 }
