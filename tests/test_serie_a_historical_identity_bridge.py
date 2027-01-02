@@ -25,7 +25,7 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
     def test_receipt_and_scope(self):
         actual=verify_receipt()
         self.assertEqual((actual["occurrences"],actual["original_proposals"],actual["corroborated_links"],
-            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,269,248,27))
+            actual["remaining_proposals"],actual["archive_members_checked"]),(1097,517,305,212,28))
         self.assertEqual(actual["approved_results"],0)
         self.assertFalse(actual["eligibility_decided"])
         self.assertFalse(actual["ranking_authorized"])
@@ -158,4 +158,26 @@ class HistoricalIdentityBridgeTest(unittest.TestCase):
         row=next(r for r in reports[3]["proposals"] if r.get("proposed_identity_id",r.get("club_id_candidate"))=="historical:vila_nova_go" and r["year"]==1979)
         row["source_uf"]="MG"
         with self.assertRaisesRegex(ValueError,"Local histórico"):
+            self.make(reports=reports)
+
+    def test_different_candidate_id_requires_scoped_bridge(self):
+        links={(r["catalog_id"],r["year"]):r for r in verify_receipt()["links"]}
+        self.assertEqual(links[("treze_pb",1979)]["original_candidate"],"historical:treze")
+        self.assertEqual(links[("central_pe",1986)]["original_candidate"],"historical:central_caruaru")
+        self.assertNotIn(("gama_df",1979),links)
+        self.assertNotIn(("parana",1995),links)
+        self.assertIsNone(links[("uniao_sao_joao_araras",1994)]["source_city"])
+
+    def test_uniao_sao_joao_roster_literal(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[5]["proposals"] if r.get("club_id_candidate")=="historical:uniao_sao_joao" and r["year"]==1994)
+        row["source_roster"]="UNIÃO SÃO JOÃO Esporte Clube (São Paulo-SP)"
+        with self.assertRaisesRegex(ValueError,"Elenco histórico literal"):
+            self.make(reports=reports)
+
+    def test_uniao_sao_joao_late_witness(self):
+        reports=deepcopy(self.reports)
+        row=next(r for r in reports[6]["proposals"] if r.get("club_id_candidate")=="historical:uniao_sao_joao" and r["year"]==1997)
+        row["played_witness"]="Atletico/PR 2-0 Uniao Sao Joao"
+        with self.assertRaisesRegex(ValueError,"Testemunho adicional"):
             self.make(reports=reports)
